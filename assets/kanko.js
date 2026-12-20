@@ -478,7 +478,7 @@
     });
     if (detailMain) detailMain.remove();
     if (detailCircle) detailCircle.remove();
-    detailCircle = L.circle([s.lat, s.lng], { radius: radius(s), color: '#c63c35', weight: 1.5, fillColor: '#c63c35', fillOpacity: 0.08, interactive: false }).addTo(detailMap);
+    detailCircle = L.circle([s.lat, s.lng], { radius: radius(s), color: '#C94F3D', weight: 1.5, fillColor: '#C94F3D', fillOpacity: 0.08, interactive: false }).addTo(detailMap);
     detailMain = L.marker([s.lat, s.lng], { icon: L.divIcon({ className: 'pin-icon', html: '<span class="pin main"></span>', iconSize: [32, 32], iconAnchor: [16, 38], popupAnchor: [0, -34] }), title: s.name, alt: s.name, zIndexOffset: 1000 })
       .bindPopup('<div class="pop-name">' + esc(s.name) + '</div><a class="pop-link" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">Googleマップで道順を見る ›</a>')
       .addTo(detailMap);
