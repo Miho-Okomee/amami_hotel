@@ -1,6 +1,21 @@
 /* 奄美大島 飲食店の写真（各店の公式サイトより。掲載許可は運営者が確認）
    src: 画像のアドレス（公式サイトがhttpのみの店は assets/photos/ に保存）／page: 写真のあるページ／credit: 表記 */
 window.EAT_PHOTOS = {
+ "kasari-10": {
+  "src": "https://yamadacoffee.net/wp-content/uploads/2019/12/about-1200-IMGP0183-1024x683.jpg",
+  "page": "https://yamadacoffee.net/",
+  "credit": "山田珈琲 Amami Island 公式サイト"
+ },
+ "kasari-11": {
+  "src": "https://maedaya.work/wp-content/uploads/2017/12/151208_95423.jpg",
+  "page": "https://maedaya.work/shop/kasari/",
+  "credit": "まえだ屋 公式サイト"
+ },
+ "kasari-9": {
+  "src": "https://stat.ameba.jp/user_images/20180212/11/hareru-bakery/9b/ed/j/o4032302414130009242.jpg?caw=800",
+  "page": "https://ameblo.jp/hareru-bakery/",
+  "credit": "晴れるベーカリー 公式ブログ"
+ },
  "naze-11": {
   "src": "https://amamibrewpub.jp/wp-content/uploads/2022/12/01_14501050..jpg",
   "page": "https://amamibrewpub.jp/",
@@ -50,6 +65,16 @@ window.EAT_PHOTOS = {
   "src": "assets/photos/eat-sumiyou-1.jpg",
   "page": "http://tsumugian.amamisp.net/",
   "credit": "奄美薬膳 つむぎ庵 公式サイト"
+ },
+ "sumiyou-2": {
+  "src": "https://static.wixstatic.com/media/6d76ea_54065e9899d341c1987081b8073b1336f000.jpg/v1/fill/w_990,h_730,al_c,q_80/6d76ea_54065e9899d341c1987081b8073b1336f000.jpg",
+  "page": "https://www.mangrovepark.com/restaurant",
+  "credit": "黒潮の森 マングローブパーク 公式サイト"
+ },
+ "sumiyou-3": {
+  "src": "https://mangroveamami.com/files/theme_configs/main_image_1.jpg",
+  "page": "https://mangroveamami.com/",
+  "credit": "マングローブ茶屋 公式サイト"
  },
  "tatsugo-3": {
   "src": "https://yado.e-akina.com/wp/wp-content/uploads/2022/02/210928_1704-1024x683.jpg",
