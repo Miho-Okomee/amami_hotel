@@ -1112,3 +1112,17 @@ html.sheet-open { overflow: hidden; }
   .sh-grab { display: none; }
   .sh-head { padding-top: 12px; }
 }
+
+/* ---------- 宿の一覧：20件ずつ出す「もっと見る」 ---------- */
+.more-wrap { margin: 28px 0 8px; text-align: center; }
+.more-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  width: min(100%, 420px); min-height: 52px; padding: 0 20px;
+  border: 0; border-radius: 999px; background: var(--theme); color: var(--theme-on);
+  font: inherit; font-size: 16px; font-weight: 700; letter-spacing: .03em; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 60, 66, .18);
+}
+.more-btn:hover { background: var(--theme-d); }
+.more-btn:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 3px; }
+.more-btn .icon { width: 20px; height: 20px; stroke-width: 2.4; }
+.more-note { margin-top: 10px; font-size: 13px; color: var(--muted); }

@@ -61,6 +61,10 @@
   /* ---------- state ---------- */
   var state = { area: 'all', q: '', sort: 'price', here: null };
   var wantSort = 'price'; // 選んだ並び方（近い順は現在地が分かるまで state.sort は price のまま）
+  // 一覧は20件ずつ出す（スマホで長くスクロールしなくてすむように）。条件を変えたら20件に戻す
+  var PAGE = 20;
+  var shown = PAGE, lastList = [];
+  function resetShown() { shown = PAGE; }
   var view = null;
   var listScrollY = 0;
 
@@ -185,6 +189,8 @@
 
     var list = state.area === 'all' ? hit : hit.filter(function (f) { return f.area === state.area; });
     list = sorted(list);
+    lastList = list;
+    shown = Math.max(PAGE, Math.min(shown, list.length));
     $('count').textContent = list.length;
     renderCond(list.length);
 
@@ -192,13 +198,36 @@
     if (!list.length) {
       html = '<p class="empty">条件に合う施設が見つかりませんでした。エリアやキーワードを変えてお試しください。</p>';
     } else {
-      var cards = list.map(function (f) { return card(f, hereDist(f)); }).join('');
+      var cards = list.slice(0, shown).map(function (f) { return card(f, hereDist(f)); }).join('');
       var a = AREA[state.area];
-      html = a
+      html = (a
         ? block(a.label, list.length, '', cards)
-        : block((byDistance() ? '現在地から近い順' : '料金が安い順') + '（全エリア）', list.length, '', cards);
+        : block((byDistance() ? '現在地から近い順' : '料金が安い順') + '（全エリア）', list.length, '', cards)) +
+        '<div class="more-wrap" id="more-wrap"></div>';
     }
     $('results').innerHTML = html;
+    renderMore();
+  }
+  // 一覧の下の「もっと見る（あと◯件）」と、何件まで出しているか
+  function renderMore() {
+    var box = $('more-wrap');
+    if (!box) return;
+    var total = lastList.length, n = Math.min(shown, total), rest = total - n;
+    box.innerHTML = (rest > 0
+      ? '<button type="button" class="more-btn" id="more-btn">' + icon('down') + 'もっと見る（あと' + rest + '件）</button>'
+      : '') +
+      '<p class="more-note">' + (rest > 0 ? total + '件中 ' + n + '件を表示しています' : total + '件すべてを表示しています') + '</p>';
+  }
+  function showMore() {
+    var from = Math.min(shown, lastList.length);
+    shown = Math.min(lastList.length, from + PAGE);
+    var grid = $('results').querySelector('.grid');
+    if (!grid) return;
+    grid.insertAdjacentHTML('beforeend', lastList.slice(from, shown).map(function (f) { return card(f, hereDist(f)); }).join(''));
+    renderMore();
+    // 足した最初の宿へ（画面は動かさない。キーボードで続けて見られるように）
+    var first = grid.children[from], link = first && first.querySelector('a');
+    if (link) link.focus({ preventScroll: true });
   }
 
   /* ---------- maps ---------- */
@@ -444,6 +473,7 @@
   function goList(area) {
     var from = view;
     var areaChanged = state.area !== area;
+    if (areaChanged || from !== 'detail') resetShown();
     state.area = area;
     view = 'list';
     show('list');
@@ -487,10 +517,10 @@
   $('q').addEventListener('input', function (e) {
     clearTimeout(timer);
     var v = e.target.value;
-    timer = setTimeout(function () { state.q = v; renderList(); }, 120);
+    timer = setTimeout(function () { state.q = v; resetShown(); renderList(); }, 120);
   });
   function sortStatus(msg) { var el = $('sort-status'); el.textContent = msg; el.hidden = !msg; }
-  function backToPrice(msg) { wantSort = 'price'; state.sort = 'price'; sortStatus(msg); renderList(); }
+  function backToPrice(msg) { wantSort = 'price'; state.sort = 'price'; sortStatus(msg); resetShown(); renderList(); }
   function useHere() {
     if (!('geolocation' in navigator)) return backToPrice('この端末・ブラウザでは現在地を使えないため、料金が安い順で表示しています。');
     sortStatus('現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）');
@@ -499,6 +529,7 @@
       state.here = { lat: p.coords.latitude, lng: p.coords.longitude };
       state.sort = 'distance';
       sortStatus('');
+      resetShown();
       renderList();
       toListTop();
     }, function (err) {
@@ -521,7 +552,7 @@
   }
   $('cb-list').addEventListener('click', function (e) {
     if (!e.target.closest('[data-clear="q"]')) return;
-    clearTimeout(timer); $('q').value = ''; state.q = ''; renderList();
+    clearTimeout(timer); $('q').value = ''; state.q = ''; resetShown(); renderList();
     $('q').focus({ preventScroll: true });
   });
 
@@ -554,6 +585,7 @@
     if (v === 'distance') { wantSort = 'distance'; renderCond(+$('cb-n').textContent); return useHere(); }
     wantSort = 'price'; state.sort = 'price';
     sortStatus('');
+    resetShown();
     renderList();
     toListTop();
   });
@@ -569,6 +601,8 @@
     var b = e.target.closest('[data-go]');
     if (b) pickArea(b.getAttribute('data-go'));
   });
+
+  $('results').addEventListener('click', function (e) { if (e.target.closest('#more-btn')) showMore(); });
 
   var toTop = $('to-top');
   toTop.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
