@@ -9,13 +9,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20261220d">
+<link rel="stylesheet" href="assets/style.css?v=20261221a">
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></symbol>
   <symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2.2 1.2-3.5 3.6-3.5 7v3.5H17"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
   <symbol id="i-sake" viewBox="0 0 24 24"><path d="M10 3h4M10.5 3v4.2L8 10.4V20a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-9.6l-2.5-3.2V3"/><path d="M8 13.5h8v4H8z"/></symbol>
   <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="6.5" cy="10" r="1.8"/><circle cx="10" cy="6" r="1.8"/><circle cx="14" cy="6" r="1.8"/><circle cx="17.5" cy="10" r="1.8"/><path d="M8 17.2c0-2.8 1.9-5.2 4-5.2s4 2.4 4 5.2c0 1.6-1.7 2.3-4 2.3s-4-.7-4-2.3z"/></symbol>
   <symbol id="i-quiz" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.7.3-1 .9-1 1.6v.5"/><circle cx="12" cy="17" r=".5"/></symbol>
@@ -37,9 +38,10 @@
     <span class="brand-title">奄美大島<span class="bt-tail"> 酒蔵一覧</span></span>
     <span class="brand-sub"><span>世界自然遺産 鹿児島県大島郡</span><span>Distillery guide of Amami Oshima</span></span>
   </a>
-  <nav class="site-nav" aria-label="宿・飲食店・酒蔵・生き物・クイズの切り替え">
+  <nav class="site-nav" aria-label="宿・飲食店・観光・酒蔵・生き物・クイズの切り替え">
     <a href="./"><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>泊まる</a>
     <a href="eat.html"><svg class="icon" aria-hidden="true"><use href="#i-food"/></svg>食べる</a>
+    <a href="kanko.html"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg>観光</a>
     <a href="sake.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-sake"/></svg>酒蔵</a>
     <a href="ikimono.html"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg>生き物</a>
     <a href="quiz.html"><svg class="icon" aria-hidden="true"><use href="#i-quiz"/></svg>クイズ</a>
@@ -116,8 +118,8 @@
 <button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="assets/sake-data.js?v=20261220d"></script>
-<script src="assets/sake-photos.js?v=20261220d"></script>
-<script src="assets/sake.js?v=20261220d"></script>
+<script src="assets/sake-data.js?v=20261221a"></script>
+<script src="assets/sake-photos.js?v=20261221a"></script>
+<script src="assets/sake.js?v=20261221a"></script>
 </body>
 </html>

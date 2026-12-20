@@ -156,6 +156,15 @@
 
   /* ---------- detail view ---------- */
   function infoRow(label, html) { return '<div class="info-row"><dt>' + label + '</dt><dd>' + html + '</dd></div>'; }
+  // 観光マップで「このあたりで出会えるかも」としているスポット
+  function spotsRow(s) {
+    var K = window.KANKO_DATA;
+    if (!K) return '';
+    var list = K.spots.filter(function (x) { return (x.creatures || []).indexOf(s.id) !== -1; });
+    if (!list.length) return '';
+    return infoRow('観光マップ', list.map(function (x) { return '<a href="kanko.html#/spot/' + esc(x.id) + '">' + esc(x.name) + '</a>'; }).join('、') +
+      '<small>' + (s.id === 'habu' ? 'このあたりでも見かけることがあります。草むらに入らず、足もとに気をつけて歩いてください。' : (list.length === 1 && list[0].cat === 'museum' ? '施設の中で、すぐそばから観察できます。' : 'このあたりで出会えるかもしれないスポットです。')) + 'スタンプラリーもできます。</small>');
+  }
   function renderDetail(s) {
     var g = GROUP[s.group], t = TIER[s.tier];
     $('detail-head').innerHTML =
@@ -183,6 +192,7 @@
       infoRow('暮らし', esc(s.life)) +
       infoRow('豆知識', esc(s.point)) +
       infoRow('出会うには', esc(s.see)) +
+      spotsRow(s) +
       infoRow('保護の指定', (s.protect && s.protect.length ? esc(s.protect.join('、')) : 'なし') +
         '<small>' + esc(D.asOf) + '時点。国内希少野生動植物種は、とったり売り買いしたりすることが法律で原則禁止されています。</small>') +
       infoRow('学名', '<i>' + esc(s.sci) + '</i>');

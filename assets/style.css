@@ -373,7 +373,7 @@ a { color: inherit; }
 .detail-brands { margin-top: 6px; font-size: 14px; color: var(--ink); }
 
 /* ---------- ヘッダー：メニュー5項目に合わせた調整 ---------- */
-@media (max-width: 1220px) {
+@media (max-width: 1320px) {
   .brand-sub { display: none; }
 }
 @media (max-width: 960px) {
@@ -407,13 +407,13 @@ button.btn { font: inherit; font-size: 14px; cursor: pointer; }
 button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 
 /* ---------- 生き物図鑑ページ ---------- */
-.cv[data-group="mammal"], .no-photo[data-group="mammal"] { background: #46705f; }
-.cv[data-group="bird"], .no-photo[data-group="bird"] { background: #2f7593; }
-.cv[data-group="amphibian"], .no-photo[data-group="amphibian"] { background: #3a8676; }
-.cv[data-group="reptile"], .no-photo[data-group="reptile"] { background: #5d7656; }
-.cv[data-group="fish"], .no-photo[data-group="fish"] { background: #2b80a6; }
-.cv[data-group="insect"], .no-photo[data-group="insect"] { background: #4b6a80; }
-.cv[data-group="plant"], .no-photo[data-group="plant"] { background: #3f7c50; }
+.cv[data-group="mammal"], .no-photo[data-group="mammal"], .mini-ph[data-group="mammal"] { background: #46705f; }
+.cv[data-group="bird"], .no-photo[data-group="bird"], .mini-ph[data-group="bird"] { background: #2f7593; }
+.cv[data-group="amphibian"], .no-photo[data-group="amphibian"], .mini-ph[data-group="amphibian"] { background: #3a8676; }
+.cv[data-group="reptile"], .no-photo[data-group="reptile"], .mini-ph[data-group="reptile"] { background: #5d7656; }
+.cv[data-group="fish"], .no-photo[data-group="fish"], .mini-ph[data-group="fish"] { background: #2b80a6; }
+.cv[data-group="insect"], .no-photo[data-group="insect"], .mini-ph[data-group="insect"] { background: #4b6a80; }
+.cv[data-group="plant"], .no-photo[data-group="plant"], .mini-ph[data-group="plant"] { background: #3f7c50; }
 .quiz-cta { margin-top: 20px; }
 .card-sci { font-family: var(--en); font-style: italic; font-size: 14px; line-height: 1.4; color: var(--muted); letter-spacing: .02em; }
 .card-catch { font-size: 13.5px; line-height: 1.7; color: #333; }
@@ -520,4 +520,275 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   .quiz-exp { flex-direction: column; gap: 12px; }
   .quiz-exp-img { width: 100%; aspect-ratio: 3 / 2; }
   .quiz-score b { font-size: 56px; }
+}
+
+/* ---------- 観光マップ（スタンプラリー） ---------- */
+.rally { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 20px; padding-bottom: 36px; align-items: start; }
+.rally-card {
+  min-width: 0; padding: 22px 24px; background: #fff;
+  border: 1px solid #dbe8ec; border-top: 4px solid var(--sea); box-shadow: 0 6px 18px rgba(15, 61, 86, .07);
+}
+.rally-card.guide { border-top-color: var(--hibiscus); }
+.rally-level { display: flex; align-items: center; gap: 16px; }
+.lv-badge {
+  flex: none; width: 76px; height: 76px; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: var(--deep); color: #fff; font-family: var(--en); font-size: 34px; line-height: .95;
+  box-shadow: inset 0 0 0 3px var(--deep), inset 0 0 0 5px #fff;
+}
+.lv-badge small { font-size: 14px; letter-spacing: .06em; }
+.lv-text { min-width: 0; }
+.lv-label { font-size: 12px; letter-spacing: .12em; color: var(--muted); }
+.lv-title { display: flex; align-items: center; gap: 6px; font-family: var(--serif); font-weight: 700; font-size: 22px; line-height: 1.4; color: var(--deep-d); }
+.lv-title .icon { color: #c49a2c; }
+.lv-pts { font-size: 12.5px; line-height: 1.6; color: #444; }
+.lv-pts b { font-family: var(--serif); font-size: 20px; color: var(--hibiscus-d); margin-right: 1px; }
+.lv-bar { height: 8px; margin-top: 14px; border-radius: 999px; background: var(--foam); overflow: hidden; }
+.lv-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--sea), var(--deep)); transition: width .5s; }
+.lv-next { margin-top: 6px; font-size: 13px; }
+.lv-next b { color: var(--hibiscus-d); font-size: 15px; margin: 0 2px; }
+.lv-rule { margin-top: 12px; font-size: 13px; }
+.lv-rule summary { cursor: pointer; color: var(--deep); font-weight: 700; }
+.lv-rule ul { margin: 8px 0 0 1.2em; color: #333; line-height: 1.75; }
+.lv-rule li + li { margin-top: 4px; }
+.lv-rule .link-btn { margin-top: 10px; }
+.link-btn { padding: 0; border: none; background: none; font: inherit; font-size: 13px; color: var(--deep); text-decoration: underline; cursor: pointer; }
+.guide-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; }
+.guide-title { display: flex; align-items: center; gap: 8px; font-family: var(--serif); font-weight: 600; font-size: 20px; color: var(--deep-d); }
+.guide-title .icon { color: var(--hibiscus); }
+.guide-opt { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); cursor: pointer; }
+.guide-msg { margin-top: 10px; font-size: 14px; }
+.guide-msg.warn { color: var(--hibiscus-d); }
+.guide-msg.done { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--deep-d); }
+#guide-go { margin-top: 14px; }
+.guide-main { margin-top: 12px; padding: 14px 16px; background: var(--foam-2); border-left: 4px solid var(--sea); }
+.guide-dist { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 13px; color: var(--muted); }
+.guide-dist b { font-family: var(--serif); font-size: 28px; line-height: 1.2; color: var(--hibiscus-d); }
+.gd-dir { font-weight: 700; font-size: 15px; color: var(--deep-d); }
+.tag-pt { color: var(--hibiscus-d); font-weight: 700; }
+.guide-name { margin-top: 4px; font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.5; word-break: auto-phrase; }
+.guide-name a { color: var(--ink); text-decoration: none; }
+.guide-name a:hover { text-decoration: underline; }
+.guide-catch { font-size: 13.5px; color: #333; }
+.guide-note { display: flex; align-items: flex-start; gap: 6px; margin-top: 6px; font-size: 12.5px; color: var(--hibiscus-d); }
+.guide-note .icon { margin-top: .3em; }
+.guide-main .actions { margin-top: 12px; gap: 8px; }
+.guide-main .btn { padding: 8px 14px; font-size: 13.5px; }
+.guide-more { margin-top: 14px; }
+.gm-label { font-size: 12px; letter-spacing: .1em; color: var(--muted); }
+.guide-more ul { list-style: none; }
+.guide-more li { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; border-bottom: 1px dashed var(--line); font-size: 14px; }
+.guide-more a { color: var(--deep-d); font-weight: 700; text-decoration: none; }
+.guide-more a:hover { text-decoration: underline; }
+.guide-more span { flex: none; font-size: 12.5px; color: var(--muted); }
+.guide-foot { margin-top: 10px; font-size: 12px; color: var(--muted); }
+.btn.stamp-btn { background: var(--hibiscus); border-color: var(--hibiscus); }
+.btn.stamp-btn:hover { background: var(--hibiscus-d); }
+.stamp-msg { margin-top: 8px; font-size: 13px; line-height: 1.7; }
+.stamp-msg:empty { display: none; }
+.stamp-msg.warn { color: var(--hibiscus-d); }
+.stamp-msg a { margin-left: 4px; color: var(--deep); font-weight: 700; }
+.chip-sep { align-self: stretch; width: 1px; margin: 2px 4px; background: #dbe8ec; flex: none; }
+
+/* スタンプの印影 */
+.stamp {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 64px; height: 64px; border-radius: 50%;
+  border: 2px solid var(--hibiscus); color: var(--hibiscus); background: rgba(255, 255, 255, .9);
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .95), inset 0 0 0 3.5px var(--hibiscus);
+  transform: rotate(-14deg); font-family: var(--serif); line-height: 1.15; text-align: center;
+}
+.st-top { font-family: var(--en); font-size: 9px; letter-spacing: .14em; }
+.st-name { max-width: 88%; overflow: hidden; white-space: nowrap; font-weight: 700; font-size: 12px; letter-spacing: .02em; }
+.st-date { font-family: var(--en); font-size: 10px; }
+.stamp.on-card { position: absolute; top: 10px; right: 10px; z-index: 3; }
+.stamp.mid { flex: none; width: 88px; height: 88px; }
+.stamp.mid .st-top { font-size: 10px; }
+.stamp.mid .st-name { font-size: 15px; }
+.stamp.mid .st-date { font-size: 11.5px; }
+.stamp.big { width: 150px; height: 150px; border-width: 3px; box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 6px var(--hibiscus); }
+.stamp.big .st-top { font-size: 14px; }
+.stamp.big .st-name { font-size: 24px; }
+.stamp.big .st-date { font-size: 15px; }
+.stamp.pop { animation: stamp-pop .55s cubic-bezier(.2, 1.5, .4, 1) both; }
+@keyframes stamp-pop {
+  0% { transform: rotate(-14deg) scale(2.3); opacity: 0; }
+  60% { opacity: 1; }
+  100% { transform: rotate(-14deg) scale(1); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .stamp.pop { animation: none; } }
+.card-meta > span.card-st { display: inline-flex; align-items: center; gap: 4px; white-space: normal; flex-shrink: 1; color: var(--muted); }
+.is-stamped .card-meta > span.card-st { color: var(--hibiscus-d); font-weight: 700; }
+
+/* 詳細ページ */
+.stamp-panel {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
+  margin-top: 24px; padding: 16px 18px; border: 1px dashed var(--hibiscus); background: #fdf6f5;
+}
+.stamp-panel.done { flex-direction: row; align-items: center; gap: 18px; border-style: solid; }
+.sp-title { font-family: var(--serif); font-weight: 700; font-size: 18px; color: var(--hibiscus-d); }
+.sp-sub { font-size: 13px; color: #555; }
+.menu-list { list-style: none; }
+.menu-list li { padding: 4px 0; }
+.menu-list li + li { border-top: 1px dashed var(--line); }
+.menu-list b { margin-right: 10px; }
+.menu-list span { margin-right: 10px; color: var(--hibiscus-d); }
+.menu-list small { display: block; }
+.rule-list { margin-left: 1.2em; }
+.rule-list li + li { margin-top: 4px; }
+.creatures-lead { margin-top: 14px; font-size: 14px; color: #333; }
+.mini-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; margin-top: 18px; }
+.mini-card {
+  display: flex; align-items: center; gap: 12px; min-width: 0; padding: 10px;
+  background: #fff; border: 1px solid #dbe8ec; color: var(--text); text-decoration: none; transition: border-color .15s, box-shadow .15s;
+}
+.mini-card:hover { border-color: var(--deep); box-shadow: 0 6px 16px rgba(15, 61, 86, .1); }
+.mini-ph { flex: none; width: 76px; height: 76px; display: grid; place-items: center; overflow: hidden; color: #fff; background: #2f7593; }
+.mini-ph img { width: 100%; height: 100%; object-fit: cover; }
+.mini-ph .icon { width: 30px; height: 30px; }
+.mini-body { min-width: 0; }
+.mini-body b { display: block; font-family: var(--serif); font-size: 15px; color: var(--deep-d); }
+.mini-body small { display: block; font-size: 12px; line-height: 1.6; color: var(--muted); }
+
+/* 地図 */
+.all-map-sec { padding-top: 64px; padding-bottom: 80px; }
+.all-map { margin-top: 22px; height: clamp(340px, 52vw, 560px); }
+.spot-pin { display: block; width: 18px; height: 18px; border-radius: 50%; background: var(--sea); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+.spot-pin.act { background: var(--bougain); }
+.spot-pin.done { background: var(--hibiscus); }
+.here-pin { display: block; width: 16px; height: 16px; border-radius: 50%; background: #1e88e5; border: 3px solid #fff; box-shadow: 0 0 0 6px rgba(30, 136, 229, .25); }
+.pop-sub { font-size: 12px; color: var(--muted); }
+
+/* スタンプを押したときの画面 */
+.stamp-dialog {
+  margin: auto; padding: 0; border: none; border-top: 5px solid var(--hibiscus);
+  width: min(420px, calc(100vw - 32px)); max-height: calc(100vh - 32px);
+  background: #fff; color: var(--text); text-align: center; box-shadow: 0 20px 60px rgba(0, 0, 0, .35);
+}
+.stamp-dialog::backdrop { background: rgba(14, 47, 68, .55); }
+#sd-body { padding: 30px 26px 26px; }
+.sd-stamp { display: flex; justify-content: center; margin-bottom: 16px; }
+.sd-title { font-family: var(--serif); font-weight: 700; font-size: 22px; color: var(--hibiscus-d); }
+.sd-name { margin-top: 2px; font-family: var(--serif); font-weight: 700; font-size: 17px; }
+.sd-pts { margin-top: 8px; font-size: 14px; }
+.sd-pts b { font-family: var(--serif); font-size: 24px; color: var(--hibiscus-d); }
+.sd-levelup {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  margin-top: 12px; padding: 10px 12px; border: 1px solid var(--datura); background: #fff7e0; color: #7a5a10; font-weight: 700;
+}
+.sd-next { margin-top: 6px; font-size: 13px; color: var(--muted); }
+.sd-sub { margin-top: 16px; font-size: 12.5px; letter-spacing: .06em; color: var(--muted); }
+.sd-creatures { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 6px; }
+.sd-creatures a { display: inline-block; padding: 3px 10px; border: 1px solid var(--deep); border-radius: 999px; font-size: 13px; color: var(--deep); text-decoration: none; }
+.sd-creatures a:hover { background: var(--foam-2); }
+.sd-actions { justify-content: center; margin-top: 22px; }
+
+@media (max-width: 900px) {
+  .rally { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .rally-card { padding: 18px 16px; }
+  .lv-badge { width: 64px; height: 64px; font-size: 28px; }
+  .lv-title { font-size: 19px; }
+  .guide-dist b { font-size: 24px; }
+  .stamp.big { width: 130px; height: 130px; }
+  .stamp.big .st-name { font-size: 21px; }
+  .stamp-panel.done { gap: 14px; }
+}
+
+/* ============================================================
+   トップページ（宿）：検索パネルと宿カード
+   ============================================================ */
+.filters.fpanel { position: static; background: none; border: 0; }
+.fpanel .inner { display: block; padding-top: 4px; padding-bottom: 8px; }
+.fp-box {
+  background: #cde6ee; border-radius: 16px;
+  padding: 20px 22px 16px;
+}
+.fp-search { position: relative; display: block; }
+.fp-search .icon {
+  position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
+  width: 20px; height: 20px; color: #35596a; stroke-width: 2;
+}
+.fp-search input {
+  width: 100%; height: 50px; border: 1px solid #b4d3dd; border-radius: 12px;
+  padding: 0 16px 0 46px; font: inherit; font-size: 16px; color: var(--text);
+  background: #fff; outline: none;
+}
+.fp-search input::placeholder { color: #7a8a91; }
+.fp-search input:focus { border-color: var(--deep); box-shadow: 0 0 0 3px rgba(26, 90, 122, .18); }
+.fp-head {
+  margin-top: 18px; font-family: var(--sans); font-weight: 700; font-size: 17px;
+  letter-spacing: .04em; color: var(--ink); line-height: 1.5;
+}
+.fp-chips { position: relative; margin-top: 10px; }
+.fpanel .chips {
+  flex-wrap: nowrap; gap: 8px; overflow-x: auto; padding: 2px 2px 6px;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; scroll-behavior: smooth;
+}
+.fpanel .chips::-webkit-scrollbar { display: none; }
+.fpanel .chip {
+  flex: none; border: 0; border-radius: 999px;
+  background: #b0d2dd; color: #16313f;
+  padding: 7px 18px; font-size: 14.5px; font-weight: 500; line-height: 1.6; letter-spacing: .03em;
+}
+.fpanel .chip:hover { background: #9fc7d4; }
+.fpanel .chip[aria-pressed="true"] { background: var(--deep); color: #fff; font-weight: 700; }
+.fpanel .chip:focus-visible { outline: 2px solid var(--deep-d); outline-offset: 2px; }
+.fp-more {
+  position: absolute; right: 0; top: 0; bottom: 6px; width: 56px;
+  display: none; align-items: center; justify-content: flex-end; padding-right: 2px;
+  font-weight: 700; font-size: 18px; color: #35596a; pointer-events: none;
+  background: linear-gradient(to right, rgba(205, 230, 238, 0), #cde6ee 60%);
+}
+.fp-chips.has-more .fp-more { display: flex; }
+.fp-sort {
+  position: relative; display: flex; justify-content: center; width: max-content;
+  margin: 12px auto 0; border-radius: 999px; cursor: pointer;
+}
+.fp-sort-face {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 16px;
+  font-weight: 700; font-size: 16px; letter-spacing: .06em; color: var(--ink);
+}
+.fp-sort-mark { font-size: 17px; }
+.fp-sort select {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  opacity: 0; cursor: pointer; font-size: 16px;
+}
+.fp-sort:hover .fp-sort-face { color: var(--deep); }
+.fp-sort:focus-within { outline: 2px solid var(--deep); outline-offset: 1px; }
+.fpanel .sort-status { margin-top: 8px; text-align: center; }
+
+/* 宿カード：名前 → 写真 → エリア｜距離 → 設備 → 料金 → ボタン */
+.scard { border-radius: 12px; overflow: hidden; box-shadow: 0 1px 0 #e3ecef, 0 2px 10px rgba(15, 61, 86, .06); }
+.scard:hover { transform: none; box-shadow: 0 1px 0 #e3ecef, 0 8px 22px rgba(15, 61, 86, .13); }
+.scard .card-name { padding: 14px 16px 12px; font-size: 18px; line-height: 1.45; }
+.scard .card-name a { text-decoration: none; color: var(--ink); }
+.scard .card-name a:hover { color: var(--deep); text-decoration: underline; text-underline-offset: 3px; }
+.scard .cv { text-decoration: none; }
+.scard:hover .cv-photo { transform: scale(1.03); }
+.scard .card-body { padding: 12px 16px 16px; gap: 9px; }
+.sc-where { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; font-size: 14px; color: var(--text); line-height: 1.6; }
+.sc-where .sc-pin { width: 17px; height: 17px; color: var(--hibiscus); stroke-width: 2; }
+.sc-sep { color: #9aaab0; margin: 0 4px; }
+.sc-dist { color: var(--deep-d); font-weight: 700; }
+.sc-amen { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+.sc-amen li {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 10px; border-radius: 999px;
+  background: var(--foam-2); border: 1px solid #cfe2e8;
+  font-size: 12.5px; line-height: 1.5; color: var(--deep-d);
+}
+.sc-amen .icon { width: 15px; height: 15px; }
+.sc-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px; }
+.sc-price b { font-family: var(--serif); font-weight: 700; font-size: 21px; color: var(--hibiscus-d); letter-spacing: .02em; }
+.sc-price span { font-size: 13px; color: var(--muted); }
+.sc-price.is-none { font-size: 13.5px; color: var(--muted); }
+.sc-btns { margin-top: auto; padding-top: 4px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.sc-btns .btn { justify-content: center; padding: 9px 8px; font-size: 14px; border-radius: 8px; white-space: nowrap; }
+@media (max-width: 640px) {
+  .fp-box { padding: 16px 14px 12px; border-radius: 14px; }
+  .fp-search input { height: 48px; }
+  .fp-head { margin-top: 14px; font-size: 16px; }
+  .fpanel .chip { padding: 6px 15px; font-size: 14px; }
 }
