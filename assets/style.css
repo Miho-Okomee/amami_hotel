@@ -57,8 +57,8 @@ body {
   --foam: var(--theme-l);
   --foam-2: var(--theme-ll);
 }
-/* 食べる＝朱赤 */
-body.theme-eat {
+/* 食べる・お気に入り＝朱赤 */
+body.theme-eat, body.theme-fav {
   --theme: var(--c-red);
   --theme-text: var(--c-red-d);
   --theme-d: #8f3526;
@@ -905,5 +905,111 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   .cb-inner { gap: 6px 10px; padding-top: 8px; padding-bottom: 8px; }
   .cb-count b { font-size: 20px; }
   .cb-pill { font-size: 13.5px; min-height: 32px; }
+}
+
+/* ============================================================
+   お気に入り
+   ============================================================ */
+.fav-ic { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+
+/* ヘッダー右上のボタン */
+.header-btn.fav-link { gap: 4px; font-family: var(--sans); letter-spacing: 0; }
+.hb-heart { position: relative; display: grid; place-items: center; }
+.fav-link .fav-ic { width: 24px; height: 24px; stroke: #fff; stroke-width: 1.7; }
+.hb-heart:has(.fav-count:not([hidden])) .fav-ic { fill: #fff; }
+.fav-count {
+  position: absolute; top: -7px; left: 15px; min-width: 19px; height: 19px; padding: 0 5px;
+  border-radius: 10px; background: var(--c-red); color: #fff;
+  font-size: 11px; font-weight: 700; line-height: 19px; text-align: center;
+  box-shadow: 0 0 0 2px var(--c-sea-d);
+}
+.hb-txt { font-size: 10px; line-height: 1.2; letter-spacing: .02em; white-space: nowrap; }
+.header-btn.fav-link[aria-current="page"] { background: #003f45; box-shadow: inset 0 -3px 0 #ee9a88; }
+
+/* カードの写真の右上に重ねる♡ */
+.fav-wrap { position: relative; display: flex; flex-direction: column; min-width: 0; transition: transform .2s; }
+.fav-wrap > .card { flex: 1; }
+.fav-wrap:hover { transform: translateY(-3px); }
+.fav-wrap > .card:hover { transform: none; }
+.hscroll .fav-wrap { scroll-snap-align: start; }
+.sc-ph { position: relative; }
+.fav-btn {
+  position: absolute; top: 10px; right: 10px; z-index: 5;
+  width: 42px; height: 42px; padding: 0; border: 0; border-radius: 50%;
+  display: grid; place-items: center; cursor: pointer;
+  background: rgba(255, 255, 255, .94); color: var(--c-black);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, .25);
+  transition: transform .15s, color .15s;
+}
+.fav-btn:hover { transform: scale(1.06); }
+.fav-btn:focus-visible { outline: 3px solid var(--c-sea); outline-offset: 2px; }
+.fav-btn[aria-pressed="true"] { color: var(--c-red); }
+.fav-btn[aria-pressed="true"] .fav-ic { fill: currentColor; }
+.fav-btn.pop .fav-ic, .fav-big.pop .fav-ic { animation: fav-pop .45s cubic-bezier(.2, 1.6, .4, 1); }
+@keyframes fav-pop { 0% { transform: scale(.6); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .fav-btn.pop .fav-ic, .fav-big.pop .fav-ic { animation: none; } .fav-wrap, .fav-wrap:hover { transition: none; transform: none; } }
+/* 観光カードのスタンプは♡と重ならないよう左上へ */
+.spot-card .stamp.on-card { right: auto; left: 10px; }
+
+/* 詳細ページのボタン */
+.fav-big {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 14px;
+  padding: 8px 18px 8px 14px; border: 1.5px solid var(--c-red); border-radius: 999px;
+  background: #fff; color: var(--c-red-d); font: inherit; font-size: 14.5px; font-weight: 700; line-height: 1.5; cursor: pointer;
+  transition: background .15s, color .15s;
+}
+.fav-big:hover { background: #fbece8; }
+.fav-big:focus-visible { outline: 3px solid var(--c-sea); outline-offset: 2px; }
+.fav-big.is-on { background: var(--c-red); border-color: var(--c-red); color: #fff; }
+.fav-big.is-on .fav-ic { fill: currentColor; }
+.fav-big.is-on:hover { background: var(--c-red-d); }
+
+/* 追加・削除のお知らせ */
+.fav-toast {
+  position: fixed; left: 50%; bottom: 22px; z-index: 1100;
+  display: flex; align-items: center; gap: 14px; width: max-content; max-width: calc(100vw - 32px);
+  padding: 11px 14px 11px 18px; border-radius: 12px;
+  background: #1f2a24; color: #fff; font-size: 14px; box-shadow: 0 8px 24px rgba(0, 0, 0, .3);
+  opacity: 0; pointer-events: none; transform: translate(-50%, 12px); transition: opacity .2s, transform .2s;
+}
+.fav-toast.show { opacity: 1; pointer-events: auto; transform: translate(-50%, 0); }
+.fav-toast-act {
+  flex: none; padding: 4px 10px; border: 1px solid rgba(255, 255, 255, .5); border-radius: 999px;
+  background: none; color: #ffd9a8; font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: none; cursor: pointer;
+}
+.fav-toast-act:hover { background: rgba(255, 255, 255, .1); }
+
+/* お気に入り一覧ページ */
+.fav-note { margin-top: 8px; font-size: 13px; color: var(--muted); max-width: 46em; }
+.fav-block .area-head h2 { display: inline-flex; align-items: center; gap: 10px; }
+.fav-block .area-head h2 .icon { width: 24px; height: 24px; }
+.fav-items { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-top: 20px; }
+.fav-item {
+  position: relative; display: flex; align-items: center; min-width: 0;
+  background: #fff; border: 1px solid #e6dfcf; border-radius: 12px; overflow: hidden;
+  transition: border-color .15s, box-shadow .15s;
+}
+.fav-item:hover { border-color: var(--c-shoal); box-shadow: 0 6px 16px rgba(31, 51, 40, .1); }
+.fi-link { flex: 1; display: flex; align-items: center; gap: 14px; min-width: 0; padding: 10px 4px 10px 10px; color: var(--text); text-decoration: none; }
+.fi-ph { position: relative; flex: none; width: 92px; height: 92px; border-radius: 8px; overflow: hidden; display: grid; place-items: center; color: #fff; background: var(--c-sea); }
+.fi-ph[data-t="eat"] { background: var(--c-red); }
+.fi-ph[data-t="kanko"] { background: #b86e14; }
+.fi-ph[data-t="sake"] { background: #9c7516; }
+.fi-ph .icon { width: 34px; height: 34px; stroke-width: 1.3; }
+.fi-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #ece7da; }
+.fi-img.is-fit { object-fit: contain; padding: 6%; background: #fff; }
+.fi-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; overflow-wrap: anywhere; }
+.fi-name { font-family: var(--serif); font-weight: 700; font-size: 16.5px; line-height: 1.45; color: var(--c-green); }
+.fi-link:hover .fi-name { text-decoration: underline; text-underline-offset: 3px; }
+.fi-sub { font-size: 12.5px; line-height: 1.6; color: var(--muted); }
+.fav-item .fav-btn { position: static; flex: none; margin: 0 12px 0 4px; box-shadow: 0 0 0 1px #eadfd8; }
+.fav-empty { padding: 36px 26px; background: #fff; border: 1px dashed #d9cfba; border-radius: 12px; text-align: center; }
+.fe-title { font-family: var(--serif); font-weight: 700; font-size: 20px; color: var(--c-green); margin-bottom: 6px; }
+.fe-links { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 20px; }
+@media (max-width: 640px) {
+  .fav-items { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .fi-ph { width: 76px; height: 76px; }
+  .fi-name { font-size: 15.5px; }
+  .fav-toast { bottom: 84px; font-size: 13.5px; }
 }
 

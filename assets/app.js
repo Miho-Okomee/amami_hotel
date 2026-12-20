@@ -52,6 +52,7 @@
     return 2 * R * Math.asin(Math.sqrt(h));
   }
 
+  var FAV = window.AmamiFav || null;
   function whereText(f) { return f.island ? f.island : SHORT[f.area] + 'エリア'; }
 
   var HAY = new Map(FAC.map(function (f) {
@@ -136,11 +137,12 @@
     var href = '#/stay/' + esc(f.id);
     return '<article class="card scard">' +
       '<h3 class="card-name"><a href="' + href + '">' + esc(f.name) + '</a></h3>' +
+      '<div class="sc-ph">' +
       '<a class="cv" href="' + href + '" data-area="' + esc(f.area) + '" tabindex="-1" aria-hidden="true">' +
         '<span class="cv-en">' + esc(cv[0]) + '</span><span class="cv-ja">' + esc(cv[1]) + '</span>' +
         '<svg class="wave" viewBox="0 0 120 12" stroke-width="1.4"><use href="#i-wave"/></svg>' +
         cardPhoto(f) +
-      '</a>' +
+      '</a>' + (FAV ? FAV.btn('stay', f.id, f.name) : '') + '</div>' +
       '<div class="card-body">' +
         '<p class="sc-where">' + icon('pin', 'icon sc-pin') + '<span>' + esc(whereText(f)) + '</span>' +
           (dist ? '<span class="sc-sep" aria-hidden="true">｜</span><span class="sc-dist">' + esc(dist) + '</span>' : '') + '</p>' +
@@ -283,6 +285,7 @@
       '<div class="detail-tags"><span class="tag-cat lg"><span class="bubble">' + icon('bed') + '</span>泊まる</span><span class="tag-sub">宿泊施設</span></div>' +
       '<p style="margin-top:16px"><a class="area-pill" href="#/area/' + esc(f.area) + '">' + icon('pin') + esc(place(f)) + '</a></p>' +
       '<h1 class="detail-name">' + esc(f.name) + '</h1>' +
+      (FAV ? FAV.big('stay', f.id) : '') +
       '<ul class="detail-facts">' +
         '<li>' + icon('pin') + '<span>' + esc(addrText(f)) + '</span></li>' +
         (url
@@ -332,6 +335,12 @@
       return (i ? sep : '') + (last || !p[1] ? '<span' + (last ? ' aria-current="page"' : '') + '>' + esc(p[0]) + '</span>' : '<a href="' + esc(p[1]) + '">' + esc(p[0]) + '</a>');
     }).join('');
   }
+
+  /* ---------- お気に入り ---------- */
+  if (FAV) FAV.register('stay', function (id) {
+    var f = BY_ID.get(id), p = f && photoOf(f);
+    return f && { name: f.name, sub: whereText(f) + (f.priceValue != null ? '・' + f.price + '／1泊' : ''), img: p ? p.src : '', href: 'index.html#/stay/' + f.id };
+  });
 
   /* ---------- router ---------- */
   function show(which) {

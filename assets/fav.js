@@ -1,0 +1,185 @@
+/* ============================================================
+   お気に入り（全ページ共通）
+   - ♡を押した宿・お店・観光スポット・酒蔵を、この端末のブラウザ（localStorage）に保存する
+   - 保存するのは一覧に出すための名前・説明・写真・リンク先。各ページを開くたびに最新の内容に更新する
+   ============================================================ */
+(function () {
+  'use strict';
+  var KEY = 'amami-fav-v1';
+  var TYPES = ['stay', 'eat', 'kanko', 'sake'];
+  var makers = {};
+  var HEART = '<svg class="fav-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.2-1.1C6.1 15 3 12.2 3 8.7 3 5.9 5.2 3.8 7.9 3.8c1.6 0 3.1.7 4.1 1.9 1-1.2 2.5-1.9 4.1-1.9 2.7 0 4.9 2.1 4.9 4.9 0 3.5-3.1 6.3-7.8 10.5z"/></svg>';
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function load() {
+    try {
+      var d = JSON.parse(localStorage.getItem(KEY));
+      if (d && d.v === 1 && Array.isArray(d.items)) {
+        d.items = d.items.filter(function (x) { return x && TYPES.indexOf(x.t) >= 0 && typeof x.id === 'string' && typeof x.name === 'string'; });
+        return d;
+      }
+    } catch (e) { /* 読めないときは空から */ }
+    return { v: 1, items: [] };
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(data)); return true; } catch (e) { return false; }
+  }
+  var data = load();
+
+  function key(t, id) { return t + ':' + id; }
+  function find(t, id) {
+    for (var i = 0; i < data.items.length; i++) if (data.items[i].t === t && data.items[i].id === id) return i;
+    return -1;
+  }
+  function has(t, id) { return find(t, id) >= 0; }
+  function snap(t, id) {
+    var m = makers[t] && makers[t](id);
+    if (!m || !m.name) return null;
+    return { t: t, id: id, name: String(m.name), sub: String(m.sub || ''), img: String(m.img || ''), fit: !!m.fit, href: String(m.href || '') };
+  }
+
+  /* ---------- 画面の更新 ---------- */
+  function sync() {
+    var n = data.items.length;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-fav-t]'), function (b) {
+      var on = has(b.getAttribute('data-fav-t'), b.getAttribute('data-fav-id'));
+      if (b.classList.contains('fav-big')) {
+        b.classList.toggle('is-on', on);
+        var tx = b.querySelector('.fav-txt');
+        if (tx) tx.textContent = on ? 'お気に入りに追加済み' : 'お気に入りに追加';
+      } else {
+        b.setAttribute('aria-pressed', String(on));
+      }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.fav-link'), function (a) {
+      var c = a.querySelector('.fav-count');
+      if (c) { c.textContent = n > 99 ? '99+' : String(n); c.hidden = !n; }
+      a.setAttribute('aria-label', n ? 'お気に入り（' + n + '件）' : 'お気に入り');
+    });
+    listeners.forEach(function (fn) { try { fn(); } catch (e) { /* 他の処理は続ける */ } });
+  }
+  var listeners = [];
+
+  /* ---------- お知らせ（画面の下に少しだけ出す） ---------- */
+  var toastEl = null, toastTimer = null;
+  function toast(msg, action) {
+    if (!toastEl) {
+      toastEl = document.createElement('div');
+      toastEl.className = 'fav-toast';
+      toastEl.setAttribute('role', 'status');
+      toastEl.setAttribute('aria-live', 'polite');
+      document.body.appendChild(toastEl);
+      toastEl.addEventListener('click', function (e) {
+        var u = e.target.closest('[data-undo]');
+        if (u && toastEl._undo) { toastEl._undo(); toastEl._undo = null; hideToast(); }
+      });
+    }
+    clearTimeout(toastTimer);
+    toastEl._undo = action && action.undo ? action.undo : null;
+    toastEl.innerHTML = '<span>' + esc(msg) + '</span>' +
+      (action && action.undo ? '<button type="button" class="fav-toast-act" data-undo>元に戻す</button>' : '') +
+      (action && action.link ? '<a class="fav-toast-act" href="fav.html">一覧を見る</a>' : '');
+    toastEl.classList.add('show');
+    toastTimer = setTimeout(hideToast, 4000);
+  }
+  function hideToast() { if (toastEl) toastEl.classList.remove('show'); }
+
+  /* ---------- 追加・削除 ---------- */
+  function add(t, id, at) {
+    if (has(t, id)) return true;
+    var s = snap(t, id);
+    if (!s) return false;
+    s.at = Date.now();
+    data.items.splice(at == null ? 0 : Math.min(at, data.items.length), 0, s);
+    if (!save()) { data.items.splice(data.items.indexOf(s), 1); return false; }
+    return true;
+  }
+  function addItem(item, at) {
+    if (has(item.t, item.id)) return;
+    data.items.splice(Math.min(at, data.items.length), 0, item);
+    save();
+  }
+  function remove(t, id) {
+    var i = find(t, id);
+    if (i < 0) return null;
+    var item = data.items.splice(i, 1)[0];
+    save();
+    return { item: item, at: i };
+  }
+  function toggle(t, id) {
+    if (has(t, id)) {
+      var r = remove(t, id);
+      sync();
+      if (r) toast('お気に入りから外しました', { undo: function () { addItem(r.item, r.at); sync(); } });
+      return false;
+    }
+    if (add(t, id)) {
+      sync();
+      toast('お気に入りに追加しました', { link: !/fav\.html$/.test(location.pathname) });
+      return true;
+    }
+    toast('この端末ではお気に入りを保存できませんでした');
+    return false;
+  }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-fav-t]');
+    if (!b) return;
+    e.preventDefault();
+    e.stopPropagation();
+    var on = toggle(b.getAttribute('data-fav-t'), b.getAttribute('data-fav-id'));
+    if (on) {
+      b.classList.remove('pop');
+      void b.offsetWidth;
+      b.classList.add('pop');
+    }
+  });
+  // ほかのタブで変えたときも合わせる
+  window.addEventListener('storage', function (e) {
+    if (e.key === KEY) { data = load(); sync(); }
+  });
+
+  /* ---------- 各ページから使う ---------- */
+  window.AmamiFav = {
+    // maker(id) → { name, sub, img, fit, href }。保存ずみの項目はここで最新の内容に置きかえる
+    register: function (t, maker) {
+      makers[t] = maker;
+      var changed = false;
+      data.items.forEach(function (x, i) {
+        if (x.t !== t) return;
+        var s = snap(t, x.id);
+        if (!s) return;
+        s.at = x.at;
+        if (JSON.stringify(s) !== JSON.stringify(x)) { data.items[i] = s; changed = true; }
+      });
+      if (changed) save();
+    },
+    has: has,
+    list: function () { return data.items.slice(); },
+    remove: function (t, id) { return toggle(t, id); },
+    onChange: function (fn) { listeners.push(fn); },
+    sync: sync,
+    heart: HEART,
+    // カードの写真の右上に重ねる♡
+    btn: function (t, id, name) {
+      return '<button type="button" class="fav-btn" data-fav-t="' + esc(t) + '" data-fav-id="' + esc(id) + '" aria-pressed="' + has(t, id) + '" aria-label="お気に入り：' + esc(name) + '">' + HEART + '</button>';
+    },
+    // 詳細ページの名前の下に出すボタン
+    big: function (t, id) {
+      var on = has(t, id);
+      return '<button type="button" class="fav-big' + (on ? ' is-on' : '') + '" data-fav-t="' + esc(t) + '" data-fav-id="' + esc(id) + '">' + HEART +
+        '<span class="fav-txt" aria-live="polite">' + (on ? 'お気に入りに追加済み' : 'お気に入りに追加') + '</span></button>';
+    },
+    // リンクになっているカード全体を包み、♡をカードの外側（写真の右上）に重ねる
+    wrap: function (cardHtml, t, id, name) {
+      return '<div class="fav-wrap">' + cardHtml + this.btn(t, id, name) + '</div>';
+    }
+  };
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync);
+  else sync();
+})();

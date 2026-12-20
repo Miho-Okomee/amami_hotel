@@ -65,6 +65,7 @@
   function pts(s) { return isAct(s) ? D.points.activity : D.points.spot; }
   function radius(s) { return s.radius || D.radius; }
   function catIcon(s) { return s.cat === 'dye' ? 'drop' : s.cat === 'retreat' ? 'lotus' : s.cat === 'nature' ? 'leaf' : 'flag'; }
+  var FAV = window.AmamiFav || null;
   function typeLabel(s) { return isAct(s) ? '体験' : '観光スポット'; }
   function dirUrl(s) { return 'https://www.google.com/maps/dir/?api=1&destination=' + s.lat + ',' + s.lng + '&travelmode=driving'; }
   function gmaps(s) { return 'https://www.google.com/maps/search/?api=1&query=' + s.lat + ',' + s.lng; }
@@ -357,6 +358,11 @@
           '<span>' + (s.caution ? '要確認' : isAct(s) ? (s.reserve ? '要予約' : '予約なしでOK') : (s.guide ? 'ガイド同行' : '')) + '</span></div>' +
       '</div></a>';
   }
+  function favCard(s, extra) { var h = card(s, extra); return FAV ? FAV.wrap(h, 'kanko', s.id, s.name) : h; }
+  if (FAV) FAV.register('kanko', function (id) {
+    var s = BY_ID.get(id), p = s && photoOf(s);
+    return s && { name: s.name, sub: typeLabel(s) + '・' + AREA[s.area].label, img: p ? p.src : '', href: 'kanko.html#/spot/' + s.id };
+  });
 
   /* ---------- list view ---------- */
   function renderChips(countByArea, total, cType, cSt) {
@@ -397,14 +403,14 @@
     if (!list.length) {
       html = '<p class="empty">条件に合うスポットが見つかりませんでした。エリア・種類・キーワードを変えてお試しください。</p>';
     } else if (AREA[state.area]) {
-      html = block(AREA[state.area].label + '（' + AREA[state.area].town + '）', list.length, list.map(function (s) { return card(s, distLine(s)); }).join(''));
+      html = block(AREA[state.area].label + '（' + AREA[state.area].town + '）', list.length, list.map(function (s) { return favCard(s, distLine(s)); }).join(''));
     } else if (byDistance()) {
-      html = block('現在地から近い順', list.length, list.map(function (s) { return card(s, distLine(s)); }).join(''));
+      html = block('現在地から近い順', list.length, list.map(function (s) { return favCard(s, distLine(s)); }).join(''));
     } else {
       AREAS.forEach(function (a) {
         var rows = list.filter(function (s) { return s.area === a.key; });
         if (!rows.length) return;
-        html += block(a.label + '（' + a.town + '）', rows.length, rows.map(function (s) { return card(s); }).join(''));
+        html += block(a.label + '（' + a.town + '）', rows.length, rows.map(function (s) { return favCard(s); }).join(''));
       });
     }
     $('results').innerHTML = html;
@@ -513,6 +519,7 @@
       '<p style="margin-top:16px"><a class="area-pill" href="#/area/' + esc(s.area) + '">' + icon('pin') + esc(a.label + '（' + a.town + '）') + '</a></p>' +
       '<h1 class="detail-name">' + esc(s.name) + '</h1>' +
       (s.kana ? '<p class="detail-kana">' + esc(s.kana) + '</p>' : '') +
+      (FAV ? FAV.big('kanko', s.id) : '') +
       '<ul class="detail-facts">' +
         '<li>' + icon('pin') + '<span>' + esc(s.addr || s.place) + '</span></li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(shortUrl(url)) + '</a></li>' : '') +
@@ -563,7 +570,7 @@
       .map(function (x) { return { s: x, d: km(s, x) }; })
       .sort(function (x, y) { return x.d - y.d || byIndex(x.s, y.s); })
       .slice(0, 8);
-    $('nearby').innerHTML = near.map(function (n) { return card(n.s, '<p class="dist">ここから' + fmtKm(n.d) + '（直線）</p>'); }).join('');
+    $('nearby').innerHTML = near.map(function (n) { return favCard(n.s, '<p class="dist">ここから' + fmtKm(n.d) + '（直線）</p>'); }).join('');
     $('detail-map-note').textContent = '赤い円の中がスタンプを押せる範囲（およそ' + radius(s) + 'm）です。小さな点は近くのスポットで、赤い点はスタンプ済みです。';
     return near;
   }

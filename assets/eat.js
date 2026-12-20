@@ -42,6 +42,7 @@
   function telHref(t) { return 'tel:' + String(t).replace(/[（(].*$/, '').replace(/\/.*$/, '').replace(/[^0-9+]/g, ''); }
   function place(f) { return AREA[f.area].label; }
   function addrText(f) { return f.fullAddr + (f.addrNote ? '（' + f.addrNote + '）' : ''); }
+  var FAV = window.AmamiFav || null;
   function genreLabel(f) { return GENRE[f.genre] ? GENRE[f.genre].label : ''; }
   function norm(s) { return String(s || '').normalize('NFKC').toLowerCase().replace(/[\s\-‐‑–—−]/g, ''); }
   function km(a, b) {
@@ -129,6 +130,11 @@
           '<span>' + (f.tel ? esc(clip(f.tel, 20)) : '電話番号 掲載なし') + '</span></div>' +
       '</div></a>';
   }
+  function favCard(f, extra) { var h = card(f, extra); return FAV ? FAV.wrap(h, 'eat', f.id, f.name) : h; }
+  if (FAV) FAV.register('eat', function (id) {
+    var f = BY_ID.get(id), p = f && photoOf(f);
+    return f && { name: f.name, sub: [genreLabel(f), TAB[f.area]].filter(Boolean).join('・'), img: p ? p.src : '', href: 'eat.html#/eat/' + f.id };
+  });
 
   /* ---------- list view ---------- */
   function renderChips(countByArea, total) {
@@ -173,14 +179,14 @@
       html = '<p class="empty">条件に合うお店が見つかりませんでした。エリア・ジャンル・キーワードを変えてお試しください。</p>';
     } else if (AREA[state.area]) {
       var a = AREA[state.area];
-      html = block(a.label, list.length, '', list.map(function (f) { return card(f, distLine(f)); }).join(''));
+      html = block(a.label, list.length, '', list.map(function (f) { return favCard(f, distLine(f)); }).join(''));
     } else if (byDistance()) {
-      html = block('現在地から近い順（全エリア）', list.length, '', list.map(function (f) { return card(f, distLine(f)); }).join(''));
+      html = block('現在地から近い順（全エリア）', list.length, '', list.map(function (f) { return favCard(f, distLine(f)); }).join(''));
     } else {
       AREAS.forEach(function (a) {
         var rows = list.filter(function (f) { return f.area === a.key; });
         if (!rows.length) return;
-        html += block(a.label, rows.length, '', rows.map(function (f) { return card(f); }).join(''));
+        html += block(a.label, rows.length, '', rows.map(function (f) { return favCard(f); }).join(''));
       });
     }
     $('results').innerHTML = html;
@@ -245,6 +251,7 @@
       '<div class="detail-tags"><span class="tag-cat lg"><span class="bubble">' + icon('food') + '</span>食べる</span><span class="tag-sub">' + esc(g) + '</span></div>' +
       '<p style="margin-top:16px"><a class="area-pill" href="#/area/' + esc(f.area) + '">' + icon('pin') + esc(place(f)) + '</a></p>' +
       '<h1 class="detail-name">' + esc(f.name) + '</h1>' +
+      (FAV ? FAV.big('eat', f.id) : '') +
       '<ul class="detail-facts">' +
         '<li>' + icon('pin') + '<span>' + esc(addrText(f)) + '</span></li>' +
         (url
@@ -278,7 +285,7 @@
       .sort(function (x, y) { return x.d - y.d || INDEX.get(x.f.id) - INDEX.get(y.f.id); })
       .slice(0, 8);
     $('nearby').innerHTML = near.map(function (n) {
-      return card(n.f, '<p class="dist">ここから' + fmtKm(n.d) + '</p>');
+      return favCard(n.f, '<p class="dist">ここから' + fmtKm(n.d) + '</p>');
     }).join('');
 
     $('detail-map-note').textContent = f.geoLevel === 'block'
