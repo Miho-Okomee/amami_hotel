@@ -4,11 +4,150 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>奄美大島 宿泊施設一覧</title>
-<meta http-equiv="refresh" content="0; url=amami_hotels.html">
-<link rel="canonical" href="amami_hotels.html">
-<script>location.replace('amami_hotels.html');</script>
+<meta name="description" content="奄美大島（奄美市・龍郷町・大和村・宇検村・瀬戸内町／加計呂麻島・請島・与路島）の宿泊施設260件を、地図とエリア別に探せる一覧です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<p><a href="amami_hotels.html">奄美大島 宿泊施設一覧へ移動します</a></p>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 120 12"><path d="M0 6c10 0 10-5 20-5s10 5 20 5 10-5 20-5 10 5 20 5 10-5 20-5 10 5 20 5"/></symbol>
+</svg>
+
+<header class="site-header">
+  <a class="brand" href="#/" aria-label="奄美大島 宿泊施設一覧 トップへ">
+    <span class="brand-title">奄美大島 宿泊施設一覧</span>
+    <span class="brand-sub"><span>世界自然遺産 鹿児島県大島郡</span><span>Stay guide of Amami Oshima</span></span>
+  </a>
+  <a class="header-btn" href="#/" aria-label="一覧へ戻る"><span class="lines"></span>list</a>
+</header>
+
+<nav class="crumbs" id="crumbs" aria-label="パンくずリスト"></nav>
+
+<main id="main">
+
+  <!-- ===== 一覧 ===== -->
+  <section id="view-list">
+    <div class="inner intro">
+      <p class="eyebrow">Stay</p>
+      <h1 class="sec-title">奄美大島の宿泊施設</h1>
+      <p class="lead">奄美市（名瀬・住用・笠利）／龍郷町／大和村／宇検村／瀬戸内町（本島・加計呂麻島・請島・与路島）の宿泊施設を、エリア・地図・キーワードで探せます。<br>※料金・営業状況は変動します。予約前に各施設へ直接ご確認ください。</p>
+      <div class="stats">
+        <div class="stat"><b id="stat-total">—</b>掲載施設</div>
+        <div class="stat"><b>5</b>市町村</div>
+        <div class="stat"><b id="stat-areas">—</b>エリア</div>
+      </div>
+    </div>
+
+    <div class="filters" id="filters">
+      <div class="inner">
+        <div class="chips" id="chips" role="group" aria-label="エリアで絞り込み"></div>
+        <label class="search">
+          <span class="visually-hidden">施設名・住所で検索</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input type="search" id="q" placeholder="施設名・住所・電話番号で検索…" autocomplete="off">
+        </label>
+        <label class="sort">
+          <span class="visually-hidden">並び順</span>
+          <select id="sort">
+            <option value="default">掲載順</option>
+            <option value="price-asc">料金が安い順</option>
+            <option value="price-desc">料金が高い順</option>
+          </select>
+        </label>
+        <p class="count" aria-live="polite"><b id="count">—</b>件表示</p>
+      </div>
+    </div>
+
+    <div class="inner map-sec" id="map-sec">
+      <p class="eyebrow">Map</p>
+      <h2 class="sec-title">地図から探す</h2>
+      <div class="big-map" id="big-map" role="region" aria-label="宿泊施設の地図"></div>
+      <p class="map-note">ピンの位置は住所から割り出した目安です（番地まで分からない施設は集落の中心あたりに立っています）。数字の丸はピンのまとまりで、押すと拡大します。</p>
+    </div>
+
+    <div class="paper results">
+      <div class="inner" id="results"></div>
+    </div>
+  </section>
+
+  <!-- ===== 詳細 ===== -->
+  <section id="view-detail" hidden>
+    <article class="inner detail">
+      <div class="detail-top">
+        <div>
+          <div class="detail-map" id="detail-map" role="region" aria-label="施設の位置"></div>
+          <p class="map-note" id="detail-map-note"></p>
+        </div>
+        <div id="detail-head"></div>
+      </div>
+      <section class="info" aria-labelledby="info-title">
+        <h2 class="eyebrow" id="info-title">Detailed Information</h2>
+        <dl class="info-grid" id="info-grid"></dl>
+      </section>
+    </article>
+
+    <section class="paper same-area" aria-labelledby="same-title">
+      <div class="inner">
+        <p class="eyebrow">in the same area</p>
+        <h2 class="sec-title" id="same-title">近くの宿泊施設</h2>
+        <div class="hscroll" id="nearby"></div>
+      </div>
+    </section>
+
+    <nav class="pager" id="pager" aria-label="前後の施設"></nav>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p class="footer-brand">奄美大島 宿泊施設一覧</p>
+    <p class="footer-lead">Stay guide of Amami Oshima</p>
+
+    <div class="src-wrap">
+      <table class="src-table">
+        <thead><tr><th>出典</th><th>主な掲載エリア</th><th>最終更新日</th></tr></thead>
+        <tbody>
+          <tr><td><a href="http://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html" target="_blank" rel="noopener">瀬戸内町観光サイト</a></td><td>瀬戸内町（大島本島・加計呂麻島・請島・与路島）</td><td>2026年3月26日</td></tr>
+          <tr><td><a href="https://www.amami-tourism.org/lodging/" target="_blank" rel="noopener">あまみの（奄美大島DMO）</a></td><td>奄美市・龍郷町・大和村・宇検村・瀬戸内町 全287施設・料金付き</td><td>2024年4月〜随時更新</td></tr>
+          <tr><td><a href="https://www.amami-islands.com/" target="_blank" rel="noopener">奄美大島を楽しむ</a></td><td>奄美市（名瀬・住用・笠利）・龍郷町・宇検村 施設一覧リスト</td><td>2023年4月4日</td></tr>
+          <tr><td><a href="https://amami.org/sightseeing-hotel" target="_blank" rel="noopener">まるごと大和村</a></td><td>大和村 宿泊施設（村公式）</td><td>随時更新（2024年確認）</td></tr>
+          <tr><td>じゃらんnet / 楽天トラベル</td><td>各エリア 料金確認（予約サイト）</td><td>随時更新（動的）</td></tr>
+          <tr><td>各施設公式HP / booking.com</td><td>個別施設の料金・情報確認</td><td>随時更新（動的）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="footnotes">
+      当ページの調査日：2026年4月26日　／　リンク確認日：2026年12月20日　／　料金表示は1泊1名の目安（税込）<br>
+      ※「奄美大島を楽しむ」は2023年更新のため一部情報が古い場合あり。最新情報は各施設へ直接ご確認ください。<br>
+      ※料金・営業状況は変動します。予約前に必ず各施設にお問い合わせください。<br>
+      ※地図の位置は住所からの推定です。地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>／位置の割り出し：国土地理院 住所検索API
+    </p>
+    <p class="copy">奄美大島 宿泊施設一覧</p>
+  </div>
+</footer>
+
+<button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin=""></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>
