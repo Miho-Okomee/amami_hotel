@@ -1,4 +1,4 @@
-/* 奄美大島 生き物図鑑の写真（iNaturalist に投稿され、CC BY / CC BY-SA / CC0 で公開されている写真）
+/* 奄美大島 生き物図鑑の写真（iNaturalist・Wikimedia Commons に投稿され、CC BY / CC BY-SA / CC0 で公開されている写真）
    src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス／page: 写真の投稿ページ／artist: 撮影者／license・licenseUrl: ライセンス／note: 撮影地などの補足 */
 window.IKIMONO_PHOTOS = {
  "kurousagi": {
@@ -18,6 +18,16 @@ window.IKIMONO_PHOTOS = {
   "license": "CC0",
   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
   "via": "iNaturalist"
+ },
+ "watase": {
+  "src": "assets/photos/iki-watase.jpg",
+  "orig": "https://upload.wikimedia.org/wikipedia/commons/2/28/Crocidura_watasei_Amami.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Crocidura_watasei_Amami.jpg",
+  "artist": "Totti",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "via": "Wikimedia Commons",
+  "note": "奄美野生生物保護センターに展示されている剥製の写真"
  },
  "rurikakesu": {
   "src": "assets/photos/iki-rurikakesu.jpg",
@@ -119,6 +129,16 @@ window.IKIMONO_PHOTOS = {
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
   "via": "iNaturalist"
  },
+ "ayu": {
+  "src": "assets/photos/iki-ayu.jpg",
+  "orig": "https://upload.wikimedia.org/wikipedia/commons/4/47/Plecoglossus_altivelis_ryukyuensis_Amami2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plecoglossus_altivelis_ryukyuensis_Amami2.jpg",
+  "artist": "Totti",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "via": "Wikimedia Commons",
+  "note": "水槽で撮影された写真"
+ },
  "shikakuwagata": {
   "src": "assets/photos/iki-shikakuwagata.jpg",
   "orig": "https://inaturalist-open-data.s3.amazonaws.com/photos/11363160/large.jpg",
@@ -136,6 +156,25 @@ window.IKIMONO_PHOTOS = {
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
   "via": "iNaturalist"
+ },
+ "seishika": {
+  "src": "assets/photos/iki-seishika.jpg",
+  "orig": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Rhododendron_latoucheae_var._amamiense_2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Rhododendron_latoucheae_var._amamiense_2.JPG",
+  "artist": "Qwert1234",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.ja",
+  "via": "Wikimedia Commons"
+ },
+ "sumire": {
+  "src": "assets/photos/iki-sumire.jpg",
+  "orig": "https://upload.wikimedia.org/wikipedia/commons/3/3c/%E3%82%A2%E3%83%9E%E3%83%9F%E3%82%B9%E3%83%9F%E3%83%AC_Viola_amamiana_%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6%E5%A5%84%E7%BE%8E%E5%B8%82%E4%BD%8F%E7%94%A8_2015%E5%B9%B45%E6%9C%882%E6%97%A5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%9E%E3%83%9F%E3%82%B9%E3%83%9F%E3%83%AC_Viola_amamiana_%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6%E5%A5%84%E7%BE%8E%E5%B8%82%E4%BD%8F%E7%94%A8_2015%E5%B9%B45%E6%9C%882%E6%97%A5.jpg",
+  "artist": "Mmsmr",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "via": "Wikimedia Commons",
+  "note": "奄美市住用町で撮影"
  },
  "hego": {
   "src": "assets/photos/iki-hego.jpg",
