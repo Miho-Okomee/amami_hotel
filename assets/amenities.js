@@ -5,7 +5,7 @@
  * breakfast: true（朝食を出している・朝食付きプランあり）/false（出していない）
  */
 window.STAY_AMENITIES = {
-  "naze-1": {"parking": true, "parkingNote": "50台", "net": "net"},
+  "naze-1": {"parking": true, "parkingNote": "88台・無料", "net": "wifi", "breakfast": true},
   "naze-2": {"parking": true, "parkingNote": "60台", "net": "net", "breakfast": true},
   "naze-3": {"parking": true, "parkingNote": "15台"},
   "naze-4": {"parking": true, "parkingNote": "有料・ホテルから歩いて約3分", "net": "wifi", "breakfast": true},

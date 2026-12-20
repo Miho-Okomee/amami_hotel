@@ -2,6 +2,12 @@
    沖縄離島ドットコム・奄美旅 などの旅行情報サイト、県や町村・観光協会の観光サイト（かごしまの旅・奄美せとうち観光協会・まるごと大和村 など）の施設ページに掲載されている写真。掲載許可は運営者が確認。
    src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス／page: 写真のあるページ／credit: 出典の表記／via: 一覧カードに出す出典名（無いときは「公式サイト」）*/
 window.STAY_PHOTOS = {
+ "naze-1": {
+  "src": "assets/photos/naze-1.jpg",
+  "orig": "https://hotelsundays.com/amami/wp-content/uploads/2023/03/home_slide06.jpg",
+  "page": "https://hotelsundays.com/amami/",
+  "credit": "ホテルサンデイズ奄美 公式サイト"
+ },
  "naze-2": {
   "src": "assets/photos/naze-2.jpg",
   "orig": "https://yagijima.com/_astro/exterior-palm.CMYmOsO4_ZsULi.webp",
