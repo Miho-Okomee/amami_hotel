@@ -253,7 +253,7 @@
         (f.tel ? '<li>' + icon('tel') + '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a></li>' : '') +
       '</ul>' +
       (f.hours
-        ? '<p class="detail-catch"><span class="catch-label">営業時間</span><strong>' + esc(f.hours) + '</strong></p>'
+        ? '<p class="detail-catch"><span class="catch-label">営業時間' + (f.asOf ? '（' + esc(f.asOf) + '時点）' : '') + '</span><strong>' + esc(f.hours) + '</strong></p>'
         : '<p class="detail-catch">営業時間は<strong>お店</strong>でご確認ください</p>') +
       (f.holiday ? '<p class="detail-holiday">定休日：' + esc(f.holiday) + '</p>' : '') +
       '<p class="detail-lead">' + esc(a.label) + 'の' + esc(g) + 'のお店です。営業時間・定休日は変わることがあります。お出かけ前に、お店へ直接ご確認ください。</p>' +

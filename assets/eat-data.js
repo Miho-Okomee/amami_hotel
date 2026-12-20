@@ -1,5 +1,5 @@
 /* 奄美大島 飲食店データ（2026年12月20日調査）
-   出典：あまみの（奄美大島DMO）／奄美せとうち観光協会／まるごと大和村／鹿児島県「かごしま食の健康応援店」「和牛日本一鹿児島応援店」
+   出典：あまみの（奄美大島DMO・WEBマガジン）／奄美せとうち観光協会／まるごと大和村／鹿児島県「かごしま食の健康応援店」「和牛日本一鹿児島応援店」／かごしまの旅／九州の道の駅
    lat/lng は国土地理院の住所検索APIで住所から割り出した目安。geoLevel: block=番地付近 / village=集落の中心あたり / town=町の中心あたり */
 window.EAT_DATA = {
  "surveyDate": "2026年12月20日",
@@ -95,6 +95,18 @@ window.EAT_DATA = {
   "wagyu": {
    "name": "鹿児島県「和牛日本一鹿児島応援店」大島地域",
    "url": "https://www.pref.kagoshima.jp/ag07/wagyu-o.html"
+  },
+  "mag": {
+   "name": "あまみの（奄美大島DMO）WEBマガジン",
+   "url": "https://www.amami-tourism.org/magazine/"
+  },
+  "kk": {
+   "name": "鹿児島県観光サイト かごしまの旅",
+   "url": "https://www.kagoshima-kankou.com/guide"
+  },
+  "michi": {
+   "name": "九州の道の駅（国土交通省 九州地方整備局）",
+   "url": "https://www.qsr.mlit.go.jp/n-michi/"
   }
  },
  "facilities": [
@@ -119,6 +131,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/25236/",
+   "asOf": null,
    "lat": 28.381483,
    "lng": 129.49379,
    "geoLevel": "block"
@@ -144,6 +157,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/25213/",
+   "asOf": null,
    "lat": 28.380548,
    "lng": 129.490997,
    "geoLevel": "block"
@@ -169,6 +183,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/24915/",
+   "asOf": null,
    "lat": 28.379324,
    "lng": 129.492218,
    "geoLevel": "block"
@@ -194,6 +209,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/24901/",
+   "asOf": null,
    "lat": 28.382769,
    "lng": 129.49295,
    "geoLevel": "block"
@@ -219,6 +235,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/23786/",
+   "asOf": null,
    "lat": 28.398199,
    "lng": 129.468658,
    "geoLevel": "block"
@@ -244,6 +261,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/23406/",
+   "asOf": null,
    "lat": 28.377682,
    "lng": 129.493408,
    "geoLevel": "block"
@@ -269,6 +287,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/23404/",
+   "asOf": null,
    "lat": 28.378939,
    "lng": 129.494629,
    "geoLevel": "block"
@@ -294,6 +313,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/23403/",
+   "asOf": null,
    "lat": 28.37812,
    "lng": 129.496277,
    "geoLevel": "block"
@@ -319,6 +339,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/23401/",
+   "asOf": null,
    "lat": 28.377382,
    "lng": 129.49588,
    "geoLevel": "block"
@@ -344,6 +365,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19328/",
+   "asOf": null,
    "lat": 28.393419,
    "lng": 129.529327,
    "geoLevel": "block"
@@ -369,6 +391,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19322/",
+   "asOf": null,
    "lat": 28.380859,
    "lng": 129.494232,
    "geoLevel": "block"
@@ -394,6 +417,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19320/",
+   "asOf": null,
    "lat": 28.319143,
    "lng": 129.509766,
    "geoLevel": "village"
@@ -419,6 +443,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19318/",
+   "asOf": null,
    "lat": 28.380295,
    "lng": 129.495026,
    "geoLevel": "block"
@@ -444,6 +469,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19316/",
+   "asOf": null,
    "lat": 28.379095,
    "lng": 129.49617,
    "geoLevel": "block"
@@ -469,6 +495,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19314/",
+   "asOf": null,
    "lat": 28.380894,
    "lng": 129.491684,
    "geoLevel": "block"
@@ -494,6 +521,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19312/",
+   "asOf": null,
    "lat": 28.3811,
    "lng": 129.49205,
    "geoLevel": "block"
@@ -519,6 +547,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19307/",
+   "asOf": null,
    "lat": 28.38031,
    "lng": 129.494476,
    "geoLevel": "block"
@@ -544,6 +573,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19305/",
+   "asOf": null,
    "lat": 28.37833,
    "lng": 129.497269,
    "geoLevel": "block"
@@ -569,6 +599,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.380938,
    "lng": 129.49469,
    "geoLevel": "block"
@@ -594,6 +625,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.396706,
    "lng": 129.525833,
    "geoLevel": "block"
@@ -619,6 +651,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.396544,
    "lng": 129.495087,
    "geoLevel": "block"
@@ -644,6 +677,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.378939,
    "lng": 129.494629,
    "geoLevel": "block"
@@ -669,6 +703,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.394146,
    "lng": 129.494827,
    "geoLevel": "block"
@@ -694,6 +729,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.381161,
    "lng": 129.493286,
    "geoLevel": "block"
@@ -719,6 +755,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.380344,
    "lng": 129.490295,
    "geoLevel": "block"
@@ -744,6 +781,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.378716,
    "lng": 129.49675,
    "geoLevel": "block"
@@ -769,6 +807,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.38961,
    "lng": 129.522842,
    "geoLevel": "block"
@@ -794,6 +833,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.380617,
    "lng": 129.492264,
    "geoLevel": "block"
@@ -819,6 +859,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.37985,
    "lng": 129.493393,
    "geoLevel": "block"
@@ -844,6 +885,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.381483,
    "lng": 129.49379,
    "geoLevel": "block"
@@ -869,6 +911,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.39286,
    "lng": 129.52951,
    "geoLevel": "block"
@@ -894,6 +937,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.381161,
    "lng": 129.493286,
    "geoLevel": "block"
@@ -919,6 +963,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.379795,
    "lng": 129.493973,
    "geoLevel": "block"
@@ -944,6 +989,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.380274,
    "lng": 129.491623,
    "geoLevel": "block"
@@ -969,6 +1015,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.380274,
    "lng": 129.491623,
    "geoLevel": "block"
@@ -994,8 +1041,243 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.38117,
    "lng": 129.492371,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-37",
+   "area": "naze",
+   "num": 37,
+   "name": "うなぎ 三昌亭",
+   "genre": "shokudo",
+   "island": null,
+   "addr": "名瀬柳町9-13",
+   "fullAddr": "鹿児島県奄美市名瀬柳町9-13",
+   "addrNote": null,
+   "tel": "0997-52-0618",
+   "hours": "11:00～14:00、17:00～21:00",
+   "holiday": "日曜",
+   "price": null,
+   "kw": "うなぎ 鰻",
+   "url": "https://www.amami-tourism.org/magazine/5540/",
+   "linkType": "mag",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/5540/",
+   "asOf": "2017年5月",
+   "lat": 28.379732,
+   "lng": 129.490723,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-38",
+   "area": "naze",
+   "num": 38,
+   "name": "奄美居酒屋 誇羅司屋（ほこらしや）",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬入舟町13-6",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町13-6",
+   "addrNote": null,
+   "tel": "0997-52-1158",
+   "hours": "17:30～22:30（L.O.22:00）",
+   "holiday": "日曜（月曜が祝日の場合は日曜営業）",
+   "price": null,
+   "kw": "島料理 創作料理 島食材",
+   "url": "https://www.amami-tourism.org/magazine/5059/",
+   "linkType": "mag",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/5059/",
+   "asOf": "2017年3月",
+   "lat": 28.380474,
+   "lng": 129.49321,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-39",
+   "area": "naze",
+   "num": 39,
+   "name": "カフェテラス貴望",
+   "genre": "cafe",
+   "island": null,
+   "addr": "名瀬金久町6-3",
+   "fullAddr": "鹿児島県奄美市名瀬金久町6-3",
+   "addrNote": null,
+   "tel": "0997-52-4988",
+   "hours": "19:00～翌1:00",
+   "holiday": "日曜日",
+   "price": null,
+   "kw": "コーヒー 喫茶",
+   "url": "https://www.amami-tourism.org/magazine/12923/",
+   "linkType": "mag",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/12923/",
+   "asOf": "2019年4月",
+   "lat": 28.380894,
+   "lng": 129.491684,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-40",
+   "area": "naze",
+   "num": 40,
+   "name": "居酒屋 若大将",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町4-11",
+   "fullAddr": "鹿児島県奄美市名瀬金久町4-11",
+   "addrNote": null,
+   "tel": "0997-53-6167",
+   "hours": "17:30～23:30（ラストオーダー）",
+   "holiday": "日曜日",
+   "price": null,
+   "kw": "島料理 郷土料理 黒糖焼酎",
+   "url": "https://www.amami-izakaya-wakadaishou.com/",
+   "linkType": "official",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/12875/",
+   "asOf": "2019年4月",
+   "lat": 28.3811,
+   "lng": 129.49205,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-41",
+   "area": "naze",
+   "num": 41,
+   "name": "お好み焼き 関西チャイルド",
+   "genre": "restaurant",
+   "island": null,
+   "addr": "名瀬入舟町18-27",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町18-27",
+   "addrNote": null,
+   "tel": "0997-54-4404",
+   "hours": "19:00～翌2:30",
+   "holiday": "不定休",
+   "price": null,
+   "kw": "お好み焼き",
+   "url": "https://www.amami-tourism.org/magazine/10143/",
+   "linkType": "mag",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/10143/",
+   "asOf": "2018年11月",
+   "lat": 28.380226,
+   "lng": 129.492889,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-42",
+   "area": "naze",
+   "num": 42,
+   "name": "郷土料理 かずみ",
+   "genre": "kyodo",
+   "island": null,
+   "addr": "名瀬末広町15-16",
+   "fullAddr": "鹿児島県奄美市名瀬末広町15-16",
+   "addrNote": null,
+   "tel": "0997-52-5414",
+   "hours": "17:00～23:00",
+   "holiday": "不定休",
+   "price": null,
+   "kw": "郷土料理 島唄",
+   "url": "https://www.amami-tourism.org/magazine/5223/",
+   "linkType": "mag",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/5223/",
+   "asOf": "2017年4月",
+   "lat": 28.377195,
+   "lng": 129.495422,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-43",
+   "area": "naze",
+   "num": 43,
+   "name": "奄美郷土料理居酒屋 一村",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町12-3",
+   "fullAddr": "鹿児島県奄美市名瀬柳町12-3",
+   "addrNote": null,
+   "tel": "0997-53-8333",
+   "hours": "17:00～23:00（L.O.22:00）",
+   "holiday": "水曜",
+   "price": null,
+   "kw": "郷土料理",
+   "url": "https://www.amami-tourism.org/magazine/1194/",
+   "linkType": "mag",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/1194/",
+   "asOf": "2016年3月",
+   "lat": 28.379948,
+   "lng": 129.489807,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-44",
+   "area": "naze",
+   "num": 44,
+   "name": "架空食堂 Kurau（クラウ）",
+   "genre": "restaurant",
+   "island": null,
+   "addr": "名瀬金久町16-6",
+   "fullAddr": "鹿児島県奄美市名瀬金久町16-6",
+   "addrNote": null,
+   "tel": "070-5817-0493",
+   "hours": "18:00～夜更けまで",
+   "holiday": "不定休（事前にお問い合わせを）",
+   "price": null,
+   "kw": "黒豚 島豚 洋食",
+   "url": "https://www.amami-tourism.org/magazine/1030/",
+   "linkType": "mag",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/1030/",
+   "asOf": "2016年3月",
+   "lat": 28.379616,
+   "lng": 129.491608,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-45",
+   "area": "naze",
+   "num": 45,
+   "name": "ドゥルガダイニング奄美（インド・ネパール料理）",
+   "genre": "restaurant",
+   "island": null,
+   "addr": "名瀬末広町1-9",
+   "fullAddr": "鹿児島県奄美市名瀬末広町1-9",
+   "addrNote": "名瀬郵便局の向かい",
+   "tel": "0997-57-1888",
+   "hours": "ランチ 11:00～15:00、ディナー 17:00～23:00",
+   "holiday": null,
+   "price": null,
+   "kw": "カレー インド料理 ネパール料理 ナン エスニック",
+   "url": "https://www.instagram.com/durgadining/",
+   "linkType": "instagram",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/14253/",
+   "asOf": "2020年3月",
+   "lat": 28.378939,
+   "lng": 129.494629,
    "geoLevel": "block"
   },
   {
@@ -1019,8 +1301,87 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19324/",
+   "asOf": null,
    "lat": 28.304489,
    "lng": 129.442673,
+   "geoLevel": "village"
+  },
+  {
+   "id": "sumiyou-2",
+   "area": "sumiyou",
+   "num": 2,
+   "name": "レストラン マングローブ（道の駅 奄美大島住用）",
+   "genre": "restaurant",
+   "island": null,
+   "addr": "住用町石原478",
+   "fullAddr": "鹿児島県奄美市住用町石原478",
+   "addrNote": null,
+   "tel": "0997-56-3355",
+   "hours": "ランチ 11:00～14:00、ティータイム 11:00～16:00",
+   "holiday": "1月1日～1月3日",
+   "price": null,
+   "kw": "ランチ 道の駅 マングローブ",
+   "url": "https://www.qsr.mlit.go.jp/n-michi/michi_no_eki/kobetu/amami/amami.html",
+   "linkType": "michi",
+   "src": [
+    "michi"
+   ],
+   "srcPage": "https://www.qsr.mlit.go.jp/n-michi/michi_no_eki/kobetu/amami/amami.html",
+   "asOf": null,
+   "lat": 28.258852,
+   "lng": 129.427536,
+   "geoLevel": "village"
+  },
+  {
+   "id": "sumiyou-3",
+   "area": "sumiyou",
+   "num": 3,
+   "name": "マングローブ茶屋",
+   "genre": "shokudo",
+   "island": null,
+   "addr": "住用町役勝7",
+   "fullAddr": "鹿児島県奄美市住用町役勝7",
+   "addrNote": null,
+   "tel": "0997-69-2189",
+   "hours": "夏 9:00～17:30、冬 9:00～17:00",
+   "holiday": "年中無休",
+   "price": null,
+   "kw": "うどん モクズガニ",
+   "url": "https://mangroveamami.com/",
+   "linkType": "official",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/11146/",
+   "asOf": "2019年1月",
+   "lat": 28.238171,
+   "lng": 129.372742,
+   "geoLevel": "village"
+  },
+  {
+   "id": "sumiyou-4",
+   "area": "sumiyou",
+   "num": 4,
+   "name": "ハナハナ茶屋",
+   "genre": "shokudo",
+   "island": null,
+   "addr": "住用町西仲間271",
+   "fullAddr": "鹿児島県奄美市住用町西仲間271",
+   "addrNote": null,
+   "tel": "0997-69-2625",
+   "hours": "ランチ 11:00～15:00、夜 17:00～19:00（夜は予約のときのみ）",
+   "holiday": "水曜",
+   "price": null,
+   "kw": "ランチ",
+   "url": "https://www.amami-tourism.org/magazine/4838/",
+   "linkType": "mag",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/4838/",
+   "asOf": "2017年3月",
+   "lat": 28.266092,
+   "lng": 129.40535,
    "geoLevel": "village"
   },
   {
@@ -1044,6 +1405,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/23780/",
+   "asOf": null,
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village"
@@ -1069,6 +1431,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/20640/",
+   "asOf": null,
    "lat": 28.455927,
    "lng": 129.709244,
    "geoLevel": "town"
@@ -1094,6 +1457,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19303/",
+   "asOf": null,
    "lat": 28.463863,
    "lng": 129.677979,
    "geoLevel": "village"
@@ -1119,6 +1483,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.449841,
    "lng": 129.688873,
    "geoLevel": "village"
@@ -1144,6 +1509,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.430063,
    "lng": 129.70314,
    "geoLevel": "village"
@@ -1169,6 +1535,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village"
@@ -1194,8 +1561,113 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.463863,
    "lng": 129.677979,
+   "geoLevel": "village"
+  },
+  {
+   "id": "kasari-8",
+   "area": "kasari",
+   "num": 8,
+   "name": "AMAMIバニラファームカフェ PolePole",
+   "genre": "cafe",
+   "island": null,
+   "addr": "笠利町和野942",
+   "fullAddr": "鹿児島県奄美市笠利町和野942",
+   "addrNote": "大字和野字上平田942番地",
+   "tel": "080-8367-8754",
+   "hours": "11:00～16:00（L.O.15:00、ドリンクL.O.15:30）",
+   "holiday": "火曜日（祝日は営業する場合あり）",
+   "price": null,
+   "kw": "バニラ スイーツ カフェ",
+   "url": "https://www.amami-tourism.org/magazine/24430/",
+   "linkType": "mag",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/24430/",
+   "asOf": "2026年3月",
+   "lat": 28.430063,
+   "lng": 129.70314,
+   "geoLevel": "village"
+  },
+  {
+   "id": "kasari-9",
+   "area": "kasari",
+   "num": 9,
+   "name": "晴れるベーカリー",
+   "genre": "bakery",
+   "island": null,
+   "addr": "笠利町用安1222-1",
+   "fullAddr": "鹿児島県奄美市笠利町用安1222-1",
+   "addrNote": null,
+   "tel": "0997-63-2383",
+   "hours": "10:00～17:00",
+   "holiday": "水・木（月によって変わるのでブログでご確認ください）",
+   "price": null,
+   "kw": "パン",
+   "url": "https://ameblo.jp/hareru-bakery/",
+   "linkType": "official",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/3297/",
+   "asOf": "2016年8月",
+   "lat": 28.405819,
+   "lng": 129.649109,
+   "geoLevel": "village"
+  },
+  {
+   "id": "kasari-10",
+   "area": "kasari",
+   "num": 10,
+   "name": "山田珈琲 Amami Island",
+   "genre": "cafe",
+   "island": null,
+   "addr": "笠利町和野364-3",
+   "fullAddr": "鹿児島県奄美市笠利町和野364-3",
+   "addrNote": null,
+   "tel": "090-2590-0900",
+   "hours": "11:00～17:00（12歳以下のお子さまは入店不可）",
+   "holiday": "火・水・木",
+   "price": null,
+   "kw": "コーヒー",
+   "url": "https://yamadacoffee.net/",
+   "linkType": "official",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/5438/",
+   "asOf": "2017年5月",
+   "lat": 28.430063,
+   "lng": 129.70314,
+   "geoLevel": "village"
+  },
+  {
+   "id": "kasari-11",
+   "area": "kasari",
+   "num": 11,
+   "name": "まえだ屋（ブルーシールカフェ）",
+   "genre": "cafe",
+   "island": null,
+   "addr": "笠利町宇宿152",
+   "fullAddr": "鹿児島県奄美市笠利町宇宿152",
+   "addrNote": null,
+   "tel": "0997-63-1502",
+   "hours": "ブルーシールカフェ 10:00～18:00",
+   "holiday": "水曜（カフェ）",
+   "price": null,
+   "kw": "ブルーシール アイスクリーム",
+   "url": "https://maedaya.work/shop/kasari/",
+   "linkType": "official",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/4954/",
+   "asOf": "2017年3月",
+   "lat": 28.455927,
+   "lng": 129.709244,
    "geoLevel": "village"
   },
   {
@@ -1219,6 +1691,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/23781/",
+   "asOf": null,
    "lat": 28.411707,
    "lng": 129.594055,
    "geoLevel": "block"
@@ -1244,6 +1717,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/20630/",
+   "asOf": null,
    "lat": 28.416618,
    "lng": 129.590195,
    "geoLevel": "block"
@@ -1269,6 +1743,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19326/",
+   "asOf": null,
    "lat": 28.447042,
    "lng": 129.558365,
    "geoLevel": "village"
@@ -1294,6 +1769,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/19309/",
+   "asOf": null,
    "lat": 28.414635,
    "lng": 129.601303,
    "geoLevel": "block"
@@ -1319,6 +1795,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.45105,
    "lng": 129.604355,
    "geoLevel": "village"
@@ -1344,6 +1821,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.375654,
    "lng": 129.571136,
    "geoLevel": "block"
@@ -1369,6 +1847,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village"
@@ -1394,6 +1873,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.384666,
    "lng": 129.573242,
    "geoLevel": "village"
@@ -1419,6 +1899,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village"
@@ -1444,8 +1925,61 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.367895,
    "lng": 129.582016,
+   "geoLevel": "village"
+  },
+  {
+   "id": "tatsugo-11",
+   "area": "tatsugo",
+   "num": 11,
+   "name": "La Fonte（ラフォンテ）",
+   "genre": "cafe",
+   "island": null,
+   "addr": "赤尾木1325-3",
+   "fullAddr": "鹿児島県大島郡龍郷町赤尾木1325-3",
+   "addrNote": null,
+   "tel": "0997-62-3935",
+   "hours": "11:00～17:00",
+   "holiday": "公式サイトでご確認ください",
+   "price": null,
+   "kw": "ジェラート パッションフルーツ マンゴー 黒糖 スイーツ",
+   "url": "https://lafonte-amami.com/",
+   "linkType": "official",
+   "src": [
+    "kk"
+   ],
+   "srcPage": "https://www.kagoshima-kankou.com/guide/53257",
+   "asOf": null,
+   "lat": 28.412792,
+   "lng": 129.629883,
+   "geoLevel": "village"
+  },
+  {
+   "id": "tatsugo-12",
+   "area": "tatsugo",
+   "num": 12,
+   "name": "osteria fiore（オステリア フィオーレ）",
+   "genre": "restaurant",
+   "island": null,
+   "addr": "浦1113-2",
+   "fullAddr": "鹿児島県大島郡龍郷町浦1113-2",
+   "addrNote": null,
+   "tel": "0997-62-3187",
+   "hours": "11:30～16:00（L.O.15:00）、18:00～22:00（L.O.21:00）",
+   "holiday": "火曜",
+   "price": null,
+   "kw": "イタリアン パスタ 島野菜",
+   "url": "https://fiore.amamin.jp/",
+   "linkType": "official",
+   "src": [
+    "mag"
+   ],
+   "srcPage": "https://www.amami-tourism.org/magazine/1484/",
+   "asOf": "2016年4月",
+   "lat": 28.408747,
+   "lng": 129.586792,
    "geoLevel": "village"
   },
   {
@@ -1470,6 +2004,7 @@ window.EAT_DATA = {
     "ym"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/20346/",
+   "asOf": null,
    "lat": 28.338531,
    "lng": 129.355026,
    "geoLevel": "village"
@@ -1496,6 +2031,7 @@ window.EAT_DATA = {
     "ym"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/20296/",
+   "asOf": null,
    "lat": 28.338531,
    "lng": 129.355026,
    "geoLevel": "village"
@@ -1521,6 +2057,7 @@ window.EAT_DATA = {
     "ym"
    ],
    "srcPage": "https://amami.org/sightseeing/bee-lunch",
+   "asOf": null,
    "lat": 28.375336,
    "lng": 129.408768,
    "geoLevel": "village"
@@ -1546,6 +2083,7 @@ window.EAT_DATA = {
     "ym"
    ],
    "srcPage": "https://amami.org/sightseeing/%e5%96%ab%e8%8c%b6%e5%b7%a5%e6%88%bf%e3%81%a6%e3%82%8b%e3%81%bc%e3%83%bc%e3%81%9a",
+   "asOf": null,
    "lat": 28.375336,
    "lng": 129.408768,
    "geoLevel": "village"
@@ -1571,6 +2109,7 @@ window.EAT_DATA = {
     "ym"
    ],
    "srcPage": "https://amami.org/sightseeing/%e3%82%a6%e3%82%a7%e3%82%b9%e3%82%bf%e3%83%8a%e3%83%bc%e3%82%ba%e3%82%ab%e3%83%95%e3%82%a7",
+   "asOf": null,
    "lat": 28.338078,
    "lng": 129.3311,
    "geoLevel": "village"
@@ -1596,6 +2135,7 @@ window.EAT_DATA = {
     "ym"
    ],
    "srcPage": "https://amami.org/sightseeing/%e3%83%9e%e3%83%86%e3%83%aa%e3%83%a4%e8%8c%b6%e5%b1%8b",
+   "asOf": null,
    "lat": 28.314432,
    "lng": 129.329803,
    "geoLevel": "village"
@@ -1621,6 +2161,7 @@ window.EAT_DATA = {
     "ym"
    ],
    "srcPage": "https://amami.org/sightseeing/%e3%81%94%e3%81%af%e3%82%93%e3%82%ab%e3%83%95%e3%82%a7amaboshi",
+   "asOf": null,
    "lat": 28.334623,
    "lng": 129.374069,
    "geoLevel": "village"
@@ -1646,6 +2187,7 @@ window.EAT_DATA = {
     "ym"
    ],
    "srcPage": "https://amami.org/sightseeing/%e5%85%ab%e6%96%b9%e5%9c%92",
+   "asOf": null,
    "lat": 28.334623,
    "lng": 129.374069,
    "geoLevel": "village"
@@ -1671,6 +2213,7 @@ window.EAT_DATA = {
     "ym"
    ],
    "srcPage": "https://amami.org/sightseeing/%e3%82%ab%e3%83%95%e3%82%a7-%e3%83%a0%e3%83%b3%e3%83%90%e3%82%ab%e3%83%87%e3%82%a3",
+   "asOf": null,
    "lat": 28.331684,
    "lng": 129.394623,
    "geoLevel": "village"
@@ -1696,6 +2239,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
+   "asOf": null,
    "lat": 28.265137,
    "lng": 129.338379,
    "geoLevel": "village"
@@ -1722,6 +2266,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/23784/",
+   "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village"
@@ -1747,6 +2292,7 @@ window.EAT_DATA = {
     "dmo"
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/21153/",
+   "asOf": null,
    "lat": 28.238478,
    "lng": 129.156937,
    "geoLevel": "village"
@@ -1772,6 +2318,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9%E3%83%9E%E3%83%95%E3%82%A3%E3%82%A2",
+   "asOf": null,
    "lat": 28.149803,
    "lng": 129.30838,
    "geoLevel": "block"
@@ -1797,6 +2344,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/cafe%26stay-nota",
+   "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village"
@@ -1822,6 +2370,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E9%A3%9F%E9%85%92%E6%88%BF%E3%80%80%E6%97%AC",
+   "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village"
@@ -1847,6 +2396,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/juice",
+   "asOf": null,
    "lat": 28.147863,
    "lng": 129.311157,
    "geoLevel": "block"
@@ -1872,6 +2422,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%8A%E8%8C%B6%E3%81%AE%E3%81%B5%E3%81%98%E3%81%88%E3%82%93",
+   "asOf": null,
    "lat": 28.146805,
    "lng": 129.310745,
    "geoLevel": "block"
@@ -1897,6 +2448,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%9B%E3%81%A8%E3%81%86%E3%81%A1%E6%B5%B7%E3%81%AE%E9%A7%85%E3%80%80%E6%B5%B7%E5%8A%9B%EF%BC%88%E3%82%AB%E3%82%A4%E3%83%AA%E3%82%AD%EF%BC%89%EF%BC%881%E9%9A%8E%EF%BC%89",
+   "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village"
@@ -1922,6 +2474,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E4%B8%B8%E5%B1%8B%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3",
+   "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village"
@@ -1947,6 +2500,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%82%81%E3%81%97%E5%B1%8B-%E3%81%9F%E3%81%A5%E3%81%8D",
+   "asOf": null,
    "lat": 28.149181,
    "lng": 129.310837,
    "geoLevel": "block"
@@ -1972,6 +2526,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E5%89%B5%E4%BD%9C%E8%96%AC%E8%86%B3%E6%96%99%E7%90%86%E3%82%A2%E3%83%B3%E3%82%B9%E3%83%AA%E3%82%A6%E3%83%A0",
+   "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village"
@@ -1997,6 +2552,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E5%B3%B6%E9%AD%9A%E3%80%80%E3%81%82%E3%81%BE%E6%B5%B7",
+   "asOf": null,
    "lat": 28.147928,
    "lng": 129.31073,
    "geoLevel": "block"
@@ -2022,6 +2578,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E7%A5%9E%E9%B7%B9",
+   "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village"
@@ -2047,6 +2604,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E5%B1%85%E9%85%92%E5%B1%8B%E5%A4%AA%E5%8A%A9",
+   "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village"
@@ -2072,6 +2630,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E5%B1%85%E9%85%92%E5%B1%8B%E3%83%AA%E3%83%83%E3%82%AD%E3%83%BC",
+   "asOf": null,
    "lat": 28.148392,
    "lng": 129.310776,
    "geoLevel": "block"
@@ -2097,6 +2656,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%83%AA%E3%82%BE%E3%83%8D%E3%83%83%E3%83%81%E3%83%A3%E3%83%B4%E3%82%A3%E3%83%A9in%E5%98%89%E9%89%84",
+   "asOf": null,
    "lat": 28.141426,
    "lng": 129.343277,
    "geoLevel": "village"
@@ -2122,6 +2682,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%83%A8%E3%83%AB%E3%83%8E%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84",
+   "asOf": null,
    "lat": 28.17498,
    "lng": 129.327271,
    "geoLevel": "village"
@@ -2147,6 +2708,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%9F%E3%81%A5%E3%81%8D",
+   "asOf": null,
    "lat": 28.124254,
    "lng": 129.240494,
    "geoLevel": "village"
@@ -2172,6 +2734,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E5%BA%AD%E5%9C%92%E3%82%AB%E3%83%95%E3%82%A7",
+   "asOf": null,
    "lat": 28.117949,
    "lng": 129.226395,
    "geoLevel": "village"
@@ -2197,6 +2760,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/tiki-coffee-kakeroma",
+   "asOf": null,
    "lat": 28.148466,
    "lng": 129.21286,
    "geoLevel": "village"
@@ -2222,6 +2786,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D%E3%83%BB%E5%AE%9A%E9%A3%9F-%E3%81%8B%E3%81%AA%E3%82%81%E3%81%A1%E3%82%83%E3%82%93",
+   "asOf": null,
    "lat": 28.082241,
    "lng": 129.329758,
    "geoLevel": "village"
@@ -2247,6 +2812,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E5%A4%AA%E9%99%BD%E3%81%AE%E5%B3%B6%E3%82%AB%E3%83%95%E3%82%A7",
+   "asOf": null,
    "lat": 28.177416,
    "lng": 129.202469,
    "geoLevel": "village"
@@ -2272,6 +2838,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%86%E3%81%95%E3%81%B6%E3%82%8C%EF%BC%88%E5%BE%B3%E6%B5%9C%E4%BC%91%E6%86%A9%E6%89%80%EF%BC%89",
+   "asOf": null,
    "lat": 28.082241,
    "lng": 129.329758,
    "geoLevel": "village"
@@ -2297,6 +2864,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/tiki-cafe",
+   "asOf": null,
    "lat": 28.148466,
    "lng": 129.21286,
    "geoLevel": "village"
@@ -2322,6 +2890,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%AF%E3%81%BE%E3%81%AE%E3%81%8A%E5%BA%97",
+   "asOf": null,
    "lat": 28.173931,
    "lng": 129.190369,
    "geoLevel": "village"
@@ -2347,6 +2916,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%8B%E3%81%91%E3%82%8D%E3%81%BE%E3%82%AB%E3%83%95%E3%82%A7",
+   "asOf": null,
    "lat": 28.082241,
    "lng": 129.329758,
    "geoLevel": "village"
@@ -2372,6 +2942,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/marsa-jam",
+   "asOf": null,
    "lat": 28.137568,
    "lng": 129.225403,
    "geoLevel": "village"
@@ -2397,6 +2968,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%E3%82%82%E3%81%A3%E3%81%8B",
+   "asOf": null,
    "lat": 28.117949,
    "lng": 129.226395,
    "geoLevel": "village"
@@ -2422,6 +2994,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E4%B8%80%E5%BF%83%E5%BA%B5",
+   "asOf": null,
    "lat": 28.110359,
    "lng": 129.257599,
    "geoLevel": "village"
