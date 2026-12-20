@@ -1,4 +1,4 @@
-/* 奄美大島 酒蔵の写真（各蔵元の公式サイト・公式オンラインショップの代表銘柄の写真。掲載許可は運営者が確認）
+/* 奄美大島 酒蔵の写真（各蔵元の公式サイト・公式オンラインショップの代表銘柄の写真。公式サイトが見つからない蔵は、通販サイト・酒販店サイトの写真（via：カードに出す出典名）。掲載許可は運営者が確認）
    src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス（公式サイトがhttpのみの蔵は assets/photos/ に保存）／page: 写真のあるページ／credit: 表記／brand: 写っている銘柄
    fit: "contain" は瓶が切れないよう枠の中に収めて表示（bg: 余白の色） */
 window.SAKE_PHOTOS = {
@@ -44,6 +44,15 @@ window.SAKE_PHOTOS = {
   "fit": "contain",
   "bg": "#73624f"
  },
+ "naze-6": {
+  "src": "assets/photos/sake-naze-6.jpg",
+  "orig": "https://tshop.r10s.jp/amamitokusanhin/cabinet/syouhin01/kokutousyoutyuu/habusyu/amami-habu-600.jpg",
+  "page": "https://item.rakuten.co.jp/amamitokusanhin/habusyusugata720ml/",
+  "credit": "楽天市場（奄美ハブ酒の商品ページ）",
+  "via": "楽天市場",
+  "brand": "奄美ハブ酒",
+  "fit": "contain"
+ },
  "tatsugo-1": {
   "src": "assets/photos/sake-tatsugo-1.jpg",
   "page": "http://www.jougo.co.jp/jougo.html",
@@ -58,6 +67,14 @@ window.SAKE_PHOTOS = {
   "credit": "町田酒造 公式サイト",
   "brand": "里の曙",
   "fit": "contain"
+ },
+ "tatsugo-3": {
+  "src": "assets/photos/sake-tatsugo-3.jpg",
+  "orig": "https://cdn.shopify.com/s/files/1/0575/1354/1797/files/7_a85c2cbb-bf29-4fcf-9a89-18bb493a5790.jpg",
+  "page": "https://imadeya.co.jp/blogs/brewery/yamada_syuzo",
+  "credit": "IMADEYA ONLINE STORE（山田酒造の紹介ページ）",
+  "via": "IMADEYA",
+  "brand": "あまみ長雲・山田川"
  },
  "uken-1": {
   "src": "assets/photos/sake-uken-1.jpg",
