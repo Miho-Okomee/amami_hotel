@@ -12,9 +12,8 @@
   var BY_ID = new Map(FAC.map(function (f) { return [f.id, f]; }));
   var INDEX = new Map(FAC.map(function (f, i) { return [f.id, i]; }));
 
-  // エリア選びのボタンの短い名前と並び順
+  // エリアの短い名前（エリアのボタン・選ぶ画面に出す）
   var SHORT = { naze: '名瀬', kasari: '笠利', tatsugo: '龍郷', uken: '宇検', setouchi: '瀬戸内', sumiyou: '住用', yamato: '大和', rito: '加計呂麻ほか' };
-  var CHIP_ORDER = ['naze', 'kasari', 'tatsugo', 'uken', 'setouchi', 'sumiyou', 'yamato', 'rito'];
   var TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '瀬戸内町（離島）' };
   var COVER = {
     naze: ['Naze', '名瀬'], sumiyou: ['Sumiyo', '住用'], kasari: ['Kasari', '笠利'], tatsugo: ['Tatsugo', '龍郷'],
@@ -61,6 +60,7 @@
 
   /* ---------- state ---------- */
   var state = { area: 'all', q: '', sort: 'price', here: null };
+  var wantSort = 'price'; // 選んだ並び方（近い順は現在地が分かるまで state.sort は price のまま）
   var view = null;
   var listScrollY = 0;
 
@@ -157,51 +157,31 @@
   }
 
   /* ---------- list view ---------- */
-  function renderChips() {
-    var html = '<button type="button" class="chip" data-area="all" aria-pressed="' + (state.area === 'all') + '">すべて</button>';
-    CHIP_ORDER.forEach(function (k) {
-      if (!AREA[k]) return;
-      html += '<button type="button" class="chip" data-area="' + k + '" aria-pressed="' + (state.area === k) + '" title="' + esc(AREA[k].label) + '">' + esc(SHORT[k]) + '</button>';
-    });
-    $('chips').innerHTML = html;
-    chipsMore();
-    var on = $('chips').querySelector('[aria-pressed="true"]');
-    if (on && on.scrollIntoView && state.area !== 'all') {
-      var box = $('chips'), l = on.offsetLeft, r = l + on.offsetWidth;
-      if (l < box.scrollLeft || r > box.scrollLeft + box.clientWidth) box.scrollLeft = Math.max(0, l - 16);
-    }
-  }
-  // 横にまだボタンが続くときだけ「…」を出す
-  function chipsMore() {
-    var box = $('chips');
-    $('fp-chips').classList.toggle('has-more', box.scrollLeft + box.clientWidth < box.scrollWidth - 4);
-  }
-
   function block(title, n, intro, cards) {
     return '<section class="area-block">' +
       '<div class="area-head"><h2>' + esc(title) + '</h2><span class="n">' + n + '件</span></div>' +
       intro + '<div class="grid">' + cards + '</div></section>';
   }
 
-  // 件数と今の条件の帯。外せる条件には「×」を付ける（料金が安い順は基本の並びなので×なし）
+  // 件数の帯：［エリア］［並び替え］の2つのボタン（今の条件はボタンの文字で見せる）と、検索中のキーワード（×で外せる）
+  var SORT_SHORT = { price: '安い順', distance: '近い順' };
+  var BTN_SHORT = { rito: '加計呂麻' }; // スマホのボタンに収まらない名前だけ、ボタンではさらに短く
   function renderCond(n) {
     $('cb-n').textContent = n;
-    var items = [];
+    var a = AREA[state.area];
+    $('area-btn-t').textContent = a ? (BTN_SHORT[state.area] || SHORT[state.area]) : 'エリア';
+    $('area-btn').classList.toggle('is-set', !!a);
+    $('area-btn').setAttribute('aria-label', 'エリア：' + (a ? SHORT[state.area] : 'すべて') + '（押すとエリアを選べます）');
+    $('sort-btn-t').textContent = SORT_SHORT[wantSort];
+    $('sort-btn').setAttribute('aria-label', '並び替え：' + SORT_SHORT[wantSort] + '（押すと並び方を選べます）');
     var q = state.q.trim();
-    if (q) items.push(['q', '「' + q + '」']);
-    if (AREA[state.area]) items.push(['area', SHORT[state.area] || AREA[state.area].label]);
-    items.push([byDistance() ? 'sort' : '', byDistance() ? '現在地から近い順' : '料金が安い順']);
-    $('cb-list').innerHTML = items.map(function (it) {
-      if (!it[0]) return '<li><span class="cb-pill is-fixed">' + esc(it[1]) + '</span></li>';
-      return '<li><button type="button" class="cb-pill" data-clear="' + it[0] + '" aria-label="条件「' + esc(it[1]) + '」を外す">' +
-        esc(it[1]) + '<span class="cb-x" aria-hidden="true">×</span></button></li>';
-    }).join('');
+    $('cb-list').innerHTML = q ? '<li><button type="button" class="cb-pill" data-clear="q" aria-label="キーワード「' + esc(q) + '」を外す">' +
+      '「' + esc(q) + '」<span class="cb-x" aria-hidden="true">×</span></button></li>' : '';
   }
 
   function renderList() {
     var terms = queryTerms();
     var hit = FAC.filter(function (f) { return matchesQuery(f, terms); });
-    renderChips();
 
     var list = state.area === 'all' ? hit : hit.filter(function (f) { return f.area === state.area; });
     list = sorted(list);
@@ -345,16 +325,17 @@
 
   /* ---------- エリアの場所（ボタンを押したときだけ開く地図） ---------- */
   // pos は地図に名前を出す位置（名前どうしが重ならないよう、エリアの中で少しずらしてある）。time は奄美空港からの車の目安（道のりをもとに10分単位で丸めた値）
+  // brief・near はエリアを選ぶ画面に出す短い説明と、空港・名瀬・古仁屋からの目安
   var AIRPORT = [28.4306, 129.7125];
   var AREA_GUIDE = [
-    { key: 'kasari', pos: [28.4780, 129.6620], where: '奄美空港があるエリア。島の北のはしです', time: '空港から車で約10分' },
-    { key: 'tatsugo', pos: [28.4135, 129.5868], where: '空港と名瀬のあいだ。海ぞいにビーチが続きます', time: '空港から車で約25分' },
-    { key: 'naze', pos: [28.3779, 129.4937], where: '島でいちばん大きな街。港があり、お店や飲食店が集まっています', time: '空港から車で約50分' },
-    { key: 'yamato', pos: [28.3557, 129.3953], where: '名瀬から西へ、海ぞいの小さな集落がならぶ村', time: '空港から車で約1時間20分（名瀬から約30分）' },
-    { key: 'sumiyou', pos: [28.2621, 129.4093], where: '島のまんなか。名瀬から南へ山をこえた先です', time: '空港から車で約1時間20分（名瀬から約30分）' },
-    { key: 'uken', pos: [28.2851, 129.2992], where: '島の南西、深い入り江（焼内湾）ぞいの村', time: '空港から車で約1時間50分（名瀬から約1時間）' },
-    { key: 'setouchi', pos: [28.1900, 129.3550], where: '島の南のはし。古仁屋の町が中心で、加計呂麻島への船が出ます', time: '空港から車で約2時間（名瀬から約1時間10分）' },
-    { key: 'rito', pos: [28.0700, 129.2900], where: '古仁屋から船で渡る島（加計呂麻島・請島・与路島）', time: '古仁屋から船で約20〜25分（加計呂麻島）' }
+    { key: 'kasari', pos: [28.4780, 129.6620], where: '奄美空港があるエリア。島の北のはしです', time: '空港から車で約10分', brief: '空港があるエリア。島の北のはし', near: '空港から車で約10分' },
+    { key: 'tatsugo', pos: [28.4135, 129.5868], where: '空港と名瀬のあいだ。海ぞいにビーチが続きます', time: '空港から車で約25分', brief: '空港と名瀬のあいだ。ビーチが続く', near: '空港から車で約25分' },
+    { key: 'naze', pos: [28.3779, 129.4937], where: '島でいちばん大きな街。港があり、お店や飲食店が集まっています', time: '空港から車で約50分', brief: '島でいちばん大きな街。お店が多い', near: '空港から車で約50分' },
+    { key: 'yamato', pos: [28.3557, 129.3953], where: '名瀬から西へ、海ぞいの小さな集落がならぶ村', time: '空港から車で約1時間20分（名瀬から約30分）', brief: '名瀬から西の、海ぞいの村', near: '名瀬から車で約30分' },
+    { key: 'sumiyou', pos: [28.2621, 129.4093], where: '島のまんなか。名瀬から南へ山をこえた先です', time: '空港から車で約1時間20分（名瀬から約30分）', brief: '島のまんなか', near: '名瀬から車で約30分' },
+    { key: 'uken', pos: [28.2851, 129.2992], where: '島の南西、深い入り江（焼内湾）ぞいの村', time: '空港から車で約1時間50分（名瀬から約1時間）', brief: '島の南西、入り江ぞいの村', near: '名瀬から車で約1時間' },
+    { key: 'setouchi', pos: [28.1900, 129.3550], where: '島の南のはし。古仁屋の町が中心で、加計呂麻島への船が出ます', time: '空港から車で約2時間（名瀬から約1時間10分）', brief: '島の南のはし。古仁屋の町', near: '名瀬から車で約1時間10分' },
+    { key: 'rito', pos: [28.0700, 129.2900], where: '古仁屋から船で渡る島（加計呂麻島・請島・与路島）', time: '古仁屋から船で約20〜25分（加計呂麻島）', brief: '古仁屋から船で渡る島', near: '古仁屋から船で約20分' }
   ];
   var areaMap = null, areaOpener = null;
   function areaCount(k) { return FAC.filter(function (f) { return f.area === k; }).length; }
@@ -387,9 +368,9 @@
     });
     areaMap.fitBounds(L.latLngBounds(AREA_GUIDE.map(function (g) { return g.pos; }).concat([AIRPORT])), { paddingTopLeft: [62, 26], paddingBottomRight: [62, 40] });
   }
-  function openAreaGuide() {
+  function openAreaGuide(opener) {
     var dlg = $('area-dialog');
-    areaOpener = document.activeElement;
+    areaOpener = opener || document.activeElement;
     renderAreaList();
     if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
     document.documentElement.classList.add('ad-open');
@@ -408,7 +389,50 @@
     setTimeout(function () {
       var top = $('cond-bar').getBoundingClientRect().top + window.scrollY - document.querySelector('.site-header').offsetHeight - 8;
       window.scrollTo(0, Math.max(0, top));
+      $('area-btn').focus({ preventScroll: true });
     }, 60);
+  }
+
+  /* ---------- 下から出る選ぶ画面（エリア・並び替え） ---------- */
+  var sheetOpener = null;
+  function openSheet(dlg, opener) {
+    sheetOpener = opener;
+    if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
+    document.documentElement.classList.add('sheet-open');
+    (dlg.querySelector('.sh-opt[aria-current="true"]') || dlg.querySelector('.sh-close')).focus();
+  }
+  function sheetClosed() {
+    document.documentElement.classList.remove('sheet-open');
+    if (sheetOpener && sheetOpener.focus && document.body.contains(sheetOpener)) sheetOpener.focus({ preventScroll: true });
+    sheetOpener = null;
+  }
+  function closeSheet(dlg) {
+    if (typeof dlg.close === 'function') { if (dlg.open) dlg.close(); }
+    else { dlg.removeAttribute('open'); sheetClosed(); }
+  }
+  // エリア：すべて＋北から南の順。件数は今のキーワードで絞った数
+  function renderAreaSheet() {
+    var terms = queryTerms();
+    var hit = FAC.filter(function (f) { return matchesQuery(f, terms); });
+    var rows = [['all', 'すべてのエリア', '', hit.length]].concat(AREA_GUIDE.map(function (g) {
+      return [g.key, SHORT[g.key], g.brief + '／' + g.near, hit.filter(function (f) { return f.area === g.key; }).length];
+    }));
+    $('as-list').innerHTML = rows.map(function (r) {
+      return '<li><button type="button" class="sh-opt" data-area="' + r[0] + '"' + (state.area === r[0] ? ' aria-current="true"' : '') + '>' +
+        '<span class="sh-txt">' + esc(r[1]) + (r[2] ? '<small>' + esc(r[2]) + '</small>' : '') + '</span>' +
+        '<span class="sh-n">' + r[3] + '件</span>' + icon('check', 'icon sh-ck') + '</button></li>';
+    }).join('');
+  }
+  function renderSortSheet() {
+    [].forEach.call($('ss-list').querySelectorAll('[data-sort]'), function (b) {
+      if (b.getAttribute('data-sort') === wantSort) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+    });
+  }
+  // 並び方を変えたら、一覧の先頭が見える位置へ（上に残る帯の下にそろえる）
+  function toListTop() {
+    var bar = $('cond-bar');
+    var y = $('results').getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(bar).top) || 0) - bar.offsetHeight - 12;
+    if (window.scrollY > y) window.scrollTo(0, Math.max(0, y));
   }
 
   /* ---------- router ---------- */
@@ -459,16 +483,6 @@
   }
 
   /* ---------- events ---------- */
-  $('chips').addEventListener('click', function (e) {
-    var b = e.target.closest('.chip');
-    if (!b) return;
-    var area = b.getAttribute('data-area');
-    var target = area === 'all' ? '#/' : '#/area/' + area;
-    if (location.hash === target || (!location.hash && target === '#/')) return;
-    location.hash = target;
-  });
-  $('chips').addEventListener('scroll', chipsMore, { passive: true });
-  window.addEventListener('resize', chipsMore);
   var timer = null;
   $('q').addEventListener('input', function (e) {
     clearTimeout(timer);
@@ -476,24 +490,24 @@
     timer = setTimeout(function () { state.q = v; renderList(); }, 120);
   });
   function sortStatus(msg) { var el = $('sort-status'); el.textContent = msg; el.hidden = !msg; }
-  function backToPrice(msg) { state.sort = 'price'; $('sort').value = 'price'; sortStatus(msg); renderList(); }
+  function backToPrice(msg) { wantSort = 'price'; state.sort = 'price'; sortStatus(msg); renderList(); }
   function useHere() {
     if (!('geolocation' in navigator)) return backToPrice('この端末・ブラウザでは現在地を使えないため、料金が安い順で表示しています。');
     sortStatus('現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）');
     navigator.geolocation.getCurrentPosition(function (p) {
-      if ($('sort').value !== 'distance') return;
+      if (wantSort !== 'distance') return;
       state.here = { lat: p.coords.latitude, lng: p.coords.longitude };
       state.sort = 'distance';
       sortStatus('');
       renderList();
+      toListTop();
     }, function (err) {
-      if ($('sort').value !== 'distance') return;
+      if (wantSort !== 'distance') return;
       backToPrice(err.code === 1
         ? '位置情報の利用が許可されなかったため、料金が安い順で表示しています。距離順を使うには、ブラウザの設定でこのページの位置情報を許可してください。'
         : '現在地を確認できなかったため、料金が安い順で表示しています。少し待ってから、もう一度お試しください。');
     }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
   }
-  $('sort').value = 'price';
   // 位置情報をすでに許可してもらっている端末では、カードに現在地からの距離を出す（新たな許可は求めない）
   if (navigator.permissions && navigator.permissions.query && 'geolocation' in navigator) {
     navigator.permissions.query({ name: 'geolocation' }).then(function (r) {
@@ -506,23 +520,43 @@
     }).catch(function () {});
   }
   $('cb-list').addEventListener('click', function (e) {
-    var b = e.target.closest('[data-clear]');
-    if (!b) return;
-    var k = b.getAttribute('data-clear');
-    if (k === 'q') { clearTimeout(timer); $('q').value = ''; state.q = ''; renderList(); }
-    else if (k === 'area') { location.hash = '#/'; }
-    else if (k === 'sort') { backToPrice(''); }
-    var next = $('cb-list').querySelector('[data-clear]') || $('q');
-    if (k !== 'area' && next) next.focus({ preventScroll: true });
-  });
-  $('sort').addEventListener('change', function (e) {
-    if (e.target.value === 'distance') return useHere();
-    state.sort = 'price';
-    sortStatus('');
-    renderList();
+    if (!e.target.closest('[data-clear="q"]')) return;
+    clearTimeout(timer); $('q').value = ''; state.q = ''; renderList();
+    $('q').focus({ preventScroll: true });
   });
 
-  $('area-guide-btn').addEventListener('click', openAreaGuide);
+  $('area-btn').addEventListener('click', function () { renderAreaSheet(); openSheet($('area-sheet'), this); });
+  $('sort-btn').addEventListener('click', function () { renderSortSheet(); openSheet($('sort-sheet'), this); });
+  [].forEach.call(document.querySelectorAll('.sheet'), function (dlg) {
+    dlg.addEventListener('close', sheetClosed);
+    // 外側（暗いところ）や×を押したら閉じる
+    dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.closest('[data-close]')) closeSheet(dlg); });
+  });
+  $('as-list').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-area]');
+    if (!b) return;
+    var k = b.getAttribute('data-area');
+    closeSheet($('area-sheet'));
+    var target = k === 'all' ? '#/' : '#/area/' + k;
+    if (location.hash !== target && !(target === '#/' && !location.hash)) location.hash = target;
+  });
+  $('as-map').addEventListener('click', function () {
+    sheetOpener = null;
+    closeSheet($('area-sheet'));
+    openAreaGuide($('area-btn'));
+  });
+  $('ss-list').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-sort]');
+    if (!b) return;
+    var v = b.getAttribute('data-sort');
+    closeSheet($('sort-sheet'));
+    if (v === wantSort && (v === 'price' || state.sort === 'distance')) return;
+    if (v === 'distance') { wantSort = 'distance'; renderCond(+$('cb-n').textContent); return useHere(); }
+    wantSort = 'price'; state.sort = 'price';
+    sortStatus('');
+    renderList();
+    toListTop();
+  });
   $('ad-close').addEventListener('click', closeAreaGuide);
   $('area-dialog').addEventListener('close', function () {
     document.documentElement.classList.remove('ad-open');

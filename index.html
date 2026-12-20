@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho:wght@600&display=swap">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20261221t">
+<link rel="stylesheet" href="assets/style.css?v=20261221u">
 </head>
 <body class="theme-stay">
 
@@ -33,6 +33,12 @@
   <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16.5V11l2-5h10l2 5v5.5M3.5 11h17v5.5h-17z"/><circle cx="7.5" cy="16.5" r="1.6"/><circle cx="16.5" cy="16.5" r="1.6"/></symbol>
   <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.3a9.5 9.5 0 0 1 13 0M8.6 15.5a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19" r=".9"/></symbol>
   <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10.5h1.5a2.5 2.5 0 0 1 0 5H17M8 3.5c-.8.9-.8 2.1 0 3M12 3.5c-.8.9-.8 2.1 0 3"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-sort" viewBox="0 0 24 24"><path d="m21 16-4 4-4-4M17 20V4M3 8l4-4 4 4M7 4v16"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-yen" viewBox="0 0 24 24"><path d="M12 9.5V21m0-11.5L6 3m6 6.5L18 3M6 15h12M6 11h12"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="M3 11 22 2l-9 19-2-8z"/></symbol>
   <symbol id="i-wave" viewBox="0 0 120 12"><path d="M0 6c10 0 10-5 20-5s10 5 20 5 10-5 20-5 10 5 20 5 10-5 20-5 10 5 20 5"/></symbol>
 </svg>
 
@@ -71,23 +77,7 @@
             <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
             <input type="search" id="q" placeholder="宿泊施設名・エリアから検索" autocomplete="off" enterkeyhint="search">
           </label>
-          <div class="fp-head-row">
-            <h2 class="fp-head" id="fp-area">エリアを選ぶ</h2>
-            <button type="button" class="fp-areamap" id="area-guide-btn" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg>エリアの場所を見る</button>
-          </div>
-          <div class="fp-chips" id="fp-chips">
-            <div class="chips" id="chips" role="group" aria-labelledby="fp-area"></div>
-            <span class="fp-more" aria-hidden="true">…</span>
-          </div>
-          <label class="fp-sort">
-            <span class="fp-sort-face" aria-hidden="true"><span class="fp-sort-mark">↕</span>並び替え</span>
-            <select id="sort" autocomplete="off" aria-label="並び替え">
-              <option value="price">料金が安い順</option>
-              <option value="distance">現在地から近い順</option>
-            </select>
-          </label>
           <p class="visually-hidden" aria-live="polite"><b id="count">—</b>件表示</p>
-          <p class="sort-status" id="sort-status" role="status" hidden></p>
         </div>
       </div>
     </div>
@@ -95,8 +85,13 @@
     <div class="paper results">
       <div class="cond-bar" id="cond-bar">
         <div class="inner cb-inner">
-          <p class="cb-count">宿泊施設 <b id="cb-n">—</b>件</p>
-          <ul class="cb-list" id="cb-list" aria-label="今の条件"></ul>
+          <p class="cb-count"><span class="cb-lbl">宿泊施設 </span><b id="cb-n">—</b>件</p>
+          <div class="cb-btns">
+            <button type="button" class="cb-btn" id="area-btn" aria-haspopup="dialog" aria-controls="area-sheet"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="cb-btn-t" id="area-btn-t">エリア</span><svg class="icon cb-dn" aria-hidden="true"><use href="#i-down"/></svg></button>
+            <button type="button" class="cb-btn" id="sort-btn" aria-haspopup="dialog" aria-controls="sort-sheet"><svg class="icon" aria-hidden="true"><use href="#i-sort"/></svg><span class="cb-btn-t" id="sort-btn-t">安い順</span><svg class="icon cb-dn" aria-hidden="true"><use href="#i-down"/></svg></button>
+          </div>
+          <ul class="cb-list" id="cb-list" aria-label="検索しているキーワード"></ul>
+          <p class="sort-status" id="sort-status" role="status" hidden></p>
         </div>
       </div>
       <div class="inner" id="results"></div>
@@ -133,6 +128,32 @@
 
 </main>
 
+<dialog class="sheet" id="area-sheet" aria-labelledby="as-title">
+  <div class="sh-grab" aria-hidden="true"></div>
+  <div class="sh-head">
+    <h2 class="sh-title" id="as-title"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>エリア</h2>
+    <button type="button" class="sh-close" data-close aria-label="エリアの選択を閉じる"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="sh-body">
+    <ul class="sh-list" id="as-list"></ul>
+    <button type="button" class="sh-map" id="as-map" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg>地図でエリアの場所を見る</button>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="sort-sheet" aria-labelledby="ss-title">
+  <div class="sh-grab" aria-hidden="true"></div>
+  <div class="sh-head">
+    <h2 class="sh-title" id="ss-title"><svg class="icon" aria-hidden="true"><use href="#i-sort"/></svg>並び替え</h2>
+    <button type="button" class="sh-close" data-close aria-label="並び替えを閉じる"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="sh-body">
+    <ul class="sh-list" id="ss-list">
+      <li><button type="button" class="sh-opt" data-sort="price"><svg class="icon" aria-hidden="true"><use href="#i-yen"/></svg><span class="sh-txt">料金が安い順</span><svg class="icon sh-ck" aria-hidden="true"><use href="#i-check"/></svg></button></li>
+      <li><button type="button" class="sh-opt" data-sort="distance"><svg class="icon" aria-hidden="true"><use href="#i-nav"/></svg><span class="sh-txt">現在地から近い順<small>位置情報の利用を許可すると、近い順に並びます</small></span><svg class="icon sh-ck" aria-hidden="true"><use href="#i-check"/></svg></button></li>
+    </ul>
+  </div>
+</dialog>
+
 <dialog class="area-dialog" id="area-dialog" aria-labelledby="ad-title">
   <div class="ad-head">
     <h2 class="ad-title" id="ad-title">エリアの場所</h2>
@@ -149,10 +170,10 @@
 <button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="assets/fav.js?v=20261221t"></script>
-<script src="assets/data.js?v=20261221t"></script>
-<script src="assets/photos.js?v=20261221t"></script>
-<script src="assets/amenities.js?v=20261221t"></script>
-<script src="assets/app.js?v=20261221t"></script>
+<script src="assets/fav.js?v=20261221u"></script>
+<script src="assets/data.js?v=20261221u"></script>
+<script src="assets/photos.js?v=20261221u"></script>
+<script src="assets/amenities.js?v=20261221u"></script>
+<script src="assets/app.js?v=20261221u"></script>
 </body>
 </html>

@@ -787,48 +787,6 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 }
 .fp-search input::placeholder { color: #76817b; }
 .fp-search input:focus { border-color: var(--deep); box-shadow: 0 0 0 3px rgba(0, 109, 119, .2); }
-.fp-head {
-  margin-top: 18px; font-family: var(--sans); font-weight: 700; font-size: 17px;
-  letter-spacing: .04em; color: var(--c-green); line-height: 1.5;
-}
-.fp-chips { position: relative; margin-top: 10px; }
-.fpanel .chips {
-  flex-wrap: nowrap; gap: 8px; overflow-x: auto; padding: 2px 2px 6px;
-  scrollbar-width: none; -webkit-overflow-scrolling: touch; scroll-behavior: smooth;
-}
-.fpanel .chips::-webkit-scrollbar { display: none; }
-.fpanel .chip {
-  flex: none; border: 0; border-radius: 999px;
-  background: #fff; color: var(--c-black); box-shadow: inset 0 0 0 1px #b9d8d3;
-  padding: 7px 18px; font-size: 14.5px; font-weight: 500; line-height: 1.6; letter-spacing: .03em;
-}
-.fpanel .chip:hover { background: var(--theme-ll); }
-.fpanel .chip[aria-pressed="true"] { background: var(--c-shoal); color: var(--c-on-shoal); font-weight: 700; box-shadow: inset 0 0 0 1px #6fb3ab; }
-.fpanel .chip:focus-visible { outline: 2px solid var(--deep-d); outline-offset: 2px; }
-.fp-more {
-  position: absolute; right: 0; top: 0; bottom: 6px; width: 56px;
-  display: none; align-items: center; justify-content: flex-end; padding-right: 2px;
-  font-weight: 700; font-size: 18px; color: var(--c-green); pointer-events: none;
-  background: linear-gradient(to right, rgba(220, 239, 236, 0), var(--theme-l) 60%);
-}
-.fp-chips.has-more .fp-more { display: flex; }
-.fp-sort {
-  position: relative; display: flex; justify-content: center; width: max-content;
-  margin: 12px auto 0; border-radius: 999px; cursor: pointer;
-}
-.fp-sort-face {
-  display: inline-flex; align-items: center; gap: 6px; padding: 6px 16px;
-  font-weight: 700; font-size: 16px; letter-spacing: .06em; color: var(--c-green);
-}
-.fp-sort-mark { font-size: 17px; }
-.fp-sort select {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  opacity: 0; cursor: pointer; font-size: 16px;
-}
-.fp-sort:hover .fp-sort-face { color: var(--deep); }
-.fp-sort:focus-within { outline: 2px solid var(--deep); outline-offset: 1px; }
-.fpanel .sort-status { margin-top: 8px; text-align: center; }
-
 /* 宿カード：名前 → 写真 → エリア｜距離 → 設備 → 料金 → ボタン */
 .scard { border-radius: 12px; overflow: hidden; box-shadow: 0 1px 0 #e9e3d5, 0 2px 10px rgba(31, 51, 40, .06); }
 .scard:hover { transform: none; box-shadow: 0 1px 0 #e9e3d5, 0 8px 22px rgba(31, 51, 40, .13); }
@@ -859,8 +817,6 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 @media (max-width: 640px) {
   .fp-box { padding: 16px 14px 12px; border-radius: 14px; }
   .fp-search input { height: 48px; }
-  .fp-head { margin-top: 14px; font-size: 16px; }
-  .fpanel .chip { padding: 6px 15px; font-size: 14px; }
 }
 /* 観光マップ：情報が確かめきれていない場所の注意書き */
 .detail-facts li.caution { color: var(--hibiscus-d); font-weight: 700; }
@@ -886,9 +842,23 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
 }
 .cb-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding-top: 10px; padding-bottom: 10px; }
-.cb-count { font-size: 14px; font-weight: 700; color: var(--c-green); white-space: nowrap; }
+.cb-count { flex: none; font-size: 14px; font-weight: 700; color: var(--c-green); white-space: nowrap; }
 .cb-count b { font-family: var(--serif); font-size: 22px; color: var(--c-adan-d); margin: 0 2px; }
-.cb-list { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.cb-btns { flex: 1 1 0; min-width: 0; max-width: 440px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.cb-btn {
+  display: flex; align-items: center; justify-content: center; gap: 6px; min-width: 0; min-height: 48px; padding: 0 10px;
+  border: 1px solid #cfc8b8; border-radius: 12px; background: #fff; color: #22332b;
+  font: inherit; font-size: 16px; font-weight: 700; line-height: 1.3; cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+}
+.cb-btn:hover { border-color: var(--c-sea); background: var(--theme-ll); }
+.cb-btn:focus-visible { outline: 2px solid var(--c-sea); outline-offset: 2px; }
+.cb-btn .icon { flex: none; width: 20px; height: 20px; stroke-width: 2; color: var(--c-green); }
+.cb-btn .cb-dn { width: 18px; height: 18px; color: #22332b; }
+.cb-btn-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cb-btn.is-set { border-color: var(--c-sea); background: var(--theme-ll); }
+.cb-list { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 8px; flex-basis: 100%; }
+.cb-list:empty { display: none; }
 .cb-pill {
   display: inline-flex; align-items: center; gap: 6px; min-height: 34px;
   padding: 4px 8px 4px 14px; border: 1px solid #6fb3ab; border-radius: 999px;
@@ -906,6 +876,16 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   .cond-bar { top: calc(var(--header-h) + var(--nav-h)); margin-bottom: 18px; }
   .cb-inner { gap: 6px 10px; padding-top: 8px; padding-bottom: 8px; }
   .cb-count b { font-size: 20px; }
+  .cb-lbl { display: none; }
+  .cb-btns { max-width: none; }
+}
+/* 細い画面：ボタンの中の余白を詰めて、文字が切れないようにする */
+@media (max-width: 374px) {
+  .cb-inner { gap: 6px 8px; }
+  .cb-btns { gap: 6px; }
+  .cb-btn { gap: 4px; padding: 0 6px; font-size: 15px; }
+  .cb-btn .icon { width: 18px; height: 18px; }
+  .cb-btn .cb-dn { width: 14px; height: 14px; }
   .cb-pill { font-size: 13.5px; min-height: 32px; }
 }
 
@@ -1016,17 +996,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 }
 
 
-/* ---------- 宿：エリアの場所（ボタンを押したときだけ開く地図） ---------- */
-.fp-head-row { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; margin-top: 18px; }
-.fp-head-row .fp-head { margin-top: 0; }
-.fp-areamap {
-  display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 14px;
-  border: 1px solid var(--c-sea); border-radius: 999px; background: #fff; color: var(--c-sea-d);
-  font: inherit; font-size: 14px; font-weight: 700; letter-spacing: .03em; cursor: pointer;
-}
-.fp-areamap .icon { width: 17px; height: 17px; stroke-width: 2; }
-.fp-areamap:hover { background: var(--theme-ll); }
-.fp-areamap:focus-visible { outline: 2px solid var(--deep-d); outline-offset: 2px; }
+/* ---------- 宿：エリアの場所（エリアを選ぶ画面の「地図で見る」から開く地図） ---------- */
 html.ad-open { overflow: hidden; }
 .area-dialog {
   margin: auto; padding: 0; border: none; border-top: 5px solid var(--c-sea); border-radius: 14px;
@@ -1079,8 +1049,6 @@ html.ad-open { overflow: hidden; }
 .ad-go .icon { width: 15px; height: 15px; stroke-width: 2.4; }
 .ad-note { margin-top: 12px; font-size: 12.5px; color: var(--muted); }
 @media (max-width: 640px) {
-  .fp-head-row { margin-top: 14px; }
-  .fp-areamap { font-size: 13.5px; padding: 4px 12px; }
   .area-dialog { width: 100vw; max-width: 100vw; max-height: 100dvh; height: 100dvh; border-radius: 0; }
   .ad-body { padding: 12px 14px 18px; }
   .ad-map { height: 46vh; }
@@ -1094,3 +1062,53 @@ html.ad-open { overflow: hidden; }
 .sc-btns .btn.sc-tel:hover { background: var(--c-red-d); border-color: var(--c-red-d); }
 .sc-tel .icon { width: 17px; height: 17px; stroke-width: 2; }
 .sc-telno { margin-left: 4px; font-weight: 400; font-size: 13px; letter-spacing: .02em; opacity: .95; }
+
+/* ---------- 宿：下から出る選ぶ画面（エリア・並び替え） ---------- */
+html.sheet-open { overflow: hidden; }
+.sheet {
+  margin: auto auto 0; padding: 0; border: 0; width: 100vw; max-width: 100vw; max-height: 86dvh;
+  border-radius: 18px 18px 0 0; background: #fff; color: var(--text);
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, .18); overflow: hidden; display: none; flex-direction: column;
+}
+.sheet[open] { display: flex; animation: sheet-up .2s ease-out; }
+.sheet::backdrop { background: rgba(10, 30, 32, .45); }
+@keyframes sheet-up { from { transform: translateY(32px); opacity: .5; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .sheet[open] { animation: none; } }
+.sh-grab { flex: none; width: 44px; height: 5px; border-radius: 3px; background: #d6d2c6; margin: 10px auto 0; }
+.sh-head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 12px 8px 18px; }
+.sh-title { display: flex; align-items: center; gap: 6px; font-size: 18px; font-weight: 700; color: var(--c-green); }
+.sh-title .icon { width: 20px; height: 20px; stroke-width: 2; }
+.sh-close { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #f1eee6; color: var(--c-black); cursor: pointer; }
+.sh-close:hover { background: #e6e1d4; }
+.sh-close:focus-visible { outline: 2px solid var(--deep-d); outline-offset: 2px; }
+.sh-close .icon { width: 20px; height: 20px; stroke-width: 2; }
+.sh-body { overflow-y: auto; padding: 0 18px calc(20px + env(safe-area-inset-bottom)); -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.sh-list { list-style: none; display: grid; gap: 8px; }
+.sh-opt {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 8px 14px;
+  border: 1px solid #e3ddcf; border-radius: 12px; background: #fff; color: var(--text);
+  font: inherit; font-size: 16px; line-height: 1.4; text-align: left; cursor: pointer;
+}
+.sh-opt:hover { border-color: var(--c-sea); background: var(--theme-ll); }
+.sh-opt:focus-visible { outline: 2px solid var(--deep-d); outline-offset: 2px; }
+.sh-opt[aria-current="true"] { background: var(--theme-ll); border-color: #6fb3ab; color: var(--c-on-shoal); font-weight: 700; }
+.sh-opt > .icon { flex: none; width: 22px; height: 22px; stroke-width: 2; color: var(--c-sea); }
+.sh-txt { flex: 1; min-width: 0; }
+.sh-txt small { display: block; margin-top: 2px; font-size: 12.5px; font-weight: 400; color: #5f5f5f; }
+.sh-n { flex: none; font-size: 14px; font-weight: 500; color: #555; }
+.sh-opt > .sh-ck { width: 22px; height: 22px; stroke-width: 2.4; visibility: hidden; }
+.sh-opt[aria-current="true"] > .sh-ck { visibility: visible; }
+.sh-map {
+  display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 48px; margin-top: 12px;
+  border: 2px solid var(--c-sea); border-radius: 999px; background: #fff; color: var(--c-sea-d);
+  font: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
+}
+.sh-map:hover { background: var(--theme-ll); }
+.sh-map:focus-visible { outline: 2px solid var(--deep-d); outline-offset: 2px; }
+.sh-map .icon { width: 20px; height: 20px; stroke-width: 2; }
+/* パソコンなど広い画面では、画面のまんなかに出す */
+@media (min-width: 761px) {
+  .sheet { margin: auto; width: min(520px, calc(100vw - 48px)); max-height: calc(100dvh - 48px); border-radius: 16px; }
+  .sh-grab { display: none; }
+  .sh-head { padding-top: 12px; }
+}
