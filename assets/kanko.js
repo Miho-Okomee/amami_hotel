@@ -206,6 +206,7 @@
         '<p class="guide-catch">' + esc(s.catch) + '</p>' +
         (isAct(s) && s.reserve ? '<p class="guide-note">' + icon('alert') + 'この体験は予約が必要です。出かける前に申し込んでください。</p>' : '') +
         (s.guide ? '<p class="guide-note">' + icon('alert') + 'ここはガイドツアーでしか入れません。ツアーを予約してから出かけてください。</p>' : '') +
+        (s.caution ? '<p class="guide-note">' + icon('alert') + esc(s.caution) + '</p>' : '') +
         '<div class="actions">' +
           '<button type="button" class="btn stamp-btn" data-stamp="' + esc(s.id) + '">' + icon('stamp') + 'スタンプを押す</button>' +
           '<a class="btn ghost" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('route') + '道順を見る</a>' +
@@ -353,7 +354,7 @@
         (extra || '') +
         '<p class="card-addr">' + icon('pin') + '<span>' + esc(s.place) + '</span></p>' +
         '<div class="card-meta"><span class="card-st">' + (st ? icon('check') + 'スタンプ済み（' + fmtDate(st.at, true) + '）' : 'スタンプ：まだ') + '</span>' +
-          '<span>' + (isAct(s) ? (s.reserve ? '要予約' : '予約なしでOK') : (s.guide ? 'ガイド同行' : '')) + '</span></div>' +
+          '<span>' + (s.caution ? '要確認' : isAct(s) ? (s.reserve ? '要予約' : '予約なしでOK') : (s.guide ? 'ガイド同行' : '')) + '</span></div>' +
       '</div></a>';
   }
 
@@ -517,6 +518,7 @@
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(shortUrl(url)) + '</a></li>' : '') +
         (s.tel ? '<li>' + icon('tel') + '<a href="' + esc(telHref(s.tel)) + '">' + esc(s.tel) + '</a></li>' : '') +
         (s.guide ? '<li>' + icon('alert') + '<span>' + esc(s.guide) + '</span></li>' : '') +
+        (s.caution ? '<li class="caution">' + icon('alert') + '<span>' + esc(s.caution) + '</span></li>' : '') +
       '</ul>' +
       '<p class="detail-catch"><span class="catch-label">ひとことで言うと</span><strong>' + esc(s.catch) + '</strong></p>' +
       '<p class="detail-lead">' + esc(s.desc) + '</p>' +

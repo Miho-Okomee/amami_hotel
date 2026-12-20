@@ -792,3 +792,5 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   .fp-head { margin-top: 14px; font-size: 16px; }
   .fpanel .chip { padding: 6px 15px; font-size: 14px; }
 }
+/* 観光マップ：情報が確かめきれていない場所の注意書き */
+.detail-facts li.caution { color: var(--hibiscus-d); font-weight: 700; }
