@@ -89,7 +89,7 @@
   function cardPhoto(f) {
     var p = photoOf(f);
     return p ? '<img class="ph-img cv-photo' + fitCls(p) + '"' + bgStyle(p, '7% 6%') + ' src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async">' +
-      '<span class="cv-credit">写真：公式サイトより</span>' : '';
+      '<span class="cv-credit">写真：' + esc(p.via || '公式サイト') + 'より</span>' : '';
   }
   function renderDetailPhoto(f) {
     var fig = $('detail-photo'), p = photoOf(f);
