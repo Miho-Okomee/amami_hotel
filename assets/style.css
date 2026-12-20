@@ -874,3 +874,36 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .theme-kanko .btn:not(.stamp-btn):hover { background: #d4862a; border-color: #c07722; }
 .theme-kanko .btn.ghost { background: #fff; color: var(--c-adan-d); border-color: var(--c-adan-d); }
 .theme-kanko .btn.ghost:hover { background: var(--theme-ll); }
+
+/* ---------- 宿の一覧：件数と今の条件の帯（スクロールしても上に残る） ---------- */
+.results:has(> .cond-bar) { padding-top: 20px; }
+.cond-bar {
+  position: sticky; top: var(--header-h); z-index: 900;
+  margin-bottom: 28px; background: rgba(247, 243, 233, .96);
+  border-bottom: 1px solid #e6dfcf;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.cb-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding-top: 10px; padding-bottom: 10px; }
+.cb-count { font-size: 14px; font-weight: 700; color: var(--c-green); white-space: nowrap; }
+.cb-count b { font-family: var(--serif); font-size: 22px; color: var(--c-adan-d); margin: 0 2px; }
+.cb-list { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.cb-pill {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 34px;
+  padding: 4px 8px 4px 14px; border: 1px solid #6fb3ab; border-radius: 999px;
+  background: var(--c-shoal); color: var(--c-on-shoal);
+  font: inherit; font-size: 14px; font-weight: 700; line-height: 1.4; cursor: pointer;
+}
+.cb-pill:hover { background: #74bab2; }
+.cb-pill:focus-visible { outline: 2px solid var(--c-sea); outline-offset: 2px; }
+.cb-pill.is-fixed { padding-right: 14px; background: #fff; border-color: #cfc8b6; color: var(--c-black); font-weight: 500; cursor: default; }
+.cb-x {
+  display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%;
+  background: rgba(255, 255, 255, .75); color: var(--c-on-shoal); font-size: 14px; line-height: 1;
+}
+@media (max-width: 760px) {
+  .cond-bar { top: calc(var(--header-h) + var(--nav-h)); margin-bottom: 18px; }
+  .cb-inner { gap: 6px 10px; padding-top: 8px; padding-bottom: 8px; }
+  .cb-count b { font-size: 20px; }
+  .cb-pill { font-size: 13.5px; min-height: 32px; }
+}
+

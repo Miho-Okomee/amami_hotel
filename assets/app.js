@@ -180,6 +180,21 @@
       intro + '<div class="grid">' + cards + '</div></section>';
   }
 
+  // 件数と今の条件の帯。外せる条件には「×」を付ける（料金が安い順は基本の並びなので×なし）
+  function renderCond(n) {
+    $('cb-n').textContent = n;
+    var items = [];
+    var q = state.q.trim();
+    if (q) items.push(['q', '「' + q + '」']);
+    if (AREA[state.area]) items.push(['area', SHORT[state.area] || AREA[state.area].label]);
+    items.push([byDistance() ? 'sort' : '', byDistance() ? '現在地から近い順' : '料金が安い順']);
+    $('cb-list').innerHTML = items.map(function (it) {
+      if (!it[0]) return '<li><span class="cb-pill is-fixed">' + esc(it[1]) + '</span></li>';
+      return '<li><button type="button" class="cb-pill" data-clear="' + it[0] + '" aria-label="条件「' + esc(it[1]) + '」を外す">' +
+        esc(it[1]) + '<span class="cb-x" aria-hidden="true">×</span></button></li>';
+    }).join('');
+  }
+
   function renderList() {
     var terms = queryTerms();
     var hit = FAC.filter(function (f) { return matchesQuery(f, terms); });
@@ -188,6 +203,7 @@
     var list = state.area === 'all' ? hit : hit.filter(function (f) { return f.area === state.area; });
     list = sorted(list);
     $('count').textContent = list.length;
+    renderCond(list.length);
 
     var html = '';
     if (!list.length) {
@@ -411,6 +427,16 @@
       }, function () {}, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
     }).catch(function () {});
   }
+  $('cb-list').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-clear]');
+    if (!b) return;
+    var k = b.getAttribute('data-clear');
+    if (k === 'q') { clearTimeout(timer); $('q').value = ''; state.q = ''; renderList(); }
+    else if (k === 'area') { location.hash = '#/'; }
+    else if (k === 'sort') { backToPrice(''); }
+    var next = $('cb-list').querySelector('[data-clear]') || $('q');
+    if (k !== 'area' && next) next.focus({ preventScroll: true });
+  });
   $('sort').addEventListener('change', function (e) {
     if (e.target.value === 'distance') return useHere();
     state.sort = 'price';
