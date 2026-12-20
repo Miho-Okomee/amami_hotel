@@ -66,6 +66,24 @@ body.theme-eat {
   --theme-l: #f6ddd7;
   --theme-ll: #fbf0ed;
 }
+/* 観光＝アダンの実 */
+body.theme-kanko {
+  --theme: #b86e14;
+  --theme-text: var(--c-adan-d);
+  --theme-d: #8a520e;
+  --theme-mark: #f4b866;
+  --theme-l: #fbe6c9;
+  --theme-ll: #fdf3e6;
+}
+/* 生き物・クイズ＝亜熱帯の深い緑 */
+body.theme-ikimono, body.theme-quiz {
+  --theme: var(--c-green);
+  --theme-text: var(--c-green);
+  --theme-d: #22402f;
+  --theme-mark: #b7dcc0;
+  --theme-l: #dde9e0;
+  --theme-ll: #eef4ef;
+}
 /* 酒蔵＝黄金色 */
 body.theme-sake {
   --theme: #9c7516;
@@ -703,7 +721,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 /* 地図 */
 .all-map-sec { padding-top: 64px; padding-bottom: 80px; }
 .all-map { margin-top: 22px; height: clamp(340px, 52vw, 560px); }
-.spot-pin { display: block; width: 18px; height: 18px; border-radius: 50%; background: var(--sea); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+.spot-pin { display: block; width: 18px; height: 18px; border-radius: 50%; background: var(--c-sea); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
 .spot-pin.act { background: var(--c-adan); }
 .spot-pin.done { background: var(--hibiscus); }
 .here-pin { display: block; width: 16px; height: 16px; border-radius: 50%; background: #1e88e5; border: 3px solid #fff; box-shadow: 0 0 0 6px rgba(30, 136, 229, .25); }
@@ -850,3 +868,9 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .theme-sake .btn:hover { background: #d9ae33; border-color: #c49a26; }
 .theme-sake .btn.ghost { background: #fff; color: var(--c-gold-d); border-color: var(--c-gold-d); }
 .theme-sake .btn.ghost:hover { background: var(--theme-ll); }
+
+/* ---------- テーマ色：観光ページのボタンはアダンの実の面に黒い文字（スタンプのボタンは朱赤のまま） ---------- */
+.theme-kanko .btn:not(.stamp-btn) { background: var(--c-adan); border-color: #d4862a; color: var(--c-black); }
+.theme-kanko .btn:not(.stamp-btn):hover { background: #d4862a; border-color: #c07722; }
+.theme-kanko .btn.ghost { background: #fff; color: var(--c-adan-d); border-color: var(--c-adan-d); }
+.theme-kanko .btn.ghost:hover { background: var(--theme-ll); }
