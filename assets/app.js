@@ -146,11 +146,6 @@
       '<div class="area-head"><h2>' + esc(title) + '</h2><span class="n">' + n + '件</span></div>' +
       intro + '<div class="grid">' + cards + '</div></section>';
   }
-  function sortNote() {
-    return byDistance()
-      ? '現在地からの直線距離（目安）が近い順です。施設の位置は住所から割り出したもので、集落単位の施設もあります。位置情報は並べ替えにだけ使い、どこにも送信しません。'
-      : '料金（1泊1名の目安・税込）が安い順です。「HP参照」の施設は最後に並びます。';
-  }
   function areaIntro(a) {
     var s = a.source;
     return '<p class="area-desc">' + esc(a.desc) + '</p>' +
@@ -174,11 +169,10 @@
       html = '<p class="empty">条件に合う施設が見つかりませんでした。エリアやキーワードを変えてお試しください。</p>';
     } else {
       var cards = list.map(function (f) { return card(f, distLine(f)); }).join('');
-      var note = '<p class="area-src sort-note">' + esc(sortNote()) + '</p>';
       var a = AREA[state.area];
       html = a
-        ? block(a.label, list.length, areaIntro(a) + note, cards)
-        : block((byDistance() ? '現在地から近い順' : '料金が安い順') + '（全エリア）', list.length, note, cards);
+        ? block(a.label, list.length, areaIntro(a), cards)
+        : block((byDistance() ? '現在地から近い順' : '料金が安い順') + '（全エリア）', list.length, '', cards);
     }
     $('results').innerHTML = html;
   }

@@ -156,9 +156,7 @@
       intro + '<div class="grid">' + cards + '</div></section>';
   }
   function sortNote() {
-    return byDistance()
-      ? '現在地からの直線距離（目安）が近い順です。お店の位置は住所から割り出したもので、集落単位のお店もあります。位置情報は並べ替えにだけ使い、どこにも送信しません。'
-      : (AREA[state.area] ? '' : 'エリアごとに、') + '郷土料理・食事処・レストラン・居酒屋・カフェ…の順に並べています。';
+    return byDistance() ? '' : (AREA[state.area] ? '' : 'エリアごとに、') + '郷土料理・食事処・レストラン・居酒屋・カフェ…の順に並べています。';
   }
   function srcLine(list) {
     var keys = [];
@@ -189,7 +187,7 @@
     $('count').textContent = list.length;
 
     var html = '';
-    var note = '<p class="area-src sort-note">' + esc(sortNote()) + '</p>';
+    var note = sortNote() ? '<p class="area-src sort-note">' + esc(sortNote()) + '</p>' : '';
     if (!list.length) {
       html = '<p class="empty">条件に合うお店が見つかりませんでした。エリア・ジャンル・キーワードを変えてお試しください。</p>';
     } else if (AREA[state.area]) {
