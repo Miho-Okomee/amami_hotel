@@ -319,6 +319,13 @@ window.EAT_PHOTOS = {
   "credit": "ホットペッパーグルメ",
   "via": "ホットペッパーグルメ"
  },
+ "kasari-2": {
+  "src": "assets/photos/eat-kasari-2.jpg",
+  "orig": "https://tblg.k-img.com/restaurant/images/Rvw/321697/640x640_rect_5da5634e6179f39ba864de394efcae68.jpg",
+  "page": "https://tabelog.com/kagoshima/A4605/A460502/46017539/",
+  "credit": "食べログ",
+  "via": "食べログ"
+ },
  "kasari-3": {
   "src": "assets/photos/eat-kasari-3.jpg",
   "orig": "https://tblg.k-img.com/restaurant/images/Rvw/226928/640x640_rect_ef865526b282bd02f49205258825b3da.jpg",
