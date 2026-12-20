@@ -124,10 +124,11 @@
   function amenOf(f) { return AMEN[f.id] || {}; }
   function amenTags(f) {
     var m = amenOf(f), out = [];
-    if (m.parking === true) out.push('<li>' + icon('car') + '駐車場あり</li>');
+    // sc-long はスマホの横並びカードでは出さない部分（「駐車場あり」→「駐車場」）
+    if (m.parking === true) out.push('<li>' + icon('car') + '<span>駐車場<span class="sc-long">あり</span></span></li>');
     if (m.net === 'wifi') out.push('<li>' + icon('wifi') + 'Wi-Fi</li>');
-    else if (m.net === 'net') out.push('<li>' + icon('wifi') + 'ネット環境あり</li>');
-    if (m.breakfast === true) out.push('<li>' + icon('cup') + '朝食あり</li>');
+    else if (m.net === 'net') out.push('<li>' + icon('wifi') + '<span>ネット<span class="sc-long">環境あり</span></span></li>');
+    if (m.breakfast === true) out.push('<li>' + icon('cup') + '<span>朝食<span class="sc-long">あり</span></span></li>');
     return out.length ? '<ul class="sc-amen" aria-label="設備">' + out.join('') + '</ul>' : '';
   }
   function priceLine(f) {
@@ -153,9 +154,9 @@
         amenTags(f) +
         priceLine(f) +
         '<div class="sc-btns">' +
-          '<a class="btn sm" href="' + href + '">詳細を見る</a>' +
-          '<a class="btn ghost sm" href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener" aria-label="' + esc(f.name) + 'の地図をGoogleマップで開く">地図を開く</a>' +
-          (f.tel ? '<a class="btn sm sc-tel" href="' + esc(telHref(f.tel)) + '" aria-label="' + esc(f.name) + 'に電話する（' + esc(f.tel) + '）">' + icon('tel') + '電話する<span class="sc-telno">' + esc(f.tel) + '</span></a>' : '') +
+          '<a class="btn sm sc-detail" href="' + href + '">詳細を見る</a>' +
+          '<a class="btn ghost sm sc-map" href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener" aria-label="' + esc(f.name) + 'の地図をGoogleマップで開く">' + icon('map') + '<span>地図<span class="sc-long">を開く</span></span></a>' +
+          (f.tel ? '<a class="btn sm sc-tel" href="' + esc(telHref(f.tel)) + '" aria-label="' + esc(f.name) + 'に電話する（' + esc(f.tel) + '）">' + icon('tel') + '<span>電話<span class="sc-long">する</span></span><span class="sc-telno">' + esc(f.tel) + '</span></a>' : '') +
         '</div>' +
       '</div></article>';
   }

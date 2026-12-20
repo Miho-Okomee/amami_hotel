@@ -1126,3 +1126,52 @@ html.sheet-open { overflow: hidden; }
 .more-btn:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 3px; }
 .more-btn .icon { width: 20px; height: 20px; stroke-width: 2.4; }
 .more-note { margin-top: 10px; font-size: 13px; color: var(--muted); }
+
+/* ---------- 宿カード：地図ボタンのアイコン ---------- */
+.sc-btns .btn.sc-map { gap: 6px; }
+.sc-map .icon { width: 17px; height: 17px; stroke-width: 2; }
+
+/* ---------- スマホの宿一覧：写真が左・情報が右、下に［地図］［電話］の横並びカード（縦のスクロールを減らす） ---------- */
+@media (max-width: 640px) {
+  #results .grid { gap: 12px; margin-top: 16px; }
+  #results .scard {
+    position: relative; display: grid; grid-template-columns: 42% minmax(0, 1fr); column-gap: 12px;
+    padding: 12px; border-radius: 14px;
+  }
+  #results .scard:hover { transform: none; }
+  #results .scard .card-body { display: contents; }
+  #results .scard .sc-ph { grid-column: 1; grid-row: 1 / span 4; align-self: stretch; min-height: 118px; border-radius: 10px; overflow: hidden; }
+  #results .scard .cv { aspect-ratio: auto; height: 100%; }
+  #results .scard .cv-en { font-size: 12.5px; }
+  #results .scard .cv-ja { font-size: 15px; }
+  #results .scard .cv-credit { right: 0; padding: 1px 6px; font-size: 9.5px; line-height: 1.35; }
+  #results .scard .fav-btn { top: 6px; right: 6px; }
+  #results .scard .card-name {
+    grid-column: 2; grid-row: 1; padding: 0; font-size: 16.5px; line-height: 1.4; word-break: auto-phrase; line-break: strict;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
+  }
+  /* カードのどこを押しても詳細が開く（地図・電話・お気に入りのボタンは別） */
+  #results .scard .card-name a::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 14px; }
+  #results .scard .card-name a:focus-visible { outline: none; }
+  #results .scard:has(.card-name a:focus-visible) { outline: 2px solid var(--deep); outline-offset: 2px; }
+  #results .scard .sc-where { grid-column: 2; margin-top: 4px; font-size: 13px; line-height: 1.5; }
+  #results .scard .sc-where .sc-pin { width: 15px; height: 15px; }
+  #results .scard .sc-sep { display: none; }
+  #results .scard .sc-dist { flex-basis: 100%; font-size: 12.5px; }
+  #results .scard .sc-amen { grid-column: 2; margin-top: 6px; gap: 2px 10px; }
+  #results .scard .sc-amen li { padding: 0; border: 0; background: none; gap: 3px; font-size: 12.5px; }
+  #results .scard .sc-amen .icon { width: 15px; height: 15px; }
+  #results .scard .sc-price { grid-column: 2; margin-top: 6px; }
+  #results .scard .sc-price b { font-size: 19px; }
+  #results .scard .sc-price span { font-size: 12px; }
+  #results .scard .sc-price.is-none { font-size: 12.5px; line-height: 1.5; }
+  #results .scard .sc-long, #results .scard .sc-telno, #results .scard .sc-detail { display: none; }
+  #results .scard .sc-btns {
+    grid-column: 1 / -1; position: relative; z-index: 3; margin-top: 12px; padding-top: 0;
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px;
+  }
+  #results .scard .sc-btns .btn { min-height: 44px; gap: 6px; font-size: 15px; font-weight: 700; border-radius: 10px; }
+  #results .scard .sc-btns .btn .icon { width: 18px; height: 18px; }
+  #results .scard .sc-btns .btn.sc-tel { grid-column: auto; background: var(--theme); border-color: var(--theme); }
+  #results .scard .sc-btns .btn.sc-tel:hover { background: var(--theme-d); border-color: var(--theme-d); }
+}
