@@ -99,7 +99,7 @@
         '<p class="card-catch">' + esc(s.catch) + '</p>' +
         (extra || '') +
         '<p class="card-addr">' + icon('pin') + '<span>' + esc(s.dist) + '</span></p>' +
-        '<div class="card-meta"><span class="card-holiday">' + icon('shield') + esc(protectShort(s)) + '</span></div>' +
+        '<div class="card-meta"><span class="card-protect">' + icon('shield') + '<span>' + esc(protectShort(s)) + '</span></span></div>' +
       '</div></a>';
   }
 

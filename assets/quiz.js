@@ -140,8 +140,8 @@
           round.map(function (q) {
             var ok = q.picked === q.a, s = BY_ID.get(q.sp);
             return '<li class="' + (ok ? 'ok' : 'ng') + '"><span class="rv-mark" aria-label="' + (ok ? '正解' : '不正解') + '">' + (ok ? '○' : '×') + '</span>' +
-              '<span class="rv-body">' + esc(q.photo ? '写真の問題：' + q.a : q.q) +
-              (ok ? '' : '<small>正解：' + esc(q.a) + '</small>') +
+              '<span class="rv-body">' + esc(q.photo ? '写真の問題' : q.q) +
+              (ok ? '<small class="rv-ok">答え：' + esc(q.a) + '</small>' : '<small>正解：' + esc(q.a) + '（あなたの答え：' + esc(q.picked) + '）</small>') +
               (s ? '<a href="' + bookLink(s.id) + '">図鑑で見る ›</a>' : '') + '</span></li>';
           }).join('') +
         '</ol>' +
