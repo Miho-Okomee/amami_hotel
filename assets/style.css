@@ -132,7 +132,6 @@ a { color: inherit; }
 .chip.genre { border-color: var(--hibiscus-d); color: var(--hibiscus-d); }
 .chip.genre:hover { background: #fbeeed; }
 .chip.genre[aria-pressed="true"] { background: var(--hibiscus); border-color: var(--hibiscus); color: #fff; }
-.lead-note { margin: 0 0 30px; }
 .search { position: relative; flex: 1 1 220px; max-width: 320px; }
 .search input {
   width: 100%; border: 1px solid #bfd6de; border-radius: 999px;

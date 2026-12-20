@@ -155,22 +155,6 @@
       '<div class="area-head"><h2>' + esc(title) + '</h2><span class="n">' + n + '件</span></div>' +
       intro + '<div class="grid">' + cards + '</div></section>';
   }
-  function sortNote() {
-    return byDistance() ? '' : (AREA[state.area] ? '' : 'エリアごとに、') + '郷土料理・食事処・レストラン・居酒屋・カフェ…の順に並べています。';
-  }
-  function srcLine(list) {
-    var keys = [];
-    list.forEach(function (f) { f.src.forEach(function (k) { if (keys.indexOf(k) === -1) keys.push(k); }); });
-    keys.sort(function (a, b) { return Object.keys(D.sources).indexOf(a) - Object.keys(D.sources).indexOf(b); });
-    return '<p class="area-src">出典：' + keys.map(function (k) {
-      var s = srcOf(k);
-      return '<a href="' + esc(safeUrl(s.url) || '#') + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>';
-    }).join('／') + '</p>';
-  }
-  function areaIntro(a, list) {
-    return '<p class="area-desc">' + esc(a.desc) + '</p>' + srcLine(list);
-  }
-
   function renderList() {
     var terms = queryTerms();
     var hit = FAC.filter(function (f) { return matchesQuery(f, terms); });
@@ -187,20 +171,18 @@
     $('count').textContent = list.length;
 
     var html = '';
-    var note = sortNote() ? '<p class="area-src sort-note">' + esc(sortNote()) + '</p>' : '';
     if (!list.length) {
       html = '<p class="empty">条件に合うお店が見つかりませんでした。エリア・ジャンル・キーワードを変えてお試しください。</p>';
     } else if (AREA[state.area]) {
       var a = AREA[state.area];
-      html = block(a.label, list.length, areaIntro(a, list) + note, list.map(function (f) { return card(f, distLine(f)); }).join(''));
+      html = block(a.label, list.length, '', list.map(function (f) { return card(f, distLine(f)); }).join(''));
     } else if (byDistance()) {
-      html = block('現在地から近い順（全エリア）', list.length, note, list.map(function (f) { return card(f, distLine(f)); }).join(''));
+      html = block('現在地から近い順（全エリア）', list.length, '', list.map(function (f) { return card(f, distLine(f)); }).join(''));
     } else {
-      html = '<p class="area-src sort-note lead-note">' + esc(sortNote()) + '</p>';
       AREAS.forEach(function (a) {
         var rows = list.filter(function (f) { return f.area === a.key; });
         if (!rows.length) return;
-        html += block(a.label, rows.length, areaIntro(a, rows), rows.map(function (f) { return card(f); }).join(''));
+        html += block(a.label, rows.length, '', rows.map(function (f) { return card(f); }).join(''));
       });
     }
     $('results').innerHTML = html;
