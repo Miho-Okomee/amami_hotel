@@ -562,7 +562,7 @@
     $('creatures').innerHTML = cr.map(function (x) {
       var p = IK_PHOTOS[x.id], g = IK_GROUP[x.group] || {};
       return '<a class="mini-card" href="ikimono.html#/ikimono/' + esc(x.id) + '">' +
-        '<span class="mini-ph" data-group="' + esc(x.group) + '">' + (p && safeUrl(p.src) ? '<img class="ph-img" src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async">' : icon(g.icon || 'paw')) + '</span>' +
+        '<span class="mini-ph" data-group="' + esc(x.group) + '">' + (p && (safeUrl(p.src) || /^assets\/photos\/iki-[a-z0-9-]+\.jpg$/.test(p.src)) ? '<img class="ph-img" src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async">' : icon(g.icon || 'paw')) + '</span>' +
         '<span class="mini-body"><b>' + esc(x.name) + '</b><small>' + esc(x.catch) + '</small></span></a>';
     }).join('');
 

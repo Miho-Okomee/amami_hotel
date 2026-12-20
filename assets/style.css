@@ -42,8 +42,10 @@
   --text: var(--c-black);
   --ink: var(--c-black);
   --muted: #5f5b52;
-  --serif: 'Shippori Mincho', 'Yu Mincho', 'Hiragino Mincho ProN', serif;
-  --sans: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif;
+  /* 文字：本文はスマホ・パソコンに最初から入っている文字。明朝体（Shippori Mincho）は見出しだけに読み込む */
+  --sans: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Noto Sans CJK JP', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  --mincho: 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+  --serif: var(--sans); /* 以前は明朝体だった名前。見出し以外は本文と同じ文字にする */
   --en: 'Cormorant Garamond', 'Times New Roman', serif;
   --header-h: 64px;
   --maxw: 1120px;
@@ -128,7 +130,7 @@ a { color: inherit; }
   padding: 0 20px; text-decoration: none; min-width: 0;
 }
 .brand-title {
-  font-family: var(--serif); font-size: 24px; font-weight: 600;
+  font-family: var(--mincho); font-size: 24px; font-weight: 600;
   letter-spacing: .06em; white-space: nowrap;
 }
 .brand-sub {
@@ -170,7 +172,7 @@ a { color: inherit; }
   color: var(--sea-d); letter-spacing: .02em; line-height: 1.2;
 }
 .sec-title {
-  font-family: var(--serif); font-weight: 500;
+  font-family: var(--mincho); font-weight: 500;
   font-size: clamp(24px, 3.4vw, 34px); color: var(--deep-d);
   letter-spacing: .06em; line-height: 1.5; margin-top: 8px;
 }
@@ -259,7 +261,7 @@ a { color: inherit; }
   display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px;
   border-bottom: 2px solid var(--theme-mark); padding-bottom: 12px;
 }
-.area-head h2 { font-family: var(--serif); font-weight: 500; font-size: 26px; color: var(--deep-d); letter-spacing: .05em; word-break: auto-phrase; }
+.area-head h2 { font-family: var(--mincho); font-weight: 500; font-size: 26px; color: var(--deep-d); letter-spacing: .05em; word-break: auto-phrase; }
 .area-head .n { margin-left: auto; font-size: 13px; color: var(--muted); }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; margin-top: 24px; }
 .empty { padding: 40px 0; text-align: center; color: var(--muted); }
@@ -340,7 +342,7 @@ a { color: inherit; }
 }
 .area-pill:hover { background: var(--foam); }
 .detail-name {
-  font-family: var(--serif); font-weight: 600;
+  font-family: var(--mincho); font-weight: 600;
   font-size: clamp(26px, 3.4vw, 34px); line-height: 1.5; letter-spacing: .05em; margin-top: 22px; color: var(--c-green);
   word-break: auto-phrase;
 }
@@ -522,7 +524,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .quiz-photo figcaption, .quiz-credit { margin-top: 6px; font-size: 11.5px; line-height: 1.6; color: var(--muted); }
 .quiz-photo figcaption a, .quiz-credit a { color: var(--deep); }
 .quiz-q {
-  margin-top: 22px; font-family: var(--serif); font-weight: 600;
+  margin-top: 22px; font-family: var(--mincho); font-weight: 600;
   font-size: clamp(19px, 2.6vw, 23px); line-height: 1.65; letter-spacing: .03em; color: var(--deep-d);
   outline: none; word-break: auto-phrase;
 }
@@ -553,7 +555,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .quiz-choice.is-correct::after { content: "正解"; }
 .quiz-choice.is-wrong::after { content: "あなたの答え"; }
 .quiz-feedback { margin-top: 26px; padding-top: 22px; border-top: 1px dashed var(--line); }
-.quiz-judge { font-family: var(--serif); font-weight: 700; font-size: 21px; letter-spacing: .04em; }
+.quiz-judge { font-family: var(--mincho); font-weight: 700; font-size: 21px; letter-spacing: .04em; }
 .quiz-judge.ok { color: var(--deep); }
 .quiz-judge.ng { color: var(--hibiscus-d); }
 .quiz-exp { display: flex; align-items: flex-start; gap: 18px; margin-top: 12px; font-size: 14.5px; line-height: 1.85; }
@@ -607,7 +609,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .lv-badge small { font-size: 14px; letter-spacing: .06em; }
 .lv-text { min-width: 0; }
 .lv-label { font-size: 12px; letter-spacing: .12em; color: var(--muted); }
-.lv-title { display: flex; align-items: center; gap: 6px; font-family: var(--serif); font-weight: 700; font-size: 22px; line-height: 1.4; color: var(--deep-d); }
+.lv-title { display: flex; align-items: center; gap: 6px; font-family: var(--mincho); font-weight: 700; font-size: 22px; line-height: 1.4; color: var(--deep-d); }
 .lv-title .icon { color: var(--c-adan); }
 .lv-pts { font-size: 12.5px; line-height: 1.6; color: #444; }
 .lv-pts b { font-family: var(--serif); font-size: 20px; color: var(--c-adan-d); margin-right: 1px; }
@@ -622,7 +624,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .lv-rule .link-btn { margin-top: 10px; }
 .link-btn { padding: 0; border: none; background: none; font: inherit; font-size: 13px; color: var(--deep); text-decoration: underline; cursor: pointer; }
 .guide-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; }
-.guide-title { display: flex; align-items: center; gap: 8px; font-family: var(--serif); font-weight: 600; font-size: 20px; color: var(--deep-d); }
+.guide-title { display: flex; align-items: center; gap: 8px; font-family: var(--mincho); font-weight: 600; font-size: 20px; color: var(--deep-d); }
 .guide-title .icon { color: var(--hibiscus); }
 .guide-opt { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); cursor: pointer; }
 .guide-msg { margin-top: 10px; font-size: 14px; }
@@ -664,7 +666,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   width: 64px; height: 64px; border-radius: 50%;
   border: 2px solid var(--hibiscus); color: var(--hibiscus); background: rgba(255, 255, 255, .9);
   box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .95), inset 0 0 0 3.5px var(--hibiscus);
-  transform: rotate(-14deg); font-family: var(--serif); line-height: 1.15; text-align: center;
+  transform: rotate(-14deg); font-family: var(--mincho); line-height: 1.15; text-align: center;
 }
 .st-top { font-family: var(--en); font-size: 9px; letter-spacing: .14em; }
 .st-name { max-width: 88%; overflow: hidden; white-space: nowrap; font-weight: 700; font-size: 12px; letter-spacing: .02em; }
@@ -694,7 +696,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   margin-top: 24px; padding: 16px 18px; border: 1px dashed var(--hibiscus); background: #fdf6f5;
 }
 .stamp-panel.done { flex-direction: row; align-items: center; gap: 18px; border-style: solid; }
-.sp-title { font-family: var(--serif); font-weight: 700; font-size: 18px; color: var(--hibiscus-d); }
+.sp-title { font-family: var(--mincho); font-weight: 700; font-size: 18px; color: var(--hibiscus-d); }
 .sp-sub { font-size: 13px; color: #555; }
 .menu-list { list-style: none; }
 .menu-list li { padding: 4px 0; }
@@ -736,7 +738,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .stamp-dialog::backdrop { background: rgba(0, 48, 53, .55); }
 #sd-body { padding: 30px 26px 26px; }
 .sd-stamp { display: flex; justify-content: center; margin-bottom: 16px; }
-.sd-title { font-family: var(--serif); font-weight: 700; font-size: 22px; color: var(--hibiscus-d); }
+.sd-title { font-family: var(--mincho); font-weight: 700; font-size: 22px; color: var(--hibiscus-d); }
 .sd-name { margin-top: 2px; font-family: var(--serif); font-weight: 700; font-size: 17px; }
 .sd-pts { margin-top: 8px; font-size: 14px; }
 .sd-pts b { font-family: var(--serif); font-size: 24px; color: var(--c-adan-d); }
@@ -1004,7 +1006,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .fi-sub { font-size: 12.5px; line-height: 1.6; color: var(--muted); }
 .fav-item .fav-btn { position: static; flex: none; margin: 0 12px 0 4px; box-shadow: 0 0 0 1px #eadfd8; }
 .fav-empty { padding: 36px 26px; background: #fff; border: 1px dashed #d9cfba; border-radius: 12px; text-align: center; }
-.fe-title { font-family: var(--serif); font-weight: 700; font-size: 20px; color: var(--c-green); margin-bottom: 6px; }
+.fe-title { font-family: var(--mincho); font-weight: 700; font-size: 20px; color: var(--c-green); margin-bottom: 6px; }
 .fe-links { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 20px; }
 @media (max-width: 640px) {
   .fav-items { grid-template-columns: minmax(0, 1fr); gap: 10px; }

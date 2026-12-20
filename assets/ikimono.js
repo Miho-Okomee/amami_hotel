@@ -49,7 +49,8 @@
   }
 
   /* ---------- photos ---------- */
-  function photoOf(s) { var p = PHOTOS[s.id]; return p && safeUrl(p.src) ? p : null; }
+  function okSrc(u) { return safeUrl(u) || /^assets\/photos\/iki-[a-z0-9-]+\.jpg$/.test(u || ''); }
+  function photoOf(s) { var p = PHOTOS[s.id]; return p && okSrc(p.src) ? p : null; }
   function cardPhoto(s) {
     var p = photoOf(s);
     return p ? '<img class="ph-img cv-photo" src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async">' +

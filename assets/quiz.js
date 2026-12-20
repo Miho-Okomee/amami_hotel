@@ -21,7 +21,8 @@
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
     return a;
   }
-  function photoOf(id) { var p = PHOTOS[id]; return p && safeUrl(p.src) ? p : null; }
+  function okSrc(u) { return safeUrl(u) || /^assets\/photos\/iki-[a-z0-9-]+\.jpg$/.test(u || ''); }
+  function photoOf(id) { var p = PHOTOS[id]; return p && okSrc(p.src) ? p : null; }
   function credit(p) {
     return '写真：' + esc(p.artist || '撮影者不明') + '／' +
       (safeUrl(p.page) ? '<a href="' + esc(p.page) + '" target="_blank" rel="noopener">' + esc(p.via || 'iNaturalist') + '</a>' : esc(p.via || '')) +
