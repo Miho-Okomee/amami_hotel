@@ -143,18 +143,14 @@
       });
     }
     $('results').innerHTML = html;
-    updateBigMap(list);
   }
 
   /* ---------- maps ---------- */
   var hasLeaflet = typeof window.L !== 'undefined';
-  var bigMap = null, cluster = null, markers = new Map();
   var detailMap = null, detailMain = null, detailNear = null;
 
-  function pinIcon(main) {
-    return main
-      ? L.divIcon({ className: 'pin-icon', html: '<span class="pin main"></span>', iconSize: [32, 32], iconAnchor: [16, 38], popupAnchor: [0, -34] })
-      : L.divIcon({ className: 'pin-icon', html: '<span class="pin"></span>', iconSize: [18, 18], iconAnchor: [9, 21], popupAnchor: [0, -18] });
+  function mainPin() {
+    return L.divIcon({ className: 'pin-icon', html: '<span class="pin main"></span>', iconSize: [32, 32], iconAnchor: [16, 38], popupAnchor: [0, -34] });
   }
   function tiles() { return L.tileLayer(TILE_URL, { maxZoom: 18, attribution: TILE_ATTR }); }
   function mapFallback(el) {
@@ -163,49 +159,6 @@
   function wheelOnFocus(map) {
     map.on('click focus', function () { map.scrollWheelZoom.enable(); });
     map.on('mouseout blur', function () { map.scrollWheelZoom.disable(); });
-  }
-
-  function popupHtml(f) {
-    return '<div class="pop-area">' + esc(place(f)) + '</div>' +
-      '<div class="pop-name">' + esc(f.name) + '</div>' +
-      '<div class="pop-price">最低料金（目安）' + esc(f.price) + '</div>' +
-      '<a class="pop-link" href="#/stay/' + esc(f.id) + '">詳しく見る ›</a>';
-  }
-
-  function initBigMap() {
-    if (bigMap) return true;
-    var el = $('big-map');
-    if (!hasLeaflet) { mapFallback(el); return false; }
-    bigMap = L.map(el, { scrollWheelZoom: false }).setView([28.25, 129.4], 9);
-    tiles().addTo(bigMap);
-    wheelOnFocus(bigMap);
-    var opts = {
-      showCoverageOnHover: false, maxClusterRadius: 46, spiderfyOnMaxZoom: true,
-      iconCreateFunction: function (c) {
-        var n = c.getChildCount(), s = n < 10 ? 34 : n < 50 ? 40 : 48;
-        return L.divIcon({ className: 'cluster-icon', html: '<div class="cluster">' + n + '</div>', iconSize: [s, s] });
-      }
-    };
-    cluster = typeof L.markerClusterGroup === 'function' ? L.markerClusterGroup(opts) : L.layerGroup();
-    var icon0 = pinIcon(false);
-    FAC.forEach(function (f) {
-      var m = L.marker([f.lat, f.lng], { icon: icon0, title: f.name, alt: f.name });
-      m.bindPopup(function () { return popupHtml(f); });
-      markers.set(f.id, m);
-    });
-    bigMap.addLayer(cluster);
-    return true;
-  }
-
-  function updateBigMap(list) {
-    if (view !== 'list' || !initBigMap()) return;
-    bigMap.invalidateSize();
-    cluster.clearLayers();
-    var ms = list.map(function (f) { return markers.get(f.id); });
-    if (cluster.addLayers) cluster.addLayers(ms); else ms.forEach(function (m) { cluster.addLayer(m); });
-    if (list.length) {
-      bigMap.fitBounds(L.latLngBounds(list.map(function (f) { return [f.lat, f.lng]; })), { padding: [36, 36], maxZoom: 15 });
-    }
   }
 
   function showDetailMap(f, near) {
@@ -227,7 +180,7 @@
         .addTo(detailNear);
     });
     if (detailMain) detailMain.remove();
-    detailMain = L.marker([f.lat, f.lng], { icon: pinIcon(true), title: f.name, alt: f.name, zIndexOffset: 1000 })
+    detailMain = L.marker([f.lat, f.lng], { icon: mainPin(), title: f.name, alt: f.name, zIndexOffset: 1000 })
       .bindPopup('<div class="pop-name">' + esc(f.name) + '</div><a class="pop-link" href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く ›</a>')
       .addTo(detailMap);
     detailMap.setView([f.lat, f.lng], f.geoLevel === 'block' ? 16 : 14);
@@ -328,7 +281,7 @@
     } else if (from === 'detail') {
       window.scrollTo(0, 0);
     } else if (areaChanged && from === 'list') {
-      var top = $('map-sec').getBoundingClientRect().top + window.scrollY - $('filters').offsetHeight - 70;
+      var top = $('filters').getBoundingClientRect().top + window.scrollY - document.querySelector('.site-header').offsetHeight;
       if (window.scrollY > top) window.scrollTo(0, Math.max(0, top));
     }
   }

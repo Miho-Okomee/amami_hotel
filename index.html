@@ -4,12 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>奄美大島 宿泊施設一覧</title>
-<meta name="description" content="奄美大島（奄美市・龍郷町・大和村・宇検村・瀬戸内町／加計呂麻島・請島・与路島）の宿泊施設260件を、地図とエリア別に探せる一覧です。">
+<meta name="description" content="奄美大島（奄美市・龍郷町・大和村・宇検村・瀬戸内町／加計呂麻島・請島・与路島）の宿泊施設260件を、エリア別・キーワードで探せる一覧です。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -45,7 +44,7 @@
     <div class="inner intro">
       <p class="eyebrow">Stay</p>
       <h1 class="sec-title">奄美大島の宿泊施設</h1>
-      <p class="lead">奄美市（名瀬・住用・笠利）／龍郷町／大和村／宇検村／瀬戸内町（本島・加計呂麻島・請島・与路島）の宿泊施設を、エリア・地図・キーワードで探せます。<br>※料金・営業状況は変動します。予約前に各施設へ直接ご確認ください。</p>
+      <p class="lead">奄美市（名瀬・住用・笠利）／龍郷町／大和村／宇検村／瀬戸内町（本島・加計呂麻島・請島・与路島）の宿泊施設を、エリア・キーワードで探せます。<br>※料金・営業状況は変動します。予約前に各施設へ直接ご確認ください。</p>
       <div class="stats">
         <div class="stat"><b id="stat-total">—</b>掲載施設</div>
         <div class="stat"><b>5</b>市町村</div>
@@ -71,13 +70,6 @@
         </label>
         <p class="count" aria-live="polite"><b id="count">—</b>件表示</p>
       </div>
-    </div>
-
-    <div class="inner map-sec" id="map-sec">
-      <p class="eyebrow">Map</p>
-      <h2 class="sec-title">地図から探す</h2>
-      <div class="big-map" id="big-map" role="region" aria-label="宿泊施設の地図"></div>
-      <p class="map-note">ピンの位置は住所から割り出した目安です（番地まで分からない施設は集落の中心あたりに立っています）。数字の丸はピンのまとまりで、押すと拡大します。</p>
     </div>
 
     <div class="paper results">
@@ -137,7 +129,7 @@
       当ページの調査日：2026年4月26日　／　リンク確認日：2026年12月20日　／　料金表示は1泊1名の目安（税込）<br>
       ※「奄美大島を楽しむ」は2023年更新のため一部情報が古い場合あり。最新情報は各施設へ直接ご確認ください。<br>
       ※料金・営業状況は変動します。予約前に必ず各施設にお問い合わせください。<br>
-      ※地図の位置は住所からの推定です。地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>／位置の割り出し：国土地理院 住所検索API
+      ※施設ページの地図の位置は住所からの推定です。地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>／位置の割り出し：国土地理院 住所検索API
     </p>
     <p class="copy">奄美大島 宿泊施設一覧</p>
   </div>
@@ -146,7 +138,6 @@
 <button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin=""></script>
 <script src="assets/data.js"></script>
 <script src="assets/app.js"></script>
 </body>
