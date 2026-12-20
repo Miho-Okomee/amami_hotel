@@ -366,7 +366,6 @@ a { color: inherit; }
 }
 
 /* ---------- 酒蔵ページ ---------- */
-.age-note { margin-top: 10px; font-size: 12.5px; color: var(--muted); }
 .cv-photo.ph-fit, .detail-photo img.ph-fit { object-fit: contain; background: #fff; }
 .card-brand { font-family: var(--serif); font-size: 14px; color: var(--deep-d); }
 .card-brand b { font-weight: 700; }
