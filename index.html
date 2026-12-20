@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho:wght@600&display=swap">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20261221h">
+<link rel="stylesheet" href="assets/style.css?v=20261221i">
 </head>
 <body class="theme-stay">
 
@@ -71,7 +71,10 @@
             <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
             <input type="search" id="q" placeholder="宿泊施設名・エリアから検索" autocomplete="off" enterkeyhint="search">
           </label>
-          <h2 class="fp-head" id="fp-area">エリアを選ぶ</h2>
+          <div class="fp-head-row">
+            <h2 class="fp-head" id="fp-area">エリアを選ぶ</h2>
+            <button type="button" class="fp-areamap" id="area-guide-btn" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg>エリアの場所を見る</button>
+          </div>
           <div class="fp-chips" id="fp-chips">
             <div class="chips" id="chips" role="group" aria-labelledby="fp-area"></div>
             <span class="fp-more" aria-hidden="true">…</span>
@@ -130,13 +133,26 @@
 
 </main>
 
+<dialog class="area-dialog" id="area-dialog" aria-labelledby="ad-title">
+  <div class="ad-head">
+    <h2 class="ad-title" id="ad-title">エリアの場所</h2>
+    <button type="button" class="ad-close" id="ad-close" aria-label="エリアの場所を閉じる">×</button>
+  </div>
+  <div class="ad-body">
+    <p class="ad-lead">奄美空港は、島の北のはし（笠利）にあります。エリアの名前を押すと、そのエリアの宿だけを表示します。</p>
+    <div class="ad-map" id="ad-map" role="region" aria-label="エリアの位置の地図"></div>
+    <ul class="ad-list" id="ad-list"></ul>
+    <p class="ad-note">車の時間は、道のりから出したおおよその目安です。道の混み具合や寄り道で変わります。</p>
+  </div>
+</dialog>
+
 <button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="assets/fav.js?v=20261221h"></script>
-<script src="assets/data.js?v=20261221h"></script>
-<script src="assets/photos.js?v=20261221h"></script>
-<script src="assets/amenities.js?v=20261221h"></script>
-<script src="assets/app.js?v=20261221h"></script>
+<script src="assets/fav.js?v=20261221i"></script>
+<script src="assets/data.js?v=20261221i"></script>
+<script src="assets/photos.js?v=20261221i"></script>
+<script src="assets/amenities.js?v=20261221i"></script>
+<script src="assets/app.js?v=20261221i"></script>
 </body>
 </html>

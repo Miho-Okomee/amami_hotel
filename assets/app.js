@@ -151,6 +151,7 @@
         '<div class="sc-btns">' +
           '<a class="btn sm" href="' + href + '">詳細を見る</a>' +
           '<a class="btn ghost sm" href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener" aria-label="' + esc(f.name) + 'の地図をGoogleマップで開く">地図を開く</a>' +
+          (f.tel ? '<a class="btn sm sc-tel" href="' + esc(telHref(f.tel)) + '" aria-label="' + esc(f.name) + 'に電話する（' + esc(f.tel) + '）">' + icon('tel') + '電話する<span class="sc-telno">' + esc(f.tel) + '</span></a>' : '') +
         '</div>' +
       '</div></article>';
   }
@@ -342,6 +343,74 @@
     return f && { name: f.name, sub: whereText(f) + (f.priceValue != null ? '・' + f.price + '／1泊' : ''), img: p ? p.src : '', href: 'index.html#/stay/' + f.id };
   });
 
+  /* ---------- エリアの場所（ボタンを押したときだけ開く地図） ---------- */
+  // pos は地図に名前を出す位置（名前どうしが重ならないよう、エリアの中で少しずらしてある）。time は奄美空港からの車の目安（道のりをもとに10分単位で丸めた値）
+  var AIRPORT = [28.4306, 129.7125];
+  var AREA_GUIDE = [
+    { key: 'kasari', pos: [28.4780, 129.6620], where: '奄美空港があるエリア。島の北のはしです', time: '空港から車で約10分' },
+    { key: 'tatsugo', pos: [28.4135, 129.5868], where: '空港と名瀬のあいだ。海ぞいにビーチが続きます', time: '空港から車で約25分' },
+    { key: 'naze', pos: [28.3779, 129.4937], where: '島でいちばん大きな街。港があり、お店や飲食店が集まっています', time: '空港から車で約50分' },
+    { key: 'yamato', pos: [28.3557, 129.3953], where: '名瀬から西へ、海ぞいの小さな集落がならぶ村', time: '空港から車で約1時間20分（名瀬から約30分）' },
+    { key: 'sumiyou', pos: [28.2621, 129.4093], where: '島のまんなか。名瀬から南へ山をこえた先です', time: '空港から車で約1時間20分（名瀬から約30分）' },
+    { key: 'uken', pos: [28.2851, 129.2992], where: '島の南西、深い入り江（焼内湾）ぞいの村', time: '空港から車で約1時間50分（名瀬から約1時間）' },
+    { key: 'setouchi', pos: [28.1900, 129.3550], where: '島の南のはし。古仁屋の町が中心で、加計呂麻島への船が出ます', time: '空港から車で約2時間（名瀬から約1時間10分）' },
+    { key: 'rito', pos: [28.0700, 129.2900], where: '古仁屋から船で渡る島（加計呂麻島・請島・与路島）', time: '古仁屋から船で約20〜25分（加計呂麻島）' }
+  ];
+  var areaMap = null, areaOpener = null;
+  function areaCount(k) { return FAC.filter(function (f) { return f.area === k; }).length; }
+  function renderAreaList() {
+    $('ad-list').innerHTML = AREA_GUIDE.map(function (g) {
+      return '<li><button type="button" class="ad-item" data-go="' + g.key + '"' + (state.area === g.key ? ' aria-current="true"' : '') + '>' +
+        '<span class="ad-name">' + esc(SHORT[g.key]) + '<small>' + esc(AREA[g.key].label) + '</small></span>' +
+        '<span class="ad-where">' + esc(g.where) + '</span>' +
+        '<span class="ad-time">' + icon('car') + esc(g.time) + '</span>' +
+        '<span class="ad-go">この' + (g.key === 'rito' ? '島々' : 'エリア') + 'の宿を見る（' + areaCount(g.key) + '件）' + icon('right') + '</span>' +
+      '</button></li>';
+    }).join('');
+  }
+  function buildAreaMap() {
+    var el = $('ad-map');
+    if (!hasLeaflet) { mapFallback(el); return; }
+    if (areaMap) { areaMap.invalidateSize(); return; }
+    areaMap = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.25 });
+    tiles().addTo(areaMap);
+    wheelOnFocus(areaMap);
+    L.marker(AIRPORT, {
+      icon: L.divIcon({ className: 'pin-icon', html: '<span class="ad-airport"><span class="ad-ap-dot"></span>✈ 奄美空港</span>', iconSize: null }),
+      interactive: false, keyboard: false, zIndexOffset: 500
+    }).addTo(areaMap);
+    AREA_GUIDE.forEach(function (g) {
+      L.marker(g.pos, {
+        icon: L.divIcon({ className: 'pin-icon', html: '<span class="ad-label" data-area="' + g.key + '">' + esc(SHORT[g.key]) + '</span>', iconSize: null }),
+        title: SHORT[g.key] + 'の宿を見る', alt: SHORT[g.key] + 'の宿を見る', riseOnHover: true
+      }).on('click', function () { pickArea(g.key); }).addTo(areaMap);
+    });
+    areaMap.fitBounds(L.latLngBounds(AREA_GUIDE.map(function (g) { return g.pos; }).concat([AIRPORT])), { paddingTopLeft: [62, 26], paddingBottomRight: [62, 40] });
+  }
+  function openAreaGuide() {
+    var dlg = $('area-dialog');
+    areaOpener = document.activeElement;
+    renderAreaList();
+    if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
+    document.documentElement.classList.add('ad-open');
+    $('ad-close').focus({ preventScroll: true });
+    setTimeout(buildAreaMap, 30);
+  }
+  function closeAreaGuide() {
+    var dlg = $('area-dialog');
+    if (typeof dlg.close === 'function' && dlg.open) dlg.close(); else dlg.removeAttribute('open');
+  }
+  function pickArea(k) {
+    areaOpener = null;
+    closeAreaGuide();
+    var target = '#/area/' + k;
+    if (location.hash !== target) location.hash = target;
+    setTimeout(function () {
+      var top = $('cond-bar').getBoundingClientRect().top + window.scrollY - document.querySelector('.site-header').offsetHeight - 8;
+      window.scrollTo(0, Math.max(0, top));
+    }, 60);
+  }
+
   /* ---------- router ---------- */
   function show(which) {
     $('view-list').hidden = which !== 'list';
@@ -451,6 +520,20 @@
     state.sort = 'price';
     sortStatus('');
     renderList();
+  });
+
+  $('area-guide-btn').addEventListener('click', openAreaGuide);
+  $('ad-close').addEventListener('click', closeAreaGuide);
+  $('area-dialog').addEventListener('close', function () {
+    document.documentElement.classList.remove('ad-open');
+    if (areaOpener && areaOpener.focus && document.body.contains(areaOpener)) areaOpener.focus({ preventScroll: true });
+    areaOpener = null;
+  });
+  // 地図の外側（暗いところ）を押したら閉じる
+  $('area-dialog').addEventListener('click', function (e) { if (e.target === this) closeAreaGuide(); });
+  $('ad-list').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-go]');
+    if (b) pickArea(b.getAttribute('data-go'));
   });
 
   var toTop = $('to-top');

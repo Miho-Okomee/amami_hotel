@@ -1015,3 +1015,82 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   .fav-toast { bottom: 84px; font-size: 13.5px; }
 }
 
+
+/* ---------- 宿：エリアの場所（ボタンを押したときだけ開く地図） ---------- */
+.fp-head-row { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; margin-top: 18px; }
+.fp-head-row .fp-head { margin-top: 0; }
+.fp-areamap {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 14px;
+  border: 1px solid var(--c-sea); border-radius: 999px; background: #fff; color: var(--c-sea-d);
+  font: inherit; font-size: 14px; font-weight: 700; letter-spacing: .03em; cursor: pointer;
+}
+.fp-areamap .icon { width: 17px; height: 17px; stroke-width: 2; }
+.fp-areamap:hover { background: var(--theme-ll); }
+.fp-areamap:focus-visible { outline: 2px solid var(--deep-d); outline-offset: 2px; }
+html.ad-open { overflow: hidden; }
+.area-dialog {
+  margin: auto; padding: 0; border: none; border-top: 5px solid var(--c-sea); border-radius: 14px;
+  width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 24px);
+  background: var(--c-sand); color: var(--text); box-shadow: 0 20px 60px rgba(0, 0, 0, .35);
+  overflow: hidden; display: none; flex-direction: column;
+}
+.area-dialog[open] { display: flex; }
+.area-dialog::backdrop { background: rgba(0, 48, 53, .55); }
+.ad-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 12px 10px 20px; background: #fff; border-bottom: 1px solid var(--line); }
+.ad-title { font-family: var(--mincho); font-weight: 600; font-size: 20px; color: var(--c-green); }
+.ad-close {
+  flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--theme-ll);
+  font-size: 26px; line-height: 1; color: var(--c-black); cursor: pointer;
+}
+.ad-close:hover { background: var(--theme-l); }
+.ad-close:focus-visible { outline: 2px solid var(--deep-d); outline-offset: 2px; }
+.ad-body { overflow-y: auto; padding: 14px 20px 18px; -webkit-overflow-scrolling: touch; }
+.ad-lead { font-size: 14.5px; line-height: 1.7; }
+.ad-map { margin-top: 12px; height: clamp(260px, 46vh, 400px); border-radius: 10px; overflow: hidden; background: #dfe9e6; }
+.ad-label {
+  display: inline-block; transform: translate(-50%, -50%); white-space: nowrap;
+  padding: 4px 12px; border-radius: 999px; background: var(--c-sea); color: #fff;
+  font-size: 14px; font-weight: 700; letter-spacing: .04em; line-height: 1.5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .3); border: 2px solid #fff; cursor: pointer;
+}
+.ad-label:hover { background: var(--c-sea-d); }
+.leaflet-marker-icon:focus-visible .ad-label { outline: 3px solid var(--c-adan); outline-offset: 2px; }
+.ad-airport {
+  position: relative; display: inline-block; transform: translate(-50%, 9px); white-space: nowrap;
+  padding: 3px 10px; border-radius: 6px; background: var(--c-adan); color: var(--c-black);
+  font-size: 13px; font-weight: 700; line-height: 1.5; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .3);
+}
+.ad-ap-dot { position: absolute; left: 50%; top: -15px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--c-adan); border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); }
+.ad-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; margin-top: 14px; }
+.ad-item {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 4px; width: 100%; height: 100%;
+  padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff;
+  font: inherit; color: var(--text); text-align: left; cursor: pointer;
+}
+.ad-item:hover { border-color: var(--c-sea); background: var(--theme-ll); }
+.ad-item:focus-visible { outline: 2px solid var(--deep-d); outline-offset: 2px; }
+.ad-item[aria-current="true"] { border-color: var(--c-sea); box-shadow: inset 0 0 0 1px var(--c-sea); }
+.ad-name { font-weight: 700; font-size: 17px; color: var(--c-green); }
+.ad-name small { margin-left: 8px; font-size: 12.5px; font-weight: 400; color: var(--muted); }
+.ad-where { font-size: 14px; line-height: 1.6; }
+.ad-time { display: inline-flex; align-items: center; gap: 5px; font-size: 13.5px; font-weight: 700; color: var(--c-sea-d); }
+.ad-time .icon { width: 17px; height: 17px; stroke-width: 2; }
+.ad-go { display: inline-flex; align-items: center; gap: 2px; margin-top: 2px; font-size: 13.5px; font-weight: 700; color: var(--c-red-d); }
+.ad-go .icon { width: 15px; height: 15px; stroke-width: 2.4; }
+.ad-note { margin-top: 12px; font-size: 12.5px; color: var(--muted); }
+@media (max-width: 640px) {
+  .fp-head-row { margin-top: 14px; }
+  .fp-areamap { font-size: 13.5px; padding: 4px 12px; }
+  .area-dialog { width: 100vw; max-width: 100vw; max-height: 100dvh; height: 100dvh; border-radius: 0; }
+  .ad-body { padding: 12px 14px 18px; }
+  .ad-map { height: 46vh; }
+}
+
+/* ---------- 宿カード：電話する（電話番号がある宿だけ。下の段に横いっぱい） ---------- */
+.sc-btns .btn.sc-tel {
+  grid-column: 1 / -1; gap: 6px;
+  background: var(--c-red); border-color: var(--c-red); color: #fff; font-weight: 700;
+}
+.sc-btns .btn.sc-tel:hover { background: var(--c-red-d); border-color: var(--c-red-d); }
+.sc-tel .icon { width: 17px; height: 17px; stroke-width: 2; }
+.sc-telno { margin-left: 4px; font-weight: 400; font-size: 13px; letter-spacing: .02em; opacity: .95; }
