@@ -18,8 +18,8 @@
     naze: ['Naze', '名瀬'], sumiyou: ['Sumiyo', '住用'], kasari: ['Kasari', '笠利'], tatsugo: ['Tatsugo', '龍郷'],
     yamato: ['Yamato', '大和'], uken: ['Uken', '宇検'], setouchi: ['Setouchi', '瀬戸内'], rito: ['Kakeroma', '加計呂麻島']
   };
-  var LINK_LABEL = { official: '公式サイト', instagram: 'Instagram', facebook: 'Facebook', dmo: 'あまみの（DMO）紹介ページ', sw: '奄美せとうち観光協会 紹介ページ', ym: 'まるごと大和村 紹介ページ' };
-  var SURVEY_DATE = D.surveyDate;
+  var LINK_LABEL = { official: '公式サイト', instagram: 'Instagram', facebook: 'Facebook', dmo: 'あまみの（DMO）紹介ページ', sw: '奄美せとうち観光協会 紹介ページ', ym: 'まるごと大和村 紹介ページ',
+    mag: 'あまみの WEBマガジンの記事', kk: 'かごしまの旅 紹介ページ', michi: '九州の道の駅 紹介ページ' };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
   var SITE = '奄美大島 飲食店一覧';
@@ -51,7 +51,6 @@
       Math.cos(a.lat * toR) * Math.cos(b.lat * toR) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
     return 2 * R * Math.asin(Math.sqrt(h));
   }
-  function srcOf(key) { return D.sources[key]; }
 
   var HAY = new Map(FAC.map(function (f) {
     return [f.id, norm([f.name, f.fullAddr, f.addrNote, f.tel, genreLabel(f), f.island, AREA[f.area].label, TAB[f.area], f.price, f.kw].join(' '))];
@@ -61,7 +60,6 @@
   var state = { area: 'all', genre: 'all', q: '', sort: 'area', here: null };
   var view = null;
   var listScrollY = 0;
-  var lastListHash = '#/';
 
   function matchesQuery(f, terms) {
     var h = HAY.get(f.id);
@@ -264,23 +262,16 @@
         (url ? '<a class="btn ghost" href="' + esc(url) + '" target="_blank" rel="noopener">' + icon('ext') + esc(linkLabel) + 'を開く</a>' : '') +
       '</div>';
 
-    var srcHtml = f.src.map(function (k, i) {
-      var s = srcOf(k);
-      var href = (i === 0 && safeUrl(f.srcPage)) || safeUrl(s.url) || '#';
-      return '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>';
-    }).join('<br>');
     $('info-grid').innerHTML =
       infoRow('所在地', esc(addrText(f))) +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
-      infoRow('営業時間', f.hours ? esc(f.hours) : '掲載なし') +
+      infoRow('営業時間', f.hours ? esc(f.hours) + (f.asOf ? '<small>' + esc(f.asOf) + '時点の情報です</small>' : '') : '掲載なし') +
       infoRow('定休日', f.holiday ? esc(f.holiday) : '掲載なし') +
       infoRow('ジャンル', esc(g)) +
-      (f.price ? infoRow('料金の目安', esc(f.price) + '<small>出典に掲載の料金です</small>') : '') +
+      (f.price ? infoRow('料金の目安', esc(f.price) + '<small>観光サイト掲載時点の料金です</small>') : '') +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : '掲載なし') +
       infoRow('エリア', '<a href="#/area/' + esc(f.area) + '">' + esc(a.label) + '</a>') +
-      infoRow('地図', '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' + esc(pinNote(f)) + '</small>') +
-      infoRow('情報元', srcHtml) +
-      infoRow('調査日', esc(SURVEY_DATE));
+      infoRow('地図', '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' + esc(pinNote(f)) + '</small>');
 
     var near = FAC.filter(function (x) { return x.id !== f.id; })
       .map(function (x) { return { f: x, d: km(f, x) }; })
@@ -289,12 +280,6 @@
     $('nearby').innerHTML = near.map(function (n) {
       return card(n.f, '<p class="dist">ここから' + fmtKm(n.d) + '</p>');
     }).join('');
-
-    var i = INDEX.get(f.id), prev = FAC[i - 1], next = FAC[i + 1];
-    $('pager').innerHTML =
-      (prev ? '<a class="prev" href="#/eat/' + esc(prev.id) + '">' + icon('left') + '<span><span class="eyebrow">prev</span><br>' + esc(prev.name) + '</span></a>' : '<span></span>') +
-      '<a class="back" href="' + esc(lastListHash) + '">一覧へ戻る</a>' +
-      (next ? '<a class="next" href="#/eat/' + esc(next.id) + '"><span><span class="eyebrow">next</span><br>' + esc(next.name) + '</span>' + icon('right') + '</a>' : '<span></span>');
 
     $('detail-map-note').textContent = f.geoLevel === 'block'
       ? 'ピンは住所の番地付近です（目安）。小さな点は近くの飲食店です。'
@@ -330,7 +315,6 @@
     state.area = area;
     view = 'list';
     show('list');
-    lastListHash = area === 'all' ? '#/' : '#/area/' + area;
     var a = AREA[area];
     crumbs(a ? [['飲食店一覧', '#/'], [a.label]] : [['飲食店一覧']]);
     document.title = a ? a.label + 'の飲食店｜' + SITE : SITE;

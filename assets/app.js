@@ -18,8 +18,6 @@
   };
   var ISLAND_COVER = { '加計呂麻島': ['Kakeroma', '加計呂麻島'], '請島': ['Ukejima', '請島'], '与路島': ['Yoro', '与路島'] };
   var LINK_LABEL = { official: '公式サイト', dmo: 'あまみの（DMO）紹介ページ', yamato: 'まるごと大和村 紹介ページ', booking: 'booking.com' };
-  var SURVEY_DATE = '2026年4月26日';
-  var LINK_CHECK_DATE = '2026年12月20日';
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
   var SITE = '奄美大島 宿泊施設一覧';
@@ -58,7 +56,6 @@
   var state = { area: 'all', q: '', sort: 'price', here: null };
   var view = null;
   var listScrollY = 0;
-  var lastListHash = '#/';
 
   function matchesQuery(f, terms) {
     var h = HAY.get(f.id);
@@ -247,7 +244,6 @@
         (url ? '<a class="btn ghost" href="' + esc(url) + '" target="_blank" rel="noopener">' + icon('ext') + esc(linkLabel) + 'を開く</a>' : '') +
       '</div>';
 
-    var s = a.source;
     $('info-grid').innerHTML =
       infoRow('所在地', esc(addrText(f))) +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
@@ -255,10 +251,7 @@
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : '掲載なし') +
       infoRow('エリア', '<a href="#/area/' + esc(f.area) + '">' + esc(a.label) + '</a>' + (f.island ? '<small>' + esc(f.island) + '</small>' : '')) +
       infoRow('地図', '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' +
-        (f.geoLevel === 'block' ? 'ピン位置：住所の番地付近（目安）' : 'ピン位置：集落の中心あたり（目安）') + '</small>') +
-      infoRow('情報元', '<a href="' + esc(safeUrl(s.url) || '#') + '" target="_blank" rel="noopener">' + esc(s.name) + '</a><small>最終更新：' + esc(s.updated) +
-        (s.price ? '／料金：' + esc(s.price) : '') + '</small>') +
-      infoRow('調査日', esc(SURVEY_DATE) + '<small>リンク確認：' + esc(LINK_CHECK_DATE) + '</small>');
+        (f.geoLevel === 'block' ? 'ピン位置：住所の番地付近（目安）' : 'ピン位置：集落の中心あたり（目安）') + '</small>');
 
     var near = FAC.filter(function (g) { return g.id !== f.id; })
       .map(function (g) { return { f: g, d: km(f, g) }; })
@@ -267,12 +260,6 @@
     $('nearby').innerHTML = near.map(function (n) {
       return card(n.f, '<p class="dist">ここから' + fmtKm(n.d) + '</p>');
     }).join('');
-
-    var i = INDEX.get(f.id), prev = FAC[i - 1], next = FAC[i + 1];
-    $('pager').innerHTML =
-      (prev ? '<a class="prev" href="#/stay/' + esc(prev.id) + '">' + icon('left') + '<span><span class="eyebrow">prev</span><br>' + esc(prev.name) + '</span></a>' : '<span></span>') +
-      '<a class="back" href="' + esc(lastListHash) + '">一覧へ戻る</a>' +
-      (next ? '<a class="next" href="#/stay/' + esc(next.id) + '"><span><span class="eyebrow">next</span><br>' + esc(next.name) + '</span>' + icon('right') + '</a>' : '<span></span>');
 
     $('detail-map-note').textContent = f.geoLevel === 'block'
       ? 'ピンは住所の番地付近です（目安）。小さな点は近くの宿泊施設です。'
@@ -302,7 +289,6 @@
     state.area = area;
     view = 'list';
     show('list');
-    lastListHash = area === 'all' ? '#/' : '#/area/' + area;
     var a = AREA[area];
     crumbs(a ? [['宿泊施設一覧', '#/'], [a.label]] : [['宿泊施設一覧']]);
     document.title = a ? a.label + 'の宿泊施設｜' + SITE : SITE;
