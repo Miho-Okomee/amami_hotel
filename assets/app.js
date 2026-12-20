@@ -5,6 +5,7 @@
   var D = window.STAY_DATA;
   var AREAS = D.areas;
   var FAC = D.facilities;
+  var PHOTOS = window.STAY_PHOTOS || {};
   var AREA = {};
   AREAS.forEach(function (a) { AREA[a.key] = a; });
   var BY_ID = new Map(FAC.map(function (f) { return [f.id, f]; }));
@@ -84,6 +85,32 @@
   function fmtKm(d) { return d < 0.1 ? 'すぐ近く（目安）' : '約' + (d < 10 ? d.toFixed(1) : Math.round(d)) + 'km（目安）'; }
   function distLine(f) { return byDistance() ? '<p class="dist">現在地から' + fmtKm(km(state.here, f)) + '</p>' : ''; }
 
+  /* ---------- photos ---------- */
+  function photoOf(f) { var p = PHOTOS[f.id]; return p && (safeUrl(p.src) || /^assets\/photos\/[a-z]+-\d+\.jpg$/.test(p.src)) ? p : null; }
+  function cardPhoto(f) {
+    var p = photoOf(f);
+    return p ? '<img class="ph-img cv-photo" src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async">' +
+      '<span class="cv-credit">写真：公式サイトより</span>' : '';
+  }
+  function renderDetailPhoto(f) {
+    var fig = $('detail-photo'), p = photoOf(f);
+    if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
+    var page = safeUrl(p.page);
+    fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(f.name) + 'の写真" decoding="async">' +
+      '<figcaption>写真：' + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name + ' 公式サイト') + '</a>' : esc(p.credit || '')) + 'より</figcaption>';
+    fig.hidden = false;
+  }
+  // 読み込めなかった写真は外して、エリアの色枠に戻す
+  document.addEventListener('error', function (e) {
+    var t = e.target;
+    if (!t || !t.classList || !t.classList.contains('ph-img')) return;
+    var fig = t.closest('#detail-photo');
+    if (fig) { fig.hidden = true; return; }
+    var credit = t.nextElementSibling;
+    if (credit && credit.classList.contains('cv-credit')) credit.remove();
+    t.remove();
+  }, true);
+
   /* ---------- card ---------- */
   function card(f, extra) {
     var cv = (f.island && ISLAND_COVER[f.island]) || COVER[f.area] || ['Amami', '奄美'];
@@ -91,6 +118,7 @@
       '<div class="cv" data-area="' + esc(f.area) + '" aria-hidden="true">' +
         '<span class="cv-en">' + esc(cv[0]) + '</span><span class="cv-ja">' + esc(cv[1]) + '</span>' +
         '<svg class="wave" viewBox="0 0 120 12" stroke-width="1.4"><use href="#i-wave"/></svg>' +
+        cardPhoto(f) +
         '<span class="cv-no">No.' + f.num + '</span>' +
       '</div>' +
       '<div class="card-body">' +
@@ -303,6 +331,7 @@
     crumbs([['宿泊施設一覧', '#/'], [a.label, '#/area/' + f.area], [f.name]]);
     document.title = f.name + '｜' + SITE;
     var near = renderDetail(f);
+    renderDetailPhoto(f);
     window.scrollTo(0, 0);
     showDetailMap(f, near);
   }
@@ -361,7 +390,5 @@
   window.addEventListener('scroll', function () { toTop.classList.toggle('show', window.scrollY > 600); }, { passive: true });
   window.addEventListener('hashchange', route);
 
-  $('stat-total').textContent = FAC.length;
-  $('stat-areas').textContent = AREAS.length;
   route();
 })();
