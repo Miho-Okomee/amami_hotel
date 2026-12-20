@@ -167,6 +167,12 @@ window.STAY_PHOTOS = {
   "page": "https://millionpointz.com/",
   "credit": "million pointz 公式サイト"
  },
+ "naze-32": {
+  "src": "assets/photos/naze-32.jpg",
+  "orig": "https://weekly-mansion-hub.jp/wp/wp-content/themes/company/images/a01.jpg",
+  "page": "https://weekly-mansion-hub.jp/",
+  "credit": "ウィークリーマンション HUB 公式サイト"
+ },
  "naze-33": {
   "src": "assets/photos/naze-33.jpg",
   "orig": "https://image.jimcdn.com/app/cms/image/transf/none/path/s75d2651ba0c759f4/image/i946501847e3ad20e/version/1783396576/image.jpg",
@@ -191,6 +197,13 @@ window.STAY_PHOTOS = {
   "page": "https://www.okinawa.mobi/h-amami-echoamami.html",
   "credit": "okinawa.mobi（沖縄・奄美の宿情報サイト）",
   "via": "okinawa.mobi"
+ },
+ "naze-37": {
+  "src": "assets/photos/naze-37.jpg",
+  "orig": "https://amamitabi.com/wp-content/uploads/2024/12/1d2a3d20b77fd802065c854ebc3815a9ca7090b2.47.1.26.2-2048x1536.jpg",
+  "page": "https://amamitabi.com/shichifukujin/",
+  "credit": "奄美旅（いやしの宿 七福人の紹介ページ）",
+  "via": "奄美旅"
  },
  "naze-38": {
   "src": "assets/photos/naze-38.jpg",

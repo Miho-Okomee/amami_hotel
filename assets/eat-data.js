@@ -449,32 +449,6 @@ window.EAT_DATA = {
    "geoLevel": "block"
   },
   {
-   "id": "naze-14",
-   "area": "naze",
-   "num": 14,
-   "name": "きょら海工房",
-   "genre": "cafe",
-   "island": null,
-   "addr": "名瀬末広町5-3",
-   "fullAddr": "鹿児島県奄美市名瀬末広町5-3",
-   "addrNote": null,
-   "tel": "0997-63-2208",
-   "hours": "11:00~18:00(LO17:30)",
-   "holiday": "水曜日",
-   "price": null,
-   "kw": "黒糖",
-   "url": "https://www.amami-tourism.org/gourmet/19316/",
-   "linkType": "dmo",
-   "src": [
-    "dmo"
-   ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19316/",
-   "asOf": null,
-   "lat": 28.379095,
-   "lng": 129.49617,
-   "geoLevel": "block"
-  },
-  {
    "id": "naze-15",
    "area": "naze",
    "num": 15,
@@ -1668,6 +1642,32 @@ window.EAT_DATA = {
    "asOf": "2017年3月",
    "lat": 28.455927,
    "lng": 129.709244,
+   "geoLevel": "village"
+  },
+  {
+   "id": "kasari-12",
+   "area": "kasari",
+   "num": 12,
+   "name": "奄美きょら海工房 笠利店",
+   "genre": "restaurant",
+   "island": null,
+   "addr": "笠利町用安フニャント1254-1",
+   "fullAddr": "鹿児島県奄美市笠利町用安フニャント1254-1",
+   "addrNote": null,
+   "tel": "0997-63-2208",
+   "hours": "レストラン11:00~17:00(LO16:30)／お土産9:00~17:30（パンは10:00~）",
+   "holiday": "水曜日",
+   "price": null,
+   "kw": "黒糖 塩 ピザ パスタ パン お土産 きょら海工房",
+   "url": "https://kyoraumi.com/pages/kasari",
+   "linkType": "official",
+   "src": [
+    "dmo"
+   ],
+   "srcPage": "https://www.amami-tourism.org/gourmet/19316/",
+   "asOf": null,
+   "lat": 28.405819,
+   "lng": 129.649109,
    "geoLevel": "village"
   },
   {

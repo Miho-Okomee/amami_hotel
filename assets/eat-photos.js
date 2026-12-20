@@ -377,6 +377,12 @@ window.EAT_PHOTOS = {
   "page": "https://maedaya.work/shop/kasari/",
   "credit": "まえだ屋 公式サイト"
  },
+ "kasari-12": {
+  "src": "assets/photos/eat-kasari-12.jpg",
+  "orig": "https://kyoraumi.com/cdn/shop/files/LINE_ALBUM_211114_5.jpg",
+  "page": "https://kyoraumi.com/pages/kasari",
+  "credit": "奄美きょら海工房 公式サイト"
+ },
  "tatsugo-1": {
   "src": "assets/photos/eat-tatsugo-1.jpg",
   "orig": "https://hamatidorikan.com/html/template/default/assets/img/page/img_strength1@2x.jpg",
