@@ -143,12 +143,6 @@
       '<div class="area-head"><h2>' + esc(title) + '</h2><span class="n">' + n + '件</span></div>' +
       intro + '<div class="grid">' + cards + '</div></section>';
   }
-  function areaIntro(a) {
-    var s = a.source;
-    return '<p class="area-desc">' + esc(a.desc) + '</p>' +
-      '<p class="area-src">出典：<a href="' + esc(safeUrl(s.url) || '#') + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>（最終更新：' + esc(s.updated) + '）' +
-      (s.price ? '　料金：' + esc(s.price) : '') + '</p>';
-  }
 
   function renderList() {
     var terms = queryTerms();
@@ -168,7 +162,7 @@
       var cards = list.map(function (f) { return card(f, distLine(f)); }).join('');
       var a = AREA[state.area];
       html = a
-        ? block(a.label, list.length, areaIntro(a), cards)
+        ? block(a.label, list.length, '', cards)
         : block((byDistance() ? '現在地から近い順' : '料金が安い順') + '（全エリア）', list.length, '', cards);
     }
     $('results').innerHTML = html;

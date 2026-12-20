@@ -80,17 +80,22 @@
   /* ---------- photos ---------- */
   function photoOf(f) { var p = PHOTOS[f.id]; return p && (safeUrl(p.src) || /^assets\/photos\/sake-[a-z]+-\d+\.(jpg|png)$/.test(p.src)) ? p : null; }
   function fitCls(p) { return p.fit === 'contain' ? ' ph-fit' : ''; }
-  function bgStyle(p) { return /^#[0-9a-f]{6}$/i.test(p.bg || '') ? ' style="background:' + p.bg + '"' : ''; }
+  // 瓶が枠に付いたり切れたりしないよう、枠の内側に余白をとって収める（CSSが古いまま読まれても効くよう直接指定）
+  function bgStyle(p, pad) {
+    if (p.fit !== 'contain') return '';
+    var bg = /^#[0-9a-f]{6}$/i.test(p.bg || '') ? p.bg : '#fff';
+    return ' style="object-fit:contain;box-sizing:border-box;padding:' + pad + ';background:' + bg + '"';
+  }
   function cardPhoto(f) {
     var p = photoOf(f);
-    return p ? '<img class="ph-img cv-photo' + fitCls(p) + '"' + bgStyle(p) + ' src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async">' +
+    return p ? '<img class="ph-img cv-photo' + fitCls(p) + '"' + bgStyle(p, '7% 6%') + ' src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async">' +
       '<span class="cv-credit">写真：公式サイトより</span>' : '';
   }
   function renderDetailPhoto(f) {
     var fig = $('detail-photo'), p = photoOf(f);
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
-    fig.innerHTML = '<img class="ph-img' + fitCls(p) + '"' + bgStyle(p) + ' src="' + esc(p.src) + '" alt="' + esc((p.brand || flagship(f)) + '（' + f.name + '）の写真') + '" decoding="async">' +
+    fig.innerHTML = '<img class="ph-img' + fitCls(p) + '"' + bgStyle(p, '5% 5%') + ' src="' + esc(p.src) + '" alt="' + esc((p.brand || flagship(f)) + '（' + f.name + '）の写真') + '" decoding="async">' +
       '<figcaption>写真：' + (p.brand ? esc(p.brand) + '／' : '') + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name + ' 公式サイト') + '</a>' : esc(p.credit || '')) + 'より</figcaption>';
     fig.hidden = false;
   }
