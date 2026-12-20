@@ -132,6 +132,8 @@ a { color: inherit; }
 }
 .count { margin-left: auto; font-size: 13px; color: var(--muted); white-space: nowrap; }
 .count b { font-family: var(--serif); font-size: 21px; color: var(--olive); margin-right: 2px; }
+.sort-status { flex-basis: 100%; font-size: 12.5px; line-height: 1.6; color: #8a5a3c; }
+.sort-note { margin-top: 6px; }
 
 /* ---------- maps ---------- */
 .detail-map {
@@ -175,7 +177,7 @@ a { color: inherit; }
   display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px;
   border-bottom: 1px solid var(--line); padding-bottom: 12px;
 }
-.area-head h2 { font-family: var(--serif); font-weight: 500; font-size: 26px; color: var(--olive-d); letter-spacing: .05em; }
+.area-head h2 { font-family: var(--serif); font-weight: 500; font-size: 26px; color: var(--olive-d); letter-spacing: .05em; word-break: auto-phrase; }
 .area-head .n { margin-left: auto; font-size: 13px; color: var(--muted); }
 .area-desc { font-size: 14px; margin-top: 12px; }
 .area-src { font-size: 12px; color: var(--muted); margin-top: 2px; }
@@ -355,6 +357,7 @@ a { color: inherit; }
   .search { max-width: none; }
   .count { margin-left: 0; }
   .grid { grid-template-columns: 1fr; gap: 18px; }
+  .area-head h2 { font-size: 21px; letter-spacing: .03em; }
   .info-row { grid-template-columns: 104px 1fr; }
   .info-row dt { margin-right: 14px; }
   .pager { grid-template-columns: 1fr 1fr; }

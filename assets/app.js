@@ -54,7 +54,7 @@
   }));
 
   /* ---------- state ---------- */
-  var state = { area: 'all', q: '', sort: 'default' };
+  var state = { area: 'all', q: '', sort: 'price', here: null };
   var view = null;
   var listScrollY = 0;
   var lastListHash = '#/';
@@ -67,16 +67,22 @@
   function queryTerms() {
     return state.q.normalize('NFKC').split(/\s+/).map(norm).filter(Boolean);
   }
+  function byIndex(a, b) { return INDEX.get(a.id) - INDEX.get(b.id); }
+  function byDistance() { return state.sort === 'distance' && state.here; }
   function sorted(list) {
-    if (state.sort === 'default') return list;
-    var dir = state.sort === 'price-asc' ? 1 : -1;
+    if (byDistance()) {
+      var d = new Map(list.map(function (f) { return [f.id, km(state.here, f)]; }));
+      return list.slice().sort(function (a, b) { return d.get(a.id) - d.get(b.id) || byIndex(a, b); });
+    }
     return list.slice().sort(function (a, b) {
-      if (a.priceValue == null && b.priceValue == null) return INDEX.get(a.id) - INDEX.get(b.id);
+      if (a.priceValue == null && b.priceValue == null) return byIndex(a, b);
       if (a.priceValue == null) return 1;
       if (b.priceValue == null) return -1;
-      return (a.priceValue - b.priceValue) * dir || INDEX.get(a.id) - INDEX.get(b.id);
+      return a.priceValue - b.priceValue || byIndex(a, b);
     });
   }
+  function fmtKm(d) { return d < 0.1 ? 'すぐ近く（目安）' : '約' + (d < 10 ? d.toFixed(1) : Math.round(d)) + 'km（目安）'; }
+  function distLine(f) { return byDistance() ? '<p class="dist">現在地から' + fmtKm(km(state.here, f)) + '</p>' : ''; }
 
   /* ---------- card ---------- */
   function card(f, extra) {
@@ -107,14 +113,21 @@
     $('chips').innerHTML = html;
   }
 
-  function areaSection(a, list) {
+  function block(title, n, intro, cards) {
+    return '<section class="area-block">' +
+      '<div class="area-head"><h2>' + esc(title) + '</h2><span class="n">' + n + '件</span></div>' +
+      intro + '<div class="grid">' + cards + '</div></section>';
+  }
+  function sortNote() {
+    return byDistance()
+      ? '現在地からの直線距離（目安）が近い順です。施設の位置は住所から割り出したもので、集落単位の施設もあります。位置情報は並べ替えにだけ使い、どこにも送信しません。'
+      : '料金（1泊1名の目安・税込）が安い順です。「HP参照」の施設は最後に並びます。';
+  }
+  function areaIntro(a) {
     var s = a.source;
-    var src = '出典：<a href="' + esc(safeUrl(s.url) || '#') + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>（最終更新：' + esc(s.updated) + '）' +
-      (s.price ? '　料金：' + esc(s.price) : '');
-    return '<section class="area-block" data-area="' + a.key + '">' +
-      '<div class="area-head"><h2>' + esc(a.label) + '</h2><span class="n">' + list.length + '件</span></div>' +
-      '<p class="area-desc">' + esc(a.desc) + '</p><p class="area-src">' + src + '</p>' +
-      '<div class="grid">' + list.map(function (f) { return card(f); }).join('') + '</div></section>';
+    return '<p class="area-desc">' + esc(a.desc) + '</p>' +
+      '<p class="area-src">出典：<a href="' + esc(safeUrl(s.url) || '#') + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>（最終更新：' + esc(s.updated) + '）' +
+      (s.price ? '　料金：' + esc(s.price) : '') + '</p>';
   }
 
   function renderList() {
@@ -131,16 +144,13 @@
     var html = '';
     if (!list.length) {
       html = '<p class="empty">条件に合う施設が見つかりませんでした。エリアやキーワードを変えてお試しください。</p>';
-    } else if (state.area === 'all' && state.sort !== 'default') {
-      html = '<section class="area-block"><div class="area-head"><h2>' +
-        (state.sort === 'price-asc' ? '料金が安い順' : '料金が高い順') + '（全エリア）</h2><span class="n">' + list.length + '件</span></div>' +
-        '<p class="area-src">料金は1泊1名の目安（税込）です。「HP参照」の施設は最後に並びます。</p>' +
-        '<div class="grid">' + list.map(function (f) { return card(f); }).join('') + '</div></section>';
     } else {
-      AREAS.forEach(function (a) {
-        var part = list.filter(function (f) { return f.area === a.key; });
-        if (part.length) html += areaSection(a, part);
-      });
+      var cards = list.map(function (f) { return card(f, distLine(f)); }).join('');
+      var note = '<p class="area-src sort-note">' + esc(sortNote()) + '</p>';
+      var a = AREA[state.area];
+      html = a
+        ? block(a.label, list.length, areaIntro(a) + note, cards)
+        : block((byDistance() ? '現在地から近い順' : '料金が安い順') + '（全エリア）', list.length, note, cards);
     }
     $('results').innerHTML = html;
   }
@@ -233,8 +243,7 @@
       .sort(function (x, y) { return x.d - y.d || INDEX.get(x.f.id) - INDEX.get(y.f.id); })
       .slice(0, 8);
     $('nearby').innerHTML = near.map(function (n) {
-      var t = n.d < 0.1 ? 'すぐ近く（目安）' : '約' + (n.d < 10 ? n.d.toFixed(1) : Math.round(n.d)) + 'km（目安）';
-      return card(n.f, '<p class="dist">ここから' + t + '</p>');
+      return card(n.f, '<p class="dist">ここから' + fmtKm(n.d) + '</p>');
     }).join('');
 
     var i = INDEX.get(f.id), prev = FAC[i - 1], next = FAC[i + 1];
@@ -321,7 +330,31 @@
     var v = e.target.value;
     timer = setTimeout(function () { state.q = v; renderList(); }, 120);
   });
-  $('sort').addEventListener('change', function (e) { state.sort = e.target.value; renderList(); });
+  function sortStatus(msg) { var el = $('sort-status'); el.textContent = msg; el.hidden = !msg; }
+  function backToPrice(msg) { state.sort = 'price'; $('sort').value = 'price'; sortStatus(msg); renderList(); }
+  function useHere() {
+    if (!('geolocation' in navigator)) return backToPrice('この端末・ブラウザでは現在地を使えないため、料金が安い順で表示しています。');
+    sortStatus('現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）');
+    navigator.geolocation.getCurrentPosition(function (p) {
+      if ($('sort').value !== 'distance') return;
+      state.here = { lat: p.coords.latitude, lng: p.coords.longitude };
+      state.sort = 'distance';
+      sortStatus('');
+      renderList();
+    }, function (err) {
+      if ($('sort').value !== 'distance') return;
+      backToPrice(err.code === 1
+        ? '位置情報の利用が許可されなかったため、料金が安い順で表示しています。距離順を使うには、ブラウザの設定でこのページの位置情報を許可してください。'
+        : '現在地を確認できなかったため、料金が安い順で表示しています。少し待ってから、もう一度お試しください。');
+    }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
+  }
+  $('sort').value = 'price';
+  $('sort').addEventListener('change', function (e) {
+    if (e.target.value === 'distance') return useHere();
+    state.sort = 'price';
+    sortStatus('');
+    renderList();
+  });
 
   var toTop = $('to-top');
   toTop.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });

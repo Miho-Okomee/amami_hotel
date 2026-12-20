@@ -62,13 +62,13 @@
         </label>
         <label class="sort">
           <span class="visually-hidden">並び順</span>
-          <select id="sort">
-            <option value="default">掲載順</option>
-            <option value="price-asc">料金が安い順</option>
-            <option value="price-desc">料金が高い順</option>
+          <select id="sort" autocomplete="off">
+            <option value="price">料金が安い順</option>
+            <option value="distance">距離順（現在地から）</option>
           </select>
         </label>
         <p class="count" aria-live="polite"><b id="count">—</b>件表示</p>
+        <p class="sort-status" id="sort-status" role="status" hidden></p>
       </div>
     </div>
 
