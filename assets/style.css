@@ -321,12 +321,6 @@ a { color: inherit; }
 .site-footer { background: #000; color: #cfd2c4; padding: 56px 0 44px; font-size: 13px; }
 .footer-brand { font-family: var(--serif); font-size: 20px; color: #fff; letter-spacing: .06em; }
 .footer-lead { margin-top: 6px; color: #9aa08c; font-size: 12px; }
-.src-wrap { overflow-x: auto; margin-top: 26px; }
-.src-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 12.5px; }
-.src-table th { color: var(--sage); font-weight: 400; text-align: left; padding: 8px 12px; border-bottom: 1px solid #333; white-space: nowrap; }
-.src-table td { padding: 8px 12px; border-bottom: 1px solid #222; vertical-align: top; }
-.src-table td:last-child { white-space: nowrap; }
-.src-table a { color: #c5d6a8; }
 .footnotes { margin-top: 22px; line-height: 1.9; color: #9aa08c; font-size: 12px; }
 .footnotes a { color: #c5d6a8; }
 .copy { margin-top: 26px; color: var(--sage); font-size: 12px; }
