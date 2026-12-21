@@ -1,0 +1,139 @@
+{
+ "id": "naze-3",
+ "checked": "2026-12-21",
+ "founded": {
+  "year": 1927,
+  "era": "昭和2年"
+ },
+ "intro": {
+  "ja": "沖縄で泡盛造りをしていた西平家が、1927年（昭和2年）に奄美大島へ移って黒糖焼酎を造り始めたのが蔵の始まりです。2021年からは4代目が蔵を継いでいます。杜氏をはじめ造り手にミュージシャンが多く、熟成中の樽に音楽を聴かせた焼酎も出しています。蔵見学は予約制です。"
+ },
+ "craft": {
+  "ja": [
+   "米こうじには国産米を使い、黒糖も今は国内で作られたものだけを使っています。",
+   "仕込みには、創業のころから使っている甕（かめ）と、蔵に豊富にある地下水を使います。",
+   "蒸留は常圧蒸留で、黒糖焼酎らしいしっかりした味わいをねらっています。",
+   "2021年からは、ロックやレゲエ、島唄などジャンルの違う6つの音楽を熟成中の樽に流す「SONIC AGING」にも取り組んでいます。"
+  ]
+ },
+ "sources": [
+  {
+   "title": "西平酒造 公式サイト「HISTORY」",
+   "url": "https://www.nishihira-shuzo.com/history"
+  },
+  {
+   "title": "西平酒造 公式サイト「ABOUT」",
+   "url": "https://www.nishihira-shuzo.com/about"
+  },
+  {
+   "title": "西平酒造 公式サイト「SONIC AGING」",
+   "url": "https://www.nishihira-shuzo.com/sonic-aging"
+  },
+  {
+   "title": "西平酒造 公式サイト「酒蔵見学について」",
+   "url": "https://www.nishihira-shuzo.com/tour"
+  }
+ ],
+ "products": [
+  {
+   "id": "kana",
+   "name": {
+    "ja": "加那"
+   },
+   "en": "KANA",
+   "photo": {
+    "src": "assets/photos/sake-p-naze-3-kana.webp",
+    "w": 166,
+    "h": 480,
+    "page": "https://www.nishihira-shuzo.com/product-page/kana-1800",
+    "credit": {
+     "ja": "西平酒造 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "奄美の言葉で「いとしい人」を意味する名前です。白麹で仕込み、常圧で蒸留したのち樫樽で貯蔵しています。黒糖の風味に樽の香りが重なり、料理にも合わせやすい控えめな味わいと紹介しています。蔵ではソーダ割りでの楽しみ方も紹介しています。"
+   },
+   "abv": 30,
+   "distill": "atmospheric",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 720
+    }
+   ],
+   "url": "https://www.nishihira-shuzo.com/kana",
+   "sources": [
+    {
+     "title": "西平酒造 公式サイト「KANA」",
+     "url": "https://www.nishihira-shuzo.com/kana"
+    },
+    {
+     "title": "西平酒造 公式サイト「加那 1800ml」",
+     "url": "https://www.nishihira-shuzo.com/product-page/kana-1800"
+    },
+    {
+     "title": "西平酒造 公式サイト「加那 720ml」",
+     "url": "https://www.nishihira-shuzo.com/product-page/kana-720"
+    }
+   ]
+  },
+  {
+   "id": "sango",
+   "name": {
+    "ja": "珊瑚"
+   },
+   "en": "SANGO",
+   "photo": {
+    "src": "assets/photos/sake-p-naze-3-sango.webp",
+    "w": 159,
+    "h": 480,
+    "page": "https://www.nishihira-shuzo.com/product-page/sango-1800",
+    "credit": {
+     "ja": "西平酒造 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "かつて島の人たちから名前を募って名づけられた、蔵の中でも古くからある銘柄です。ホーロータンクで1年貯蔵しています。やさしい黒糖の甘さと、すっきりした味わいが特徴です。デザインを新しくし、焼酎を初めて飲む人に向けた一本と紹介しています。"
+   },
+   "abv": 30,
+   "distill": "atmospheric",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 720
+    }
+   ],
+   "url": "https://www.nishihira-shuzo.com/sango-amami",
+   "sources": [
+    {
+     "title": "西平酒造 公式サイト「SANGO」",
+     "url": "https://www.nishihira-shuzo.com/sango-amami"
+    },
+    {
+     "title": "西平酒造 公式サイト「SANGO 1800ml」",
+     "url": "https://www.nishihira-shuzo.com/product-page/sango-1800"
+    },
+    {
+     "title": "西平酒造 公式サイト「SANGO 720ml」",
+     "url": "https://www.nishihira-shuzo.com/product-page/sango-720"
+    },
+    {
+     "title": "西平酒造 公式サイト「SANGO」（英語ページ）",
+     "url": "https://www.nishihira-shuzo.com/en/sango-amami"
+    }
+   ]
+  }
+ ]
+}

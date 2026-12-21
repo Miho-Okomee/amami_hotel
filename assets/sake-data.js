@@ -36,6 +36,7 @@ window.SAKE_DATA = {
  "facilities": [
   {
    "id": "naze-1",
+   "guide": true,
    "area": "naze",
    "num": 1,
    "kind": "黒糖焼酎",
@@ -68,6 +69,7 @@ window.SAKE_DATA = {
   },
   {
    "id": "naze-2",
+   "guide": true,
    "area": "naze",
    "num": 2,
    "kind": "黒糖焼酎",
@@ -97,6 +99,7 @@ window.SAKE_DATA = {
   },
   {
    "id": "naze-3",
+   "guide": true,
    "area": "naze",
    "num": 3,
    "kind": "黒糖焼酎",
@@ -153,6 +156,7 @@ window.SAKE_DATA = {
   },
   {
    "id": "naze-5",
+   "guide": true,
    "area": "naze",
    "num": 5,
    "kind": "黒糖焼酎",
@@ -205,6 +209,7 @@ window.SAKE_DATA = {
   },
   {
    "id": "tatsugo-1",
+   "guide": true,
    "area": "tatsugo",
    "num": 1,
    "kind": "黒糖焼酎",
@@ -237,6 +242,7 @@ window.SAKE_DATA = {
   },
   {
    "id": "tatsugo-2",
+   "guide": true,
    "area": "tatsugo",
    "num": 2,
    "kind": "黒糖焼酎",
@@ -300,6 +306,7 @@ window.SAKE_DATA = {
   },
   {
    "id": "uken-1",
+   "guide": true,
    "area": "uken",
    "num": 1,
    "kind": "黒糖焼酎",

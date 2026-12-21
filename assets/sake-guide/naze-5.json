@@ -1,0 +1,179 @@
+{
+ "id": "naze-5",
+ "checked": "2026-12-21",
+ "founded": {
+  "year": 1951,
+  "era": "昭和26年"
+ },
+ "intro": {
+  "ja": "1951年、奄美がまだアメリカの統治下にあった時代に、名瀬の山すそで創業した蔵元です。1つ540Lの大甕32個だけを使い、すべての焼酎をかめで仕込んでいます。造り方の都合で量は多くありませんが、代表銘柄「龍宮」のほか、黒糖の産地を変えた銘柄も造っています。予約制の蔵見学もあります。"
+ },
+ "craft": {
+  "ja": [
+   "仕込みはすべてかめで行います。1つ540Lの大甕32個を使い、甕にすみついた蔵付きの酵母とともに酒を育てます。",
+   "まず米こうじで約1週間かけて酒母をつくり、そこへ溶かした黒糖を加えて、さらに2週間ほどもろみを発酵させます。",
+   "銘柄によって黒糖の産地を使い分けています。「龍宮」などは雨の少ない波照間島や多良間島などの黒糖、「まーらん舟」は雨の多い徳之島の黒糖です。",
+   "蒸留した直後の原酒はアルコール39〜44%。手入れを続けながら貯蔵します。"
+  ]
+ },
+ "sources": [
+  {
+   "title": "富田酒造場 公式サイト「富田酒造場」",
+   "url": "https://www.kokuto-ryugu.co.jp/tomitashuzojo/"
+  },
+  {
+   "title": "富田酒造場 公式サイト「黒糖焼酎の話」",
+   "url": "https://www.kokuto-ryugu.co.jp/kokutoshochu/"
+  },
+  {
+   "title": "富田酒造場 公式サイト「見学・購入について」",
+   "url": "https://www.kokuto-ryugu.co.jp/information/"
+  },
+  {
+   "title": "富田酒造場 公式オンラインショップ「トップページ」",
+   "url": "https://tomitashuzojo.kurakara.jp/"
+  }
+ ],
+ "products": [
+  {
+   "id": "ryugu",
+   "name": {
+    "ja": "龍宮"
+   },
+   "kana": "りゅうぐう",
+   "photo": {
+    "src": "assets/photos/sake-p-naze-5-ryugu.webp",
+    "w": 480,
+    "h": 480,
+    "page": "https://tomitashuzojo.kurakara.jp/product/%e9%be%8d%e5%ae%ae/",
+    "credit": {
+     "ja": "富田酒造場 公式オンラインショップ"
+    }
+   },
+   "desc": {
+    "ja": "富田酒造場の代表銘柄です。波照間島や多良間島など沖縄の黒糖と国産米の米こうじを、黒麹を使ってかめで仕込みます。炒ったナッツを思わせる香ばしさとミネラル感のある甘い風味があり、全体にドライで後味のキレがよいと紹介しています。"
+   },
+   "abv": 30,
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 900
+    }
+   ],
+   "url": "https://www.kokuto-ryugu.co.jp/product/%e9%be%8d%e5%ae%ae30%e5%ba%a6/",
+   "sources": [
+    {
+     "title": "富田酒造場 公式サイト「龍宮30度」",
+     "url": "https://www.kokuto-ryugu.co.jp/product/%e9%be%8d%e5%ae%ae30%e5%ba%a6/"
+    },
+    {
+     "title": "富田酒造場 公式オンラインショップ「龍宮」",
+     "url": "https://tomitashuzojo.kurakara.jp/product/%e9%be%8d%e5%ae%ae/"
+    },
+    {
+     "title": "富田酒造場 公式サイト「黒糖焼酎の話」",
+     "url": "https://www.kokuto-ryugu.co.jp/kokutoshochu/"
+    },
+    {
+     "title": "富田酒造場 公式オンラインショップ「まーらん舟 33度 黒麹 2025」",
+     "url": "https://tomitashuzojo.kurakara.jp/product/%e3%81%be%e3%83%bc%e3%82%89%e3%82%93%e8%88%9f33%e5%ba%a6-%e9%bb%92%e9%ba%b9/"
+    }
+   ]
+  },
+  {
+   "id": "maransen",
+   "name": {
+    "ja": "まーらん舟"
+   },
+   "photo": {
+    "src": "assets/photos/sake-p-naze-5-maransen.webp",
+    "w": 360,
+    "h": 480,
+    "page": "https://www.kokuto-ryugu.co.jp/product/%e3%81%be%e3%83%bc%e3%82%89%e3%82%93%e8%88%9f25%e5%ba%a6/",
+    "credit": {
+     "ja": "富田酒造場 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "創業者のふるさとである徳之島の黒糖で仕込む銘柄です。雨の多い徳之島の黒糖はやわらかな甘さを持ち、とろりとした上品なうま味の焼酎になると蔵は説明しています。25度のほか、33度や無濾過の原酒もあります。"
+   },
+   "abv": 25,
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 720
+    }
+   ],
+   "url": "https://www.kokuto-ryugu.co.jp/product/%e3%81%be%e3%83%bc%e3%82%89%e3%82%93%e8%88%9f25%e5%ba%a6/",
+   "sources": [
+    {
+     "title": "富田酒造場 公式サイト「まーらん舟25度」",
+     "url": "https://www.kokuto-ryugu.co.jp/product/%e3%81%be%e3%83%bc%e3%82%89%e3%82%93%e8%88%9f25%e5%ba%a6/"
+    },
+    {
+     "title": "富田酒造場 公式サイト「まーらん舟33度」",
+     "url": "https://www.kokuto-ryugu.co.jp/product/%e3%81%be%e3%83%bc%e3%82%89%e3%82%93%e8%88%9f33%e5%ba%a6/"
+    },
+    {
+     "title": "富田酒造場 公式サイト「黒糖焼酎の話」",
+     "url": "https://www.kokuto-ryugu.co.jp/kokutoshochu/"
+    },
+    {
+     "title": "富田酒造場 公式オンラインショップ「まーらん舟 25度」",
+     "url": "https://tomitashuzojo.kurakara.jp/product/%e3%81%be%e3%83%bc%e3%82%89%e3%82%93%e8%88%9f-25%e5%ba%a6/"
+    }
+   ]
+  },
+  {
+   "id": "kamejikomi",
+   "name": {
+    "ja": "かめ仕込"
+   },
+   "photo": {
+    "src": "assets/photos/sake-p-naze-5-kamejikomi.webp",
+    "w": 360,
+    "h": 480,
+    "page": "https://www.kokuto-ryugu.co.jp/product/%e3%81%8b%e3%82%81%e4%bb%95%e8%be%bc/",
+    "credit": {
+     "ja": "富田酒造場 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "「龍宮」を40度で仕上げた銘柄です。30度の龍宮より味が濃く、どっしりとした重みがあり、米こうじと沖縄の黒糖による甘い香りがほのかに立ちます。度数が高いわりに、のど越しはシャープだと紹介しています。"
+   },
+   "abv": 40,
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    }
+   ],
+   "url": "https://www.kokuto-ryugu.co.jp/product/%e3%81%8b%e3%82%81%e4%bb%95%e8%be%bc/",
+   "sources": [
+    {
+     "title": "富田酒造場 公式サイト「かめ仕込」",
+     "url": "https://www.kokuto-ryugu.co.jp/product/%e3%81%8b%e3%82%81%e4%bb%95%e8%be%bc/"
+    },
+    {
+     "title": "富田酒造場 公式オンラインショップ「龍宮 かめ仕込み」",
+     "url": "https://tomitashuzojo.kurakara.jp/product/%e9%be%8d%e5%ae%ae-%e3%81%8b%e3%82%81%e4%bb%95%e8%be%bc%e3%81%bf/"
+    }
+   ]
+  }
+ ]
+}

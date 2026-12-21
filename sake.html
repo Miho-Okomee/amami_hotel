@@ -58,6 +58,9 @@
         <figure class="detail-photo" id="detail-photo" hidden></figure>
         <div id="detail-head"></div>
       </div>
+      <!-- 酒蔵の紹介と代表銘柄（データのある蔵だけ。詳細を開いたときに読み込む） -->
+      <section class="info sg-sec" id="sg-about" aria-labelledby="sg-about-t" hidden></section>
+      <section class="info sg-sec" id="sg-products" aria-labelledby="sg-products-t" hidden></section>
       <section class="info" aria-labelledby="info-title">
         <h2 class="d-h2" id="info-title">くわしい情報</h2>
         <dl class="info-grid" id="info-grid"></dl>
@@ -72,6 +75,12 @@
         <div class="r-list near-list" id="nearby"></div>
       </section>
     </article>
+  </section>
+
+  <!-- ===== 銘柄の紹介 ===== -->
+  <section id="view-product" hidden>
+    <div class="s-in d-back"><a class="back-link" id="p-back" href="#/"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg><span id="p-back-t">酒蔵にもどる</span></a></div>
+    <article class="inner detail sp-page" id="sp-page"></article>
   </section>
 
 </main>

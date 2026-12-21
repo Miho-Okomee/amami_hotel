@@ -1,0 +1,39 @@
+{
+ "id": "tatsugo-1",
+ "checked": "2026-12-21",
+ "founded": { "year": 1970, "era": "昭和45年" },
+ "intro": { "ja": "1970年に創業し、1982年に龍郷町へ移った蔵元です。移った理由は、島でいちばんおいしいといわれる「じょうごの川」の水。地下120mからくみ上げたその水と奄美大島産の黒糖だけで仕込み、2年以上ねかせてから出荷しています。" },
+ "craft": {
+  "ja": [
+   "黒糖は奄美大島産だけ。島の製糖工場と同じグループの会社で、毎年の黒糖を確保しやすい強みがあります。",
+   "仕込み水は、地下120mからくみ上げる天然の地下水です。",
+   "2年以上貯蔵した焼酎だけを出荷します。長いものは約7年ねかせます。",
+   "常圧蒸留と減圧蒸留の2つの方法で造り分けています。"
+  ]
+ },
+ "sources": [
+  { "title": "奄美大島酒造 公式サイト「黒糖焼酎の歴史・会社沿革」", "url": "http://www.jougo.co.jp/rekishi.html" },
+  { "title": "奄美大島酒造 公式サイト「こだわり」", "url": "http://www.jougo.co.jp/kodawari.html" },
+  { "title": "奄美大島酒造 公式サイト「製法」", "url": "http://www.jougo.co.jp/seihou.html" }
+ ],
+ "products": [
+  {
+   "id": "jougo",
+   "name": { "ja": "じょうご" },
+   "kana": "じょうご",
+   "en": "JOUGO",
+   "photo": { "src": "assets/photos/sake-p-tatsugo-1-jougo.webp", "w": 160, "h": 480, "page": "http://www.jougo.co.jp/jougo.html", "credit": { "ja": "奄美大島酒造 公式サイト" } },
+   "desc": { "ja": "仕込み水「じょうごの川」の名前をつけた、減圧蒸留の黒糖焼酎です。1998年に発売。南国の果物を思わせる香りに、黒糖のほのかな甘い香りが重なります。口に含むとやわらかく、すっきりとした飲み心地です。" },
+   "abv": 25,
+   "distill": "vacuum",
+   "ingredients": ["kokuto", "ricekoji"],
+   "sizes": [ { "ml": 1800 }, { "ml": 900 }, { "ml": 720 }, { "ml": 1800, "pack": "carton" } ],
+   "since": 1998,
+   "url": "http://www.jougo.co.jp/jougo.html",
+   "sources": [
+    { "title": "奄美大島酒造 公式サイト「じょうご」", "url": "http://www.jougo.co.jp/jougo.html" },
+    { "title": "奄美大島酒造 公式サイト「黒糖焼酎の歴史・会社沿革」", "url": "http://www.jougo.co.jp/rekishi.html" }
+   ]
+  }
+ ]
+}
