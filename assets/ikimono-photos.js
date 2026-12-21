@@ -184,5 +184,15 @@ window.IKIMONO_PHOTOS = {
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
   "via": "iNaturalist"
+ },
+ "iboimori": {
+  "src": "assets/photos/iki-iboimori.jpg",
+  "orig": "https://inaturalist-open-data.s3.amazonaws.com/photos/98196744/large.jpg",
+  "page": "https://www.inaturalist.org/observations/61370799",
+  "artist": "B. P. White",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+  "via": "iNaturalist",
+  "note": "沖縄島で撮影（奄美のものを別の種とする見方もある）"
  }
 };

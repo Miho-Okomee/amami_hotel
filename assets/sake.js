@@ -132,11 +132,10 @@
       '<p class="d-hours">' + icon('clock') + '<span>' + esc(tourShort(f)) + '</span></p>' +
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(f.tel) + '</span></a>' : '') +
-        '<a class="rc-btn rc-route" href="' + esc(CARD.routeUrl(itemOf(f))) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' +
         (FAV ? FAV.big('sake', f.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li>' + icon('pin') + '<span>' + esc(addrText(f)) + '</span></li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>WEBサイト：掲載なし</span></li>') +
@@ -144,7 +143,7 @@
       '<p class="detail-lead">' + esc(a.label) + (f.kind === '黒糖焼酎' ? 'で奄美黒糖焼酎を造っている蔵元です。' : 'で、黒糖焼酎をもとに' + esc(f.kind) + 'を造っている蔵元です。') + '見学や直売所の受付時間は変わることがあります。お出かけ前に、蔵元へ直接ご確認ください。</p>';
 
     $('info-grid').innerHTML =
-      infoRow('所在地', esc(addrText(f))) +
+      infoRow('所在地', '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
       infoRow('代表銘柄', flagship(f) ? esc(flagship(f)) : '掲載なし') +
       infoRow('主な銘柄', others.length ? esc(others.join('、')) : '—') +

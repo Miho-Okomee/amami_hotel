@@ -1,46 +1,12 @@
-/* 奄美大島 飲食店の写真（各店の公式サイト、または ホットペッパーグルメ・ぐるなび などのグルメ/旅行サイト、県や町の観光サイトの店舗ページより。お客さんが投稿した口コミ写真は使わない。掲載許可は運営者が確認）
+/* 奄美大島 飲食店の写真（各店の公式サイト、またはホテル・宿の公式サイトや予約サイトの店舗紹介より。お客さんが投稿した口コミ写真・ぐるなびやホットペッパーグルメの写真は使わない。「無断転載禁止」などの書きがあるサイトの写真は使わない。掲載許可は運営者が確認）
    src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス（公式サイトがhttpのみの店は assets/photos/ に保存）／page: 写真のあるページ／credit: 出典の表記／via: 一覧カードに出す出典名（無いときは「公式サイト」）*/
 window.EAT_PHOTOS = {
- "naze-1": {
-  "src": "assets/photos/eat-naze-1.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/98/87/P051449887/P051449887_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004723519/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-3": {
-  "src": "assets/photos/eat-naze-3.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/46/52/P051644652/P051644652_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004410003/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-4": {
-  "src": "assets/photos/eat-naze-4.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/49/35/P051644935/P051644935_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ001295333/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
  "naze-6": {
   "src": "assets/photos/eat-naze-6.jpg",
   "orig": "https://www.amami-nazemachi.com/wp-content/uploads/2025/07/07645AFCAD9E66DCAC7FCC964B9BA06A51E2C514.jpeg",
   "page": "https://www.amami-nazemachi.com/shops/16119/",
   "credit": "奄美なぜまち商店街",
   "via": "奄美なぜまち商店街"
- },
- "naze-7": {
-  "src": "assets/photos/eat-naze-7.jpg",
-  "orig": "https://cheesecake-nico.com/cdn/shop/files/DSC09406.jpg?v=1779602445&width=1946",
-  "page": "https://cheesecake-nico.com/",
-  "credit": "CHEESECAKE NICO 公式サイト"
- },
- "naze-10": {
-  "src": "assets/photos/eat-naze-10.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/94/76/P022209476/P022209476_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ000971530/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
  },
  "naze-11": {
   "src": "assets/photos/eat-naze-11.jpg",
@@ -53,13 +19,6 @@ window.EAT_PHOTOS = {
   "orig": "https://mukumuku.sankansya.com/wp-content/uploads/2020/09/bread-001-1024x683.jpg",
   "page": "https://mukumuku.sankansya.com/",
   "credit": "夢来夢来 むくむく 公式サイト"
- },
- "naze-15": {
-  "src": "assets/photos/eat-naze-15.jpg",
-  "orig": "https://www.kagoshima-kankou.com/storage/tourism_attractions/70104/responsive_images/cKhBWa9V1SEaELoYtx3zZPAZIdED50onjT01fZN8__1580_1185.jpg",
-  "page": "https://www.kagoshima-kankou.com/guide/70104",
-  "credit": "鹿児島県観光サイト「かごしまの旅」",
-  "via": "鹿児島県観光サイト「かごしまの旅」"
  },
  "naze-16": {
   "src": "assets/photos/eat-naze-16.jpg",
@@ -79,27 +38,6 @@ window.EAT_PHOTOS = {
   "orig": "https://static.wixstatic.com/media/b14abb_1d573cb7bfd248fca7a20a862278e60c~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80,enc_avif,quality_auto/b14abb_1d573cb7bfd248fca7a20a862278e60c~mv2.jpg",
   "page": "https://www.amami-kanko-hotel.com/",
   "credit": "奄美観光ホテル 公式サイト"
- },
- "naze-20": {
-  "src": "assets/photos/eat-naze-20.jpg",
-  "orig": "https://poiend-pctr.c.yimg.jp/RbvIgEqcLh0WnvgGGwVVgTznkURkbN_CqctDurJdF3SE2Tt2BA95qvTCnx6UXj2ufpe4wXaQUkUak9smI3XtftD_XQrw-TSBvrY7geyDz1I0WBOjb-85BtKK9p_MM7XoISBScoMgA_DF0ZqUL0nET2NWCaWN_woD4R_hODfqban2GMMXxxP5ETNIb-FxJm5NYVXiWsdt2Ec8ZmEXPm6kBemRzMnlS2MRjuZaSq3xPWD2EsWIjSgYWuFAZpKS4Ufpvo7x7nNWfp7nRmDD6l2LMxWCMNN7QR1FNSB8lGF8auQ=",
-  "page": "https://map.yahoo.co.jp/v3/place/bp7Y6QcRIlg/menu",
-  "credit": "Yahoo!マップ",
-  "via": "Yahoo!マップ"
- },
- "naze-21": {
-  "src": "assets/photos/eat-naze-21.jpg",
-  "orig": "https://rimage.gnst.jp/rest/img/dk1kegd70000/s_0n5c.jpg",
-  "page": "https://r.gnavi.co.jp/dk1kegd70000/",
-  "credit": "ぐるなび",
-  "via": "ぐるなび"
- },
- "naze-22": {
-  "src": "assets/photos/eat-naze-22.jpg",
-  "orig": "https://c-mr.gnst.jp/cont/menu_image/bd/1f/4600869_l.jpeg",
-  "page": "https://r.gnavi.co.jp/kbywg71j0000/",
-  "credit": "ぐるなび",
-  "via": "ぐるなび"
  },
  "naze-25": {
   "src": "assets/photos/eat-naze-25.jpg",
@@ -128,34 +66,6 @@ window.EAT_PHOTOS = {
   "credit": "里の曙（町田酒造）",
   "via": "里の曙（町田酒造）"
  },
- "naze-29": {
-  "src": "assets/photos/eat-naze-29.jpg",
-  "orig": "https://rimage.gnst.jp/rest/img/3a0bw8th0000/s_0n5d.jpg",
-  "page": "https://r.gnavi.co.jp/3a0bw8th0000/",
-  "credit": "ぐるなび",
-  "via": "ぐるなび"
- },
- "naze-31": {
-  "src": "assets/photos/eat-naze-31.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/55/68/P030095568/P030095568_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003433151/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-32": {
-  "src": "assets/photos/eat-naze-32.jpg",
-  "orig": "https://www.pref.kagoshima.jp/ag07/ouen/images/131749_20261111185535-1.jpg",
-  "page": "https://www.pref.kagoshima.jp/ag07/ouen/567.html",
-  "credit": "鹿児島県 公式サイト",
-  "via": "鹿児島県"
- },
- "naze-33": {
-  "src": "assets/photos/eat-naze-33.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/23/03/P050532303/P050532303_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004634354/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
  "naze-34": {
   "src": "assets/photos/eat-naze-34.jpg",
   "orig": "https://satoake.jp/data2026/wp-content/uploads/2018/07/45fc89c9af3da6f785d7001143f04a12-1000x750.jpg",
@@ -177,56 +87,22 @@ window.EAT_PHOTOS = {
   "credit": "奄美なぜまち商店街",
   "via": "奄美なぜまち商店街"
  },
- "naze-37": {
-  "src": "assets/photos/eat-naze-37.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/12/44/P051511244/P051511244_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ000596204/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
  "naze-38": {
   "src": "assets/photos/eat-naze-38.jpg",
   "orig": "https://static.wixstatic.com/media/b14abb_559649f5d0714c5c8a04eefa363e1916~mv2.jpg/v1/fill/w_739,h_554,al_c,q_85,enc_avif,quality_auto/b14abb_559649f5d0714c5c8a04eefa363e1916~mv2.jpg",
   "page": "https://www.hokorashiya-amami.com/",
   "credit": "誇羅司屋 公式サイト"
  },
- "naze-40": {
-  "src": "assets/photos/eat-naze-40.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/18/20/P045081820/P045081820_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ000113936/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-44": {
-  "src": "assets/photos/eat-naze-44.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/55/36/P045505536/P045505536_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003916418/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
  "sumiyou-1": {
   "src": "assets/photos/eat-sumiyou-1.jpg",
   "page": "http://tsumugian.amamisp.net/",
   "credit": "奄美薬膳 つむぎ庵 公式サイト"
- },
- "sumiyou-2": {
-  "src": "assets/photos/eat-sumiyou-2.jpg",
-  "orig": "https://static.wixstatic.com/media/6d76ea_54065e9899d341c1987081b8073b1336f000.jpg/v1/fill/w_990,h_730,al_c,q_80/6d76ea_54065e9899d341c1987081b8073b1336f000.jpg",
-  "page": "https://www.mangrovepark.com/restaurant",
-  "credit": "黒潮の森 マングローブパーク 公式サイト"
  },
  "sumiyou-3": {
   "src": "assets/photos/eat-sumiyou-3.jpg",
   "orig": "https://mangroveamami.com/files/theme_configs/main_image_1.jpg",
   "page": "https://mangroveamami.com/",
   "credit": "マングローブ茶屋 公式サイト"
- },
- "kasari-1": {
-  "src": "assets/photos/eat-kasari-1.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/33/59/P038093359/P038093359_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ001276666/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
  },
  "kasari-5": {
   "src": "assets/photos/eat-kasari-5.jpg",
@@ -240,19 +116,6 @@ window.EAT_PHOTOS = {
   "page": "https://amamitabi.com/mishoran-cafe/",
   "credit": "奄美旅",
   "via": "奄美旅"
- },
- "kasari-7": {
-  "src": "assets/photos/eat-kasari-7.jpg",
-  "orig": "https://amamigyosho.com/wp-content/uploads/2026/06/%E3%82%A2%E3%83%9E%E3%83%9F%E3%82%B9%E3%82%BA%E3%83%A1%E3%83%80%E3%82%A4%E3%81%AE%E7%85%AE%E4%BB%98%E3%81%91-1024x768.png",
-  "page": "https://amamigyosho.com/",
-  "credit": "奄美魚匠 公式サイト"
- },
- "kasari-8": {
-  "src": "assets/photos/eat-kasari-8.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/76/36/P048367636/P048367636_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004470149/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
  },
  "kasari-9": {
   "src": "assets/photos/eat-kasari-9.jpg",
@@ -290,13 +153,6 @@ window.EAT_PHOTOS = {
   "page": "https://yado.e-akina.com/shima-syoku/",
   "credit": "あらば食堂（秋名・幾里） 公式サイト"
  },
- "tatsugo-4": {
-  "src": "assets/photos/eat-tatsugo-4.jpg",
-  "orig": "https://c-mr.gnst.jp/cont/menu_image/8d/68/839512_l.jpeg",
-  "page": "https://r.gnavi.co.jp/kdv30a020000/",
-  "credit": "ぐるなび",
-  "via": "ぐるなび"
- },
  "tatsugo-6": {
   "src": "assets/photos/eat-tatsugo-6.jpg",
   "orig": "https://shimatoufuya.jp/template/img/main4.jpg",
@@ -316,27 +172,6 @@ window.EAT_PHOTOS = {
   "page": "https://amamitabi.com/joyfull-amami-tatsugo/",
   "credit": "奄美旅",
   "via": "奄美旅"
- },
- "tatsugo-9": {
-  "src": "assets/photos/eat-tatsugo-9.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/90/78/P051159078/P051159078_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003671781/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "tatsugo-10": {
-  "src": "assets/photos/eat-tatsugo-10.jpg",
-  "orig": "https://image.ekiten.jp/shop/93240809/4002247_20190628123510.jpg?1to1_m",
-  "page": "https://www.ekiten.jp/shop_93240809/",
-  "credit": "エキテン",
-  "via": "エキテン"
- },
- "tatsugo-11": {
-  "src": "assets/photos/eat-tatsugo-11.jpg",
-  "orig": "https://www.kagoshima-kankou.com/storage/tourism_attractions/53257/responsive_images/ZU9kN6XhHkp41rHhDIJgLSLRv7dSjmjaoPsl4YJa__1756_1171.jpg",
-  "page": "https://www.kagoshima-kankou.com/guide/53257",
-  "credit": "鹿児島県観光サイト「かごしまの旅」",
-  "via": "鹿児島県観光サイト「かごしまの旅」"
  },
  "tatsugo-12": {
   "src": "assets/photos/eat-tatsugo-12.jpg",
@@ -377,33 +212,12 @@ window.EAT_PHOTOS = {
   "credit": "まるごと大和村",
   "via": "まるごと大和村"
  },
- "yamato-6": {
-  "src": "assets/photos/eat-yamato-6.jpg",
-  "orig": "https://feeljapan.net/kyushu/wp-content/uploads/sites/3/materiya7-1920x1281.jpg",
-  "page": "https://feeljapan.net/kyushu/article/2022-07-20-6795/",
-  "credit": "FEEL JAPAN",
-  "via": "FEEL JAPAN"
- },
  "yamato-8": {
   "src": "assets/photos/eat-yamato-8.jpg",
   "orig": "https://amami.org/wp-content/uploads/2022/06/%E5%85%AB%E5%AE%9D%E5%9C%9201.jpg",
   "page": "https://amami.org/sightseeing/%E5%85%AB%E6%96%B9%E5%9C%92",
   "credit": "まるごと大和村",
   "via": "まるごと大和村"
- },
- "uken-1": {
-  "src": "assets/photos/eat-uken-1.jpg",
-  "orig": "https://c-mr.gnst.jp/cont/menu_image/fc/54/2000046355_l.jpeg",
-  "page": "https://r.gnavi.co.jp/30dk7dwz0000/",
-  "credit": "ぐるなび",
-  "via": "ぐるなび"
- },
- "setouchi-1": {
-  "src": "assets/photos/eat-setouchi-1.jpg",
-  "orig": "https://www.kagoshima-kankou.com/storage/tourism_attractions/13194/responsive_images/KdHS8eODU80gbBVc6IhmOCwzh0NV2LRUmap2QqvA__1659_1107.jpg",
-  "page": "https://www.kagoshima-kankou.com/guide/13194",
-  "credit": "鹿児島県観光サイト「かごしまの旅」",
-  "via": "鹿児島県観光サイト「かごしまの旅」"
  },
  "setouchi-2": {
   "src": "assets/photos/eat-setouchi-2.jpg",
@@ -425,74 +239,11 @@ window.EAT_PHOTOS = {
   "page": "https://not-a.net/",
   "credit": "cafe&stay notA 公式サイト"
  },
- "setouchi-5": {
-  "src": "assets/photos/eat-setouchi-5.jpg",
-  "orig": "https://static.wixstatic.com/media/e4cb05_4bc88438cb1d4356bc778b659855d190~mv2.jpg/v1/fill/w_980,h_736,al_c,q_85/P1080608.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E9%A3%9F%E9%85%92%E6%88%BF%E3%80%80%E6%97%AC",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "setouchi-6": {
-  "src": "assets/photos/eat-setouchi-6.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_6a1a740a855e4103b664c44e1e8f18c0~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2_%E6%B8%A1%E9%80%A3TOP.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/juice",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
  "setouchi-7": {
   "src": "assets/photos/eat-setouchi-7.jpg",
   "orig": "https://www.ocha-fujien.com/images/mainvisualcafe.jpg",
   "page": "https://www.ocha-fujien.com/",
   "credit": "お茶のふじえん 公式サイト"
- },
- "setouchi-8": {
-  "src": "assets/photos/eat-setouchi-8.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_794265405fe94b83adda4d1577a30de4~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2_%E6%B8%A1%E9%80%A3TOP.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E3%81%9B%E3%81%A8%E3%81%86%E3%81%A1%E6%B5%B7%E3%81%AE%E9%A7%85%E3%80%80%E6%B5%B7%E5%8A%9B%EF%BC%88%E3%82%AB%E3%82%A4%E3%83%AA%E3%82%AD%EF%BC%89%EF%BC%881%E9%9A%8E%EF%BC%89",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "setouchi-9": {
-  "src": "assets/photos/eat-setouchi-9.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_673d81b2f50c4bf4b183c5434174b77a~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2_%E6%B8%A1%E9%80%A3TOP.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E4%B8%B8%E5%B1%8B%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "setouchi-10": {
-  "src": "assets/photos/eat-setouchi-10.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_5e5b983b07dc4a2e8709a42056ffa172~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85/tazuki.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E3%82%81%E3%81%97%E5%B1%8B-%E3%81%9F%E3%81%A5%E3%81%8D",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "setouchi-11": {
-  "src": "assets/photos/eat-setouchi-11.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_acabc8b00fe84602ad2c00b42576e0af~mv2.jpg/v1/fill/w_1111,h_625,al_c,q_85/we.anthrium1.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E5%89%B5%E4%BD%9C%E8%96%AC%E8%86%B3%E6%96%99%E7%90%86%E3%82%A2%E3%83%B3%E3%82%B9%E3%83%AA%E3%82%A6%E3%83%A0",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "setouchi-12": {
-  "src": "assets/photos/eat-setouchi-12.jpg",
-  "orig": "https://rimage.gnst.jp/rest/img/bzktgzuf0000/s_0n5e.jpg",
-  "page": "https://r.gnavi.co.jp/bzktgzuf0000/",
-  "credit": "ぐるなび",
-  "via": "ぐるなび"
- },
- "setouchi-14": {
-  "src": "assets/photos/eat-setouchi-14.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_9526809186b444e596f603ce2a4773b2~mv2.jpg/v1/fill/w_895,h_500,al_c,q_85/we.tasuke.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E5%B1%85%E9%85%92%E5%B1%8B%E5%A4%AA%E5%8A%A9",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "setouchi-15": {
-  "src": "assets/photos/eat-setouchi-15.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_194d08c7bdf24b94a814a992880ab059~mv2.jpg/v1/fill/w_895,h_500,al_c,q_85/we.rikki_.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E5%B1%85%E9%85%92%E5%B1%8B%E3%83%AA%E3%83%83%E3%82%AD%E3%83%BC",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
  },
  "setouchi-16": {
   "src": "assets/photos/eat-setouchi-16.jpg",
@@ -500,46 +251,11 @@ window.EAT_PHOTOS = {
   "page": "https://www.resonecchavilla.com/",
   "credit": "リゾネッチャヴィラin嘉鉄 公式サイト"
  },
- "setouchi-17": {
-  "src": "assets/photos/eat-setouchi-17.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_4415fd16637e48bda84dd7bd09606552~mv2.jpg/v1/fill/w_1596,h_1026,al_c,q_85/1719115448413.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E3%83%A8%E3%83%AB%E3%83%8E%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
  "rito-2": {
   "src": "assets/photos/eat-rito-2.jpg",
   "orig": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/1876544/8a4205e12914c0eab46e80820aaabeb8_29abc509ccd2e33b70a535b758c2df76.jpg?width=1200",
   "page": "https://kakeromateienkafe-77.amebaownd.com/",
   "credit": "庭園カフェ 公式サイト"
- },
- "rito-4": {
-  "src": "assets/photos/eat-rito-4.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_a007f3289f5544139919c094f4c63d23~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2_%E6%B8%A1%E9%80%A3TOP.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D%E3%83%BB%E5%AE%9A%E9%A3%9F-%E3%81%8B%E3%81%AA%E3%82%81%E3%81%A1%E3%82%83%E3%82%93",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "rito-5": {
-  "src": "assets/photos/eat-rito-5.jpg",
-  "orig": "https://www.tabirai.net/sightseeing/column/img/0009973/kiji2Img.jpg?uid=20261207105603",
-  "page": "https://www.tabirai.net/sightseeing/column/0009973.aspx",
-  "credit": "たびらい",
-  "via": "たびらい"
- },
- "rito-7": {
-  "src": "assets/photos/eat-rito-7.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_d9da10fad1cb4a9ba04ac38c86847074~mv2.jpg/v1/fill/w_542,h_532,al_c,q_80/tiki.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/tiki-cafe",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "rito-8": {
-  "src": "assets/photos/eat-rito-8.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_d87a78ca156548f68752617bdc44090a~mv2.jpg/v1/fill/w_895,h_500,al_c,q_85/hamanomise.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E3%81%AF%E3%81%BE%E3%81%AE%E3%81%8A%E5%BA%97",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
  },
  "rito-9": {
   "src": "assets/photos/eat-rito-9.jpg",
@@ -553,18 +269,284 @@ window.EAT_PHOTOS = {
   "page": "https://www.marsa-jam.com/",
   "credit": "marsa-jam 公式サイト"
  },
- "rito-11": {
-  "src": "assets/photos/eat-rito-11.jpg",
-  "orig": "https://www.tabirai.net/sightseeing/column/img/0009831/kiji1Img.jpg",
-  "page": "https://www.tabirai.net/sightseeing/column/0009831.aspx",
-  "credit": "たびらい",
-  "via": "たびらい"
- },
  "rito-12": {
   "src": "assets/photos/eat-rito-12.jpg",
   "orig": "https://www.kakeroma-welcome.com/wp-content/uploads/2016/12/soba.jpg",
   "page": "https://www.kakeroma-welcome.com/lunch/369.html",
   "credit": "加計呂麻島の観光情報サイト",
   "via": "加計呂麻島の観光情報サイト"
+ },
+ "naze-74": {
+  "src": "assets/photos/eat-naze-74.jpg",
+  "orig": "https://static.wixstatic.com/media/3805d5_a6f61287044540cf8067b0865b9389f1~mv2.jpg/v1/fit/w_960,h_720,q_90/3805d5_a6f61287044540cf8067b0865b9389f1~mv2.jpg",
+  "page": "https://www.sakesakanamiyagawa.com/",
+  "credit": "日本酒と肴 みや川 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-20": {
+  "src": "assets/photos/eat-tatsugo-20.jpg",
+  "orig": "https://ogachiunagi.com/wp-content/uploads/2023/12/IMG_3686.jpg",
+  "page": "https://ogachiunagi.com/",
+  "credit": "大勝うなぎ 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-22": {
+  "src": "assets/photos/eat-tatsugo-22.jpg",
+  "orig": "https://greenhill-amami.com/wp-content/gallery/cafe/IMG_1669.jpg",
+  "page": "https://greenhill-amami.com/cafe/",
+  "credit": "グリーンヒルサーフアンドカフェ 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-39": {
+  "src": "assets/photos/eat-tatsugo-39.jpg",
+  "orig": "https://static.wixstatic.com/media/8ca09f_c9b2343774074f52b7e23746e1f75d44~mv2.jpg",
+  "page": "https://www.amami-island-bbq-amarythm.com/",
+  "credit": "グリグリ 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-48": {
+  "src": "assets/photos/eat-tatsugo-48.jpg",
+  "orig": "https://images.squarespace-cdn.com/content/v1/62faf68d0669cb7394ac8e71/1717503010061-IF2LZ1FXYUN7J2KFANEC/image-asset.jpeg",
+  "page": "https://www.tebiro1732.com/about",
+  "credit": "Auberge Tebiro 1732 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-49": {
+  "src": "assets/photos/eat-tatsugo-49.jpg",
+  "orig": "https://cdn.goope.jp/181931/2605280932367z93_l.jpg",
+  "page": "https://r.goope.jp/unsourire2021/",
+  "credit": "アン スリール 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-50": {
+  "src": "assets/photos/eat-tatsugo-50.jpg",
+  "orig": "https://mare-blu.co.jp/mare-blu-wp/wp-content/themes/mare-blu/assets/images/home/restaurant_item_03.webp",
+  "page": "https://mare-blu.co.jp/",
+  "credit": "マーレ ブルー 公式サイト",
+  "via": "公式サイト"
+ },
+ "uken-9": {
+  "src": "assets/photos/eat-uken-9.jpg",
+  "orig": "https://mammasyokudo.com/wp-content/uploads/2025/06/37410441eda460ee06ed9e3f1df3840b.jpg",
+  "page": "https://mammasyokudo.com/",
+  "credit": "まんま食堂 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-18": {
+  "src": "assets/photos/eat-kasari-18.jpg",
+  "orig": "https://www.thidamoon.com/resources/images/2025_breakfast_01.jpg",
+  "page": "https://www.thidamoon.com/content/bistro",
+  "credit": "奄美リゾートホテル ティダムーン 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-284": {
+  "src": "assets/photos/eat-naze-284.jpg",
+  "orig": "https://www.newamami.com/restau_rant/01lunch.jpg",
+  "page": "https://www.newamami.com/restaurant.html",
+  "credit": "ホテルニュー奄美 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-296": {
+  "src": "assets/photos/eat-naze-296.jpg",
+  "orig": "https://yagijima.com/_astro/dish01.CMj_8k47_Zg9XAQ.webp",
+  "page": "https://yagijima.com/restaurant/",
+  "credit": "奄美山羊島ホテル 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-175": {
+  "src": "assets/photos/eat-naze-175.jpg",
+  "orig": "https://hotelsundays.com/amami/wp-content/uploads/2023/03/lunch-1.jpg",
+  "page": "https://hotelsundays.com/amami/restaurant/",
+  "credit": "ホテルサンデイズ奄美 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-15": {
+  "src": "assets/photos/eat-kasari-15.jpg",
+  "orig": "https://den-paku.com/wp-content/uploads/2024/06/06_2waters外観（昼）-1.jpg",
+  "page": "https://den-paku.com/eat_amami",
+  "credit": "伝泊（2 waters）公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-21": {
+  "src": "assets/photos/eat-kasari-21.jpg",
+  "orig": "https://kameg-amami.com/wp-content/uploads/2023/01/kame-g-okonomiyaki.webp",
+  "page": "https://kameg-amami.com/",
+  "credit": "カメG 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-49": {
+  "src": "assets/photos/eat-kasari-49.jpg",
+  "orig": "https://amamikakigori.com/_src/83686057/img20240724170849400589.jpg?v=1723516029857",
+  "page": "https://amamikakigori.com/",
+  "credit": "あまみのあまやどり 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-157": {
+  "src": "assets/photos/eat-naze-157.jpg",
+  "orig": "https://en-amami.com/cms/wp-content/themes/web_php/img/hero_03.webp",
+  "page": "https://en-amami.com/",
+  "credit": "en- amami 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-180": {
+  "src": "assets/photos/eat-naze-180.jpg",
+  "orig": "https://static.wixstatic.com/media/81adc9_68b77f5daf78412399023dd601929c59~mv2.jpg",
+  "page": "https://www.amami-cafe.com/",
+  "credit": "みしょれ～奄美Cafe 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-232": {
+  "src": "assets/photos/eat-naze-232.jpg",
+  "orig": "https://static.wixstatic.com/media/f8f73a_de5df9f54b034a95898e9cadd5fadeb3~mv2_d_2592_1936_s_2.jpg",
+  "page": "https://cafeceoljp.wixsite.com/cafeceol",
+  "credit": "CAFE CEOL 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-234": {
+  "src": "assets/photos/eat-naze-234.jpg",
+  "orig": "https://hanadanomiki.com/cdn/shop/files/IMG_4405.jpg?v=1677769247&width=1500",
+  "page": "https://hanadanomiki.com/",
+  "credit": "花田のミキ 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-301": {
+  "src": "assets/photos/eat-naze-301.jpg",
+  "orig": "http://www.amami-palm.co.jp/wp-content/uploads/2023/06/kitchenPALM01.jpg",
+  "page": "http://www.amami-palm.co.jp/",
+  "credit": "奄美ぐすく農産（キッチンパルム）公式サイト",
+  "via": "公式サイト"
+ },
+ "sumiyou-7": {
+  "src": "assets/photos/eat-sumiyou-7.jpg",
+  "orig": "https://img17.shop-pro.jp/PA01264/784/etc/shopfront02.jpg",
+  "page": "http://www.motoinouen.com/",
+  "credit": "元井農園 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-244": {
+  "src": "assets/photos/eat-naze-244.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_a0e405915d35417a9a944ef195d31dab~mv2.jpg",
+  "page": "https://ohama.marutani-amami.com/sunset-ohama",
+  "credit": "サンセット大浜 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-34": {
+  "src": "assets/photos/eat-kasari-34.jpg",
+  "orig": "https://almarumie.com/wp-content/uploads/2025/06/20250616_123634-scaled.jpg",
+  "page": "https://almarumie.com/",
+  "credit": "al mar（アルマール） 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-17": {
+  "src": "assets/photos/eat-setouchi-17.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/177493/origin/f7e50a22142f0a39e67ed02993524eb6638e985b.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/177493/gallery.html",
+  "credit": "楽天トラベル（奄美の民宿 ゲストハウス HUB a nice inn! の施設写真）",
+  "via": "楽天トラベル"
+ },
+ "naze-32": {
+  "src": "assets/photos/eat-naze-32.jpg",
+  "orig": "https://amami-lexton.nisikawa.net/restaurant/img/img_fac_main_trattoria.webp",
+  "page": "https://amami-lexton.nisikawa.net/restaurant/",
+  "credit": "ホテル・レクストン奄美 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-3": {
+  "src": "assets/photos/eat-naze-3.jpg",
+  "orig": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/59v1ge09/81776641/g5d6.jpg",
+  "page": "https://nominchusuisan.owst.jp/",
+  "credit": "呑みんちゅ水産 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-31": {
+  "src": "assets/photos/eat-naze-31.jpg",
+  "orig": "https://amami-norizo.com/wp-content/themes/food/assets/img/amamioshima/karakara2.png",
+  "page": "https://amami-norizo.com/amamioshima/",
+  "credit": "神戸唐唐亭 奄美大島店（株式会社徳蔵）公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-37": {
+  "src": "assets/photos/eat-naze-37.jpg",
+  "orig": "https://sanshoutei.com/wp-content/uploads/2018/10/topslide01.jpg",
+  "page": "https://sanshoutei.com/",
+  "credit": "うなぎ 三昌亭 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-40": {
+  "src": "assets/photos/eat-naze-40.jpg",
+  "orig": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/stytd4b0/42826565/ow7z.jpg",
+  "page": "https://wakadaisyo.owst.jp/",
+  "credit": "居酒屋 若大将 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-1": {
+  "src": "assets/photos/eat-kasari-1.jpg",
+  "orig": "http://basyayama-mura.com/images/restaurant04.jpg",
+  "page": "http://basyayama-mura.com/restaurant",
+  "credit": "ばしゃ山村 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-9": {
+  "src": "assets/photos/eat-tatsugo-9.jpg",
+  "orig": "https://cdn.r-corona.jp/prd.jln.r-corona.jp/assets/site_files/c4jdg3yq/1187001/to39.jpg",
+  "page": "https://hpdsp.jp/villayurimun/restaurant",
+  "credit": "ヴィラゆりむん 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-50": {
+  "src": "assets/photos/eat-naze-50.jpg",
+  "orig": "https://munkame.jp/wp/wp-content/uploads/2019/08/eyecatch560.jpg",
+  "page": "https://munkame.jp/",
+  "credit": "奄美大島料理 かめ 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-56": {
+  "src": "assets/photos/eat-naze-56.jpg",
+  "orig": "https://favy-tokyo.s3.ap-northeast-1.amazonaws.com/uploads/shop/background_image/3459/retina_DSC_4507.JPG",
+  "page": "http://kitchenbartegetege.favy.jp/",
+  "credit": "キッチンバー てげてげ 公式サイト（favy）",
+  "via": "公式サイト"
+ },
+ "kasari-53": {
+  "src": "assets/photos/eat-kasari-53.jpg",
+  "orig": "https://amami-lucky-uminoie.com/wp-content/uploads/2024/02/20240209-0003.webp",
+  "page": "https://amami-lucky-uminoie.com/",
+  "credit": "奄美ラッキー海の家 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-18": {
+  "src": "assets/photos/eat-tatsugo-18.jpg",
+  "orig": "https://mirucollection.com/jp/wp-content/themes/miru_jp/asset/img/hotels/amami/restaurants/pic_04.jpg",
+  "page": "https://mirucollection.com/jp/miru/amami/restaurants/",
+  "credit": "MIRU AMAMI（Miru Collection）公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-21": {
+  "src": "assets/photos/eat-naze-21.jpg",
+  "orig": "https://image.jimcdn.com/app/cms/image/transf/dimension=origxorig:format=jpg/path/s971a2ee802641ce5/image/i6c79d29cfda287f8/version/1542267798/image.jpg",
+  "page": "https://www.bigmarine.co.jp/meal",
+  "credit": "ホテル ビッグマリン奄美 公式サイト",
+  "via": "公式サイト"
+ },
+ "uken-1": {
+  "src": "assets/photos/eat-uken-1.jpg",
+  "orig": "https://yakeuchinoyado.jp/wp/wp-content/uploads/2024/02/20210714_142727-scaled-1.jpg",
+  "page": "https://yakeuchinoyado.jp/restaurant/",
+  "credit": "開運の郷 やけうちの宿 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-12": {
+  "src": "assets/photos/eat-setouchi-12.jpg",
+  "orig": "https://www.amami-sakana.com/images/shop.jpg",
+  "page": "https://www.amami-sakana.com/shop",
+  "credit": "島魚 あま海 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-3": {
+  "src": "assets/photos/eat-kasari-3.jpg",
+  "orig": "https://minatoya-amami.netlify.app/Picture/keihan2.png",
+  "page": "https://minatoya-amami.netlify.app/",
+  "credit": "みなとや 公式サイト",
+  "via": "公式サイト"
  }
 };

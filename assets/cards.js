@@ -1,4 +1,4 @@
-/* 宿・お店・観光・酒蔵のカード — さがす画面の一覧と、各詳細ページの「近くの〜」で同じ形を使う */
+/* 宿・お店・観光・酒蔵・レンタカーのカード — さがす画面の一覧と、各詳細ページの「近くの〜」で同じ形を使う */
 (function () {
   'use strict';
 
@@ -6,7 +6,7 @@
   // エリアの短い名前（カードに出す）
   var SHORT = { naze: '名瀬', kasari: '笠利', tatsugo: '龍郷', uken: '宇検', setouchi: '瀬戸内', sumiyou: '住用', yamato: '大和', rito: '加計呂麻ほか' };
   // 写真がないときに出す種類のアイコン
-  var IC = { stay: 'bed', eat: 'food', kanko: 'flag', sake: 'sake' };
+  var IC = { stay: 'bed', eat: 'food', kanko: 'flag', sake: 'sake', car: 'car' };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -31,15 +31,31 @@
     return 2 * R * Math.asin(Math.sqrt(h));
   }
 
-  // ［ルート］：番地まで分かる所は緯度経度、それ以外は名前と住所で Google マップの道案内を開く
+  // Google マップに渡す「施設名＋住所」。名前の（ ）書きは検索の邪魔になるので外す
+  function placeQ(it) { return String(it.addrQ || it.name || '').replace(/[（(][^）)]*[）)]/g, ' ').replace(/\s+/g, ' ').trim(); }
+  // ［ルート］：施設名＋住所で Google マップの道案内を開く（Google が知っている施設の場所へ。載っていなければ住所へ）
+  // こちらで住所から割り出した緯度経度は少しずれることがあるので、道案内のゴールには使わない
   function routeUrl(it) {
-    var dest = it.block ? it.lat + ',' + it.lng : it.addrQ;
-    return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(dest);
+    return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(placeQ(it));
+  }
+  // ［Googleマップ］：施設名＋住所で Google マップの検索を開く。Google に載っている施設なら、その施設のページ
+  // （口コミ・営業時間・予約サイトへのリンク）が出る
+  function placeUrl(it) {
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(placeQ(it));
+  }
+  var ADDR_TEXT = { gmap: 'Googleマップ', gmapAria: '{name}をGoogleマップで開く（口コミ・営業時間・予約）', route: 'ルート', routeAria: '{name}までのルート（Googleマップ）' };
+  // 住所のすぐ横に置くボタン2つ：［Googleマップ］［ルート］
+  function addrBtns(it, routeHref) {
+    return '<span class="addr-btns">' +
+      '<a class="rc-btn d-gmap" href="' + esc(placeUrl(it)) + '" target="_blank" rel="noopener" aria-label="' + esc(ADDR_TEXT.gmapAria.replace('{name}', it.name)) + '">' + icon('map') + '<span>' + esc(ADDR_TEXT.gmap).replace(/^Google/, 'Google<wbr>') + '</span></a>' +
+      '<a class="rc-btn rc-route d-route" href="' + esc(routeHref || routeUrl(it)) + '" target="_blank" rel="noopener" aria-label="' + esc(ADDR_TEXT.routeAria.replace('{name}', it.name)) + '">' + icon('nav') + esc(ADDR_TEXT.route) + '</a>' +
+      '</span>';
   }
 
 
   // dist：距離の文言（例「約1.2km」）。なければエリア名だけ
   // opt.meal：'lunch' / 'dinner' を渡すと、お店のカードにその時間帯の営業時間を大きく出す
+  // opt.extra：名前の下に足す1行（スタンプの状態など、ページごとの情報）
   function card(it, dist, opt) {
     var p = it.photo;
     var sub = opt && opt.meal && it.subMeal ? it.subMeal(opt.meal) : it.sub;
@@ -52,6 +68,7 @@
         '<h3 class="rc-name"><a href="' + esc(it.href) + '">' + esc(it.name) + '</a></h3>' +
         '<p class="rc-meta">' + icon('pin') + (dist ? '<b>' + esc(dist) + '</b><span class="rc-dot" aria-hidden="true">・</span>' : '') + '<span>' + esc(it.place) + '</span></p>' +
         sub +
+        (opt && opt.extra ? opt.extra : '') +
         (it.cat === 'stay'
           ? (it.price ? '<p class="rc-price"><b>' + esc(it.price) + '</b><small>／1泊・1名</small></p>' : '<p class="rc-price is-none">料金は宿に電話で確認</p>')
           : '') +
@@ -121,6 +138,44 @@
     return items;
   }
 
+  // 観光の［種類］：観光スポット7種・体験5種（自然体験は s.acts で 海あそび・カヌー・夜の生き物ガイド に振り分け）
+  var KANKO_KINDS = [
+    { key: 'sea', grp: 'spot', label: '海・ビーチ', ic: 'waves', cats: ['beach'] },
+    { key: 'view', grp: 'spot', label: '絶景・展望台・岬', ic: 'mountain', cats: ['viewpoint', 'cape'] },
+    { key: 'green', grp: 'spot', label: '森・滝', ic: 'trees', cats: ['forest', 'waterfall'] },
+    { key: 'history', grp: 'spot', label: '歴史・史跡', ic: 'scroll', cats: ['history'] },
+    { key: 'museum', grp: 'spot', label: '博物館・美術館', ic: 'landmark', cats: ['museum'] },
+    { key: 'village', grp: 'spot', label: '集落・並木', ic: 'houses', cats: ['village'] },
+    { key: 'park', grp: 'spot', label: '公園', ic: 'palm', cats: ['park'] },
+    { key: 'marine', grp: 'act', label: 'ダイビング・シュノーケル・海あそび', ic: 'fish2', acts: 'marine' },
+    { key: 'canoe', grp: 'act', label: 'カヌー・マングローブ', ic: 'boat', acts: 'canoe' },
+    { key: 'night', grp: 'act', label: '森・夜の生き物ガイド', ic: 'moon', acts: 'night' },
+    { key: 'dye', grp: 'act', label: '染め・織り', ic: 'drop', cats: ['dye'] },
+    { key: 'retreat', grp: 'act', label: 'リトリート', ic: 'lotus', cats: ['retreat'] }
+  ];
+  var KANKO_KIND_TEXT = { title: '種類', all: 'すべての種類', spot: '観光スポット', spotAll: '観光スポットすべて', act: '体験', actAll: '体験すべて' };
+  function kankoKinds(s) {
+    return KANKO_KINDS.filter(function (k) {
+      return k.cats ? k.cats.indexOf(s.cat) >= 0 : (s.acts || []).indexOf(k.acts) >= 0;
+    }).map(function (k) { return k.key; });
+  }
+  function kankoIsAct(s) { return s.cat === 'dye' || s.cat === 'retreat' || s.cat === 'nature'; }
+  // kind: 'all' | 'spot' | 'act' | 種類のkey。x は観光データ（s）でも、さがす画面の項目（it）でもよい
+  function kankoKindMatch(x, kind) {
+    if (!kind || kind === 'all') return true;
+    var act = x.cat === 'kanko' ? x.act : kankoIsAct(x);
+    if (kind === 'spot') return !act;
+    if (kind === 'act') return act;
+    var ks = x.cat === 'kanko' ? x.kinds : kankoKinds(x);
+    return ks.indexOf(kind) >= 0;
+  }
+  function kankoKindLabel(kind) {
+    if (kind === 'spot') return KANKO_KIND_TEXT.spot;
+    if (kind === 'act') return KANKO_KIND_TEXT.act;
+    var k = KANKO_KINDS.filter(function (x) { return x.key === kind; })[0];
+    return k ? k.label : '';
+  }
+
   // 観光
   function buildKanko() {
     var K = window.KANKO_DATA, P = window.KANKO_PHOTOS || {}, KA = {};
@@ -131,15 +186,15 @@
       var p = okPhoto(P[s.id]), c = K.cats[s.cat] || { label: '' };
       var info = s.fee && s.fee.length <= 14 ? s.fee : s.hours ? clip(s.hours, 26) : s.fee ? clip(s.fee, 26) : '';
       return {
-        cat: 'kanko', id: s.id, name: s.name, area: s.area, lat: s.lat, lng: s.lng, ord: i, act: isAct(s),
-        block: !s.addrNote, addrQ: s.name + ' ' + (s.addr || s.place || ''), tel: s.tel,
+        cat: 'kanko', id: s.id, name: s.name, area: s.area, lat: s.lat, lng: s.lng, ord: i, act: isAct(s), kinds: kankoKinds(s),
+        block: s.geoLevel ? s.geoLevel !== 'village' : !s.addrNote, addrQ: s.name + ' ' + (s.addr || s.place || ''), tel: s.tel,
         place: s.area === 'rito' ? '加計呂麻島' : SHORT[s.area], ph: s.area === 'rito' ? '加計呂麻' : SHORT[s.area],
         sub: '<p class="rc-sub"><span class="rc-tag' + (isAct(s) ? ' is-act' : '') + '">' + esc(c.label) + '</span>' +
           (isAct(s) && s.reserve ? '<span class="rc-note">要予約</span>' : '') +
           (info ? '<span class="rc-hours">' + icon(s.fee && s.fee.length <= 14 ? 'yen' : 'clock') + '<span>' + esc(info) + '</span></span>' : '') + '</p>',
         photo: p ? { src: p.src, credit: p.artist ? p.artist + '／' + (p.license || '') : (p.via || '公式サイト') + 'より' } : null,
         href: 'kanko.html#/spot/' + s.id, mapSub: [c.label, s.place].filter(Boolean).join('・'),
-        hay: norm([s.name, s.kana, s.place, s.addr, s.tel, c.label, typeLabel(s), KA[s.area] && KA[s.area].label, SHORT[s.area], s.kw, s.catch, '観光'].join(' '))
+        hay: norm([s.name, s.kana, s.yomi, s.place, s.addr, s.tel, c.label, typeLabel(s), kankoKinds(s).map(kankoKindLabel).join(' '), KA[s.area] && KA[s.area].label, SHORT[s.area], s.kw, s.catch, s.memo, '観光'].join(' '))
       };
     });
     if (FAV) FAV.register('kanko', function (id) {
@@ -176,6 +231,36 @@
   }
 
 
+  // レンタカー（言葉はここ。ほかの言語にするときはここを訳す）
+  var CAR_TEXT = { car: 'レンタカー', bike: 'バイク', both: '車・バイク', pickup: '空港送迎', hoursUnknown: '営業時間はお店へ', holiday: '定休：' };
+  var CAR_TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '加計呂麻島' };
+  function carKind(f) { return f.kind === 'bike' ? CAR_TEXT.bike : f.kind === 'car+bike' ? CAR_TEXT.both : CAR_TEXT.car; }
+  function buildCar() {
+    var C = window.CAR_DATA, P = window.CAR_PHOTOS || {};
+    var items = C.shops.map(function (f, i) {
+      var p = okPhoto(P[f.id]);
+      return {
+        cat: 'car', id: f.id, name: f.name, area: f.area, lat: f.lat, lng: f.lng, ord: i,
+        block: f.geoLevel === 'block', addrQ: f.name + ' ' + f.fullAddr, tel: f.tel,
+        place: f.area === 'rito' ? '加計呂麻島' : SHORT[f.area], ph: f.area === 'rito' ? '加計呂麻' : SHORT[f.area],
+        tg: { pickup: f.pickup === true },
+        sub: '<p class="rc-sub"><span class="rc-tag">' + esc(carKind(f)) + '</span>' +
+          (f.pickup === true ? '<span class="rc-note is-pick">' + icon('plane') + esc(CAR_TEXT.pickup) + '</span>' : '') + '</p>' +
+          '<p class="rc-sub"><span class="rc-hours">' + icon('clock') + '<span>' + (f.hours ? esc(clip(f.hours, 30)) : esc(CAR_TEXT.hoursUnknown)) +
+          (f.holiday ? '<span class="rc-hol">（' + esc(CAR_TEXT.holiday + clip(f.holiday, 12)) + '）</span>' : '') + '</span></span></p>',
+        photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
+        href: 'car.html#/car/' + f.id, mapSub: [carKind(f), f.pickup === true ? CAR_TEXT.pickup : '', f.hours ? clip(f.hours, 24) : ''].filter(Boolean).join('・'),
+        hay: norm([f.name, f.company, f.kana, f.fullAddr, f.addrNote, f.tel, carKind(f), f.pickup === true ? '空港送迎 空港' : '', CAR_TAB[f.area], SHORT[f.area], f.kw, 'レンタカー 車 くるま 借りる'].join(' '))
+      };
+    });
+    if (FAV) FAV.register('car', function (id) {
+      var f = C.shops.filter(function (x) { return x.id === id; })[0], p = f && okPhoto(P[f.id]);
+      return f && { name: f.name, sub: carKind(f) + '・' + CAR_TAB[f.area], img: p ? p.src : '', href: 'car.html#/car/' + f.id };
+    });
+    return items;
+  }
+
+
   // 近い順に n 件（自分は外す）。カードの「ここから約◯km」用
   function nearest(items, f, n) {
     return items.filter(function (it) { return it.id !== f.id; })
@@ -188,9 +273,11 @@
   }
 
   window.AmamiCard = {
-    card: card, routeUrl: routeUrl, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
-    build: { eat: buildEat, kanko: buildKanko, sake: buildSake },
+    card: card, routeUrl: routeUrl, placeUrl: placeUrl, addrBtns: addrBtns, ADDR_TEXT: ADDR_TEXT, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
+    build: { eat: buildEat, kanko: buildKanko, sake: buildSake, car: buildCar },
+    CAR_TEXT: CAR_TEXT, CAR_TAB: CAR_TAB, carKind: carKind,
     MEAL_TEXT: MEAL_TEXT,
-    GENRE_SHORT: GENRE_SHORT
+    GENRE_SHORT: GENRE_SHORT,
+    KANKO_KINDS: KANKO_KINDS, KANKO_KIND_TEXT: KANKO_KIND_TEXT, kankoKinds: kankoKinds, kankoKindMatch: kankoKindMatch, kankoKindLabel: kankoKindLabel
   };
 })();

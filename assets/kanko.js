@@ -23,6 +23,8 @@
   var CARD = window.AmamiCard, NAV = window.AmamiNav;
   var ITEMS = CARD ? CARD.build.kanko() : []; // 詳細の「近くのスポット」のカード用（さがす画面と同じ形）
   var KEY = 'amami-kanko-stamps-v1';
+  // スタンプラリーの対象（nostamp の場所は、位置が住所からの目安なので対象外。一覧と地図にだけ出す）
+  var RALLY = SP.filter(function (s) { return !s.nostamp; });
 
   /* ---------- helpers ---------- */
   function $(id) { return document.getElementById(id); }
@@ -69,12 +71,16 @@
   function catIcon(s) { return s.cat === 'dye' ? 'drop' : s.cat === 'retreat' ? 'lotus' : s.cat === 'nature' ? 'leaf' : 'flag'; }
   var FAV = window.AmamiFav || null;
   function typeLabel(s) { return isAct(s) ? '体験' : '観光スポット'; }
-  function dirUrl(s) { return 'https://www.google.com/maps/dir/?api=1&destination=' + s.lat + ',' + s.lng + '&travelmode=driving'; }
-  function gmaps(s) { return 'https://www.google.com/maps/search/?api=1&query=' + s.lat + ',' + s.lng; }
+  // 集落の中心あたりまでしか分からない場所は、座標ではなく名前と住所で地図を開く
+  function mapQ(s) { return s.geoLevel === 'village' ? encodeURIComponent(s.name + ' ' + (s.addr || s.place || '')) : s.lat + ',' + s.lng; }
+  // 道順：施設名＋住所で Google マップの道案内（ほかのページの［ルート］と同じ）
+  function dirUrl(s) { return CARD.routeUrl({ name: s.name, addrQ: s.name + ' ' + (s.addr || s.place || '') }) + '&travelmode=driving'; }
+  function gmaps(s) { return 'https://www.google.com/maps/search/?api=1&query=' + mapQ(s); }
+  function reserveShort(s) { return s.reserve === true ? '要予約' : s.reserve === false ? '予約なしでOK' : '予約はお店に確認'; }
 
   var HAY = new Map(SP.map(function (s) {
     var a = AREA[s.area], c = CAT[s.cat];
-    var txt = [s.name, s.kana, kata2hira(s.name), a.label, a.town, c.label, typeLabel(s), s.place, s.addr, s.catch, s.desc, s.tips, s.kw,
+    var txt = [s.name, s.kana, s.yomi, kata2hira(s.name), a.label, a.town, c.label, typeLabel(s), s.place, s.addr, s.catch, s.desc, s.tips, s.memo, s.kw,
       (s.menus || []).map(function (m) { return m.name; }).join(' ')].join(' ');
     return [s.id, norm(txt)];
   }));
@@ -122,8 +128,8 @@
     for (var i = 0; i < terms.length; i++) if (h.indexOf(terms[i]) === -1 && hk.indexOf(terms[i]) === -1) return false;
     return true;
   }
-  function matchesType(s) { return state.type === 'all' || (state.type === 'act') === isAct(s); }
-  function matchesSt(s) { return state.st === 'all' || (state.st === 'done') === !!stampOf(s); }
+  function matchesType(s) { return CARD.kankoKindMatch(s, state.type); }
+  function matchesSt(s) { return state.st === 'all' || (state.st === 'done' ? !!stampOf(s) : !s.nostamp && !stampOf(s)); }
   function byIndex(a, b) { return INDEX.get(a.id) - INDEX.get(b.id); }
   function byDistance() { return state.sort === 'distance' && state.here; }
   function sorted(list) {
@@ -138,7 +144,7 @@
   /* ---------- rally status ---------- */
   function renderStatus() {
     var p = totalPts(), L = levelOf(p), n = stampCount();
-    var spots = SP.filter(function (s) { return !isAct(s); }), acts = SP.filter(isAct);
+    var spots = RALLY.filter(function (s) { return !isAct(s); }), acts = RALLY.filter(isAct);
     var sDone = spots.filter(stampOf).length, aDone = acts.filter(stampOf).length;
     var pct = L.next ? Math.round((p - L.cur.min) / (L.next.min - L.cur.min) * 100) : 100;
     $('rally-status').innerHTML =
@@ -146,7 +152,7 @@
       '<div class="rally-level">' +
         '<span class="lv-badge" aria-hidden="true"><small>Lv.</small>' + L.lv + '</span>' +
         '<div class="lv-text"><p class="lv-label">あなたの称号</p><p class="lv-title">' + icon('crown') + esc(L.cur.title) + '</p>' +
-        '<p class="lv-pts"><b>' + p + '</b>pt　スタンプ ' + n + '／' + SP.length + '（観光スポット ' + sDone + '／' + spots.length + '・体験 ' + aDone + '／' + acts.length + '）</p></div>' +
+        '<p class="lv-pts"><b>' + p + '</b>pt　スタンプ ' + n + '／' + RALLY.length + '（観光スポット ' + sDone + '／' + spots.length + '・体験 ' + aDone + '／' + acts.length + '）</p></div>' +
       '</div>' +
       '<div class="lv-bar" role="progressbar" aria-label="次の称号までの進み具合" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><i style="width:' + pct + '%"></i></div>' +
       '<p class="lv-next">' + (L.next ? '次の称号「' + esc(L.next.title) + '」まで、あと<b>' + (L.next.min - p) + '</b>pt' : 'いちばん上の称号です。おめでとうございます！') + '</p>' +
@@ -175,7 +181,7 @@
   function needsBooking(s) { return (isAct(s) && s.reserve) || !!s.guide; }
   function candidates() {
     var withAct = $('guide-act').checked;
-    return SP.filter(function (s) { return !stampOf(s) && (withAct || !needsBooking(s)); })
+    return RALLY.filter(function (s) { return !stampOf(s) && (withAct || !needsBooking(s)); })
       .map(function (s) { return { s: s, d: km(state.here, s) }; })
       .sort(function (a, b) { return a.d - b.d || byIndex(a.s, b.s); });
   }
@@ -195,7 +201,7 @@
     }
     var list = candidates();
     if (!list.length) {
-      el.innerHTML = stampCount() === SP.length
+      el.innerHTML = stampCount() === RALLY.length
         ? '<p class="guide-msg done">' + icon('crown') + 'すべてのスポットでスタンプを押しました。奄美大島をめぐりつくしましたね！</p>'
         : '<p class="guide-msg">予約のいらないスポットは、すべてスタンプ済みです。「予約・ガイドが必要な場所も含める」にチェックすると、そうした場所も案内します。</p>';
       return;
@@ -206,7 +212,7 @@
         '<p class="guide-dist"><span class="gd-dir">' + esc(bearing(state.here, s)) + 'へ</span><b>' + esc(fmtKm(top.d)) + '</b><span class="gd-time">' + esc(travel(top.d)) + '（目安）</span></p>' +
         '<p class="tags"><span class="tag-cat">' + icon(catIcon(s)) + esc(c.label) + '</span><span class="tag-area">' + esc(a.label) + '</span><span class="tag-pt">+' + pts(s) + 'pt</span></p>' +
         '<h3 class="guide-name"><a href="#/spot/' + esc(s.id) + '">' + esc(s.name) + '</a></h3>' +
-        '<p class="guide-catch">' + esc(s.catch) + '</p>' +
+        (s.catch ? '<p class="guide-catch">' + esc(s.catch) + '</p>' : '') +
         (isAct(s) && s.reserve ? '<p class="guide-note">' + icon('alert') + 'この体験は予約が必要です。出かける前に申し込んでください。</p>' : '') +
         (s.guide ? '<p class="guide-note">' + icon('alert') + 'ここはガイドツアーでしか入れません。ツアーを予約してから出かけてください。</p>' : '') +
         (s.caution ? '<p class="guide-note">' + icon('alert') + esc(s.caution) + '</p>' : '') +
@@ -288,7 +294,7 @@
         : after.next ? '<p class="sd-next">次の称号「' + esc(after.next.title) + '」まで、あと' + (after.next.min - p) + 'pt</p>' : '') +
       creatureLinks(s) +
       '<div class="actions sd-actions">' +
-        (stampCount() < SP.length ? '<button type="button" class="btn" id="sd-next">' + icon('compass') + '次のスポットをさがす</button>' : '') +
+        (stampCount() < RALLY.length ? '<button type="button" class="btn" id="sd-next">' + icon('compass') + '次のスポットをさがす</button>' : '') +
         '<button type="button" class="btn ghost" id="sd-close">閉じる</button>' +
       '</div>';
     if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
@@ -314,7 +320,7 @@
 
   /* ---------- photos ---------- */
   var PHOTOS = window.KANKO_PHOTOS || {};
-  function photoOf(s) { var p = PHOTOS[s.id]; return p && (safeUrl(p.src) || /^assets\/photos\/kanko-[a-z-]+\.jpg$/.test(p.src)) ? p : null; }
+  function photoOf(s) { var p = PHOTOS[s.id]; return p && (safeUrl(p.src) || /^assets\/photos\/kanko-[a-z0-9-]+\.jpg$/.test(p.src)) ? p : null; }
   function cardPhoto(s) {
     var p = photoOf(s);
     return p ? '<img class="ph-img cv-photo" src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async">' +
@@ -348,16 +354,16 @@
         '<svg class="wave" viewBox="0 0 120 12" stroke-width="1.4"><use href="#i-wave"/></svg>' +
         cardPhoto(s) +
         (st ? stampMark(s, st, 'on-card') : '') +
-        '<span class="cv-no">+' + pts(s) + 'pt</span>' +
+        (s.nostamp ? '' : '<span class="cv-no">+' + pts(s) + 'pt</span>') +
       '</div>' +
       '<div class="card-body">' +
         '<p class="tags"><span class="tag-cat">' + icon(catIcon(s)) + esc(isAct(s) ? c.label : typeLabel(s)) + '</span><span class="tag-area">' + esc(a.label) + '</span></p>' +
         '<h3 class="card-name">' + esc(s.name) + '</h3>' +
-        '<p class="card-catch">' + esc(s.catch) + '</p>' +
+        (s.catch ? '<p class="card-catch">' + esc(s.catch) + '</p>' : '') +
         (extra || '') +
         '<p class="card-addr">' + icon('pin') + '<span>' + esc(s.place) + '</span></p>' +
-        '<div class="card-meta"><span class="card-st">' + (st ? icon('check') + 'スタンプ済み（' + fmtDate(st.at, true) + '）' : 'スタンプ：まだ') + '</span>' +
-          '<span>' + (s.caution ? '要確認' : isAct(s) ? (s.reserve ? '要予約' : '予約なしでOK') : (s.guide ? 'ガイド同行' : '')) + '</span></div>' +
+        '<div class="card-meta"><span class="card-st">' + (st ? icon('check') + 'スタンプ済み（' + fmtDate(st.at, true) + '）' : s.nostamp ? 'スタンプなし' : 'スタンプ：まだ') + '</span>' +
+          '<span>' + (s.caution ? '要確認' : isAct(s) ? reserveShort(s) : (s.guide ? 'ガイド同行' : '')) + '</span></div>' +
       '</div></a>';
   }
   function favCard(s, extra) { var h = card(s, extra); return FAV ? FAV.wrap(h, 'kanko', s.id, s.name) : h; }
@@ -366,58 +372,87 @@
     return s && { name: s.name, sub: typeLabel(s) + '・' + AREA[s.area].label, img: p ? p.src : '', href: 'kanko.html#/spot/' + s.id };
   });
 
-  /* ---------- list view ---------- */
-  function renderChips(countByArea, total, cType, cSt) {
-    var html = '<button type="button" class="chip" data-area="all" aria-pressed="' + (state.area === 'all') + '">全エリア ' + total + '</button>';
-    AREAS.forEach(function (a) {
-      html += '<button type="button" class="chip" data-area="' + a.key + '" aria-pressed="' + (state.area === a.key) + '">' + esc(a.label) + ' ' + (countByArea[a.key] || 0) + '</button>';
-    });
-    $('chips').innerHTML = html;
-    var k = [['all', 'すべて'], ['spot', '観光スポット ' + cType.spot], ['act', '体験 ' + cType.act]].map(function (x) {
-      return '<button type="button" class="chip genre" data-type="' + x[0] + '" aria-pressed="' + (state.type === x[0]) + '">' + x[1] + '</button>';
-    }).join('');
-    k += '<span class="chip-sep" aria-hidden="true"></span>';
-    k += [['all', 'スタンプ：すべて'], ['todo', 'まだのところ ' + cSt.todo], ['done', 'スタンプ済み ' + cSt.done]].map(function (x) {
-      return '<button type="button" class="chip genre st" data-st="' + x[0] + '" aria-pressed="' + (state.st === x[0]) + '">' + x[1] + '</button>';
-    }).join('');
-    $('kchips').innerHTML = k;
+  /* ---------- list view（さがす画面と同じ形：［並び替え▼］［エリア▼］［観光スポット］［体験］［スタンプ▼］と横長のカード） ---------- */
+  // 言葉（ほかの言語にするときはここを訳す。window.AMAMI_TEXT.kanko で上書きできる）
+  var TEXT = Object.assign({
+    sort: '並び替え', sortArea: 'エリア順', sortDist: '近い順', sortAreaLong: 'エリア順（北から）', sortDistLong: '近い順（現在地から）',
+    area: 'エリア', allAreas: 'すべてのエリア', spot: '観光スポット', act: '体験',
+    stamp: 'スタンプ', stAll: 'すべて', stTodo: 'まだのところ', stDone: 'スタンプ済み',
+    done: function (d) { return 'スタンプ済み（' + d + '）'; }, todo: function (p) { return 'スタンプ：まだ（+' + p + 'pt）'; }, nostamp: 'スタンプなし',
+    count: '件', more: function (n) { return 'もっと見る（あと' + n + '件）'; },
+    shownSome: function (t, n) { return t + '件中 ' + n + '件を表示しています'; }, shownAll: function (t) { return t + '件すべてを表示しています'; },
+    empty: '条件に合うスポットが見つかりませんでした。エリア・種類・キーワードを変えてお試しください。',
+    locating: '現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）', fallback: '（エリア順で表示しています）'
+  }, (window.AMAMI_TEXT || {}).kanko || {});
+  var SH = window.AmamiSheet;
+  var ITEM = new Map(ITEMS.map(function (it) { return [it.id, it]; }));
+  var PAGE = 20, shown = PAGE, lastList = [];
+  function areaShort(k) { var it = ITEMS.filter(function (x) { return x.area === k; })[0]; return it ? it.ph : (AREA[k] ? AREA[k].label : ''); }
+  function stampLine(s) {
+    var st = stampOf(s);
+    if (s.nostamp) return '<p class="rc-sub"><span class="rc-stamp is-none"><span>' + esc(TEXT.nostamp) + '</span></span></p>';
+    return '<p class="rc-sub"><span class="rc-stamp' + (st ? ' is-done' : '') + '">' + icon(st ? 'check' : 'stamp') +
+      '<span>' + esc(st ? TEXT.done(fmtDate(st.at, true)) : TEXT.todo(pts(s))) + '</span></span></p>';
   }
-  function block(title, n, cards) {
-    return '<section class="area-block">' +
-      '<div class="area-head"><h2>' + esc(title) + '</h2><span class="n">' + n + '件</span></div>' +
-      '<div class="grid">' + cards + '</div></section>';
+  function listCard(s) {
+    var it = ITEM.get(s.id);
+    if (!it) return favCard(s, distLine(s));
+    return CARD.card(it, byDistance() ? fmtKm(km(state.here, s)) : '', { extra: stampLine(s) });
+  }
+  function renderChips() {
+    var d = byDistance();
+    var html = SH.chip('k-sort-btn', 'sort', d ? TEXT.sortDist : TEXT.sortArea, d, TEXT.sort + '：' + (d ? TEXT.sortDistLong : TEXT.sortAreaLong)) +
+      SH.chip('k-area-btn', 'pin', state.area === 'all' ? TEXT.area : areaShort(state.area), state.area !== 'all', TEXT.area + '：' + (state.area === 'all' ? TEXT.allAreas : AREA[state.area].label)) +
+      SH.chip('k-kind-btn', kindIcon(state.type), state.type === 'all' ? KK.title : CARD.kankoKindLabel(state.type), state.type !== 'all', KK.title + '：' + (state.type === 'all' ? KK.all : CARD.kankoKindLabel(state.type))) +
+      SH.chip('k-st-btn', 'stamp', state.st === 'all' ? TEXT.stamp : state.st === 'todo' ? TEXT.stTodo : TEXT.stDone, state.st !== 'all', TEXT.stamp + '：' + (state.st === 'all' ? TEXT.stAll : state.st === 'todo' ? TEXT.stTodo : TEXT.stDone));
+    var box = $('s-chips'), ae = document.activeElement, sel = null;
+    if (ae && box.contains(ae)) sel = ae.id ? '#' + ae.id : ae.hasAttribute('data-kind') ? '[data-kind="' + ae.getAttribute('data-kind') + '"]' : null;
+    box.innerHTML = html;
+    var again = sel && box.querySelector(sel);
+    if (again) again.focus({ preventScroll: true });
+  }
+  function baseHit() {
+    var terms = queryTerms();
+    return SP.filter(function (s) { return matchesQuery(s, terms); });
+  }
+  function renderCount(n) {
+    var parts = [];
+    if (state.area !== 'all') parts.push(AREA[state.area].label);
+    if (state.type !== 'all') parts.push(CARD.kankoKindLabel(state.type));
+    if (state.st !== 'all') parts.push(state.st === 'todo' ? TEXT.stTodo : TEXT.stDone);
+    parts.push(byDistance() ? TEXT.sortDist : TEXT.sortArea);
+    $('s-count').innerHTML = '<b>' + n + '</b>' + esc(TEXT.count) + '<span>・' + esc(parts.join('・')) + '</span>';
+  }
+  function renderMore() {
+    var box = $('more-wrap');
+    if (!box) return;
+    var total = lastList.length, n = Math.min(shown, total), rest = total - n;
+    box.innerHTML = (rest > 0 ? '<button type="button" class="more-btn" id="more-btn">' + icon('down') + esc(TEXT.more(rest)) + '</button>' : '') +
+      '<p class="more-note">' + esc(rest > 0 ? TEXT.shownSome(total, n) : TEXT.shownAll(total)) + '</p>';
   }
   function renderList() {
-    var terms = queryTerms();
-    var hit = SP.filter(function (s) { return matchesQuery(s, terms); });
-    var base = hit.filter(function (s) { return matchesType(s) && matchesSt(s); });
-    var countByArea = {};
-    base.forEach(function (s) { countByArea[s.area] = (countByArea[s.area] || 0) + 1; });
-    var inArea = hit.filter(function (s) { return state.area === 'all' || s.area === state.area; });
-    var cType = { spot: 0, act: 0 }, cSt = { todo: 0, done: 0 };
-    inArea.filter(matchesSt).forEach(function (s) { cType[isAct(s) ? 'act' : 'spot']++; });
-    inArea.filter(matchesType).forEach(function (s) { cSt[stampOf(s) ? 'done' : 'todo']++; });
-    renderChips(countByArea, base.length, cType, cSt);
-
-    var list = sorted(base.filter(function (s) { return state.area === 'all' || s.area === state.area; }));
-    $('count').textContent = list.length;
-    var html = '';
-    if (!list.length) {
-      html = '<p class="empty">条件に合うスポットが見つかりませんでした。エリア・種類・キーワードを変えてお試しください。</p>';
-    } else if (AREA[state.area]) {
-      html = block(AREA[state.area].label + '（' + AREA[state.area].town + '）', list.length, list.map(function (s) { return favCard(s, distLine(s)); }).join(''));
-    } else if (byDistance()) {
-      html = block('現在地から近い順', list.length, list.map(function (s) { return favCard(s, distLine(s)); }).join(''));
-    } else {
-      AREAS.forEach(function (a) {
-        var rows = list.filter(function (s) { return s.area === a.key; });
-        if (!rows.length) return;
-        html += block(a.label + '（' + a.town + '）', rows.length, rows.map(function (s) { return favCard(s); }).join(''));
-      });
-    }
-    $('results').innerHTML = html;
+    var list = sorted(baseHit().filter(function (s) {
+      return matchesType(s) && matchesSt(s) && (state.area === 'all' || s.area === state.area);
+    }));
+    lastList = list;
+    shown = Math.max(PAGE, Math.min(shown, list.length));
+    renderChips();
+    renderCount(list.length);
+    $('results').innerHTML = list.length
+      ? '<div class="r-list" id="r-list">' + list.slice(0, shown).map(listCard).join('') + '</div><div class="more-wrap" id="more-wrap"></div>'
+      : '<p class="empty">' + esc(TEXT.empty) + '</p>';
+    renderMore();
     updateAllMap(list);
   }
+  function showMore() {
+    var from = Math.min(shown, lastList.length);
+    shown = Math.min(lastList.length, from + PAGE);
+    var grid = $('r-list');
+    if (!grid) return;
+    grid.insertAdjacentHTML('beforeend', lastList.slice(from, shown).map(listCard).join(''));
+    renderMore();
+  }
+  function resetShown() { shown = PAGE; }
 
   /* ---------- maps ---------- */
   var hasLeaflet = typeof window.L !== 'undefined';
@@ -435,7 +470,7 @@
   }
   function popup(s) {
     var st = stampOf(s);
-    return '<div class="pop-name">' + esc(s.name) + '</div><div class="pop-sub">' + esc(CAT[s.cat].label) + '・' + (st ? 'スタンプ済み' : '+' + pts(s) + 'pt') + '</div>' +
+    return '<div class="pop-name">' + esc(s.name) + '</div><div class="pop-sub">' + esc(CAT[s.cat].label) + (s.nostamp ? '' : '・' + (st ? 'スタンプ済み' : '+' + pts(s) + 'pt')) + '</div>' +
       '<a class="pop-link" href="#/spot/' + esc(s.id) + '">詳しく見る ›</a>';
   }
   function updateAllMap(list) {
@@ -485,17 +520,18 @@
         .addTo(detailNear);
     });
     if (detailMain) detailMain.remove();
-    if (detailCircle) detailCircle.remove();
-    detailCircle = L.circle([s.lat, s.lng], { radius: radius(s), color: '#C94F3D', weight: 1.5, fillColor: '#C94F3D', fillOpacity: 0.08, interactive: false }).addTo(detailMap);
+    if (detailCircle) { detailCircle.remove(); detailCircle = null; }
+    if (!s.nostamp) detailCircle = L.circle([s.lat, s.lng], { radius: radius(s), color: '#C94F3D', weight: 1.5, fillColor: '#C94F3D', fillOpacity: 0.08, interactive: false }).addTo(detailMap);
     detailMain = L.marker([s.lat, s.lng], { icon: L.divIcon({ className: 'pin-icon', html: '<span class="pin main"></span>', iconSize: [32, 32], iconAnchor: [16, 38], popupAnchor: [0, -34] }), title: s.name, alt: s.name, zIndexOffset: 1000 })
       .bindPopup('<div class="pop-name">' + esc(s.name) + '</div><a class="pop-link" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">Googleマップで道順を見る ›</a>')
       .addTo(detailMap);
-    detailMap.setView([s.lat, s.lng], 15);
+    detailMap.setView([s.lat, s.lng], s.geoLevel === 'village' ? 14 : 15);
   }
 
   /* ---------- detail view ---------- */
   function infoRow(label, html) { return '<div class="info-row"><dt>' + label + '</dt><dd>' + html + '</dd></div>'; }
   function stampPanel(s) {
+    if (s.nostamp) return '<div class="stamp-panel is-none"><p class="sp-sub">ここはスタンプラリーの対象外です（場所が住所から割り出した目安のため）。</p></div>';
     var st = stampOf(s);
     if (st) {
       return '<div class="stamp-panel done">' + stampMark(s, st, 'mid') +
@@ -516,44 +552,49 @@
   function renderDetail(s) {
     var c = CAT[s.cat], a = AREA[s.area];
     var url = safeUrl(s.url);
+    var srcHit = url && (s.src || []).filter(function (x) { return x.url === s.url; })[0];
+    var webLabel = srcHit && srcHit.name !== '公式サイト' ? srcHit.name + 'の紹介ページ' : isAct(s) ? '予約・詳細ページ' : '公式ページ';
     $('detail-head').innerHTML =
       '<p class="d-kind">' + icon(catIcon(s)) + esc(typeLabel(s) + '・' + c.label) + '<span class="d-sep" aria-hidden="true">｜</span><a href="#/area/' + esc(s.area) + '">' + esc(a.label) + '</a></p>' +
       '<h1 class="detail-name">' + esc(s.name) + '</h1>' +
       (s.kana ? '<p class="detail-kana">' + esc(s.kana) + '</p>' : '') +
-      '<p class="d-catch">' + esc(s.catch) + '</p>' +
+      (s.catch ? '<p class="d-catch">' + esc(s.catch) + '</p>' : '') +
       '<div class="d-acts">' +
         (s.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(s.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(s.tel) + '</span></a>' : '') +
-        '<a class="rc-btn rc-route" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' +
         (FAV ? FAV.big('kanko', s.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li>' + icon('pin') + '<span>' + esc(s.addr || s.place) + '</span></li>' +
-        (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + (isAct(s) ? '予約・詳細ページ' : '公式ページ') + '</a></li>' : '') +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: s.name, addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</li>' +
+        (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(webLabel) + '</a></li>' : '') +
         (s.guide ? '<li>' + icon('alert') + '<span>' + esc(s.guide) + '</span></li>' : '') +
         (s.caution ? '<li class="caution">' + icon('alert') + '<span>' + esc(s.caution) + '</span></li>' : '') +
       '</ul>' +
-      '<p class="detail-lead">' + esc(s.desc) + '</p>' +
+      (s.desc ? '<p class="detail-lead">' + esc(s.desc) + '</p>' : '') +
       stampPanel(s);
 
     var rows =
       infoRow('種類', esc(typeLabel(s) + '（' + c.label + '）')) +
       infoRow('エリア', '<a href="#/area/' + esc(s.area) + '">' + esc(a.label + '（' + a.town + '）') + '</a>') +
-      infoRow('所在地', esc(s.addr || s.place) + (s.addrNote ? '<small>' + esc(s.addrNote) + '</small>' : ''));
+      infoRow('所在地', '<div class="addr-route"><span>' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: s.name, addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</div>' + (s.addrNote ? '<small>' + esc(s.addrNote) + '</small>' : ''));
     if (isAct(s)) {
-      rows += infoRow('体験メニュー', menusHtml(s) || '掲載なし') +
+      rows += (menusHtml(s) || !s.fee ? infoRow('体験メニュー', menusHtml(s) || '掲載なし') : '') +
+        (s.fee ? infoRow('料金', esc(s.fee)) : '') +
         infoRow('営業時間', esc(s.hours || '掲載なし')) +
-        infoRow('定休日', esc(s.closed || '掲載なし')) +
-        infoRow('予約', s.reserve ? '必要' + (s.reserveNote ? '<small>' + esc(s.reserveNote) + '</small>' : '') : '不要' + (s.reserveNote ? '<small>' + esc(s.reserveNote) + '</small>' : ''));
+        (s.closed || !s.src ? infoRow('定休日', esc(s.closed || '掲載なし')) : '') +
+        infoRow('予約', (s.reserve === true ? '必要' : s.reserve === false ? '不要' : 'お店にご確認ください') + (s.reserveNote ? '<small>' + esc(s.reserveNote) + '</small>' : ''));
     } else {
       if (s.hours) rows += infoRow('開いている時間', esc(s.hours));
       if (s.fee) rows += infoRow('料金', esc(s.fee));
     }
-    rows += infoRow('楽しみ方', esc(s.tips || '—')) +
-      infoRow('気をつけたいこと', s.rules && s.rules.length ? '<ul class="rule-list">' + s.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>' : '特になし') +
+    if (s.memo) rows += infoRow('見ごろ・メモ', esc(s.memo));
+    rows += (s.tips ? infoRow('楽しみ方', esc(s.tips)) : '') +
+      (s.rules && s.rules.length ? infoRow('気をつけたいこと', '<ul class="rule-list">' + s.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>') : '') +
       (s.tel ? infoRow('電話番号', '<a href="' + esc(telHref(s.tel)) + '">' + esc(s.tel) + '</a>') : '') +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(shortUrl(url)) + '</a>' : '掲載なし') +
-      infoRow('スタンプ', esc(s.stampSpot || 'スポット') + 'から、およそ' + radius(s) + 'm以内で押せます（' + pts(s) + 'pt）' + (s.asOf ? '' : '')) +
-      infoRow('地図', '<a href="' + esc(gmaps(s)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>ピンは' + esc(s.stampSpot || 'スポット') + 'の位置です（目安）</small>') +
+      infoRow('スタンプ', s.nostamp ? '対象外<small>場所が住所から割り出した目安のため</small>' : esc(s.stampSpot || 'スポット') + 'から、およそ' + radius(s) + 'm以内で押せます（' + pts(s) + 'pt）') +
+      infoRow('地図', '<a href="' + esc(gmaps(s)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' +
+        (s.nostamp ? (s.geoLevel === 'block' ? 'ピンは住所の番地付近です（目安）' : 'ピンは集落の中心あたりです（目安）') : 'ピンは' + esc(s.stampSpot || 'スポット') + 'の位置です（目安）') + '</small>') +
+      (s.src && s.src.length ? infoRow('情報の出どころ', s.src.map(function (x) { var u = safeUrl(x.url); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(x.name) + '</a>' : esc(x.name); }).join('<br>')) : '') +
       (s.asOf ? infoRow('情報の時点', esc(s.asOf) + '<small>料金や時間は変わることがあります。お出かけ前に公式ページでご確認ください。</small>') : '');
     $('info-grid').innerHTML = rows;
 
@@ -568,7 +609,9 @@
 
     var near = CARD.nearest(ITEMS, s, 6).map(function (x) { return { s: BY_ID.get(x.it.id), d: x.d }; });
     $('nearby').innerHTML = CARD.nearCards(ITEMS, s, 6);
-    $('detail-map-note').textContent = '赤い円の中がスタンプを押せる範囲（およそ' + radius(s) + 'm）です。小さな点は近くのスポットで、赤い点はスタンプ済みです。';
+    $('detail-map-note').textContent = s.nostamp
+      ? (s.geoLevel === 'block' ? 'ピンは住所の番地付近です（目安）。' : 'ピンは集落の中心あたりです（番地までは分かっていません）。正確な場所は「Googleマップで開く」でご確認ください。') + '小さな点は近くのスポットです。'
+      : '赤い円の中がスタンプを押せる範囲（およそ' + radius(s) + 'm）です。小さな点は近くのスポットで、赤い点はスタンプ済みです。';
     return near;
   }
 
@@ -588,7 +631,9 @@
     $('view-detail').hidden = which !== 'detail';
   }
   function scrollToFilters() {
-    var top = $('filters').getBoundingClientRect().top + window.scrollY;
+    // 上の帯は画面上に貼りつくので、帯のすぐ上の箱の下端を一覧の始まりとみなす
+    var bar = $('cond-bar'), prev = bar.previousElementSibling;
+    var top = (prev ? prev.getBoundingClientRect().bottom : bar.getBoundingClientRect().top) + window.scrollY;
     if (window.scrollY > top) window.scrollTo(0, Math.max(0, top));
   }
   function refresh() {
@@ -599,6 +644,7 @@
   function goList(area) {
     var from = view, changed = state.area !== area;
     state.area = area;
+    if (changed) shown = PAGE;
     view = 'list';
     current = null;
     show('list');
@@ -642,42 +688,83 @@
     var s = BY_ID.get(b.getAttribute('data-stamp'));
     if (s) tryStamp(s);
   });
-  $('chips').addEventListener('click', function (e) {
-    var b = e.target.closest('.chip');
-    if (!b) return;
-    var area = b.getAttribute('data-area');
-    var target = area === 'all' ? '#/' : '#/area/' + area;
+  // 並び替え・エリア・スタンプの選ぶ画面
+  var sortSheet = SH.make('k-sort-sheet', 'sort', TEXT.sort, 'data-sort', function (v) {
+    if (v !== 'distance') { state.sort = 'area'; sortStatus(''); resetShown(); renderList(); scrollToFilters(); return; }
+    if (state.here) { state.sort = 'distance'; resetShown(); renderList(); scrollToFilters(); return; }
+    sortStatus(TEXT.locating);
+    locate(function () {
+      state.sort = 'distance';
+      sortStatus('');
+      resetShown(); renderList();
+      updateMapHere();
+      if (guide.status === 'idle') { guide = { status: 'ok', msg: '' }; renderGuide(); }
+    }, function (msg) { state.sort = 'area'; sortStatus(msg + TEXT.fallback); renderList(); }, false);
+  });
+  var areaSheet = SH.make('k-area-sheet', 'pin', TEXT.area, 'data-area', function (k) {
+    var target = k === 'all' ? '#/' : '#/area/' + k;
     if (location.hash === target || (!location.hash && target === '#/')) return;
+    resetShown();
     location.hash = target;
   });
-  $('kchips').addEventListener('click', function (e) {
-    var b = e.target.closest('.chip');
-    if (!b) return;
-    if (b.hasAttribute('data-type')) state.type = b.getAttribute('data-type');
-    if (b.hasAttribute('data-st')) state.st = b.getAttribute('data-st');
-    renderList();
+  // 観光の［種類］：観光スポット7種・体験5種（さがす画面と同じ分け方）
+  var KK = CARD.KANKO_KIND_TEXT;
+  function kindIcon(kind) {
+    var k = CARD.KANKO_KINDS.filter(function (x) { return x.key === kind; })[0];
+    return k ? k.ic : kind === 'act' ? 'backpack' : 'flag';
+  }
+  var kindSheet = SH.make('k-kind-sheet', 'flag', KK.title, 'data-kkind', function (k) {
+    state.type = k; resetShown(); renderList(); scrollToFilters();
   });
+  function kindRows() {
+    var inAS = function (s) { return matchesSt(s) && (state.area === 'all' || s.area === state.area); };
+    function row(kind, label, ic) { return SH.opt('data-kkind', kind, label, '', countWhere(function (s) { return inAS(s) && CARD.kankoKindMatch(s, kind); }), state.type === kind, ic); }
+    function grp(g, head, allLabel) {
+      return ['<li class="sh-sec" role="presentation">' + esc(head) + '</li>', row(g, allLabel, g === 'act' ? 'backpack' : 'flag')]
+        .concat(CARD.KANKO_KINDS.filter(function (k) { return k.grp === g; }).map(function (k) { return row(k.key, k.label, k.ic); }));
+    }
+    return [row('all', KK.all, '')].concat(grp('spot', KK.spot, KK.spotAll), grp('act', KK.act, KK.actAll)).join('');
+  }
+  var stSheet = SH.make('k-st-sheet', 'stamp', TEXT.stamp, 'data-st', function (k) {
+    state.st = k; resetShown(); renderList(); scrollToFilters();
+  });
+  function countWhere(fn) { var hit = baseHit(); return hit.filter(fn).length; }
+  $('s-chips').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    if (b.id === 'k-sort-btn') {
+      return sortSheet.open(SH.opt('data-sort', 'area', TEXT.sortAreaLong, '', null, !byDistance(), 'sort') +
+        SH.opt('data-sort', 'distance', TEXT.sortDistLong, '', null, byDistance(), 'locate'), b);
+    }
+    if (b.id === 'k-area-btn') {
+      var inType = function (s) { return matchesType(s) && matchesSt(s); };
+      return areaSheet.open(SH.opt('data-area', 'all', TEXT.allAreas, '', countWhere(inType), state.area === 'all') +
+        AREAS.map(function (a) {
+          return SH.opt('data-area', a.key, a.label, a.town, countWhere(function (s) { return s.area === a.key && inType(s); }), state.area === a.key);
+        }).join(''), b);
+    }
+    if (b.id === 'k-kind-btn') return kindSheet.open(kindRows(), b);
+    if (b.id === 'k-st-btn') {
+      var inAT = function (s) { return matchesType(s) && (state.area === 'all' || s.area === state.area); };
+      return stSheet.open(SH.opt('data-st', 'all', TEXT.stAll, '', countWhere(inAT), state.st === 'all') +
+        SH.opt('data-st', 'todo', TEXT.stTodo, '', countWhere(function (s) { return inAT(s) && !s.nostamp && !stampOf(s); }), state.st === 'todo') +
+        SH.opt('data-st', 'done', TEXT.stDone, '', countWhere(function (s) { return inAT(s) && !!stampOf(s); }), state.st === 'done'), b);
+    }
+    var kd = b.getAttribute('data-kind');
+    if (!kd) return;
+    state.type = state.type === kd ? 'all' : kd;
+    resetShown(); renderList();
+    var again = $('s-chips').querySelector('[data-kind="' + kd + '"]');
+    if (again) again.focus({ preventScroll: true });
+  });
+  $('results').addEventListener('click', function (e) { if (e.target.closest('#more-btn')) showMore(); });
   var timer = null;
   $('q').addEventListener('input', function (e) {
     clearTimeout(timer);
     var v = e.target.value;
-    timer = setTimeout(function () { state.q = v; renderList(); }, 120);
+    timer = setTimeout(function () { state.q = v; resetShown(); renderList(); }, 120);
   });
   function sortStatus(msg) { var el = $('sort-status'); el.textContent = msg; el.hidden = !msg; }
-  function backToArea(msg) { state.sort = 'area'; $('sort').value = 'area'; sortStatus(msg); renderList(); }
-  $('sort').value = 'area';
-  $('sort').addEventListener('change', function (e) {
-    if (e.target.value !== 'distance') { state.sort = 'area'; sortStatus(''); renderList(); return; }
-    sortStatus('現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）');
-    locate(function () {
-      if ($('sort').value !== 'distance') return;
-      state.sort = 'distance';
-      sortStatus('');
-      renderList();
-      updateMapHere();
-      if (guide.status === 'idle') { guide = { status: 'ok', msg: '' }; renderGuide(); }
-    }, function (msg) { if ($('sort').value === 'distance') backToArea(msg + '（エリア順で表示しています）'); }, false);
-  });
   $('guide-act').addEventListener('change', function () { if (state.here) renderGuide(); });
 
   window.addEventListener('hashchange', route);

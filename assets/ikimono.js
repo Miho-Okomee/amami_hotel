@@ -104,46 +104,55 @@
       '</div></a>';
   }
 
-  /* ---------- list view ---------- */
-  function renderChips(countByGroup, countByTier, total) {
-    var html = '<button type="button" class="chip" data-group="all" aria-pressed="' + (state.group === 'all') + '">すべて ' + total + '</button>';
-    GROUPS.forEach(function (g) {
-      html += '<button type="button" class="chip" data-group="' + g.key + '" aria-pressed="' + (state.group === g.key) + '">' +
-        esc(g.label) + ' ' + (countByGroup[g.key] || 0) + '</button>';
-    });
-    $('chips').innerHTML = html;
-    var th = '<button type="button" class="chip genre" data-tier="all" aria-pressed="' + (state.tier === 'all') + '">すむ範囲：すべて</button>';
-    D.tiers.forEach(function (t) {
-      th += '<button type="button" class="chip genre" data-tier="' + t.key + '" aria-pressed="' + (state.tier === t.key) + '" title="' + esc(t.desc) + '">' +
-        esc(t.label) + ' ' + (countByTier[t.key] || 0) + '</button>';
-    });
-    $('gchips').innerHTML = th;
+  /* ---------- list view（さがす画面と同じ形：キーワード・［図鑑の順▼］［分類▼］［すむ範囲▼］と件数） ---------- */
+  // 言葉（ほかの言語にするときはここを訳す。window.AMAMI_TEXT.ikimono で上書きできる）
+  var TEXT = Object.assign({
+    sort: '並び順', sortBook: '図鑑の順', sortKana: '五十音順', sortBookLong: '図鑑の順（分類ごと）', sortKanaLong: '五十音順（あいうえお順）',
+    group: '分類', allGroups: 'すべての分類', tier: 'すむ範囲', allTiers: 'すべての範囲',
+    count: '種', unit: function (n) { return n + '種'; },
+    empty: '条件に合う生き物が見つかりませんでした。分類・すむ範囲・キーワードを変えてお試しください。'
+  }, (window.AMAMI_TEXT || {}).ikimono || {});
+  var SH = window.AmamiSheet;
+
+  function hitByQuery() { var terms = queryTerms(); return SP.filter(function (s) { return matches(s, terms); }); }
+  function inGroup(s) { return state.group === 'all' || s.group === state.group; }
+  function inTier(s) { return state.tier === 'all' || s.tier === state.tier; }
+
+  function renderChips() {
+    var kana = state.sort === 'kana', g = GROUP[state.group], t = TIER[state.tier];
+    var html = SH.chip('i-sort-btn', 'sort', kana ? TEXT.sortKana : TEXT.sortBook, kana, TEXT.sort + '：' + (kana ? TEXT.sortKanaLong : TEXT.sortBookLong)) +
+      SH.chip('i-group-btn', g ? g.icon : 'paw', g ? g.label : TEXT.group, !!g, TEXT.group + '：' + (g ? g.label : TEXT.allGroups)) +
+      SH.chip('i-tier-btn', 'pin', t ? t.label : TEXT.tier, !!t, TEXT.tier + '：' + (t ? t.label : TEXT.allTiers));
+    var box = $('s-chips'), ae = document.activeElement, sel = ae && box.contains(ae) && ae.id ? '#' + ae.id : null;
+    box.innerHTML = html;
+    var again = sel && box.querySelector(sel);
+    if (again) again.focus({ preventScroll: true });
+  }
+  function renderCount(n) {
+    var parts = [];
+    if (GROUP[state.group]) parts.push(GROUP[state.group].label);
+    if (TIER[state.tier]) parts.push(TIER[state.tier].label);
+    parts.push(state.sort === 'kana' ? TEXT.sortKana : TEXT.sortBook);
+    $('s-count').innerHTML = '<b>' + n + '</b>' + esc(TEXT.count) + '<span>・' + esc(parts.join('・')) + '</span>';
   }
   function block(title, n, cards, note) {
     return '<section class="area-block">' +
-      '<div class="area-head"><h2>' + esc(title) + '</h2><span class="n">' + n + '種</span></div>' +
+      '<div class="area-head"><h2>' + esc(title) + '</h2><span class="n">' + esc(TEXT.unit(n)) + '</span></div>' +
       (note ? '<p class="block-note">' + esc(note) + '</p>' : '') +
       '<div class="grid">' + cards + '</div></section>';
   }
   function renderList() {
-    var terms = queryTerms();
-    var hit = SP.filter(function (s) { return matches(s, terms); });
-    var byTier = hit.filter(function (s) { return state.tier === 'all' || s.tier === state.tier; });
-    var byGroup = hit.filter(function (s) { return state.group === 'all' || s.group === state.group; });
-    var cg = {}, ct = {};
-    byTier.forEach(function (s) { cg[s.group] = (cg[s.group] || 0) + 1; });
-    byGroup.forEach(function (s) { ct[s.tier] = (ct[s.tier] || 0) + 1; });
-    renderChips(cg, ct, byTier.length);
-
-    var list = sorted(byTier.filter(function (s) { return state.group === 'all' || s.group === state.group; }));
-    $('count').textContent = list.length;
+    var list = sorted(hitByQuery().filter(function (s) { return inGroup(s) && inTier(s); }));
+    renderChips();
+    renderCount(list.length);
     var tierNote = TIER[state.tier] ? TIER[state.tier].desc + 'です。' : '';
 
     var html = '';
     if (!list.length) {
-      html = '<p class="empty">条件に合う生き物が見つかりませんでした。種類・キーワードを変えてお試しください。</p>';
+      html = '<p class="empty">' + esc(TEXT.empty) + '</p>';
     } else if (GROUP[state.group] || state.sort === 'kana') {
-      html = block(GROUP[state.group] ? GROUP[state.group].label : '五十音順', list.length, list.map(function (s) { return card(s); }).join(''), tierNote);
+      html = (tierNote ? '<p class="block-note lead">' + esc(tierNote) + '</p>' : '') +
+        '<div class="grid">' + list.map(function (s) { return card(s); }).join('') + '</div>';
     } else {
       GROUPS.forEach(function (g) {
         var rows = list.filter(function (s) { return s.group === g.key; });
@@ -213,7 +222,9 @@
     $('view-detail').hidden = which !== 'detail';
   }
   function scrollToFilters() {
-    var top = $('filters').getBoundingClientRect().top + window.scrollY;
+    // 上の帯は画面上に貼りつくので、帯のすぐ上の箱の下端を一覧の始まりとみなす
+    var bar = $('cond-bar'), prev = bar.previousElementSibling;
+    var top = (prev ? prev.getBoundingClientRect().bottom : bar.getBoundingClientRect().top) + window.scrollY;
     if (window.scrollY > top) window.scrollTo(0, Math.max(0, top));
   }
   function goList(group) {
@@ -249,19 +260,42 @@
   }
 
   /* ---------- events ---------- */
-  $('chips').addEventListener('click', function (e) {
-    var b = e.target.closest('.chip');
-    if (!b) return;
-    var gk = b.getAttribute('data-group');
-    var target = gk === 'all' ? '#/' : '#/group/' + gk;
+  function countWhere(f) { return TEXT.unit(hitByQuery().filter(f).length); }
+  var sortSheet = SH.make('i-sort-sheet', 'sort', TEXT.sort, 'data-sort', function (v) {
+    if (state.sort === v) return;
+    state.sort = v;
+    renderList();
+  });
+  var groupSheet = SH.make('i-group-sheet', 'paw', TEXT.group, 'data-group', function (k) {
+    var target = k === 'all' ? '#/' : '#/group/' + k;
     if (location.hash === target || (!location.hash && target === '#/')) return;
     location.hash = target;
   });
-  $('gchips').addEventListener('click', function (e) {
-    var b = e.target.closest('.chip');
-    if (!b) return;
-    state.tier = b.getAttribute('data-tier');
+  var tierSheet = SH.make('i-tier-sheet', 'pin', TEXT.tier, 'data-tier', function (k) {
+    if (state.tier === k) return;
+    state.tier = k;
     renderList();
+    scrollToFilters();
+  });
+  $('s-chips').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    if (b.id === 'i-sort-btn') {
+      return sortSheet.open(SH.opt('data-sort', 'book', TEXT.sortBookLong, '', null, state.sort !== 'kana', 'sort') +
+        SH.opt('data-sort', 'kana', TEXT.sortKanaLong, '', null, state.sort === 'kana', 'sort'), b);
+    }
+    if (b.id === 'i-group-btn') {
+      return groupSheet.open(SH.opt('data-group', 'all', TEXT.allGroups, '', countWhere(inTier), state.group === 'all', 'paw') +
+        GROUPS.map(function (g) {
+          return SH.opt('data-group', g.key, g.label, '', countWhere(function (s) { return s.group === g.key && inTier(s); }), state.group === g.key, g.icon);
+        }).join(''), b);
+    }
+    if (b.id === 'i-tier-btn') {
+      return tierSheet.open(SH.opt('data-tier', 'all', TEXT.allTiers, '', countWhere(inGroup), state.tier === 'all', 'pin') +
+        D.tiers.map(function (t) {
+          return SH.opt('data-tier', t.key, t.label, t.desc, countWhere(function (s) { return s.tier === t.key && inGroup(s); }), state.tier === t.key);
+        }).join(''), b);
+    }
   });
   var timer = null;
   $('q').addEventListener('input', function (e) {
@@ -269,8 +303,6 @@
     var v = e.target.value;
     timer = setTimeout(function () { state.q = v; renderList(); }, 120);
   });
-  $('sort').value = 'book';
-  $('sort').addEventListener('change', function (e) { state.sort = e.target.value; renderList(); });
 
   window.addEventListener('hashchange', route);
 

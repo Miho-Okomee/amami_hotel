@@ -15,7 +15,11 @@
   // エリアの短い名前（ボタン・選ぶ画面・カードに出す）
   var SHORT = { naze: '名瀬', kasari: '笠利', tatsugo: '龍郷', uken: '宇検', setouchi: '瀬戸内', sumiyou: '住用', yamato: '大和', rito: '加計呂麻ほか' };
   var TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '瀬戸内町（離島）' };
-  var LINK_LABEL = { official: '公式サイト', dmo: 'あまみの（DMO）紹介ページ', yamato: 'まるごと大和村 紹介ページ', booking: 'booking.com' };
+  var LINK_LABEL = { official: '公式サイト', dmo: 'あまみの（DMO）紹介ページ', yamato: 'まるごと大和村 紹介ページ', booking: 'booking.com',
+    jalan: 'じゃらんnet 掲載ページ', rakuten: '楽天トラベル 掲載ページ', setouchi: '奄美せとうち観光協会 紹介ページ', insta: 'Instagram',
+    fb: 'Facebook', ikyu: '一休.com 掲載ページ', yahoo: 'Yahoo!トラベル 掲載ページ', rurubu: 'るるぶトラベル 掲載ページ', relux: 'Relux 掲載ページ',
+    city: '奄美市 紹介ページ', tatsugo: '龍郷町 紹介ページ', uken: '宇検村 紹介ページ', kk: 'かごしまの旅 紹介ページ',
+    'setouchi-town': '瀬戸内町 宿泊施設の一覧', asat: 'ASATレンタカー 宿泊パックのページ' };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
   var SITE = '奄美大島 宿・お店・観光・酒蔵をさがす';
@@ -74,17 +78,21 @@
   AREA_GUIDE.forEach(function (g, i) { GUIDE[g.key] = g; g.order = i; });
   function areaOrder(k) { return GUIDE[k] ? GUIDE[k].order : 99; }
 
-  /* ---------- さがすものの種類（宿・食べる・観光・酒蔵） ---------- */
-  // 宿のデータは最初から読む。ほかの3つは、最初の表示のあとに読む（ページを軽くするため）
+  /* ---------- さがすものの種類（宿・食べる・観光・酒蔵・レンタカー） ---------- */
+  // 宿のデータは最初から読む。ほかの4つは、最初の表示のあとに読む（ページを軽くするため）
   var CATS = {
     stay: { label: '泊まる', noun: '宿', ic: 'bed', sorts: ['price', 'distance'], def: 'price', files: null },
     eat: { label: '食べる', noun: 'お店', ic: 'food', sorts: ['area', 'distance'], def: 'area', files: ['eat-data.js', 'eat-photos.js'] },
     kanko: { label: '観光', noun: '観光スポット・体験', ic: 'flag', sorts: ['area', 'distance'], def: 'area', files: ['kanko-data.js', 'kanko-photos.js'] },
-    sake: { label: '酒蔵', noun: '酒蔵', ic: 'sake', sorts: ['area', 'distance'], def: 'area', files: ['sake-data.js', 'sake-photos.js'] }
+    sake: { label: '酒蔵', noun: '酒蔵', ic: 'sake', sorts: ['area', 'distance'], def: 'area', files: ['sake-data.js', 'sake-photos.js'] },
+    car: { label: 'レンタカー', noun: 'レンタカーのお店', ic: 'car', sorts: ['airport', 'area', 'distance'], def: 'airport', files: ['car-data.js'] }
   };
-  var CAT_KEYS = ['stay', 'eat', 'kanko', 'sake'];
-  var SORT_SHORT = { price: '安い順', area: 'エリア順', distance: '近い順' };
-  var SORT_LONG = { price: '料金が安い順', area: 'エリア順（島の北から南へ）', distance: '現在地から近い順' };
+  var CAT_KEYS = ['stay', 'eat', 'kanko', 'sake', 'car'];
+  var SORT_SHORT = { price: '安い順', area: 'エリア順', distance: '近い順', airport: '空港に近い順' };
+  var SORT_LONG = { price: '料金が安い順', area: 'エリア順（島の北から南へ）', distance: '現在地から近い順', airport: '奄美空港に近い順' };
+  var SORT_SUB = { distance: '位置情報の利用を許可すると、近い順に並びます', area: '島の北（空港のある笠利）から南へ', airport: '奄美空港（笠利）からの直線のきょりの順' };
+  var SORT_IC = { price: 'yen', area: 'pin', distance: 'nav', airport: 'plane' };
+  var AIRPORT_PT = { lat: AIRPORT[0], lng: AIRPORT[1] };
 
   // 宿
   function amenOf(f) { return AMEN[f.id] || {}; }
@@ -107,11 +115,11 @@
       tg: { parking: m.parking === true, wifi: m.net === 'wifi' || m.net === 'net', breakfast: m.breakfast === true },
       photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
       href: '#/stay/' + f.id, mapSub: f.island || whereText(f),
-      hay: norm([f.name, f.fullAddr, f.addrNote, f.tel, f.island, AREA[f.area].label, TAB[f.area], SHORT[f.area], whereText(f), '宿 宿泊 ホテル'].join(' '))
+      hay: norm([f.name, f.kana, f.fullAddr, f.addrNote, f.tel, f.island, AREA[f.area].label, TAB[f.area], SHORT[f.area], whereText(f), f.kw, '宿 宿泊 ホテル'].join(' '))
     };
   }
 
-  var ITEMS = { stay: FAC.map(stayItem), eat: null, kanko: null, sake: null };
+  var ITEMS = { stay: FAC.map(stayItem), eat: null, kanko: null, sake: null, car: null };
   var BUILD = CARD.build;
   var loading = {};
   function loadScript(src) {
@@ -131,11 +139,11 @@
     }
     return loading[cat];
   }
-  function loadAll() { return Promise.all(['eat', 'kanko', 'sake'].map(function (c) { return loadCat(c).catch(function () {}); })); }
+  function loadAll() { return Promise.all(['eat', 'kanko', 'sake', 'car'].map(function (c) { return loadCat(c).catch(function () {}); })); }
 
   /* ---------- state ---------- */
-  var state = { cat: 'stay', area: 'all', q: '', here: null, genre: 'all', kind: 'all', meal: 'all', tg: { parking: false, wifi: false, breakfast: false } };
-  var wantSort = { stay: 'price', eat: 'area', kanko: 'area', sake: 'area' };
+  var state = { cat: 'stay', area: 'all', q: '', here: null, genre: 'all', kind: 'all', meal: 'all', tg: { parking: false, wifi: false, pickup: false } };
+  var wantSort = { stay: 'price', eat: 'area', kanko: 'area', sake: 'area', car: 'airport' };
   var sortChosen = false; // 自分で並び方を選んだら、現在地が分かっても勝手に変えない
   var PAGE = 20;
   var shown = PAGE, lastList = [];
@@ -169,16 +177,18 @@
   }
   function filtered(cat) {
     var list = baseList(cat, queryTerms(), state.area);
-    if (cat === 'stay') ['parking', 'wifi', 'breakfast'].forEach(function (k) { if (state.tg[k]) list = list.filter(function (it) { return it.tg[k]; }); });
+    if (cat === 'stay') ['parking', 'wifi'].forEach(function (k) { if (state.tg[k]) list = list.filter(function (it) { return it.tg[k]; }); });
     if (cat === 'eat' && state.genre !== 'all') list = list.filter(function (it) { return it.genre === state.genre; });
     if (cat === 'eat' && state.meal !== 'all') list = list.filter(function (it) { return it.meal && it.meal[state.meal]; });
-    if (cat === 'kanko' && state.kind !== 'all') list = list.filter(function (it) { return state.kind === 'act' ? it.act : !it.act; });
+    if (cat === 'kanko' && state.kind !== 'all') list = list.filter(function (it) { return CARD.kankoKindMatch(it, state.kind); });
+    if (cat === 'car' && state.tg.pickup) list = list.filter(function (it) { return it.tg.pickup; });
     return list;
   }
   function sorted(cat, list) {
     var s = sortOf(cat);
-    if (s === 'distance') {
-      var d = new Map(list.map(function (it) { return [it.id, km(state.here, it)]; }));
+    if (s === 'distance' || s === 'airport') {
+      var from = s === 'airport' ? AIRPORT_PT : state.here;
+      var d = new Map(list.map(function (it) { return [it.id, km(from, it)]; }));
       return list.slice().sort(function (a, b) { return d.get(a.id) - d.get(b.id) || a.ord - b.ord; });
     }
     if (s === 'price') {
@@ -231,11 +241,13 @@
     var html = chip('sort-btn', 'sort', SORT_SHORT[wantSort[cat] === 'distance' ? 'distance' : s], wantSort[cat] === 'distance', '並び替え：' + SORT_SHORT[s] + '（押すと並び方を選べます）') +
       chip('area-btn', 'pin', state.area === 'all' ? 'エリア' : btnAreaName(cat, state.area), state.area !== 'all', 'エリア：' + (state.area === 'all' ? 'すべて' : areaName(cat, state.area)) + '（押すとエリアを選べます）');
     if (cat === 'stay') {
-      html += toggle('data-tg', 'parking', 'parking', '駐車場', state.tg.parking) + toggle('data-tg', 'wifi', 'wifi', 'Wi-Fi', state.tg.wifi) + toggle('data-tg', 'breakfast', 'cup', '朝食', state.tg.breakfast);
+      html += toggle('data-tg', 'parking', 'parking', '駐車場', state.tg.parking) + toggle('data-tg', 'wifi', 'wifi', 'Wi-Fi', state.tg.wifi);
     } else if (cat === 'eat') {
       html += chip('genre-btn', 'food', state.genre === 'all' ? 'ジャンル' : (GENRE_SHORT[state.genre] || 'ジャンル'), state.genre !== 'all', 'ジャンル：' + (state.genre === 'all' ? 'すべて' : (GENRE_SHORT[state.genre] || '')) + '（押すとジャンルを選べます）');
     } else if (cat === 'kanko') {
-      html += toggle('data-kind', 'spot', 'flag', '観光スポット', state.kind === 'spot') + toggle('data-kind', 'act', 'drop', '体験', state.kind === 'act');
+      html += chip('kind-btn', kindIcon(state.kind), state.kind === 'all' ? KK_TEXT.title : CARD.kankoKindLabel(state.kind), state.kind !== 'all', KK_TEXT.title + '：' + (state.kind === 'all' ? KK_TEXT.all : CARD.kankoKindLabel(state.kind)) + '（押すと種類を選べます）');
+    } else if (cat === 'car') {
+      html += toggle('data-tg', 'pickup', 'plane', '空港送迎', state.tg.pickup);
     }
     // 描き直しても、押したボタンにフォーカスを残す（キーボード・読み上げで迷わないように）
     var box = $('s-chips'), ae = document.activeElement, sel = null;
@@ -271,6 +283,7 @@
   function renderCount(n) {
     var cat = state.cat, parts = [];
     if (mealMode()) parts.push(MEAL_TEXT[state.meal]);
+    if (cat === 'kanko' && state.kind !== 'all') parts.push(CARD.kankoKindLabel(state.kind));
     if (state.area !== 'all') parts.push(areaName(cat, state.area));
     parts.push(SORT_LONG[sortOf(cat)].replace(/（.*）/, ''));
     $('s-count').innerHTML = '<b>' + n + '</b>件<span>・' + esc(parts.join('・')) + '</span>';
@@ -381,15 +394,21 @@
 
   /* ---------- 宿の詳細 ---------- */
   function infoRow(label, html) { return '<div class="info-row"><dt>' + label + '</dt><dd>' + html + '</dd></div>'; }
+  var AMEN_SRC = { official: '宿の公式サイト', rakuten: '楽天トラベル', jalan: 'じゃらんnet', pub: '観光協会・町村のページ', agoda: 'Agoda', trip: 'Trip.com', stayjapan: 'STAY JAPAN', asat: 'ASATレンタカーの宿泊パックのページ', head: '出どころ：', asOf: '（2026年12月に確認）' };
+  var AMEN_TEXT = { parkingMixed: '駐車場：サイトによって書きが違うため、宿へご確認ください', unknown: '宿にご確認ください' };
   function amenRow(f) {
     var m = amenOf(f), parts = [];
     function yn(v) { return v === true ? 'あり' : v === false ? 'なし' : null; }
     if (yn(m.parking)) parts.push('駐車場：' + yn(m.parking) + (m.parking && m.parkingNote ? '（' + esc(m.parkingNote) + '）' : ''));
+    else if (m.parking === 'mixed') parts.push(esc(AMEN_TEXT.parkingMixed));
     if (m.net === 'wifi') parts.push('Wi-Fi：あり');
     else if (m.net === 'net') parts.push('インターネット環境：あり');
     else if (m.net === false) parts.push('Wi-Fi・インターネット：なし');
     if (yn(m.breakfast)) parts.push('朝食：' + yn(m.breakfast));
-    return parts.length ? infoRow('設備', parts.join('<br>') + '<small>変わることがあるため、予約の前に施設へご確認ください</small>') : '';
+    var src = (m.src || []).map(function (k) { return AMEN_SRC[k]; }).filter(Boolean);
+    return parts.length ? infoRow('設備', parts.join('<br>') +
+      (src.length ? '<small>' + esc(AMEN_SRC.head + src.join('・') + AMEN_SRC.asOf) + '</small>' : '') +
+      '<small>変わることがあるため、予約の前に施設へご確認ください</small>') : infoRow('設備', esc(AMEN_TEXT.unknown));
   }
   function renderDetailPhoto(f) {
     var fig = $('detail-photo'), p = photoOf(f);
@@ -399,12 +418,23 @@
       '<figcaption>写真：' + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name + ' 公式サイト') + '</a>' : esc(p.credit || '')) + 'より</figcaption>';
     fig.hidden = false;
   }
+  /* 宿ごとの情報の出どころ（洗い直しで足した宿だけが持つ） */
+  function srcRow(f) {
+    if (!f.src || !f.src.length) return '';
+    var links = f.src.map(function (s) {
+      var u = safeUrl(s.url);
+      return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>' : esc(s.name);
+    });
+    return infoRow('情報の出どころ', links.join('<br>') + (f.asOf ? '<small>' + esc(f.asOf) + 'に確認</small>' : ''));
+  }
   function renderDetail(f) {
     var a = AREA[f.area];
     var url = safeUrl(f.url);
     var linkLabel = url ? (LINK_LABEL[f.linkType] || 'WEBサイト') : null;
     var priceKnown = f.priceValue != null;
     var it = ITEMS.stay[INDEX.get(f.id)];
+    // ［Googleマップ］［ルート］は住所のすぐ横に置く（上の住所の行と、くわしい情報の「所在地」）
+    var routeBtn = CARD.addrBtns(it);
 
     $('detail-head').innerHTML =
       '<p class="d-kind">' + icon('bed') + '宿<span class="d-sep" aria-hidden="true">｜</span><a href="#/area/' + esc(f.area) + '">' + esc(place(f)) + '</a></p>' +
@@ -414,11 +444,10 @@
         : '<p class="d-price is-none">料金は宿に電話でご確認ください</p>') +
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(f.tel) + '</span></a>' : '') +
-        '<a class="rc-btn rc-route" href="' + esc(routeUrl(it)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' +
         (FAV ? FAV.big('stay', f.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li>' + icon('pin') + '<span>' + esc(addrText(f)) + '</span></li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + routeBtn + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>WEBサイト：掲載なし</span></li>') +
@@ -426,14 +455,17 @@
       '<p class="detail-lead">' + esc(a.label) + 'の宿泊施設です。料金は1泊1名あたりの目安（税込）で、時期や部屋タイプによって変わります。予約・最新情報は施設へ直接ご確認ください。</p>';
 
     $('info-grid').innerHTML =
-      infoRow('所在地', esc(addrText(f))) +
+      infoRow('所在地', '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
-      infoRow('最低料金', esc(f.price) + '<small>1泊1名あたり・税込の目安</small>') +
+      infoRow('最低料金', priceKnown
+        ? esc(f.price) + '<small>1泊1名あたり・税込の目安</small>' + (f.priceNote ? '<small>料金の出どころ：' + esc(f.priceNote) + '</small>' : '')
+        : esc(f.price || '掲載なし') + '<small>宿に電話でご確認ください</small>') +
       amenRow(f) +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : '掲載なし') +
       infoRow('エリア', '<a href="#/area/' + esc(f.area) + '">' + esc(a.label) + '</a>' + (f.island ? '<small>' + esc(f.island) + '</small>' : '') + (GUIDE[f.area] ? '<small>' + esc(GUIDE[f.area].time) + '</small>' : '')) +
       infoRow('地図', '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' +
-        (f.geoLevel === 'block' ? 'ピン位置：住所の番地付近（目安）' : 'ピン位置：集落の中心あたり（目安）') + '</small>');
+        (f.geoLevel === 'block' ? 'ピン位置：住所の番地付近（目安）' : 'ピン位置：集落の中心あたり（目安）') + '</small>') +
+      srcRow(f);
 
     var near = FAC.filter(function (g) { return g.id !== f.id; })
       .map(function (g) { return { f: g, d: km(f, g) }; })
@@ -546,9 +578,7 @@
   function renderSortSheet() {
     var cat = state.cat, cur = wantSort[cat];
     $('ss-list').innerHTML = CATS[cat].sorts.map(function (s) {
-      return opt('data-sort', s, SORT_LONG[s].replace(/（.*）/, ''),
-        s === 'distance' ? '位置情報の利用を許可すると、近い順に並びます' : s === 'area' ? '島の北（空港のある笠利）から南へ' : '', null, cur === s,
-        s === 'price' ? 'yen' : s === 'area' ? 'pin' : 'nav');
+      return opt('data-sort', s, SORT_LONG[s].replace(/（.*）/, ''), SORT_SUB[s] || '', null, cur === s, SORT_IC[s]);
     }).join('');
   }
   function renderGenreSheet() {
@@ -556,6 +586,24 @@
     $('gs-list').innerHTML = [opt('data-genre', 'all', 'すべてのジャンル', '', all.length, state.genre === 'all')].concat(genres().map(function (g) {
       return opt('data-genre', g.key, g.label, '', all.filter(function (it) { return it.genre === g.key; }).length, state.genre === g.key);
     })).join('');
+  }
+
+  // 観光の［種類］：観光スポット7種・体験5種（見出しで分ける）
+  var KK_TEXT = CARD.KANKO_KIND_TEXT;
+  function kindIcon(kind) {
+    var k = CARD.KANKO_KINDS.filter(function (x) { return x.key === kind; })[0];
+    return k ? k.ic : kind === 'act' ? 'backpack' : 'flag';
+  }
+  function renderKindSheet() {
+    var all = baseList('kanko', queryTerms(), state.area);
+    function n(kind) { return all.filter(function (it) { return CARD.kankoKindMatch(it, kind); }).length; }
+    function row(kind, label, ic) { return opt('data-kkind', kind, label, '', n(kind), state.kind === kind, ic); }
+    function grp(g, allKey, allLabel, head) {
+      return ['<li class="sh-sec" role="presentation">' + esc(head) + '</li>', row(allKey, allLabel, g === 'act' ? 'backpack' : 'flag')]
+        .concat(CARD.KANKO_KINDS.filter(function (k) { return k.grp === g; }).map(function (k) { return row(k.key, k.label, k.ic); }));
+    }
+    $('ks-list').innerHTML = [row('all', KK_TEXT.all, '')]
+      .concat(grp('spot', 'spot', KK_TEXT.spotAll, KK_TEXT.spot), grp('act', 'act', KK_TEXT.actAll, KK_TEXT.act)).join('');
   }
 
   /* ---------- router ---------- */
@@ -604,7 +652,7 @@
     if (m && BY_ID.has(m[1])) return goDetail(BY_ID.get(m[1]));
     m = h.match(/^\/area\/([a-z]+)\/?$/);
     if (m && GUIDE[m[1]]) return goList('stay', m[1]);
-    m = h.match(/^\/(eat|kanko|sake)(?:\/area\/([a-z]+))?\/?$/);
+    m = h.match(/^\/(eat|kanko|sake|car)(?:\/area\/([a-z]+))?\/?$/);
     if (m) goList(m[1], m[2] && GUIDE[m[2]] ? m[2] : 'all');
     else goList('stay', 'all');
     if (tabFocus) { tabFocus = false; var t = document.querySelector('#cat-tabs .s-tab[aria-current="page"]'); if (t) t.focus({ preventScroll: true }); }
@@ -666,6 +714,7 @@
     if (b.id === 'sort-btn') { renderSortSheet(); return openSheet($('sort-sheet'), b); }
     if (b.id === 'area-btn') { renderAreaSheet(); return openSheet($('area-sheet'), b); }
     if (b.id === 'genre-btn') { renderGenreSheet(); return openSheet($('genre-sheet'), b); }
+    if (b.id === 'kind-btn') { renderKindSheet(); return openSheet($('kind-sheet'), b); }
     var k = b.getAttribute('data-tg');
     if (k) { state.tg[k] = !state.tg[k]; }
     var kd = b.getAttribute('data-kind');
@@ -716,6 +765,15 @@
     if (v === 'distance') { if (state.here) { wantSort[state.cat] = 'distance'; resetShown(); renderList(); toListTop(); return; } return useHere(false); }
     wantSort[state.cat] = v;
     sortStatus('');
+    resetShown();
+    renderList();
+    toListTop();
+  });
+  $('ks-list').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-kkind]');
+    if (!b) return;
+    state.kind = b.getAttribute('data-kkind');
+    closeSheet($('kind-sheet'));
     resetShown();
     renderList();
     toListTop();
@@ -793,9 +851,9 @@
       state.q = String(s.q || ''); $('q').value = state.q;
       CAT_KEYS.forEach(function (c) { if (CATS[c].sorts.indexOf(s.sort[c]) >= 0) wantSort[c] = s.sort[c]; });
       sortChosen = !!s.chosen;
-      ['parking', 'wifi', 'breakfast'].forEach(function (k) { state.tg[k] = !!(s.tg && s.tg[k]); });
+      ['parking', 'wifi'].forEach(function (k) { state.tg[k] = !!(s.tg && s.tg[k]); });
       state.genre = typeof s.genre === 'string' ? s.genre : 'all';
-      state.kind = s.kind === 'spot' || s.kind === 'act' ? s.kind : 'all';
+      state.kind = typeof s.kind === 'string' && (s.kind === 'spot' || s.kind === 'act' || CARD.kankoKindLabel(s.kind)) ? s.kind : 'all';
       state.meal = s.meal === 'lunch' || s.meal === 'dinner' ? s.meal : 'all';
       return s;
     } catch (e) { return null; }

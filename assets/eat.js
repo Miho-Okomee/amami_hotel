@@ -13,8 +13,10 @@
   var BY_ID = new Map(FAC.map(function (f) { return [f.id, f]; }));
 
   var TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '加計呂麻島' };
-  var LINK_LABEL = { official: '公式サイト', instagram: 'Instagram', facebook: 'Facebook', dmo: 'あまみの（DMO）紹介ページ', sw: '奄美せとうち観光協会 紹介ページ', ym: 'まるごと大和村 紹介ページ',
-    mag: 'あまみの WEBマガジンの記事', kk: 'かごしまの旅 紹介ページ', michi: '九州の道の駅 紹介ページ' };
+  var LINK_LABEL = { official: '公式サイト', instagram: 'Instagram', facebook: 'Facebook', sw: '奄美せとうち観光協会 紹介ページ', ym: 'まるごと大和村 紹介ページ',
+    kk: 'かごしまの旅 紹介ページ', michi: '九州の道の駅 紹介ページ',
+    tabelog: '食べログ 掲載ページ', hotpepper: 'ホットペッパーグルメ 掲載ページ', retty: 'Retty 掲載ページ', gnavi: 'ぐるなび 掲載ページ',
+    city: '奄美市 紹介ページ', tatsugo: '龍郷町 紹介ページ', uken: '宇検村 紹介ページ', hotel: 'ホテルの紹介ページ' };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
   var CARD = window.AmamiCard, NAV = window.AmamiNav;
@@ -121,11 +123,10 @@
         (f.holiday ? '<br><b>定休日</b>：' + esc(f.holiday) : '') + '</span></p>' +
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(f.tel) + '</span></a>' : '') +
-        '<a class="rc-btn rc-route" href="' + esc(CARD.routeUrl(itemOf(f))) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' +
         (FAV ? FAV.big('eat', f.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li>' + icon('pin') + '<span>' + esc(addrText(f)) + '</span></li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>WEBサイト：掲載なし</span></li>') +
@@ -133,7 +134,7 @@
       '<p class="detail-lead">' + esc(a.label) + 'の' + esc(g) + 'のお店です。営業時間・定休日は変わることがあります。お出かけ前に、お店へ直接ご確認ください。</p>';
 
     $('info-grid').innerHTML =
-      infoRow('所在地', esc(addrText(f))) +
+      infoRow('所在地', '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
       infoRow('営業時間', f.hours ? esc(f.hours) + (f.asOf ? '<small>' + esc(f.asOf) + '時点の情報です' +
         (f.hoursSrc && safeUrl(f.hoursSrc.url) ? '（出典：<a href="' + esc(f.hoursSrc.url) + '" target="_blank" rel="noopener">' + esc(f.hoursSrc.name) + '</a>）' : '') + '</small>' : '') : '掲載なし') +

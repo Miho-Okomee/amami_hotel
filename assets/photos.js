@@ -1,5 +1,6 @@
 /* 施設の写真。各施設の公式サイト、または じゃらんnet・楽天トラベル・Booking.com・STAY JAPAN などの予約サイト、
-   沖縄離島ドットコム・奄美旅 などの旅行情報サイト、県や町村・観光協会の観光サイト（かごしまの旅・奄美せとうち観光協会・まるごと大和村 など）の施設ページに掲載されている写真。お客さんが投稿した口コミ写真・個人ブログ・民泊サイトの写真は使わない。掲載許可は運営者が確認。
+   奄美旅 などの旅行情報サイト、観光協会のサイト（まるごと大和村 など）の施設ページに掲載されている写真。お客さんが投稿した口コミ写真・個人ブログ・民泊サイトの写真は使わない。
+   「無断転載禁止」などの書きがあるサイト（奄美せとうち観光協会・かごしまの旅・沖縄離島ドットコム・県や町村のサイト など）の写真は使わない（2026年12月に見直し）。掲載許可は運営者が確認。
    src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス／page: 写真のあるページ／credit: 出典の表記／via: 一覧カードに出す出典名（無いときは「公式サイト」）*/
 window.STAY_PHOTOS = {
  "naze-1": {
@@ -25,7 +26,7 @@ window.STAY_PHOTOS = {
   "src": "assets/photos/naze-4.jpg",
   "orig": "https://amami-lexton.nisikawa.net/img/img_main01.webp",
   "page": "https://amami-lexton.nisikawa.net/",
-  "credit": "ホテルレクストン奄美セントラル 公式サイト"
+  "credit": "ホテル・レクストン奄美 公式サイト"
  },
  "naze-5": {
   "src": "assets/photos/naze-5.jpg",
@@ -47,13 +48,6 @@ window.STAY_PHOTOS = {
   "credit": "じゃらんnet",
   "via": "じゃらんnet"
  },
- "naze-8": {
-  "src": "assets/photos/naze-8.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-amami-sumi-0.jpg",
-  "page": "https://www.ritou.com/yado/view-amami-sumi.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
- },
  "naze-9": {
   "src": "assets/photos/naze-9.jpg",
   "orig": "https://tatsuya-ryokan.com/wp-content/uploads/elementor/thumbs/DSC_0128-scaled-otknwzymwy47swv6v0js1gnxhog0tm2kblke5wzcds.jpg",
@@ -66,13 +60,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.jalan.net/yad336377/",
   "credit": "じゃらんnet",
   "via": "じゃらんnet"
- },
- "naze-14": {
-  "src": "assets/photos/naze-14.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-amami-nasewankoucenter-0.jpg",
-  "page": "https://www.ritou.com/yado/view2-amami-nasewankoucenter.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
  },
  "naze-15": {
   "src": "assets/photos/naze-15.jpg",
@@ -111,13 +98,6 @@ window.STAY_PHOTOS = {
   "page": "https://travel.rakuten.co.jp/HOTEL/178463/178463.html",
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
- },
- "naze-22": {
-  "src": "assets/photos/naze-22.jpg",
-  "orig": "https://img.ritou.com/yado/amami/amamiazuma-0.jpg",
-  "page": "https://www.ritou.com/yado/view-amami-amamiazuma.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
  },
  "naze-23": {
   "src": "assets/photos/naze-23.jpg",
@@ -184,13 +164,6 @@ window.STAY_PHOTOS = {
   "page": "https://amami-lucky-life.com/",
   "credit": "奄美ウィークリーハウス Nico nico 伊津部店 公式サイト"
  },
- "naze-36": {
-  "src": "assets/photos/naze-36.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-amami-echoamami-1.jpg",
-  "page": "https://www.okinawa.mobi/h-amami-echoamami.html",
-  "credit": "okinawa.mobi（沖縄・奄美の宿情報サイト）",
-  "via": "okinawa.mobi"
- },
  "naze-37": {
   "src": "assets/photos/naze-37.jpg",
   "orig": "https://amamitabi.com/wp-content/uploads/2024/12/1d2a3d20b77fd802065c854ebc3815a9ca7090b2.47.1.26.2-2048x1536.jpg",
@@ -205,12 +178,6 @@ window.STAY_PHOTOS = {
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
  },
- "naze-40": {
-  "src": "assets/photos/naze-40.jpg",
-  "orig": "https://www.pref.kagoshima.jp/kikan/amami/images/5249_20211228124644-1.png",
-  "page": "http://www.pref.kagoshima.jp/kikan/amami/index.html",
-  "credit": "奄美少年自然の家 公式サイト"
- },
  "naze-41": {
   "src": "assets/photos/naze-41.jpg",
   "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y0/Y310750/Y310750065.jpg",
@@ -223,27 +190,6 @@ window.STAY_PHOTOS = {
   "orig": "https://image.jimcdn.com/app/cms/image/transf/none/path/s9bb4c82e7fa28e90/image/ica45a9dd5741633e/version/1512908015/image.jpg",
   "page": "https://kokoroyurubi-amami.jimdofree.com/%E3%81%8A%E9%83%A8%E5%B1%8B%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
   "credit": "心ゆるび 公式サイト"
- },
- "naze-45": {
-  "src": "assets/photos/naze-45.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-amami-amamicalifornia-0.jpg",
-  "page": "https://www.ritou.com/yado/view-amami-amamicalifornia.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
- },
- "naze-46": {
-  "src": "assets/photos/naze-46.jpg",
-  "orig": "https://amamitabi.com/wp-content/uploads/2024/12/99b397090ef5a991aee5e4703c8755b088c56aee.47.1.26.2.jpg",
-  "page": "https://amamitabi.com/guesthouse-yamashita/",
-  "credit": "奄美旅（amamitabi.com）",
-  "via": "奄美旅"
- },
- "naze-47": {
-  "src": "assets/photos/naze-47.jpg",
-  "orig": "https://static.stayjapan.com/room/cad/538/bcb/212488_x_large.png?1583008271",
-  "page": "https://stayjapan.com/area/kagoshima/amami/pr/12732",
-  "credit": "STAY JAPAN",
-  "via": "STAY JAPAN"
  },
  "naze-49": {
   "src": "assets/photos/naze-49.jpg",
@@ -291,13 +237,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.lupinsuzume.com/",
   "credit": "ルパン爺とすずめの宿 公式サイト"
  },
- "sumiyou-4": {
-  "src": "assets/photos/sumiyou-4.jpg",
-  "orig": "https://static.stayjapan.com/room/ab8/598/90a/183009_x_large.jpg?1582945956",
-  "page": "https://stayjapan.com/area/kagoshima/amami/pr/11332",
-  "credit": "STAY JAPAN",
-  "via": "STAY JAPAN"
- },
  "sumiyou-5": {
   "src": "assets/photos/sumiyou-5.jpg",
   "orig": "https://static.stayjapan.com/room/780/072/786/186227_x_large.JPG?1582946014",
@@ -311,12 +250,6 @@ window.STAY_PHOTOS = {
   "page": "https://travel.rakuten.co.jp/HOTEL/44163/44163.html",
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
- },
- "kasari-1": {
-  "src": "assets/photos/kasari-1.jpg",
-  "orig": "https://storage.googleapis.com/production-os-assets/assets/d065abf8-d97c-49c5-bba6-3a89a66d426a",
-  "page": "https://amami-coralpalms.com/",
-  "credit": "奄美大島リゾートコーラルパームス 公式サイト"
  },
  "kasari-2": {
   "src": "assets/photos/kasari-2.jpg",
@@ -367,12 +300,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.losfee.net/losfee-resort",
   "credit": "ロスフィーリゾート 公式サイト"
  },
- "kasari-12": {
-  "src": "assets/photos/kasari-12.jpg",
-  "orig": "https://img01.amamin.jp/usr/cottageamami/cattage01.jpg",
-  "page": "https://oasis.amamin.jp/e287182.html",
-  "credit": "コテージ・オアシス 公式サイト"
- },
  "kasari-13": {
   "src": "assets/photos/kasari-13.jpg",
   "orig": "https://thevillakazbo.com/wp-content/uploads/2022/03/IMG_5988.jpg",
@@ -399,13 +326,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.thidamoon.com/",
   "credit": "奄美リゾートホテル ティダムーン 公式サイト"
  },
- "kasari-20": {
-  "src": "assets/photos/kasari-20.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-amami-amamimusashiya-0.jpg",
-  "page": "https://www.ritou.com/yado/view-amami-amamimusashiya.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
- },
  "kasari-21": {
   "src": "assets/photos/kasari-21.jpg",
   "orig": "https://trvimg.r10s.jp/share/image_up/184905/origin/503153e381f06322ded2a8b0dbdd6a6695711710.47.9.26.3.jpg?fit=inside%7C800:600",
@@ -425,12 +345,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.booking.com/hotel/jp/gu-min-jia-ning-meng-cao.ja.html",
   "credit": "Booking.com",
   "via": "Booking.com"
- },
- "kasari-24": {
-  "src": "assets/photos/kasari-24.jpg",
-  "orig": "https://den-paku.com/wp-content/uploads/2023/10/030.jpg",
-  "page": "https://den-paku.com/030",
-  "credit": "伝泊 公式サイト"
  },
  "kasari-25": {
   "src": "assets/photos/kasari-25.jpg",
@@ -456,19 +370,6 @@ window.STAY_PHOTOS = {
   "orig": "https://den-paku.com/wp-content/uploads/2023/10/DSC05349-1-1-845x684.jpg",
   "page": "https://den-paku.com/portfolio-item/hotel_amami",
   "credit": "伝泊 ホテル・赤木名 公式サイト"
- },
- "kasari-30": {
-  "src": "assets/photos/kasari-30.jpg",
-  "orig": "https://den-paku.com/wp-content/uploads/2022/04/F-125-scaled.jpg",
-  "page": "https://den-paku.com/f-125",
-  "credit": "伝泊 公式サイト"
- },
- "kasari-31": {
-  "src": "assets/photos/kasari-31.jpg",
-  "orig": "https://www.kagoshima-kankou.com/storage/tourism_attractions/70772/responsive_images/0HNxnIiweW22fr4TWgX8FggfVlDOW7fRUex4LBgO__1683_1086.jpg",
-  "page": "https://www.kagoshima-kankou.com/reserve/70772",
-  "credit": "鹿児島県観光サイト「かごしまの旅」",
-  "via": "鹿児島県観光サイト「かごしまの旅」"
  },
  "kasari-32": {
   "src": "assets/photos/kasari-32.jpg",
@@ -563,19 +464,6 @@ window.STAY_PHOTOS = {
   "page": "https://den-paku.com/portfolio-item/kominka_you",
   "credit": "伝泊 水平線と朝陽の宿 公式サイト"
  },
- "kasari-49": {
-  "src": "assets/photos/kasari-49.jpg",
-  "orig": "https://pix10.agoda.net/hotelImages/9078388/0/a76784ddb2cfd30d0a08e1b22e1ce0a7.jpg?va=1&ca=25&ce=0&s=414x232&ar=16x9",
-  "page": "https://www.rurubu.travel/hotel/japan/amamioshima/amami-long-beach",
-  "credit": "るるぶトラベル",
-  "via": "るるぶトラベル"
- },
- "kasari-50": {
-  "src": "assets/photos/kasari-50.jpg",
-  "orig": "https://den-paku.com/wp-content/uploads/2024/03/IMG_4027-1500x1000.jpg",
-  "page": "https://den-paku.com/portfolio-item/maehida_s",
-  "credit": "伝泊 プライベートビーチのある宿 公式サイト"
- },
  "kasari-51": {
   "src": "assets/photos/kasari-51.jpg",
   "orig": "https://amami-fc.com/wp-content/uploads/2022/02/img-2085.webp",
@@ -605,12 +493,6 @@ window.STAY_PHOTOS = {
   "src": "assets/photos/kasari-57.jpg",
   "page": "http://amami-lucky-house.com/",
   "credit": "奄美ラッキーハウス 公式サイト"
- },
- "kasari-58": {
-  "src": "assets/photos/kasari-58.jpg",
-  "orig": "https://static.wixstatic.com/media/d5accd_c22ae71abb0049a6ab3570109646abe0~mv2.jpg/v1/fill/w_1366,h_957,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/d5accd_c22ae71abb0049a6ab3570109646abe0~mv2.jpg",
-  "page": "https://www.shinminka-villa.com/",
-  "credit": "SHINMINKA Villa UTTABARU 公式サイト"
  },
  "kasari-59": {
   "src": "assets/photos/kasari-59.jpg",
@@ -761,12 +643,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.yuinoie.com/",
   "credit": "癒しの宿 ティダ 結の家 公式サイト"
  },
- "tatsugo-24": {
-  "src": "assets/photos/tatsugo-24.jpg",
-  "orig": "https://nabekiya.sakura.ne.jp/_src/511/beranda_banar_5.jpg",
-  "page": "http://nabekiya.sakura.ne.jp/",
-  "credit": "民宿 なべき屋 公式サイト"
- },
  "tatsugo-26": {
   "src": "assets/photos/tatsugo-26.jpg",
   "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y8/Y326438/Y326438078.jpg",
@@ -824,13 +700,6 @@ window.STAY_PHOTOS = {
   "orig": "https://amami-sango-beach.com/wp-content/uploads/2022/01/header-slide-04.png",
   "page": "https://amami-sango-beach.com/",
   "credit": "民宿 さんごビーチ 公式サイト"
- },
- "yamato-2": {
-  "src": "assets/photos/yamato-2.jpg",
-  "orig": "https://amami.org/wp-content/uploads/2022/02/yamatosou-1.jpeg",
-  "page": "https://amami.org/degitalmap",
-  "credit": "まるごと大和村",
-  "via": "まるごと大和村"
  },
  "yamato-3": {
   "src": "assets/photos/yamato-3.jpg",
@@ -926,51 +795,17 @@ window.STAY_PHOTOS = {
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
  },
- "uken-6": {
-  "src": "assets/photos/uken-6.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-amami-amamiminnanoie-0.jpg",
-  "page": "https://ritou.com/yado/view2-amami-amamiminnanoie.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
- },
  "setouchi-1": {
   "src": "assets/photos/setouchi-1.jpg",
   "orig": "https://shouwasou.com/wp-content/uploads/2021/04/ataraseaser.jpg",
   "page": "https://shouwasou.com/",
   "credit": "昭和荘 公式サイト"
  },
- "setouchi-5": {
-  "src": "assets/photos/setouchi-5.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-amami-koniyariescurrent-5.jpg",
-  "page": "https://www.ritou.com/yado/view-amami-koniyariescurrent.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
- },
- "setouchi-6": {
-  "src": "assets/photos/setouchi-6.jpg",
-  "orig": "https://saunastay-amami.com/_cms_/wp-content/uploads/2023/05/9W6A9495-scaled.jpg",
-  "page": "https://saunastay-amami.com/",
-  "credit": "SAUNA&STAY 公式サイト"
- },
  "setouchi-7": {
   "src": "assets/photos/setouchi-7.jpg",
   "orig": "https://sakaigh-amami.com/wp-content/uploads/2025/09/68733973_2581428631891825_2610497855701385216_n-1024x768.jpg",
   "page": "https://sakaigh-amami.com/",
   "credit": "堺ゲストハウス奄美 公式サイト"
- },
- "setouchi-8": {
-  "src": "assets/photos/setouchi-8.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_5f0e6609da4946cb96399e41ce7dd5c5~mv2.jpg/v1/fill/w_895,h_500,al_c,q_85/we.huji_.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E3%83%80%E3%82%A4%E3%83%90%E3%83%BC%E6%B0%91%E5%AE%BF%E3%80%8C%E3%81%B5%E3%81%98%E3%80%8D",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "setouchi-9": {
-  "src": "assets/photos/setouchi-9.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_f473eac808e14573977412d8073446e6~mv2.jpg/v1/fill/w_895,h_500,al_c,q_85/we.tegetegeyh.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/your-secondhouse-%E3%81%A6%E3%83%BC%E3%81%92%E3%81%A6%E3%81%92yh",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
  },
  "setouchi-10": {
   "src": "assets/photos/setouchi-10.jpg",
@@ -983,13 +818,6 @@ window.STAY_PHOTOS = {
   "orig": "https://amami-setouti.com/tominotuyu/wp-content/uploads/tcd-w/%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%EF%BC%91.jpg",
   "page": "https://www.xn--u9j231h6v1c.com/",
   "credit": "ゲストハウス 冨の露 公式サイト"
- },
- "setouchi-16": {
-  "src": "assets/photos/setouchi-16.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_92c5a01e6d284703b1000aa045a6edec~mv2.jpg/v1/fill/w_895,h_500,al_c,q_85/we_edited.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E6%B0%91%E5%AE%BF%E3%80%80%E3%83%9E%E3%83%AA%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%82%E3%81%BE%E3%82%93",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
  },
  "setouchi-17": {
   "src": "assets/photos/setouchi-17.jpg",
@@ -1024,37 +852,17 @@ window.STAY_PHOTOS = {
   "credit": "じゃらんnet",
   "via": "じゃらんnet"
  },
- "setouchi-25": {
-  "src": "assets/photos/setouchi-25.jpg",
-  "orig": "https://zerogravity.jp/img/top2.jpg",
-  "page": "https://zerogravity.jp/",
-  "credit": "ゼログラヴィティ古仁屋クラブハウス 公式サイト"
- },
  "setouchi-26": {
   "src": "assets/photos/setouchi-26.jpg",
   "orig": "https://jjamami.jp/wp-content/uploads/2024/08/P1010995-scaled.jpg",
   "page": "https://jjamami.jp/",
   "credit": "Joyjoy奄美 公式サイト"
  },
- "setouchi-27": {
-  "src": "assets/photos/setouchi-27.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_e27872aa9a8844a5b94233ad894fe00b~mv2.jpg/v1/fill/w_686,h_680,al_c,q_85/%E3%81%86%E3%82%89%E3%82%89.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E5%B3%B6%E3%81%AE%E5%AE%BF%E3%80%80%E3%81%86%E3%82%89%E3%82%89",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
  "setouchi-28": {
   "src": "assets/photos/setouchi-28.jpg",
   "orig": "https://zerogravity.jp/img/snokeling.jpg",
   "page": "https://zerogravity.jp/",
   "credit": "ゼログラヴィティ清水ヴィラ（車いす専用） 公式サイト"
- },
- "setouchi-29": {
-  "src": "assets/photos/setouchi-29.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_87e8cedd6cd54ca6a7f2d8b827b3ac03~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/2_%E6%B8%A1%E9%80%A3TOP.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%9B%E3%83%86%E3%83%AB%E3%83%97%E3%83%A9%E3%82%B6%E3%81%9B%E3%81%A8%E3%81%86%E3%81%A1",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
  },
  "setouchi-30": {
   "src": "assets/photos/setouchi-30.jpg",
@@ -1073,13 +881,6 @@ window.STAY_PHOTOS = {
   "orig": "https://static.wixstatic.com/media/b14abb_4c436b3ba1d24882a46bdd5193ab4566~mv2.jpg/v1/fill/w_1366,h_650,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b14abb_4c436b3ba1d24882a46bdd5193ab4566~mv2.jpg",
   "page": "https://www.tanpopoyaa-amami.com/",
   "credit": "民宿たんぽぽやぁ 公式サイト"
- },
- "setouchi-33": {
-  "src": "assets/photos/setouchi-33.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-amami-umi-0.jpg",
-  "page": "https://www.ritou.com/yado/view-amami-umi.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
  },
  "setouchi-34": {
   "src": "assets/photos/setouchi-34.jpg",
@@ -1181,13 +982,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.laulele-amami.com/",
   "credit": "ラウレレ 公式サイト"
  },
- "setouchi-51": {
-  "src": "assets/photos/setouchi-51.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_3aaa6316eae442899690eafa7646dd85~mv2.jpg/v1/fill/w_2048,h_1365,al_c,q_90/shikouan1.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E5%BF%97%E5%85%89%E5%BA%B5",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
  "setouchi-52": {
   "src": "assets/photos/setouchi-52.jpg",
   "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y2/Y361062/Y361062129.jpg",
@@ -1207,32 +1001,11 @@ window.STAY_PHOTOS = {
   "page": "https://koniyado.com/",
   "credit": "古仁宿 KONIYADO 公式サイト"
  },
- "rito-1": {
-  "src": "assets/photos/rito-1.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_714878055e724a33a42356fcf9d398b9~mv2.jpg/v1/fill/w_895,h_500,al_c,q_85/yui1.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9%E7%B5%90",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
  "rito-2": {
   "src": "assets/photos/rito-2.jpg",
   "orig": "https://guesthouse-kawa.com/wp-content/uploads/2020/11/kawaroom1.jpg",
   "page": "https://guesthouse-kawa.com/",
   "credit": "ゲストハウス川 公式サイト"
- },
- "rito-5": {
-  "src": "assets/photos/rito-5.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_6ff24be01f2148dfa51b96e234a72dc7~mv2.jpg/v1/fill/w_895,h_500,al_c,q_85/suzume1.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E3%81%99%E3%81%9A%E3%82%81%E3%81%AE%E3%81%8A%E5%AE%BF",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "rito-6": {
-  "src": "assets/photos/rito-6.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_bc51a7aef1a148ed93299cb1bd9aa6f9~mv2.jpg/v1/fill/w_895,h_500,al_c,q_85/bagus1-1.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BBbagus(%E3%83%90%E3%82%B0%E3%83%BC%E3%82%B9)",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
  },
  "rito-7": {
   "src": "assets/photos/rito-7.jpg",
@@ -1252,32 +1025,12 @@ window.STAY_PHOTOS = {
   "page": "https://kamudy.com/",
   "credit": "ゲストハウス カムディ 公式サイト"
  },
- "rito-10": {
-  "src": "assets/photos/rito-10.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_93519db00ccc47c2a6f09ba1d1a46eb8%7Emv2_d_1920_1439_s_2.jpg/v1/fit/w_2500,h_1330,al_c/b14abb_93519db00ccc47c2a6f09ba1d1a46eb8%7Emv2_d_1920_1439_s_2.jpg",
-  "page": "https://www.setouchi-welcome.com/",
-  "credit": "アイランズステーション 公式サイト"
- },
- "rito-11": {
-  "src": "assets/photos/rito-11.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_1d350f7d5bd842349095f5f5dd179286~mv2.jpg/v1/fill/w_548,h_411,al_c,q_80/%E3%81%97%E3%81%8A%E3%81%8B%E3%81%9C%EF%BC%91-5.jpg",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E5%AE%BF%E3%80%80%E3%81%97%E3%81%8A%E3%81%8B%E3%81%9C",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
  "rito-12": {
   "src": "assets/photos/rito-12.jpg",
   "orig": "https://trvimg.r10s.jp/share/image_up/176705/origin/44c44835fba9289123316be7de518a15b03151fd.47.9.26.3.jpg?fit=inside%7C800:600",
   "page": "https://travel.rakuten.co.jp/HOTEL/176705/176705.html",
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
- },
- "rito-13": {
-  "src": "assets/photos/rito-13.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-kakeroma-kakeromaina-0.jpg",
-  "page": "https://www.ritou.com/yado/view2-kakeroma-kakeromaina.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
  },
  "rito-14": {
   "src": "assets/photos/rito-14.jpg",
@@ -1290,20 +1043,6 @@ window.STAY_PHOTOS = {
   "orig": "https://kakeromamocca.com/assets/img/banshiro/banshiro-img2.jpg",
   "page": "https://kakeromamocca.com/cottage/",
   "credit": "Holiday Cottage BANSHIRO 公式サイト"
- },
- "rito-16": {
-  "src": "assets/photos/rito-16.jpg",
-  "orig": "https://static.wixstatic.com/media/f52ed9_e6bb925771714a26b19269aae0994ec5~mv2.jpg/v1/fill/w_3000,h_3000,al_c,q_90/DSC_0957.JPG",
-  "page": "https://www.setouchi-welcome.com/spotinfo/%E5%B7%9D%E5%B3%B6%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E8%BE%B2%E5%9C%92",
-  "credit": "奄美せとうち観光協会",
-  "via": "奄美せとうち観光協会"
- },
- "rito-17": {
-  "src": "assets/photos/rito-17.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-kakeroma-kakeromakazu-0.jpg",
-  "page": "https://www.ritou.com/yado/view-kakeroma-kakeromakazu.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
  },
  "rito-18": {
   "src": "assets/photos/rito-18.jpg",
@@ -1329,11 +1068,6 @@ window.STAY_PHOTOS = {
   "orig": "https://nannryu-tatigami.com/images/top4.jpg",
   "page": "https://nannryu-tatigami.com/",
   "credit": "民宿「南龍」 公式サイト"
- },
- "rito-22": {
-  "src": "assets/photos/rito-22.jpg",
-  "page": "http://mytown.s500.jp/kokonatu/",
-  "credit": "来々夏ハウス 公式サイト"
  },
  "rito-23": {
   "src": "assets/photos/rito-23.jpg",
@@ -1372,19 +1106,6 @@ window.STAY_PHOTOS = {
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
  },
- "rito-29": {
-  "src": "assets/photos/rito-29.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-kakeroma-kakeroma5mile-0.jpg",
-  "page": "https://www.ritou.com/yado/view-kakeroma-kakeroma5mile.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
- },
- "rito-30": {
-  "src": "assets/photos/rito-30.jpg",
-  "orig": "https://shibiranka.com/wp-content/uploads/DSC_0211_01-800x300.jpg",
-  "page": "https://shibiranka.com/",
-  "credit": "紫微鑾駕（シビランカ） 公式サイト"
- },
  "rito-31": {
   "src": "assets/photos/rito-31.jpg",
   "orig": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/793207/IMG_0051_twjixl.jpg",
@@ -1398,39 +1119,893 @@ window.STAY_PHOTOS = {
   "credit": "加計呂麻島の観光情報サイト",
   "via": "加計呂麻島の観光情報サイト"
  },
- "rito-33": {
-  "src": "assets/photos/rito-33.jpg",
-  "orig": "https://static.stayjapan.com/room/0ee/a32/8a5/74917_cover.JPG?1582842389",
-  "page": "https://stayjapan.com/area/kagoshima/oshima-k/pr/2856",
-  "credit": "STAY JAPAN",
-  "via": "STAY JAPAN"
+ "naze-58": {
+  "src": "assets/photos/naze-58.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/165605/origin/0d1ceda0f73db1030b9fe0fe2fe6f97a68d8d951.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/165605/165605.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
  },
- "rito-34": {
-  "src": "assets/photos/rito-34.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-uke-uketoyama-0.jpg",
-  "page": "https://www.ritou.com/yado/view-uke-uketoyama.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
+ "naze-59": {
+  "src": "assets/photos/naze-59.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/188190/origin/a24db66a52ab9c3f0945f5bbdf989c96d736e2e7.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/188190/188190.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
  },
- "rito-35": {
-  "src": "assets/photos/rito-35.jpg",
-  "orig": "https://img.ritou.com/yado/yoro/yorotsuru-0.jpg",
-  "page": "https://www.ritou.com/yado/view-yoro-yorotsuru.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
+ "naze-60": {
+  "src": "assets/photos/naze-60.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/170697/170697.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/170697/170697.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
  },
- "rito-36": {
-  "src": "assets/photos/rito-36.jpg",
-  "orig": "https://img.ritou.com/yado/yoro/yoromidori-0.jpg",
-  "page": "https://www.ritou.com/yado/view2-yoro-yoromidori.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
+ "naze-65": {
+  "src": "assets/photos/naze-65.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/192179/origin/4a1ee2d62c1bfe4ea5a382bcc967ce8b082fcfd8.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/192179/192179.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
  },
- "rito-37": {
-  "src": "assets/photos/rito-37.jpg",
-  "orig": "https://img.ritou.com/yado/overlay-yoro-yokomondy-0.jpg",
-  "page": "https://www.ritou.com/yado/view-yoro-yokomondy.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
+ "naze-55": {
+  "src": "assets/photos/naze-55.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict4L/Y8/Y353868/Y353868015.jpg",
+  "page": "https://www.jalan.net/yad353868/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "naze-57": {
+  "src": "assets/photos/naze-57.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict4L/Y9/Y375489/Y375489004.jpg",
+  "page": "https://www.jalan.net/yad375489/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "naze-53": {
+  "src": "assets/photos/naze-53.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/75290/75290.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/75290/75290.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-54": {
+  "src": "assets/photos/naze-54.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/193468/193468.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/193468/193468.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-56": {
+  "src": "assets/photos/naze-56.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/184271/origin/ec4991fac8c4852d3b3180628603ed5537c6d240.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/184271/184271.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-61": {
+  "src": "assets/photos/naze-61.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/187604/origin/878c1f9f3885b91e868d9fbddd66d5f7ac5de3a6.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/187604/187604.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-63": {
+  "src": "assets/photos/naze-63.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/197476/origin/fa362dfe2472cf46d132def66b96e992871cd8d6.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/197476/197476.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-64": {
+  "src": "assets/photos/naze-64.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/192615/origin/585526a53a9d5dda33240ec89b7f07aeb8723dd8.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/192615/192615.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-66": {
+  "src": "assets/photos/naze-66.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/203126/origin/3680a913c3e77c99ef8baa5f5466e61da3b2e638.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/203126/203126.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-62": {
+  "src": "assets/photos/naze-62.jpg",
+  "orig": "https://dotwhy.my.canva.site/yanowakicho/_assets/media/b242d9e361bb279d14917d21d7a827c3.jpg",
+  "page": "https://dotwhy.my.canva.site/yanowakicho",
+  "credit": "ゲストハウス矢之脇町 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-24": {
+  "src": "assets/photos/naze-24.jpg",
+  "orig": "http://img01.amamin.jp/usr/b/r/m/brm/%E3%81%AA%E3%81%94%E3%81%BF202%E3%81%9D%E3%81%AE2_1.jpg",
+  "page": "https://brm.amamin.jp/e442011.html",
+  "credit": "ペンション＆ヒーリングサロン なごみ 公式ブログ",
+  "via": "公式サイト"
+ },
+ "naze-43": {
+  "src": "assets/photos/naze-43.jpg",
+  "orig": "https://stat.ameba.jp/user_images/20191213/11/ystk4162000/b5/c0/j/o2816211214672653234.jpg",
+  "page": "https://ameblo.jp/ystk4162000/entry-12557332270.html",
+  "credit": "民宿やまだ荘 公式ブログ",
+  "via": "公式サイト"
+ },
+ "naze-67": {
+  "src": "assets/photos/naze-67.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/188827/origin/80574e9aaa12439f47a5828a59b1ae7e0e8a0b54.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/188827/188827.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-68": {
+  "src": "assets/photos/naze-68.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y2/Y361912/Y361912001.jpg",
+  "page": "https://www.jalan.net/yad361912/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "naze-69": {
+  "src": "assets/photos/naze-69.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y8/Y397268/Y397268023.jpg",
+  "page": "https://www.jalan.net/yad397268/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "naze-70": {
+  "src": "assets/photos/naze-70.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/201167/origin/b996350ec95034709607ad8b47e762f8da190fea.47.9.26.3.jpeg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/201167/201167.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-71": {
+  "src": "assets/photos/naze-71.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/192921/origin/11281ee2bcb845b16f2d7de8c07c5705798d0089.47.9.26.3.jpeg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/192921/192921.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-72": {
+  "src": "assets/photos/naze-72.jpg",
+  "orig": "https://nagibito.amami.jp/wp-content/uploads/sites/6/2023/09/nagibito-IMGP2616.jpg",
+  "page": "https://nagibito.amami.jp/",
+  "credit": "ゲストハウス凪人 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-74": {
+  "src": "assets/photos/naze-74.jpg",
+  "orig": "https://iroha-amami.com/wp-content/uploads/2025/06/exterior-iroha-clarity.jpg",
+  "page": "https://iroha-amami.com/",
+  "credit": "Guest House iroha 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-75": {
+  "src": "assets/photos/naze-75.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/186141/186141.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/186141/186141.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-76": {
+  "src": "assets/photos/naze-76.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/194662/origin/cb6e7c218bdd43e2701c8841456ba58732b3e9a9.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/194662/194662.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-77": {
+  "src": "assets/photos/naze-77.jpg",
+  "orig": "https://luck-life.biz/wp-content/uploads/2025/02/living-1024x683.png",
+  "page": "https://luck-life.biz/",
+  "credit": "楽暮-Luck 奄美大島 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-78": {
+  "src": "assets/photos/naze-78.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_53b88ae59edf44189abd0d0fb3a0e500~mv2.jpg",
+  "page": "https://www.kariyushiamami.net/annex",
+  "credit": "ウィークリーマンションかりゆし 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-79": {
+  "src": "assets/photos/naze-79.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_f21573f515c1409491f1080d78a04e8a~mv2.jpg",
+  "page": "https://www.kariyushiamami.net/hirata",
+  "credit": "ウィークリーマンションかりゆし 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-80": {
+  "src": "assets/photos/naze-80.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_f9b8294d584e42f9af427b296eaffa16~mv2.jpg",
+  "page": "https://www.kariyushiamami.net/minato",
+  "credit": "ウィークリーマンションかりゆし 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-81": {
+  "src": "assets/photos/naze-81.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/30905/LARGE/e839d5b2014609d69286795cd5f3e6eeab19d8df.47.1.26.2.jpg",
+  "page": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/30905",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "naze-82": {
+  "src": "assets/photos/naze-82.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/192116/origin/1c4e72a399ba0565c1cd039f1132ad3495563754.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/192116/192116.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "sumiyou-8": {
+  "src": "assets/photos/sumiyou-8.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y4/Y394624/Y394624014.jpg",
+  "page": "https://www.jalan.net/yad394624/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "sumiyou-9": {
+  "src": "assets/photos/sumiyou-9.jpg",
+  "orig": "http://guest-in-shallman.com/wp-content/uploads/tcd-w/slider-01.png",
+  "page": "https://guest-in-shallman.com/",
+  "credit": "Guest in Shallman 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-61": {
+  "src": "assets/photos/kasari-61.jpg",
+  "orig": "https://bluelightamami.com/img/index/0202.jpg",
+  "page": "https://bluelightamami.com/",
+  "credit": "ブルーライト奄美 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-62": {
+  "src": "assets/photos/kasari-62.jpg",
+  "orig": "https://amami-yoan.com/wp-content/uploads/2023/08/IMG_4113.jpg",
+  "page": "https://amami-yoan.com/",
+  "credit": "AMAMI与庵 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-63": {
+  "src": "assets/photos/kasari-63.jpg",
+  "orig": "https://amami-lucky-uminoie.com/wp-content/uploads/2024/02/20240209-0001.webp",
+  "page": "https://amami-lucky-uminoie.com/",
+  "credit": "奄美ラッキー海の家 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-64": {
+  "src": "assets/photos/kasari-64.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y5/Y364055/Y364055006.jpg",
+  "page": "https://www.jalan.net/yad364055/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "kasari-65": {
+  "src": "assets/photos/kasari-65.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y8/Y303048/Y303048059.jpg",
+  "page": "https://www.jalan.net/yad303048/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "kasari-66": {
+  "src": "assets/photos/kasari-66.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/192363/origin/cc3b587e6b038e6487bc323c16bd0f0994c79434.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/192363/192363.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-67": {
+  "src": "assets/photos/kasari-67.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_23eb774205e9493485672fc62ace5e1b~mv2.jpg",
+  "page": "https://www.hollycamp-casa.com/",
+  "credit": "HOLLY CAMP CASA 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-68": {
+  "src": "assets/photos/kasari-68.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y1/Y368191/Y368191067.jpg",
+  "page": "https://www.jalan.net/yad368191/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "kasari-69": {
+  "src": "assets/photos/kasari-69.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/195312/origin/395ea12525da67299d7e8fa836983089da318972.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/195312/195312.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-70": {
+  "src": "assets/photos/kasari-70.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/197896/origin/9ca6b7bbb8ad051ba975a2725185c23b252a4acb.47.9.26.3.jpeg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/197896/197896.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-71": {
+  "src": "assets/photos/kasari-71.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y1/Y373661/Y373661026.jpg",
+  "page": "https://www.jalan.net/yad373661/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "kasari-72": {
+  "src": "assets/photos/kasari-72.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/187286/origin/1c89cafa8ad033200125f59a462e3601ce0d9b49.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/187286/187286.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-73": {
+  "src": "assets/photos/kasari-73.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/189169/origin/99a06a28230fcb111e32338d95cdc2f44a76f98b.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/189169/189169.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-74": {
+  "src": "assets/photos/kasari-74.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/189804/origin/7862b9e41c51005fc96fff2aa7cf4726170d8f36.47.9.26.3.jpeg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/189804/189804.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-75": {
+  "src": "assets/photos/kasari-75.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/196827/origin/3d9499c7e266cf6e12e7749a1abe146cce309288.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/196827/196827.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-76": {
+  "src": "assets/photos/kasari-76.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/196828/origin/003385ee335bea2701f26a3f623135786ee335ad.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/196828/196828.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-77": {
+  "src": "assets/photos/kasari-77.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/201720/origin/2baf6ce014454459cd4db1f18928f83adc2d0715.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/201720/201720.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-78": {
+  "src": "assets/photos/kasari-78.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/201460/origin/e87ad04da51426dbfcc2cb2bac45b530c92bf5d1.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/201460/201460.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-79": {
+  "src": "assets/photos/kasari-79.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y6/Y329556/Y329556035.jpg",
+  "page": "https://www.jalan.net/yad329556/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "kasari-80": {
+  "src": "assets/photos/kasari-80.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/171606/origin/a48b9eb15626d54f28fcf07b00179c6c0c178d69.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/171606/171606.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-81": {
+  "src": "assets/photos/kasari-81.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/170810/origin/99d29a36c0e529149c1c06583f22ca842cd5ab90.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/170810/170810.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-82": {
+  "src": "assets/photos/kasari-82.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/183736/183736.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/183736/183736.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-83": {
+  "src": "assets/photos/kasari-83.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict4L/Y2/Y377962/Y377962020.jpg",
+  "page": "https://www.jalan.net/yad377962/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "kasari-84": {
+  "src": "assets/photos/kasari-84.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/200210/origin/eca491d216202a91448c78f68aabf1fa98504148.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/200210/200210.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-85": {
+  "src": "assets/photos/kasari-85.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict4L/Y1/Y331931/Y331931032.jpg",
+  "page": "https://www.jalan.net/yad331931/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "kasari-86": {
+  "src": "assets/photos/kasari-86.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/185123/185123.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/185123/185123.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-87": {
+  "src": "assets/photos/kasari-87.jpg",
+  "orig": "https://cdn.goope.jp/199816/230620151033-649142d99032d.jpg",
+  "page": "https://r.goope.jp/kise/photo",
+  "credit": "大人数で泊まれる一棟貸し㐂瀬 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-88": {
+  "src": "assets/photos/kasari-88.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/203157/203157.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/203157/203157.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-89": {
+  "src": "assets/photos/kasari-89.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/197311/197311.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/197311/197311.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-90": {
+  "src": "assets/photos/kasari-90.jpg",
+  "orig": "https://uminoyadokari.com/wp/wp-content/uploads/2021/09/slider01.jpg",
+  "page": "https://uminoyadokari.com/",
+  "credit": "UMINO YADOKARI 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-91": {
+  "src": "assets/photos/kasari-91.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/197960/197960.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/197960/197960.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-92": {
+  "src": "assets/photos/kasari-92.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/199422/199422.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/199422/199422.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "kasari-94": {
+  "src": "assets/photos/kasari-94.jpg",
+  "orig": "https://npo-nr.org/wp/wp-content/uploads/2025/04/LINE_ALBUM_2025.06.30_250704_30-1.jpg",
+  "page": "https://npo-nr.org/amakumatch_house/inori",
+  "credit": "NPO法人あまみ空き家ラボ（しま暮らし体験ハウス INN・INORI 紹介ページ）",
+  "via": "NPO法人あまみ空き家ラボ（しま暮らし体験ハウス INN・INORI 紹介ページ）"
+ },
+ "kasari-97": {
+  "src": "assets/photos/kasari-97.jpg",
+  "orig": "https://logg-hostel.site/wp-content/uploads/2025/05/IMG_5560.jpeg",
+  "page": "https://logg-hostel.site/",
+  "credit": "BIRD LOGG AMAMI 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-101": {
+  "src": "assets/photos/kasari-101.jpg",
+  "orig": "https://storage.googleapis.com/studio-design-asset-files/projects/8dO8Xzj5On/s-1920x1280_v-frms_webp_01f258ac-1dc8-4dbf-8112-63ce544b0ccc.jpg",
+  "page": "https://haleamami.com/",
+  "credit": "ハレアマミ 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-102": {
+  "src": "assets/photos/kasari-102.jpg",
+  "orig": "https://lesbleuamami.com/wp-content/uploads/2023/05/9W6A6119.jpg",
+  "page": "https://lesbleuamami.com/",
+  "credit": "Les Bleu AMAMI 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-103": {
+  "src": "assets/photos/kasari-103.jpg",
+  "orig": "https://amamieoide.boyfriend.jp/wp-cs1/wp-content/uploads/2024/04/LINE_ALBUM_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8_240408_3.jpg",
+  "page": "https://amamieoide.boyfriend.jp/wp-cs1/",
+  "credit": "AMAMI笑 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-104": {
+  "src": "assets/photos/kasari-104.jpg",
+  "orig": "https://ushuku-kyorazukurikai.com/wp-content/uploads/2023/09/room-1.jpg",
+  "page": "https://ushuku-kyorazukurikai.com/stay/",
+  "credit": "宇宿きょらの郷づくり会（宇宿集落 公式サイト）",
+  "via": "公式サイト"
+ },
+ "kasari-105": {
+  "src": "assets/photos/kasari-105.jpg",
+  "orig": "https://su-ime.com/wp-content/uploads/2024/04/76C3EE81-7A11-4185-8337-26912AFF5DB8.jpeg",
+  "page": "https://su-ime.com/",
+  "credit": "Private villa su-ime 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-34": {
+  "src": "assets/photos/tatsugo-34.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict4L/Y0/Y303800/Y303800383.jpg",
+  "page": "https://www.jalan.net/yad303800/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-35": {
+  "src": "assets/photos/tatsugo-35.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/185610/185610.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/185610/185610.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-36": {
+  "src": "assets/photos/tatsugo-36.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict4L/Y0/Y341290/Y341290012.jpg",
+  "page": "https://www.jalan.net/yad341290/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-37": {
+  "src": "assets/photos/tatsugo-37.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict4L/Y2/Y362782/Y362782001.jpg",
+  "page": "https://www.jalan.net/yad362782/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-38": {
+  "src": "assets/photos/tatsugo-38.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/179395/179395.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/179395/179395.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-39": {
+  "src": "assets/photos/tatsugo-39.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/188696/188696.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/188696/188696.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-40": {
+  "src": "assets/photos/tatsugo-40.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/192409/192409.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/192409/192409.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-41": {
+  "src": "assets/photos/tatsugo-41.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/184981/184981.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/184981/184981.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-42": {
+  "src": "assets/photos/tatsugo-42.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/201763/201763.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/201763/201763.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-43": {
+  "src": "assets/photos/tatsugo-43.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/196110/196110.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/196110/196110.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-44": {
+  "src": "assets/photos/tatsugo-44.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/184881/184881.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/184881/184881.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-45": {
+  "src": "assets/photos/tatsugo-45.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/187606/187606.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/187606/187606.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-46": {
+  "src": "assets/photos/tatsugo-46.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict4L/Y8/Y303848/Y303848035.jpg",
+  "page": "https://www.jalan.net/yad303848/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-47": {
+  "src": "assets/photos/tatsugo-47.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict4L/Y2/Y388182/Y388182060.jpg",
+  "page": "https://www.jalan.net/yad388182/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-48": {
+  "src": "assets/photos/tatsugo-48.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/200612/200612.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/200612/200612.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-49": {
+  "src": "assets/photos/tatsugo-49.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y1/Y307111/Y307111119.jpg",
+  "page": "https://www.jalan.net/yad307111/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-50": {
+  "src": "assets/photos/tatsugo-50.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y0/Y315940/Y315940012.jpg",
+  "page": "https://www.jalan.net/yad315940/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-51": {
+  "src": "assets/photos/tatsugo-51.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y2/Y374332/Y374332025.jpg",
+  "page": "https://www.jalan.net/yad374332/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-52": {
+  "src": "assets/photos/tatsugo-52.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/187994/187994.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/187994/187994.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-53": {
+  "src": "assets/photos/tatsugo-53.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/186290/186290.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/186290/186290.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-54": {
+  "src": "assets/photos/tatsugo-54.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/188855/188855.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/188855/188855.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-55": {
+  "src": "assets/photos/tatsugo-55.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/191915/191915.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/191915/191915.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-56": {
+  "src": "assets/photos/tatsugo-56.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/194135/194135.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/194135/194135.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-57": {
+  "src": "assets/photos/tatsugo-57.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/194649/194649.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/194649/194649.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-58": {
+  "src": "assets/photos/tatsugo-58.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/197318/197318.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/197318/197318.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "tatsugo-59": {
+  "src": "assets/photos/tatsugo-59.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y2/Y384852/Y384852015.jpg",
+  "page": "https://www.jalan.net/yad384852/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-60": {
+  "src": "assets/photos/tatsugo-60.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y4/Y345644/Y345644083.jpg",
+  "page": "https://www.jalan.net/yad345644/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "tatsugo-61": {
+  "src": "assets/photos/tatsugo-61.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y3/Y374193/Y374193001.jpg",
+  "page": "https://www.jalan.net/yad374193/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "yamato-12": {
+  "src": "assets/photos/yamato-12.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/191143/origin/4c309db99e0026bd5e9bed1c26f2520c29fa9610.47.9.26.3.jpeg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/191143/191143.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "yamato-13": {
+  "src": "assets/photos/yamato-13.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/192616/192616.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/192616/192616.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "yamato-14": {
+  "src": "assets/photos/yamato-14.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/200400/200400.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/200400/200400.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "yamato-15": {
+  "src": "assets/photos/yamato-15.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/190634/190634.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/190634/190634.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "uken-7": {
+  "src": "assets/photos/uken-7.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/194955/194955.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/194955/194955.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "uken-8": {
+  "src": "assets/photos/uken-8.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/200138/origin/b02a8b1339682c1e345b0a161b87aec87fe3240c.47.9.26.3.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/200138/200138.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "setouchi-55": {
+  "src": "assets/photos/setouchi-55.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y5/Y383685/Y383685001.jpg",
+  "page": "https://www.jalan.net/yad383685/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "setouchi-56": {
+  "src": "assets/photos/setouchi-56.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/196332/196332.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/196332/196332.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "setouchi-57": {
+  "src": "assets/photos/setouchi-57.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y3/Y377063/Y377063090.jpg",
+  "page": "https://www.jalan.net/yad377063/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "setouchi-58": {
+  "src": "assets/photos/setouchi-58.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/197410/197410.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/197410/197410.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "setouchi-59": {
+  "src": "assets/photos/setouchi-59.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/197592/197592.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/197592/197592.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "setouchi-60": {
+  "src": "assets/photos/setouchi-60.jpg",
+  "orig": "https://trvimg.r10s.jp/share/image_up/172149/origin/e026c3c682e2276b59afaa97d3b9f4df13be6209.47.1.26.2.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/172149/172149.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "setouchi-61": {
+  "src": "assets/photos/setouchi-61.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y3/Y394293/Y394293001.jpg",
+  "page": "https://www.jalan.net/yad394293/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "setouchi-62": {
+  "src": "assets/photos/setouchi-62.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y2/Y344182/Y344182017.jpg",
+  "page": "https://www.jalan.net/yad344182/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "setouchi-63": {
+  "src": "assets/photos/setouchi-63.jpg",
+  "orig": "https://trvimg.r10s.jp/share/HOTEL/171967/171967.jpg",
+  "page": "https://travel.rakuten.co.jp/HOTEL/171967/171967.html",
+  "credit": "楽天トラベル",
+  "via": "楽天トラベル"
+ },
+ "setouchi-64": {
+  "src": "assets/photos/setouchi-64.jpg",
+  "orig": "https://static.wixstatic.com/media/d7d0fc_90ba7a85c29e4b5b9d68cd4a71a78699~mv2.jpg",
+  "page": "https://www.bay-twonkyan.com/",
+  "credit": "ベイトゥンキャン 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-65": {
+  "src": "assets/photos/setouchi-65.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y2/Y310162/Y310162011.jpg",
+  "page": "https://www.jalan.net/yad310162/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "setouchi-66": {
+  "src": "assets/photos/setouchi-66.jpg",
+  "orig": "https://not-a.net/assets/images/img/top/img_01.jpg",
+  "page": "https://not-a.net/",
+  "credit": "cafe & stay not A 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-68": {
+  "src": "assets/photos/setouchi-68.jpg",
+  "orig": "https://amami-megurite.com/wp-content/uploads/2024/12/06.jpg",
+  "page": "https://amami-megurite.com/",
+  "credit": "一棟貸し宿「めぐりて」 公式サイト",
+  "via": "公式サイト"
+ },
+ "rito-38": {
+  "src": "assets/photos/rito-38.jpg",
+  "orig": "https://cdn.goope.jp/219332/250816222032s33r_l.jpg",
+  "page": "https://villatoutoganasi.com/",
+  "credit": "villaとうとがなし 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-16": {
+  "src": "assets/photos/setouchi-16.jpg",
+  "orig": "https://www.marine-services-aman.com/images/shop/exterior.webp",
+  "page": "https://www.marine-services-aman.com/",
+  "credit": "ヤマハタマリンサービスあまん 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-27": {
+  "src": "assets/photos/setouchi-27.jpg",
+  "orig": "https://static.wixstatic.com/media/6366ac_72e5ed58fdf347ba94e43593e4535a2f~mv2.jpg",
+  "page": "https://amamiurara.wixsite.com/my-site-1",
+  "credit": "島の宿 うらら 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-51": {
+  "src": "assets/photos/setouchi-51.jpg",
+  "orig": "https://shikouan.com/wp-content/uploads/2020/06/ハンモック.jpg",
+  "page": "https://shikouan.com/",
+  "credit": "志光庵 公式サイト",
+  "via": "公式サイト"
+ },
+ "rito-1": {
+  "src": "assets/photos/rito-1.jpg",
+  "orig": "https://www.kakeroma-welcome.com/wp-content/uploads/2017/05/yui.jpg",
+  "page": "https://www.kakeroma-welcome.com/stay/2054.html",
+  "credit": "加計呂麻島の観光情報サイト「カケロマウェルカム」",
+  "via": "加計呂麻島の観光情報サイト「カケロマウェルカム」"
+ },
+ "rito-5": {
+  "src": "assets/photos/rito-5.jpg",
+  "orig": "https://www.kakeroma-welcome.com/wp-content/uploads/2017/05/suzume1.jpg",
+  "page": "https://www.kakeroma-welcome.com/stay/2015.html",
+  "credit": "加計呂麻島の観光情報サイト「カケロマウェルカム」",
+  "via": "加計呂麻島の観光情報サイト「カケロマウェルカム」"
+ },
+ "rito-10": {
+  "src": "assets/photos/rito-10.jpg",
+  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y6/Y382596/Y382596009.jpg",
+  "page": "https://www.jalan.net/yad382596/",
+  "credit": "じゃらんnet",
+  "via": "じゃらんnet"
+ },
+ "naze-36": {
+  "src": "assets/photos/naze-36.jpg",
+  "orig": "https://static.wixstatic.com/media/d25174_b6ad0c27cfbf43428e32b54fee33fe7f.jpg",
+  "page": "https://takue2.wixsite.com/takue2/untitled-c248p",
+  "credit": "エコーアマミ 公式サイト",
+  "via": "公式サイト"
  }
 };
