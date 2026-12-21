@@ -2,6 +2,7 @@
    出典：あまみの（奄美大島DMO・WEBマガジン）／奄美せとうち観光協会／まるごと大和村／鹿児島県「かごしま食の健康応援店」「和牛日本一鹿児島応援店」／かごしまの旅／九州の道の駅
    meal：ランチ（lunch）・夜ご飯（dinner）に営業している時間。片方だけのお店は片方だけ、同じ時間なら昼から夜まで通し。meal がないお店は営業時間が分からないお店
    名瀬の居酒屋（naze-46〜）：2026年12月に追加。候補は鹿児島県「飲食店第三者認証」の認証店一覧（2023年5月時点）と飲食店の掲載サイトから集め、2025〜2026年に営業している様子を2か所以上で確かめたお店だけを載せる（店名・住所・電話・営業時間などの事実のみ。文章・写真は使わない）
+   名瀬の居酒屋（naze-74〜）：2026年12月に追加。食べログの奄美市の居酒屋一覧（名瀬120件）のうち、まだ載っていなかったお店。各店のページで閉店・移転・休業の印がないことを確かめ、店名・住所・電話・営業時間・定休日の事実だけを載せる（src: tabelog。文章・写真は使わない）
    hoursSrc：営業時間をあとから調べたお店の出典（2026年12月に、お店・ホテル・チェーンの公式サイトや県のページなどで確認）
    lat/lng は国土地理院の住所検索APIで住所から割り出した目安。geoLevel: block=番地付近 / village=集落の中心あたり / town=町の中心あたり */
 window.EAT_DATA = {
@@ -118,6 +119,10 @@ window.EAT_DATA = {
   "web": {
    "name": "飲食店の掲載サイト（2026年12月に営業を確認）",
    "url": null
+  },
+  "tabelog": {
+   "name": "食べログ（奄美市の居酒屋の一覧と各店のページ。2026年12月に確認）",
+   "url": "https://tabelog.com/en/kagoshima/A4605/A460502/rstLst/izakaya/"
   }
  },
  "facilities": [
@@ -4323,6 +4328,2470 @@ window.EAT_DATA = {
    },
    "lat": 28.379089,
    "lng": 129.491943,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-74",
+   "area": "naze",
+   "num": 74,
+   "name": "日本酒と肴 みや川",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬伊津部町10-13",
+   "fullAddr": "鹿児島県奄美市名瀬伊津部町10-13",
+   "addrNote": null,
+   "tel": "0997-58-8537",
+   "hours": "月・水〜日・祝 18:00〜22:00（L.O.21:00）",
+   "holiday": "火曜日",
+   "meal": {
+    "dinner": "18:00〜22:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": "https://www.sakesakanamiyagawa.com/",
+   "linkType": "official",
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46014793/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46014793/"
+   },
+   "lat": 28.378716,
+   "lng": 129.49675,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-75",
+   "area": "naze",
+   "num": 75,
+   "name": "パスタン 奄美大島本店",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町4-1 アーバンボックス 2F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町4-1 アーバンボックス 2F",
+   "addrNote": null,
+   "tel": "0997-69-4944",
+   "hours": "月〜土・祝 18:00〜翌3:00（L.O.翌2:00）／日 17:00〜24:00（L.O.23:00）",
+   "holiday": null,
+   "meal": {
+    "dinner": "18:00〜翌3:00／17:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46009729/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46009729/"
+   },
+   "lat": 28.3811,
+   "lng": 129.49205,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-76",
+   "area": "naze",
+   "num": 76,
+   "name": "炭焼き酒場てんてん",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町14-7 益島ビル 2F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町14-7 益島ビル 2F",
+   "addrNote": null,
+   "tel": "0997-58-8998",
+   "hours": "火〜金・祝前日・祝後日 18:00〜翌1:00（L.O.料理24:00、ドリンク24:30）／土・日・祝 12:00〜翌1:00（L.O.料理24:00、ドリンク24:30）",
+   "holiday": "月曜日（営業する場合あり）",
+   "meal": {
+    "lunch": "12:00〜翌1:00",
+    "dinner": "18:00〜翌1:00／12:00〜翌1:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": "https://www.instagram.com/amami.sakaba.tenten/",
+   "linkType": "instagram",
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017347/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46017347/"
+   },
+   "lat": 28.380548,
+   "lng": 129.490997,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-77",
+   "area": "naze",
+   "num": 77,
+   "name": "GARDEN",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬入舟町16-8",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町16-8",
+   "addrNote": null,
+   "tel": "070-1184-0905",
+   "hours": "火〜日・祝・祝前日・祝後日 18:00〜22:00（L.O.21:00）",
+   "holiday": "月曜日（休日は変動あり）",
+   "meal": {
+    "dinner": "18:00〜22:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018479/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46018479/"
+   },
+   "lat": 28.38117,
+   "lng": 129.492371,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-78",
+   "area": "naze",
+   "num": 78,
+   "name": "恵び寿",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町2-14",
+   "fullAddr": "鹿児島県奄美市名瀬金久町2-14",
+   "addrNote": null,
+   "tel": "050-8883-6603",
+   "hours": "17:00〜22:00（L.O.21:30）",
+   "holiday": null,
+   "meal": {
+    "dinner": "17:00〜22:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017931/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46017931/"
+   },
+   "lat": 28.380152,
+   "lng": 129.492508,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-79",
+   "area": "naze",
+   "num": 79,
+   "name": "せつ",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町3-9",
+   "fullAddr": "鹿児島県奄美市名瀬金久町3-9",
+   "addrNote": null,
+   "tel": "0997-53-2828",
+   "hours": null,
+   "holiday": "不定休",
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004565/",
+   "asOf": "2026年12月",
+   "lat": 28.380617,
+   "lng": 129.492264,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-80",
+   "area": "naze",
+   "num": 80,
+   "name": "四川",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町15-10",
+   "fullAddr": "鹿児島県奄美市名瀬金久町15-10",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004564/",
+   "asOf": "2026年12月",
+   "lat": 28.380095,
+   "lng": 129.491287,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-81",
+   "area": "naze",
+   "num": 81,
+   "name": "居酒屋 炭や",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町3-11 ママ商事ビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町3-11 ママ商事ビル 1F",
+   "addrNote": null,
+   "tel": "0997-53-2235",
+   "hours": "17:00〜24:00",
+   "holiday": null,
+   "meal": {
+    "dinner": "17:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46002381/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46002381/"
+   },
+   "lat": 28.380617,
+   "lng": 129.492264,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-82",
+   "area": "naze",
+   "num": 82,
+   "name": "虎之臣 奄美大島",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町14-7 益島第2金久ビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町14-7 益島第2金久ビル 1F",
+   "addrNote": null,
+   "tel": null,
+   "hours": "18:00〜24:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46013539/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46013539/"
+   },
+   "lat": 28.380548,
+   "lng": 129.490997,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-83",
+   "area": "naze",
+   "num": 83,
+   "name": "めし処 膳",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬港町4-21 久保薬局ビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬港町4-21 久保薬局ビル 1F",
+   "addrNote": null,
+   "tel": "0997-58-8433",
+   "hours": "月・木〜日 11:00〜15:00、18:00〜21:00",
+   "holiday": "火曜日、水曜日",
+   "meal": {
+    "lunch": "11:00〜15:00",
+    "dinner": "18:00〜21:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017816/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46017816/"
+   },
+   "lat": 28.37986,
+   "lng": 129.494919,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-84",
+   "area": "naze",
+   "num": 84,
+   "name": "居酒屋 凪人",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町9-42",
+   "fullAddr": "鹿児島県奄美市名瀬柳町9-42",
+   "addrNote": null,
+   "tel": null,
+   "hours": "17:30〜22:30",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "17:30〜22:30"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017302/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46017302/"
+   },
+   "lat": 28.379732,
+   "lng": 129.490723,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-85",
+   "area": "naze",
+   "num": 85,
+   "name": "美味彩々 奄美華吉",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬入舟町17-14 2F",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町17-14 2F",
+   "addrNote": null,
+   "tel": null,
+   "hours": "月〜木・日 17:30〜24:00／金・土 17:30〜翌3:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "17:30〜24:00／17:30〜翌3:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46014465/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46014465/"
+   },
+   "lat": 28.38077,
+   "lng": 129.492584,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-86",
+   "area": "naze",
+   "num": 86,
+   "name": "炭火ももやき 風来坊",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町7-3",
+   "fullAddr": "鹿児島県奄美市名瀬金久町7-3",
+   "addrNote": null,
+   "tel": "0997-54-3934",
+   "hours": "月〜土 17:00〜23:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46011531/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46011531/"
+   },
+   "lat": 28.380447,
+   "lng": 129.491943,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-87",
+   "area": "naze",
+   "num": 87,
+   "name": "わさもん",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町3-2",
+   "fullAddr": "鹿児島県奄美市名瀬金久町3-2",
+   "addrNote": null,
+   "tel": "0997-69-3688",
+   "hours": "月〜土 18:00〜24:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46013224/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46013224/"
+   },
+   "lat": 28.380617,
+   "lng": 129.492264,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-88",
+   "area": "naze",
+   "num": 88,
+   "name": "ゆらい処しげや",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町16-7",
+   "fullAddr": "鹿児島県奄美市名瀬金久町16-7",
+   "addrNote": null,
+   "tel": null,
+   "hours": "月〜土 17:30〜24:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:30〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46012164/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46012164/"
+   },
+   "lat": 28.379616,
+   "lng": 129.491608,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-89",
+   "area": "naze",
+   "num": 89,
+   "name": "優しい時間",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬末広町1-9",
+   "fullAddr": "鹿児島県奄美市名瀬末広町1-9",
+   "addrNote": null,
+   "tel": "0997-69-3880",
+   "hours": "11:30〜14:00、19:00〜24:00",
+   "holiday": "不定休",
+   "meal": {
+    "lunch": "11:30〜14:00",
+    "dinner": "19:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46014957/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46014957/"
+   },
+   "lat": 28.378939,
+   "lng": 129.494629,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-90",
+   "area": "naze",
+   "num": 90,
+   "name": "焼坊主",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町14-14",
+   "fullAddr": "鹿児島県奄美市名瀬金久町14-14",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004566/",
+   "asOf": "2026年12月",
+   "lat": 28.380548,
+   "lng": 129.490997,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-91",
+   "area": "naze",
+   "num": 91,
+   "name": "やーまん酒場 串魂",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町3-10",
+   "fullAddr": "鹿児島県奄美市名瀬金久町3-10",
+   "addrNote": null,
+   "tel": "0997-69-3618",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46011824/",
+   "asOf": "2026年12月",
+   "lat": 28.380617,
+   "lng": 129.492264,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-92",
+   "area": "naze",
+   "num": 92,
+   "name": "小料理 一力",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町11-6",
+   "fullAddr": "鹿児島県奄美市名瀬柳町11-6",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017471/",
+   "asOf": "2026年12月",
+   "lat": 28.380344,
+   "lng": 129.490295,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-93",
+   "area": "naze",
+   "num": 93,
+   "name": "居酒屋 喜楽",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町4-6",
+   "fullAddr": "鹿児島県奄美市名瀬金久町4-6",
+   "addrNote": null,
+   "tel": null,
+   "hours": "18:00〜24:00",
+   "holiday": "不定休（要電話確認）",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004489/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46004489/"
+   },
+   "lat": 28.3811,
+   "lng": 129.49205,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-94",
+   "area": "naze",
+   "num": 94,
+   "name": "リストランテ",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町7-6 2F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町7-6 2F",
+   "addrNote": null,
+   "tel": "0997-52-0115",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004889/",
+   "asOf": "2026年12月",
+   "lat": 28.380447,
+   "lng": 129.491943,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-95",
+   "area": "naze",
+   "num": 95,
+   "name": "炭火焼とり あさ乃",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町11-25 2F",
+   "fullAddr": "鹿児島県奄美市名瀬柳町11-25 2F",
+   "addrNote": null,
+   "tel": "0997-58-5556",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017579/",
+   "asOf": "2026年12月",
+   "lat": 28.380344,
+   "lng": 129.490295,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-96",
+   "area": "naze",
+   "num": 96,
+   "name": "居酒家 そばくろう",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬浦上町56-3",
+   "fullAddr": "鹿児島県奄美市名瀬浦上町56-3",
+   "addrNote": null,
+   "tel": "0997-54-3148",
+   "hours": null,
+   "holiday": "火曜日",
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004717/",
+   "asOf": "2026年12月",
+   "lat": 28.393429,
+   "lng": 129.533829,
+   "geoLevel": "village"
+  },
+  {
+   "id": "naze-97",
+   "area": "naze",
+   "num": 97,
+   "name": "居酒屋 もず",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町14-14 1F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町14-14 1F",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018302/",
+   "asOf": "2026年12月",
+   "lat": 28.380548,
+   "lng": 129.490997,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-98",
+   "area": "naze",
+   "num": 98,
+   "name": "居酒屋いっちゃん",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬入舟町1-9 アレイビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町1-9 アレイビル 1F",
+   "addrNote": null,
+   "tel": null,
+   "hours": "17:30〜23:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "17:30〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46012070/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46012070/"
+   },
+   "lat": 28.38125,
+   "lng": 129.493912,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-99",
+   "area": "naze",
+   "num": 99,
+   "name": "居酒屋 たか",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬大熊2-2",
+   "fullAddr": "鹿児島県奄美市名瀬大熊2-2",
+   "addrNote": null,
+   "tel": "0997-53-7872",
+   "hours": "月〜土 17:00〜24:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000822/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46000822/"
+   },
+   "lat": 28.413351,
+   "lng": 129.519318,
+   "geoLevel": "village"
+  },
+  {
+   "id": "naze-100",
+   "area": "naze",
+   "num": 100,
+   "name": "あじゅの店",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬有屋町13-1",
+   "fullAddr": "鹿児島県奄美市名瀬有屋町13-1",
+   "addrNote": null,
+   "tel": "090-2495-7214",
+   "hours": "17:00〜23:00（L.O.22:30）",
+   "holiday": null,
+   "meal": {
+    "dinner": "17:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017356/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46017356/"
+   },
+   "lat": 28.393974,
+   "lng": 129.52858,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-101",
+   "area": "naze",
+   "num": 101,
+   "name": "小料理 きんすい",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町8-1",
+   "fullAddr": "鹿児島県奄美市名瀬柳町8-1",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018644/",
+   "asOf": "2026年12月",
+   "lat": 28.379505,
+   "lng": 129.49028,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-102",
+   "area": "naze",
+   "num": 102,
+   "name": "つぼ八 あまみ店",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町7-1",
+   "fullAddr": "鹿児島県奄美市名瀬金久町7-1",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46006247/",
+   "asOf": "2026年12月",
+   "lat": 28.380447,
+   "lng": 129.491943,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-103",
+   "area": "naze",
+   "num": 103,
+   "name": "串とん",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬真名津町4-55",
+   "fullAddr": "鹿児島県奄美市名瀬真名津町4-55",
+   "addrNote": null,
+   "tel": "0997-52-7120",
+   "hours": "17:00〜翌1:00頃",
+   "holiday": "年中無休",
+   "meal": {
+    "dinner": "17:00〜翌1:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004661/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46004661/"
+   },
+   "lat": 28.367172,
+   "lng": 129.498505,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-104",
+   "area": "naze",
+   "num": 104,
+   "name": "常夏倶楽部",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町9-13",
+   "fullAddr": "鹿児島県奄美市名瀬金久町9-13",
+   "addrNote": null,
+   "tel": "090-5006-0991",
+   "hours": "18:00〜23:00",
+   "holiday": null,
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018645/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46018645/"
+   },
+   "lat": 28.379324,
+   "lng": 129.492218,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-105",
+   "area": "naze",
+   "num": 105,
+   "name": "神楽",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬入舟町2-9 武ビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町2-9 武ビル 1F",
+   "addrNote": null,
+   "tel": "0997-58-8844",
+   "hours": "18:00〜23:00",
+   "holiday": null,
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": "https://www.instagram.com/kagura.amami/",
+   "linkType": "instagram",
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016765/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016765/"
+   },
+   "lat": 28.381483,
+   "lng": 129.49379,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-106",
+   "area": "naze",
+   "num": 106,
+   "name": "呑み喰い道場 まえやま",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町14-2 屋仁川ビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町14-2 屋仁川ビル 1F",
+   "addrNote": null,
+   "tel": null,
+   "hours": "18:00〜24:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016053/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016053/"
+   },
+   "lat": 28.380548,
+   "lng": 129.490997,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-107",
+   "area": "naze",
+   "num": 107,
+   "name": "灯",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町14-2 屋仁川ビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町14-2 屋仁川ビル 1F",
+   "addrNote": null,
+   "tel": "0997-57-1534",
+   "hours": "火〜土 18:00〜23:00",
+   "holiday": "月曜日・日曜日",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018535/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46018535/"
+   },
+   "lat": 28.380548,
+   "lng": 129.490997,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-108",
+   "area": "naze",
+   "num": 108,
+   "name": "やんご",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬有屋町33-13",
+   "fullAddr": "鹿児島県奄美市名瀬有屋町33-13",
+   "addrNote": null,
+   "tel": "0997-52-1636",
+   "hours": "月〜土 17:00〜24:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004480/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46004480/"
+   },
+   "lat": 28.390261,
+   "lng": 129.528442,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-109",
+   "area": "naze",
+   "num": 109,
+   "name": "白南風亭",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬平松町185",
+   "fullAddr": "鹿児島県奄美市名瀬平松町185",
+   "addrNote": null,
+   "tel": "0997-54-2324",
+   "hours": "水〜日 11:00〜14:30、17:00〜20:00",
+   "holiday": "月曜日・火曜日",
+   "meal": {
+    "lunch": "11:00〜14:30",
+    "dinner": "17:00〜20:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004708/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46004708/"
+   },
+   "lat": 28.399063,
+   "lng": 129.469604,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-110",
+   "area": "naze",
+   "num": 110,
+   "name": "小料理 桃太郎",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町6-8 ユーサイドビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町6-8 ユーサイドビル 1F",
+   "addrNote": null,
+   "tel": "080-5292-2548",
+   "hours": "月〜土 18:00〜24:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46013941/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46013941/"
+   },
+   "lat": 28.380894,
+   "lng": 129.491684,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-111",
+   "area": "naze",
+   "num": 111,
+   "name": "67酒場",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町12-1",
+   "fullAddr": "鹿児島県奄美市名瀬金久町12-1",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46013613/",
+   "asOf": "2026年12月",
+   "lat": 28.38072,
+   "lng": 129.491333,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-112",
+   "area": "naze",
+   "num": 112,
+   "name": "奄美居酒屋 あおちゃん",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町8-7 豊ビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町8-7 豊ビル 1F",
+   "addrNote": null,
+   "tel": "070-3148-7587",
+   "hours": "火〜木・日 16:00〜21:00／金・土 16:00〜23:00",
+   "holiday": "月曜日",
+   "meal": {
+    "dinner": "16:00〜21:00／16:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018512/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46018512/"
+   },
+   "lat": 28.379541,
+   "lng": 129.492477,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-113",
+   "area": "naze",
+   "num": 113,
+   "name": "味処 武蔵屋",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬幸町3-26",
+   "fullAddr": "鹿児島県奄美市名瀬幸町3-26",
+   "addrNote": null,
+   "tel": "0997-52-4713",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016114/",
+   "asOf": "2026年12月",
+   "lat": 28.379795,
+   "lng": 129.493973,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-114",
+   "area": "naze",
+   "num": 114,
+   "name": "〇〇食堂",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬末広町12-4",
+   "fullAddr": "鹿児島県奄美市名瀬末広町12-4",
+   "addrNote": null,
+   "tel": "070-7657-0595",
+   "hours": "月・火・木〜日 17:00〜22:00",
+   "holiday": "水曜日",
+   "meal": {
+    "dinner": "17:00〜22:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016097/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016097/"
+   },
+   "lat": 28.37812,
+   "lng": 129.496277,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-115",
+   "area": "naze",
+   "num": 115,
+   "name": "炭と串 よーりどーり",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬港町3-12 柳原ビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬港町3-12 柳原ビル 1F",
+   "addrNote": null,
+   "tel": "080-1336-8797",
+   "hours": "月〜水・金〜日・祝日・祝前日・祝後日 17:00〜23:00（閉店時間は客入りにより変動あり）",
+   "holiday": "木曜日",
+   "meal": {
+    "dinner": "17:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016851/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016851/"
+   },
+   "lat": 28.38031,
+   "lng": 129.494476,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-116",
+   "area": "naze",
+   "num": 116,
+   "name": "大吉",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬久里町2-12",
+   "fullAddr": "鹿児島県奄美市名瀬久里町2-12",
+   "addrNote": null,
+   "tel": null,
+   "hours": "月〜土 17:00〜翌1:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:00〜翌1:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000916/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46000916/"
+   },
+   "lat": 28.37546,
+   "lng": 129.497284,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-117",
+   "area": "naze",
+   "num": 117,
+   "name": "ゆらい処すず",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬長浜町12-18",
+   "fullAddr": "鹿児島県奄美市名瀬長浜町12-18",
+   "addrNote": null,
+   "tel": "080-6349-5906",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016461/",
+   "asOf": "2026年12月",
+   "lat": 28.393394,
+   "lng": 129.493958,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-118",
+   "area": "naze",
+   "num": 118,
+   "name": "鳥田",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬小浜町4-26",
+   "fullAddr": "鹿児島県奄美市名瀬小浜町4-26",
+   "addrNote": null,
+   "tel": "0997-53-9608",
+   "hours": null,
+   "holiday": "不定休",
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004602/",
+   "asOf": "2026年12月",
+   "lat": 28.380928,
+   "lng": 129.498779,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-119",
+   "area": "naze",
+   "num": 119,
+   "name": "あしん",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬入舟町6-10",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町6-10",
+   "addrNote": null,
+   "tel": "0997-54-1997",
+   "hours": null,
+   "holiday": "不定休",
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004520/",
+   "asOf": "2026年12月",
+   "lat": 28.3822,
+   "lng": 129.492645,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-120",
+   "area": "naze",
+   "num": 120,
+   "name": "菜旬酒房 みずき庵",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町9-45",
+   "fullAddr": "鹿児島県奄美市名瀬柳町9-45",
+   "addrNote": null,
+   "tel": "0997-53-0002",
+   "hours": "月〜土 18:00〜23:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016040/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016040/"
+   },
+   "lat": 28.379732,
+   "lng": 129.490723,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-121",
+   "area": "naze",
+   "num": 121,
+   "name": "晩酌処 ももの花",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町3-11 1F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町3-11 1F",
+   "addrNote": null,
+   "tel": null,
+   "hours": "月〜土 17:30〜23:30",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:30〜23:30"
+   },
+   "price": null,
+   "kw": null,
+   "url": "http://www5.synapse.ne.jp/momonohana",
+   "linkType": "official",
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46012011/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46012011/"
+   },
+   "lat": 28.380617,
+   "lng": 129.492264,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-122",
+   "area": "naze",
+   "num": 122,
+   "name": "マルハチ商店",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町11-55",
+   "fullAddr": "鹿児島県奄美市名瀬柳町11-55",
+   "addrNote": null,
+   "tel": null,
+   "hours": "18:00〜23:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016052/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016052/"
+   },
+   "lat": 28.380344,
+   "lng": 129.490295,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-123",
+   "area": "naze",
+   "num": 123,
+   "name": "奄美料理と魚 夢楽",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬幸町12-16",
+   "fullAddr": "鹿児島県奄美市名瀬幸町12-16",
+   "addrNote": null,
+   "tel": "080-1544-1109",
+   "hours": "月〜金 11:30〜14:00（夜は居酒屋として不定期営業）",
+   "holiday": "土曜日・日曜日",
+   "meal": {
+    "lunch": "11:30〜14:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46019323/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46019323/"
+   },
+   "lat": 28.378868,
+   "lng": 129.492554,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-124",
+   "area": "naze",
+   "num": 124,
+   "name": "UMAMI（ウマミ）",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬浦上町6-20",
+   "fullAddr": "鹿児島県奄美市名瀬浦上町6-20",
+   "addrNote": null,
+   "tel": "0997-53-2560",
+   "hours": "月・火・木〜日 18:00〜24:00",
+   "holiday": "水曜日",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016365/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016365/"
+   },
+   "lat": 28.393429,
+   "lng": 129.533829,
+   "geoLevel": "village"
+  },
+  {
+   "id": "naze-125",
+   "area": "naze",
+   "num": 125,
+   "name": "酔い処 千鳥",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町12-5",
+   "fullAddr": "鹿児島県奄美市名瀬柳町12-5",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": "月曜日",
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016057/",
+   "asOf": "2026年12月",
+   "lat": 28.379948,
+   "lng": 129.489807,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-126",
+   "area": "naze",
+   "num": 126,
+   "name": "カントリー風居酒屋 アリソン",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町8-6 伊東ビル 2F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町8-6 伊東ビル 2F",
+   "addrNote": null,
+   "tel": "0997-54-2300",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46013157/",
+   "asOf": "2026年12月",
+   "lat": 28.379541,
+   "lng": 129.492477,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-127",
+   "area": "naze",
+   "num": 127,
+   "name": "焼政",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬入舟町2-9 2F",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町2-9 2F",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004521/",
+   "asOf": "2026年12月",
+   "lat": 28.381483,
+   "lng": 129.49379,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-128",
+   "area": "naze",
+   "num": 128,
+   "name": "居酒屋はぜやん",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬幸町4-3 押川ビル 2F",
+   "fullAddr": "鹿児島県奄美市名瀬幸町4-3 押川ビル 2F",
+   "addrNote": null,
+   "tel": "0997-52-6550",
+   "hours": "月〜土 18:00〜23:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46008083/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46008083/"
+   },
+   "lat": 28.37985,
+   "lng": 129.493393,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-129",
+   "area": "naze",
+   "num": 129,
+   "name": "DANDAN",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬長浜町20-9",
+   "fullAddr": "鹿児島県奄美市名瀬長浜町20-9",
+   "addrNote": null,
+   "tel": "0997-52-5921",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004644/",
+   "asOf": "2026年12月",
+   "lat": 28.395638,
+   "lng": 129.494904,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-130",
+   "area": "naze",
+   "num": 130,
+   "name": "酒彩 千寿",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町17-10",
+   "fullAddr": "鹿児島県奄美市名瀬金久町17-10",
+   "addrNote": null,
+   "tel": "090-3111-1039",
+   "hours": "火〜土 18:00〜22:00",
+   "holiday": "月曜日、日曜日",
+   "meal": {
+    "dinner": "18:00〜22:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016077/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016077/"
+   },
+   "lat": 28.379089,
+   "lng": 129.491943,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-131",
+   "area": "naze",
+   "num": 131,
+   "name": "居酒屋 さかえ家",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町11-2 2F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町11-2 2F",
+   "addrNote": null,
+   "tel": "0997-52-5852",
+   "hours": "月・水〜日 18:00〜22:00",
+   "holiday": "火曜日",
+   "meal": {
+    "dinner": "18:00〜22:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016050/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016050/"
+   },
+   "lat": 28.380274,
+   "lng": 129.491623,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-132",
+   "area": "naze",
+   "num": 132,
+   "name": "居心家",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬入舟町17-8",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町17-8",
+   "addrNote": null,
+   "tel": "0997-53-3303",
+   "hours": "火 18:00〜22:30／水〜日 18:00〜23:00",
+   "holiday": "月曜日",
+   "meal": {
+    "dinner": "18:00〜22:30／18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46015739/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46015739/"
+   },
+   "lat": 28.38077,
+   "lng": 129.492584,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-133",
+   "area": "naze",
+   "num": 133,
+   "name": "ココ",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬大熊町1387",
+   "fullAddr": "鹿児島県奄美市名瀬大熊町1387",
+   "addrNote": null,
+   "tel": "080-6926-7267",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016369/",
+   "asOf": "2026年12月",
+   "lat": 28.400412,
+   "lng": 129.523224,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-134",
+   "area": "naze",
+   "num": 134,
+   "name": "飯屋",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬朝仁新町12-11",
+   "fullAddr": "鹿児島県奄美市名瀬朝仁新町12-11",
+   "addrNote": null,
+   "tel": "0997-52-1551",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46015895/",
+   "asOf": "2026年12月",
+   "lat": 28.397694,
+   "lng": 129.483963,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-135",
+   "area": "naze",
+   "num": 135,
+   "name": "ゆらい処 あ～み",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町17-7",
+   "fullAddr": "鹿児島県奄美市名瀬金久町17-7",
+   "addrNote": null,
+   "tel": null,
+   "hours": "17:00〜翌1:00",
+   "holiday": null,
+   "meal": {
+    "dinner": "17:00〜翌1:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016090/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016090/"
+   },
+   "lat": 28.379089,
+   "lng": 129.491943,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-136",
+   "area": "naze",
+   "num": 136,
+   "name": "海鮮浜焼ごっぱち",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町8-7",
+   "fullAddr": "鹿児島県奄美市名瀬金久町8-7",
+   "addrNote": null,
+   "tel": "0997-54-0058",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016665/",
+   "asOf": "2026年12月",
+   "lat": 28.379541,
+   "lng": 129.492477,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-137",
+   "area": "naze",
+   "num": 137,
+   "name": "くしやきバル masa",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町7-5 2F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町7-5 2F",
+   "addrNote": null,
+   "tel": "0997-52-7780",
+   "hours": "月〜土 18:00〜23:00（L.O.22:30）",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46013165/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46013165/"
+   },
+   "lat": 28.380447,
+   "lng": 129.491943,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-138",
+   "area": "naze",
+   "num": 138,
+   "name": "居酒屋水山",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町12-5",
+   "fullAddr": "鹿児島県奄美市名瀬柳町12-5",
+   "addrNote": null,
+   "tel": "0997-53-5408",
+   "hours": "木・金 18:00〜22:00／土 18:00〜23:00",
+   "holiday": "月曜日、火曜日、水曜日、日曜日",
+   "meal": {
+    "dinner": "18:00〜22:00／18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46006281/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46006281/"
+   },
+   "lat": 28.379948,
+   "lng": 129.489807,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-139",
+   "area": "naze",
+   "num": 139,
+   "name": "家飲み屋 Yo-ri Yo-ri",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬矢之脇町10-7",
+   "fullAddr": "鹿児島県奄美市名瀬矢之脇町10-7",
+   "addrNote": null,
+   "tel": null,
+   "hours": "月〜土 18:00〜23:00（L.O.22:30）",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017116/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46017116/"
+   },
+   "lat": 28.384003,
+   "lng": 129.492432,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-140",
+   "area": "naze",
+   "num": 140,
+   "name": "くいしんぼう",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町12-14",
+   "fullAddr": "鹿児島県奄美市名瀬柳町12-14",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016039/",
+   "asOf": "2026年12月",
+   "lat": 28.379948,
+   "lng": 129.489807,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-141",
+   "area": "naze",
+   "num": 141,
+   "name": "米子",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町12-2 福島ビル",
+   "fullAddr": "鹿児島県奄美市名瀬柳町12-2 福島ビル",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018527/",
+   "asOf": "2026年12月",
+   "lat": 28.379948,
+   "lng": 129.489807,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-142",
+   "area": "naze",
+   "num": 142,
+   "name": "奄美伍郷商店",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬港町3-10 小原ビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬港町3-10 小原ビル 1F",
+   "addrNote": null,
+   "tel": "0997-58-8551",
+   "hours": "月・金〜日 11:30〜17:00",
+   "holiday": "火曜日、水曜日、木曜日",
+   "meal": {
+    "lunch": "11:30〜17:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46014734/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46014734/"
+   },
+   "lat": 28.38031,
+   "lng": 129.494476,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-143",
+   "area": "naze",
+   "num": 143,
+   "name": "居酒屋 Sora",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬柳町11-55",
+   "fullAddr": "鹿児島県奄美市名瀬柳町11-55",
+   "addrNote": null,
+   "tel": "090-6424-5551",
+   "hours": "18:00〜",
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016528/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016528/"
+   },
+   "lat": 28.380344,
+   "lng": 129.490295,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-144",
+   "area": "naze",
+   "num": 144,
+   "name": "しんかい",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬鳩浜町176-1",
+   "fullAddr": "鹿児島県奄美市名瀬鳩浜町176-1",
+   "addrNote": null,
+   "tel": "0997-54-4433",
+   "hours": "18:00〜24:00",
+   "holiday": null,
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004650/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46004650/"
+   },
+   "lat": 28.399181,
+   "lng": 129.520569,
+   "geoLevel": "village"
+  },
+  {
+   "id": "naze-145",
+   "area": "naze",
+   "num": 145,
+   "name": "やきとり野球小僧",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬浜里町50-2",
+   "fullAddr": "鹿児島県奄美市名瀬浜里町50-2",
+   "addrNote": null,
+   "tel": "090-9219-1928",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018106/",
+   "asOf": "2026年12月",
+   "lat": 28.399054,
+   "lng": 129.471268,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-146",
+   "area": "naze",
+   "num": 146,
+   "name": "itwu~まぁじん~",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬港町6-26",
+   "fullAddr": "鹿児島県奄美市名瀬港町6-26",
+   "addrNote": null,
+   "tel": "0997-69-3339",
+   "hours": "18:30〜21:30",
+   "holiday": null,
+   "meal": {
+    "dinner": "18:30〜21:30"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018318/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46018318/"
+   },
+   "lat": 28.380806,
+   "lng": 129.495224,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-147",
+   "area": "naze",
+   "num": 147,
+   "name": "小料理 島ぬ宝",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬石橋町10-30",
+   "fullAddr": "鹿児島県奄美市名瀬石橋町10-30",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016604/",
+   "asOf": "2026年12月",
+   "lat": 28.374771,
+   "lng": 129.497955,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-148",
+   "area": "naze",
+   "num": 148,
+   "name": "島や",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬幸町12-25",
+   "fullAddr": "鹿児島県奄美市名瀬幸町12-25",
+   "addrNote": null,
+   "tel": "0997-52-5622",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004610/",
+   "asOf": "2026年12月",
+   "lat": 28.378868,
+   "lng": 129.492554,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-149",
+   "area": "naze",
+   "num": 149,
+   "name": "めしや 満盛",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬浦上町39-10",
+   "fullAddr": "鹿児島県奄美市名瀬浦上町39-10",
+   "addrNote": null,
+   "tel": "0997-52-4101",
+   "hours": "月〜土 12:00〜14:00",
+   "holiday": "日曜日",
+   "meal": {
+    "lunch": "12:00〜14:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016371/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016371/"
+   },
+   "lat": 28.393429,
+   "lng": 129.533829,
+   "geoLevel": "village"
+  },
+  {
+   "id": "naze-150",
+   "area": "naze",
+   "num": 150,
+   "name": "お食事処 蓑",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町12-4 ラポールビル 1F",
+   "fullAddr": "鹿児島県奄美市名瀬金久町12-4 ラポールビル 1F",
+   "addrNote": null,
+   "tel": "0997-54-0008",
+   "hours": "火〜日 17:30〜22:30",
+   "holiday": "月曜日",
+   "meal": {
+    "dinner": "17:30〜22:30"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016047/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016047/"
+   },
+   "lat": 28.38072,
+   "lng": 129.491333,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-151",
+   "area": "naze",
+   "num": 151,
+   "name": "ゆらい処 まねき屋",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町16-21",
+   "fullAddr": "鹿児島県奄美市名瀬金久町16-21",
+   "addrNote": null,
+   "tel": "0997-54-2008",
+   "hours": "18:00〜22:00",
+   "holiday": null,
+   "meal": {
+    "dinner": "18:00〜22:00"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46001359/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46001359/"
+   },
+   "lat": 28.379616,
+   "lng": 129.491608,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-152",
+   "area": "naze",
+   "num": 152,
+   "name": "ゆうゆう",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬有屋町8-3",
+   "fullAddr": "鹿児島県奄美市名瀬有屋町8-3",
+   "addrNote": null,
+   "tel": "0997-54-5640",
+   "hours": "月〜木・日 18:00〜22:00／金・土 18:00〜22:30",
+   "holiday": null,
+   "meal": {
+    "dinner": "18:00〜22:00／18:00〜22:30"
+   },
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46011887/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "食べログ",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46011887/"
+   },
+   "lat": 28.392681,
+   "lng": 129.527298,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-153",
+   "area": "naze",
+   "num": 153,
+   "name": "KITCHENルパン",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬末広町9-14",
+   "fullAddr": "鹿児島県奄美市名瀬末広町9-14",
+   "addrNote": null,
+   "tel": "090-9722-0997",
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018107/",
+   "asOf": "2026年12月",
+   "lat": 28.378128,
+   "lng": 129.494751,
+   "geoLevel": "block"
+  },
+  {
+   "id": "naze-154",
+   "area": "naze",
+   "num": 154,
+   "name": "だいえん",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬金久町8-7",
+   "fullAddr": "鹿児島県奄美市名瀬金久町8-7",
+   "addrNote": null,
+   "tel": null,
+   "hours": null,
+   "holiday": null,
+   "price": null,
+   "kw": null,
+   "url": null,
+   "linkType": null,
+   "src": [
+    "tabelog"
+   ],
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004902/",
+   "asOf": "2026年12月",
+   "lat": 28.379541,
+   "lng": 129.492477,
    "geoLevel": "block"
   }
  ]
