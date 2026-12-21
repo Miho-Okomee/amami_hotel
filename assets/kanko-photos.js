@@ -526,5 +526,12 @@ window.KANKO_PHOTOS = {
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
   "via": "iNaturalist",
   "note": "浜の前の海の中のサンゴ"
+ },
+ "k-kasari-6": {
+  "src": "assets/photos/kanko-k-kasari-6.jpg",
+  "orig": "https://ushuku-kaizuka.amamiisan.com/wp-content/themes/ushuku/asset/img/common/topSlide-imgCenter01.webp",
+  "page": "https://ushuku-kaizuka.amamiisan.com/",
+  "credit": "宇宿貝塚史跡公園 公式サイト",
+  "via": "公式サイト"
  }
 };
