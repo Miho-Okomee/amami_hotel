@@ -1054,12 +1054,14 @@ html.ad-open { overflow: hidden; }
   .ad-map { height: 46vh; }
 }
 
-/* ---------- 宿カード：電話する（電話番号がある宿だけ。下の段に横いっぱい） ---------- */
+/* ---------- 宿カード：電話する（電話番号がある宿だけ。下の段に横いっぱい）
+   色は「アダンの実」の薄いだいだい。赤のような圧を出さず、ほかのボタンと区別できる色にする ---------- */
+:root { --tel-bg: #fbefdc; --tel-bg-h: #f6e2c2; --tel-line: #b5772a; --tel-text: #8A4E0A; }
 .sc-btns .btn.sc-tel {
   grid-column: 1 / -1; gap: 6px;
-  background: var(--c-red); border-color: var(--c-red); color: #fff; font-weight: 700;
+  background: var(--tel-bg); border: 1.5px solid var(--tel-line); color: var(--tel-text); font-weight: 700;
 }
-.sc-btns .btn.sc-tel:hover { background: var(--c-red-d); border-color: var(--c-red-d); }
+.sc-btns .btn.sc-tel:hover { background: var(--tel-bg-h); border-color: var(--tel-line); color: var(--tel-text); }
 .sc-tel .icon { width: 17px; height: 17px; stroke-width: 2; }
 .sc-telno { margin-left: 4px; font-weight: 400; font-size: 13px; letter-spacing: .02em; opacity: .95; }
 
@@ -1172,6 +1174,5 @@ html.sheet-open { overflow: hidden; }
   }
   #results .scard .sc-btns .btn { min-height: 44px; gap: 6px; font-size: 15px; font-weight: 700; border-radius: 10px; }
   #results .scard .sc-btns .btn .icon { width: 18px; height: 18px; }
-  #results .scard .sc-btns .btn.sc-tel { grid-column: auto; background: var(--theme); border-color: var(--theme); }
-  #results .scard .sc-btns .btn.sc-tel:hover { background: var(--theme-d); border-color: var(--theme-d); }
+  #results .scard .sc-btns .btn.sc-tel { grid-column: auto; }
 }
