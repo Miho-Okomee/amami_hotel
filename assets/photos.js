@@ -198,12 +198,6 @@ window.STAY_PHOTOS = {
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
  },
- "naze-40": {
-  "src": "assets/photos/naze-40.jpg",
-  "orig": "https://www.pref.kagoshima.jp/kikan/amami/images/5249_20211228124644-1.png",
-  "page": "http://www.pref.kagoshima.jp/kikan/amami/index.html",
-  "credit": "奄美少年自然の家 公式サイト"
- },
  "naze-41": {
   "src": "assets/photos/naze-41.jpg",
   "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y0/Y310750/Y310750065.jpg",
@@ -945,12 +939,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.jalan.net/yad378554/",
   "credit": "じゃらんnet",
   "via": "じゃらんnet"
- },
- "setouchi-25": {
-  "src": "assets/photos/setouchi-25.jpg",
-  "orig": "https://zerogravity.jp/img/top2.jpg",
-  "page": "https://zerogravity.jp/",
-  "credit": "ゼログラヴィティ古仁屋クラブハウス 公式サイト"
  },
  "setouchi-26": {
   "src": "assets/photos/setouchi-26.jpg",

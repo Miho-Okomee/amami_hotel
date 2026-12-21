@@ -759,24 +759,6 @@ window.STAY_DATA = {
    "geoLevel": "block"
   },
   {
-   "id": "naze-40",
-   "area": "naze",
-   "num": 40,
-   "name": "奄美少年自然の家",
-   "url": "http://www.pref.kagoshima.jp/kikan/amami/index.html",
-   "linkType": "official",
-   "island": null,
-   "addr": "名瀬朝仁字赤崎1096-2",
-   "fullAddr": "鹿児島県奄美市名瀬朝仁字赤崎1096-2",
-   "addrNote": null,
-   "price": "¥3,000〜",
-   "priceValue": 3000,
-   "tel": "0997-53-1032",
-   "lat": 28.39624,
-   "lng": 129.479919,
-   "geoLevel": "village"
-  },
-  {
    "id": "naze-41",
    "area": "naze",
    "num": 41,
@@ -3204,24 +3186,6 @@ window.STAY_DATA = {
    "tel": "0997-72-1098",
    "lat": 28.141169,
    "lng": 129.33017,
-   "geoLevel": "village"
-  },
-  {
-   "id": "setouchi-25",
-   "area": "setouchi",
-   "num": 25,
-   "name": "ゼログラヴィティ古仁屋クラブハウス",
-   "url": "https://zerogravity.jp/",
-   "linkType": "official",
-   "island": null,
-   "addr": "古仁屋松江6-6",
-   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江6-6",
-   "addrNote": null,
-   "price": "¥4,600〜",
-   "priceValue": 4600,
-   "tel": "0997-76-3901",
-   "lat": 28.152178,
-   "lng": 129.318085,
    "geoLevel": "village"
   },
   {
