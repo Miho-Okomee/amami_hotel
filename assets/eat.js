@@ -49,7 +49,8 @@
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
     fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(f.name) + 'の写真" decoding="async">' +
-      '<figcaption>写真：' + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name + ' 公式サイト') + '</a>' : esc(p.credit || '')) + 'より</figcaption>';
+      '<figcaption>写真：' + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name + ' 公式サイト') + '</a>' : esc(p.credit || '')) +
+      (p.license ? '（' + (safeUrl(p.licenseUrl) ? '<a href="' + esc(p.licenseUrl) + '" target="_blank" rel="noopener">' + esc(p.license) + '</a>' : esc(p.license)) + '）' : '') + 'より' + (p.note ? '<br>' + esc(p.note) : '') + '</figcaption>';
     fig.hidden = false;
   }
   // 詳細の写真が読み込めなかったら、写真の枠ごと隠す

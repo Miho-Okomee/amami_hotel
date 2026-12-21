@@ -204,7 +204,7 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "0997-69-3467",
    "hours": "15:00~22:30(ラストオーダー:料理21:30、ドリンク22:00)",
-   "holiday": null,
+   "holiday": "不定休",
    "meal": {
     "dinner": "15:00〜22:30"
    },
@@ -233,7 +233,7 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "0997-69-3192",
    "hours": "15:00~23:00",
-   "holiday": null,
+   "holiday": "なし",
    "meal": {
     "dinner": "15:00〜23:00"
    },
@@ -814,14 +814,14 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町10-8",
    "addrNote": "2F",
    "tel": "0997-57-6699",
-   "hours": "11:00〜21:00（朝はホテル宿泊者の朝食のみ）",
+   "hours": "6:00〜22:00（6:00〜11:00はホテル宿泊者の朝食のみ。2026年11月からの当面の時間）",
    "holiday": null,
    "meal": {
-    "lunch": "11:00〜21:00",
-    "dinner": "11:00〜21:00"
+    "lunch": "11:00〜22:00",
+    "dinner": "11:00〜22:00"
    },
    "hoursSrc": {
-    "name": "ジョイフル 店舗情報",
+    "name": "ジョイフル 公式 店舗ページ",
     "url": "https://www.joyfull.co.jp/shop/389"
    },
    "price": null,
@@ -1013,7 +1013,7 @@ window.EAT_DATA = {
    "addr": "名瀬入舟町2-10",
    "fullAddr": "鹿児島県奄美市名瀬入舟町2-10",
    "addrNote": "2階",
-   "tel": null,
+   "tel": "0997-58-8772",
    "hours": "11:30〜14:00（昼は予約制）／17:30〜22:30",
    "holiday": "月曜日（12月は不定休）",
    "meal": {
@@ -1047,7 +1047,7 @@ window.EAT_DATA = {
    "addr": "名瀬有屋町19-5",
    "fullAddr": "鹿児島県奄美市名瀬有屋町19-5",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-69-4929",
    "hours": "11:30〜14:30（L.O.14:00）／17:00〜22:00（L.O.21:30）",
    "holiday": "なし（臨時休業あり）",
    "meal": {
@@ -1081,7 +1081,7 @@ window.EAT_DATA = {
    "addr": "名瀬入舟町10-8",
    "fullAddr": "鹿児島県奄美市名瀬入舟町10-8",
    "addrNote": "ホテル・レクストン奄美1階",
-   "tel": null,
+   "tel": "0997-52-7141",
    "hours": "ランチ 11:30〜14:30／カフェ 14:30〜18:00／ディナー 18:00〜21:00（L.O.20:15）",
    "holiday": "不定休",
    "meal": {
@@ -2983,7 +2983,7 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "090-7585-5487",
    "hours": "12:00~15:00(水・木・金のみ)",
-   "holiday": null,
+   "holiday": "月・火・土・日曜",
    "meal": {
     "lunch": "12:00〜15:00（水・木・金）"
    },
@@ -3167,7 +3167,7 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "090-9865-2480",
    "hours": "木・金・土 17:00〜22:00（居酒屋）",
-   "holiday": null,
+   "holiday": "不定休",
    "meal": {
     "dinner": "17:00〜22:00（木・金・土）"
    },
@@ -3395,7 +3395,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町嘉入231",
    "addrNote": null,
    "tel": "070-4405-6203",
-   "hours": null,
+   "hours": "要確認（2026年6月から昼の営業はしばらく休みと公式のお知らせ）",
    "holiday": null,
    "price": "パンとスープのランチ 1,500円",
    "kw": "パン ランチ",
@@ -3408,7 +3408,11 @@ window.EAT_DATA = {
    "asOf": null,
    "lat": 28.137568,
    "lng": 129.225403,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "hoursSrc": {
+    "name": "公式サイト",
+    "url": "https://www.marsa-jam.com/"
+   }
   },
   {
    "id": "rito-11",
@@ -3580,7 +3584,7 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "0997-54-2575",
    "hours": "17:30〜23:00（料理L.O.22:00、ドリンクL.O.22:30）／火〜土は昼 11:30〜15:00（L.O.14:30）も営業",
-   "holiday": null,
+   "holiday": "なし",
    "meal": {
     "lunch": "11:30〜15:00",
     "dinner": "17:30〜23:00"
@@ -3877,7 +3881,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町18-28",
    "addrNote": null,
    "tel": "0997-52-7008",
-   "hours": null,
+   "hours": "月〜土 18:00〜23:00／日 18:00〜22:00",
    "holiday": "無休",
    "price": null,
    "kw": "郷土料理 島料理 豚の角煮 油そうめん",
@@ -3890,7 +3894,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.380226,
    "lng": 129.492889,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "食べログ（英語版）",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46004536/"
+   },
+   "meal": {
+    "dinner": "18:00〜23:00、18:00〜22:00"
+   }
   },
   {
    "id": "naze-59",
@@ -3899,27 +3910,28 @@ window.EAT_DATA = {
    "name": "TIDA PARAISO（ティダ パライソ）",
    "genre": "izakaya",
    "island": null,
-   "addr": "名瀬入舟町18-13",
-   "fullAddr": "鹿児島県奄美市名瀬入舟町18-13",
+   "addr": "名瀬入舟町18-3",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町18-3",
    "addrNote": null,
    "tel": "090-7878-6022",
-   "hours": "火〜土 18:00〜23:00（L.O.22:00）／日 15:00〜22:00",
-   "holiday": "月曜日（月1回火曜休みあり）",
+   "hours": "火〜土 12:00〜14:30、18:00〜23:30／日 13:00〜20:30",
+   "holiday": "月曜",
    "meal": {
-    "dinner": "18:00〜23:00／15:00〜22:00"
+    "lunch": "12:00〜14:30（火〜土）、13:00〜（日）",
+    "dinner": "18:00〜23:30（火〜土）、〜20:30（日）"
    },
    "price": null,
    "kw": "スペイン料理 パエリア ワイン カクテル",
-   "url": null,
-   "linkType": null,
+   "url": "https://keniwakiri1028.wixsite.com/tidaparaiso",
+   "linkType": "official",
    "src": [
     "ninsho"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016056/",
    "asOf": "2026年12月",
    "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016056/"
+    "name": "公式サイト",
+    "url": "https://keniwakiri1028.wixsite.com/tidaparaiso"
    },
    "lat": 28.380226,
    "lng": 129.492889,
@@ -3937,7 +3949,7 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "0997-69-3530",
    "hours": "11:30〜14:00／17:30〜24:00",
-   "holiday": null,
+   "holiday": "日曜",
    "meal": {
     "lunch": "11:30〜14:00",
     "dinner": "17:30〜24:00"
@@ -4069,8 +4081,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬石橋町4-16",
    "addrNote": null,
    "tel": "050-5890-9546",
-   "hours": null,
-   "holiday": null,
+   "hours": "18:30〜22:00（L.O. 21:30）",
+   "holiday": "水・日曜",
    "price": null,
    "kw": "海鮮 鮮魚 おまかせコース 完全予約制",
    "url": "https://www.instagram.com/amaminosakana/",
@@ -4082,7 +4094,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.375637,
    "lng": 129.498322,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "食べログ（英語版）",
+    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46011766/"
+   },
+   "meal": {
+    "dinner": "18:30〜22:00"
+   }
   },
   {
    "id": "naze-65",
@@ -4129,8 +4148,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "海鮮 刺身 まぐろ ランチ",
-   "url": null,
-   "linkType": null,
+   "url": "https://amami58gp.com/kaisen-58-2/",
+   "linkType": "official",
    "src": [
     "ninsho"
    ],
@@ -4419,23 +4438,24 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町4-1 アーバンボックス 2F",
    "addrNote": null,
    "tel": "0997-69-4944",
-   "hours": "月〜土・祝 18:00〜翌3:00（L.O.翌2:00）／日 17:00〜24:00（L.O.23:00）",
-   "holiday": null,
+   "hours": "火〜木 19:00〜翌3:00（L.O.翌2:00）／金・土・祝 11:30〜14:15、19:00〜翌3:00（L.O.翌2:00）／日 11:30〜14:15、19:00〜24:00（L.O.23:00）",
+   "holiday": "月曜",
    "meal": {
-    "dinner": "18:00〜翌3:00／17:00〜24:00"
+    "lunch": "11:30〜14:15（金・土・日・祝）",
+    "dinner": "19:00〜翌3:00／日曜は19:00〜24:00"
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://amami-passetemps.com/amami/index.html",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46009729/",
    "asOf": "2026年12月",
    "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46009729/"
+    "name": "公式サイト",
+    "url": "https://amami-passetemps.com/amami/index.html"
    },
    "lat": 28.3811,
    "lng": 129.49205,
@@ -4577,7 +4597,7 @@ window.EAT_DATA = {
    "addr": "名瀬金久町15-10",
    "fullAddr": "鹿児島県奄美市名瀬金久町15-10",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-53-9030",
    "hours": null,
    "holiday": null,
    "price": null,
@@ -4902,7 +4922,7 @@ window.EAT_DATA = {
    "addr": "名瀬金久町14-14",
    "fullAddr": "鹿児島県奄美市名瀬金久町14-14",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-53-1566",
    "hours": null,
    "holiday": null,
    "price": null,
@@ -4980,7 +5000,7 @@ window.EAT_DATA = {
    "addr": "名瀬金久町4-6",
    "fullAddr": "鹿児島県奄美市名瀬金久町4-6",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-54-1843",
    "hours": "18:00〜24:00",
    "holiday": "不定休（要電話確認）",
    "meal": {
@@ -5117,7 +5137,7 @@ window.EAT_DATA = {
    "addr": "名瀬入舟町1-9 アレイビル 1F",
    "fullAddr": "鹿児島県奄美市名瀬入舟町1-9 アレイビル 1F",
    "addrNote": null,
-   "tel": null,
+   "tel": "090-4354-0208",
    "hours": "17:30〜23:00",
    "holiday": "不定休",
    "meal": {
@@ -5684,7 +5704,7 @@ window.EAT_DATA = {
    "addr": "名瀬久里町2-12",
    "fullAddr": "鹿児島県奄美市名瀬久里町2-12",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-53-4510",
    "hours": "月〜土 17:00〜翌1:00",
    "holiday": "日曜日",
    "meal": {
@@ -6201,8 +6221,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "http://www.office-tora.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -6406,7 +6426,7 @@ window.EAT_DATA = {
    "addr": "名瀬柳町12-14",
    "fullAddr": "鹿児島県奄美市名瀬柳町12-14",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-54-2984",
    "hours": null,
    "holiday": null,
    "price": null,
@@ -6823,7 +6843,7 @@ window.EAT_DATA = {
    "addr": "名瀬金久町8-7",
    "fullAddr": "鹿児島県奄美市名瀬金久町8-7",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-53-9002",
    "hours": null,
    "holiday": null,
    "price": null,
@@ -7091,8 +7111,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "http://www.burunoa-amami.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -7116,7 +7136,7 @@ window.EAT_DATA = {
    "addr": "名瀬金久町11-13",
    "fullAddr": "鹿児島県奄美市名瀬金久町11-13",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-69-3008",
    "hours": "月〜土 19:00〜翌3:00",
    "holiday": "日曜日",
    "meal": {
@@ -7124,8 +7144,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://cafeandbarponopono.wixsite.com/mysite",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -7352,14 +7372,14 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "0997-63-0115",
    "hours": "月・水・日 10:30〜16:00、火・木 11:00〜15:30、金・土 10:30〜19:30",
-   "holiday": null,
+   "holiday": "夏季は無休、冬季（11〜3月）は不定休",
    "meal": {
     "lunch": "10:30〜16:00／11:00〜15:30／10:30〜19:30"
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://kazboburger.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -7392,8 +7412,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "http://www.office-tora.com/tonta.html",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -8069,7 +8089,7 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "0997-57-1380",
    "hours": "11:30〜21:00(BBQは前日までの予約制 11:00〜21:30、カフェ 土・日 10:00〜16:00)",
-   "holiday": null,
+   "holiday": "不定休",
    "meal": {
     "lunch": "11:30〜21:00／11:00〜21:30／10:00〜16:00",
     "dinner": "11:30〜21:00／11:00〜21:30"
@@ -8201,7 +8221,7 @@ window.EAT_DATA = {
    "addr": "笠利町用安1221",
    "fullAddr": "鹿児島県奄美市笠利町用安1221",
    "addrNote": null,
-   "tel": null,
+   "tel": "050-7117-9684",
    "hours": "土・日・祝 9:30〜18:00",
    "holiday": "月〜金",
    "meal": {
@@ -8269,8 +8289,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://amami58gp.com/syokudou-58/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -8303,8 +8323,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://breezbay-group.com/amami-pth/restaurant/index.html",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -8730,7 +8750,7 @@ window.EAT_DATA = {
    "addr": "名瀬金久町17-6",
    "fullAddr": "鹿児島県奄美市名瀬金久町17-6",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-53-0034",
    "hours": "月〜土 18:00〜23:00",
    "holiday": "日曜日",
    "meal": {
@@ -9815,7 +9835,7 @@ window.EAT_DATA = {
    "addr": "名瀬入舟町11-12 シティハウスビル102号",
    "fullAddr": "鹿児島県奄美市名瀬入舟町11-12 シティハウスビル102号",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-52-2905",
    "hours": null,
    "holiday": null,
    "price": null,
@@ -10525,8 +10545,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.y-goen.com/store/%E5%A5%84%E7%BE%8E%E5%B1%8B%E4%BB%81%E5%B7%9D%E5%BA%97/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -10995,7 +11015,7 @@ window.EAT_DATA = {
    "addr": "名瀬柳町8-1",
    "fullAddr": "鹿児島県奄美市名瀬柳町8-1",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-52-1798",
    "hours": "17:30〜翌2:00",
    "holiday": "年中無休（臨時休業あり）",
    "meal": {
@@ -11297,8 +11317,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.amami-manten.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -11823,8 +11843,8 @@ window.EAT_DATA = {
    "holiday": "水曜",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://sonoka1005.jimdofree.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -11920,8 +11940,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.maruhiragrouppr.com/island",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -11987,8 +12007,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.amami-manten.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -12021,8 +12041,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://ohana-amami.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -12180,8 +12200,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://kyoraumi.com/pages/asahidori",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -12238,7 +12258,7 @@ window.EAT_DATA = {
    "addr": "名瀬末広町11-6",
    "fullAddr": "鹿児島県奄美市名瀬末広町11-6",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-52-2831",
    "hours": "月〜水・金〜日 10:30〜17:00",
    "holiday": "木曜",
    "meal": {
@@ -12657,8 +12677,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.covotana.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -12683,11 +12703,11 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬大熊字鳩1382-1",
    "addrNote": null,
    "tel": "0997-54-5111",
-   "hours": "7:00〜21:00",
-   "holiday": null,
+   "hours": "朝食 7:00〜10:00／昼食 11:30〜14:30（L.O.14:00）／夕食 18:00〜21:30（L.O.20:30）",
+   "holiday": "火・水曜（ランチのみ休み）",
    "meal": {
-    "lunch": "7:00〜21:00",
-    "dinner": "7:00〜21:00"
+    "lunch": "11:30〜14:30",
+    "dinner": "18:00〜21:30"
    },
    "price": null,
    "kw": null,
@@ -12699,8 +12719,8 @@ window.EAT_DATA = {
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016066/",
    "asOf": "2026年12月",
    "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016066/"
+    "name": "奄美山羊島ホテル 公式",
+    "url": "https://yagijima.com/blog/238/"
    },
    "lat": 28.413351,
    "lng": 129.519318,
@@ -13083,8 +13103,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町大字和野464-1",
    "addrNote": null,
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "11:00〜18:00",
+   "holiday": "月・火曜",
    "price": null,
    "kw": null,
    "url": null,
@@ -13096,7 +13116,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.430063,
    "lng": 129.70314,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "hoursSrc": {
+    "name": "公式サイト",
+    "url": "https://amamikakigori.com/"
+   },
+   "meal": {
+    "lunch": "11:00〜18:00"
+   }
   },
   {
    "id": "sumiyou-11",
@@ -13300,7 +13327,7 @@ window.EAT_DATA = {
    "addr": "名瀬伊津部町19-27",
    "fullAddr": "鹿児島県奄美市名瀬伊津部町19-27",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-54-1549",
    "hours": null,
    "holiday": null,
    "price": null,
@@ -14730,7 +14757,7 @@ window.EAT_DATA = {
    "addr": "名瀬入舟町1-6",
    "fullAddr": "鹿児島県奄美市名瀬入舟町1-6",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-53-2929",
    "hours": null,
    "holiday": null,
    "price": null,
@@ -15075,8 +15102,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://nesarichocolate.jp/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -15334,11 +15361,10 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1747-5",
    "addrNote": null,
    "tel": "0997-58-6555",
-   "hours": "月〜日 10:00〜22:00(L.O.21:30)",
-   "holiday": null,
+   "hours": "10:00〜19:00（土日は9:00〜）。ランチは11:00〜（L.O.15:00）。夜の営業は休止中",
+   "holiday": "不定休",
    "meal": {
-    "lunch": "10:00〜22:00",
-    "dinner": "10:00〜22:00"
+    "lunch": "11:00〜15:00"
    },
    "price": null,
    "kw": null,
@@ -15350,8 +15376,8 @@ window.EAT_DATA = {
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46010988/",
    "asOf": "2026年12月",
    "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46010988/"
+    "name": "公式サイト",
+    "url": "http://greenhill-amami.com/cafe/"
    },
    "lat": 28.412792,
    "lng": 129.629883,
@@ -15442,8 +15468,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.mizumakokutou.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -15733,8 +15759,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://r.goope.jp/amamipada/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -15891,7 +15917,7 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "070-8949-3445",
    "hours": "月〜日 18:00〜23:00(L.O.22:00)",
-   "holiday": null,
+   "holiday": "不定休（主に水曜）",
    "meal": {
     "dinner": "18:00〜23:00"
    },
@@ -17170,8 +17196,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://chiruchirucafe.wixsite.com/chiruchirucafe",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -18283,8 +18309,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://r.goope.jp/amami-ooshiro/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],

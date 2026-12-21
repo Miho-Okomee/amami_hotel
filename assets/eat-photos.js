@@ -548,5 +548,169 @@ window.EAT_PHOTOS = {
   "page": "https://minatoya-amami.netlify.app/",
   "credit": "みなとや 公式サイト",
   "via": "公式サイト"
+ },
+ "naze-29": {
+  "src": "assets/photos/eat-naze-29.jpg",
+  "orig": "https://kiwami-izakaya.com/assets/img/kiwami-room.jpg",
+  "page": "https://kiwami-izakaya.com/",
+  "credit": "極（きわみ） 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-64": {
+  "src": "assets/photos/eat-setouchi-64.jpg",
+  "orig": "https://cdn.goope.jp/182332/21111522540449wy_l.jpg",
+  "page": "https://r.goope.jp/amami-ooshiro/",
+  "credit": "大城もちや 公式サイト（グーペ）",
+  "via": "公式サイト"
+ },
+ "naze-276": {
+  "src": "assets/photos/eat-naze-276.jpg",
+  "orig": "https://image.jimcdn.com/app/cms/image/transf/none/path/sefaf291a1df37dd5/image/iab479aece606279a/version/1444397491/image.jpg",
+  "page": "https://sonoka1005.jimdofree.com/",
+  "credit": "スィーツ＆コンフィチュール sonoka 公式サイト（Jimdo）",
+  "via": "公式サイト"
+ },
+ "setouchi-29": {
+  "src": "assets/photos/eat-setouchi-29.jpg",
+  "orig": "https://static.wixstatic.com/media/818246_1f94680db52540828dc04fda64bd57f2.jpg",
+  "page": "https://chiruchirucafe.wixsite.com/chiruchirucafe/chiruchirucafe1",
+  "credit": "チルチルcafe 公式サイト（Wix）",
+  "via": "公式サイト"
+ },
+ "setouchi-13": {
+  "src": "assets/photos/eat-setouchi-13.jpg",
+  "orig": "https://static.wixstatic.com/media/ef5821_6ed1a6c818c544d48ae1207e30b9c502~mv2.png",
+  "page": "https://kamitakaj.wixsite.com/amami/menu",
+  "credit": "相撲茶屋ちゃんこ神鷹 公式サイト（Wix）",
+  "via": "公式サイト"
+ },
+ "naze-59": {
+  "src": "assets/photos/eat-naze-59.jpg",
+  "orig": "https://static.wixstatic.com/media/1c07d8_d22ac570b4b344a6869e0fb772e02ede~mv2.jpg",
+  "page": "https://keniwakiri1028.wixsite.com/tidaparaiso",
+  "credit": "スペイン居酒屋＆Bar ティダ パライソ 公式サイト（Wix）",
+  "via": "公式サイト"
+ },
+ "naze-161": {
+  "src": "assets/photos/eat-naze-161.jpg",
+  "orig": "https://static.wixstatic.com/media/3d73fb_4e290ed4c5534444bf46df6b66f675b0~mv2.jpg",
+  "page": "https://cafeandbarponopono.wixsite.com/mysite",
+  "credit": "Cafe & Bar pono pono 公式サイト（Wix）",
+  "via": "公式サイト"
+ },
+ "rito-11": {
+  "src": "assets/photos/eat-rito-11.jpg",
+  "orig": "https://kakeromamocca.com/wp-mocca/wp-content/uploads/2023/01/外観.png",
+  "page": "https://kakeromamocca.com/restaurant/",
+  "credit": "Mocca Group 公式サイト（お食事処もっか）",
+  "via": "公式サイト"
+ },
+ "naze-75": {
+  "src": "assets/photos/eat-naze-75.jpg",
+  "orig": "https://favy-tokyo.s3.ap-northeast-1.amazonaws.com/uploads/photo/image/9135/retina_Snapseed.jpg",
+  "page": "https://passe-temps.favy.jp/photos",
+  "credit": "Passe-temps（パスタン） 公式サイト（favy）",
+  "via": "公式サイト"
+ },
+ "sumiyou-2": {
+  "src": "assets/photos/eat-sumiyou-2.jpg",
+  "orig": "https://www.qsr.mlit.go.jp/n-michi/michi_no_eki/kobetu/amami/amami.jpg",
+  "page": "https://www.qsr.mlit.go.jp/n-michi/michi_no_eki/kobetu/amami/amami.html",
+  "credit": "国土交通省 九州地方整備局「道の駅 奄美大島住用」",
+  "via": "国土交通省",
+  "license": "公共データ利用規約 第1.0版",
+  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+  "note": "道の駅全体の空撮（レストランは施設の中）。縮小して掲載"
+ },
+ "kasari-42": {
+  "src": "assets/photos/eat-kasari-42.jpg",
+  "orig": "https://ohana-amami.com/wp-content/uploads/2025/02/shop2-1024x683.jpg",
+  "page": "https://ohana-amami.com/",
+  "credit": "OHANA-AMAMI（公式サイト）",
+  "via": "公式サイト"
+ },
+ "naze-204": {
+  "src": "assets/photos/eat-naze-204.jpg",
+  "orig": "https://ohana-amami.com/wp-content/uploads/2025/01/DSC08046-1024x683.jpg",
+  "page": "https://ohana-amami.com/",
+  "credit": "OHANA-AMAMI（姉妹店公式サイト内CANTEEN紹介）",
+  "via": "公式サイト"
+ },
+ "naze-160": {
+  "src": "assets/photos/eat-naze-160.jpg",
+  "orig": "http://www.burunoa-amami.com/juicyslider/data/slide1.jpg",
+  "page": "http://www.burunoa-amami.com/",
+  "credit": "Brunoa（公式サイト）",
+  "via": "公式サイト"
+ },
+ "naze-186": {
+  "src": "assets/photos/eat-naze-186.jpg",
+  "orig": "https://breezbay-group.com/amami-pth/img/restaurant_img01.jpg",
+  "page": "https://breezbay-group.com/amami-pth/restaurant/index.html",
+  "credit": "奄美ポートタワーホテル（BBHホテルグループ公式サイト）",
+  "via": "公式サイト"
+ },
+ "kasari-40": {
+  "src": "assets/photos/eat-kasari-40.jpg",
+  "orig": "https://static.wixstatic.com/media/df4c30_670774be834c4f8e83e92c940428f2c0~mv2.jpg",
+  "page": "https://www.maruhiragrouppr.com/island",
+  "credit": "丸平グループ（Island Time 運営会社公式サイト）",
+  "via": "公式サイト"
+ },
+ "naze-283": {
+  "src": "assets/photos/eat-naze-283.jpg",
+  "orig": "https://kyoraumi.com/cdn/shop/t/15/assets/kyoraumi-shop-exterior.jpg?v=163504132007934471821792478744",
+  "page": "https://kyoraumi.com/pages/asahidori",
+  "credit": "奄美きょら海工房（公式サイト）",
+  "via": "公式サイト"
+ },
+ "tatsugo-25": {
+  "src": "assets/photos/eat-tatsugo-25.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_43687de1303a460b95da3eb953ed35be~mv2.jpg",
+  "page": "https://www.mizumakokutou.com/",
+  "credit": "水間黒糖製造工場（公式サイト）",
+  "via": "公式サイト"
+ },
+ "naze-295": {
+  "src": "assets/photos/eat-naze-295.jpg",
+  "orig": "https://static.wixstatic.com/media/82e9da_9047b34ee5c54735b0ffbda697d28394~mv2.jpeg",
+  "page": "https://www.covotana.com/en/cafe-covo-tana",
+  "credit": "cafe COVO TANA（公式サイト）",
+  "via": "公式サイト"
+ },
+ "tatsugo-16": {
+  "src": "assets/photos/eat-tatsugo-16.jpg",
+  "orig": "https://www.isola-villa.com/amami/wp-content/uploads/2023/10/71C9B6A6-3564-44FD-AFED-A3D05B07028A-L0-001_0-762x1024.jpg",
+  "page": "https://www.isola-villa.com/amami/news/560/",
+  "credit": "isola villa amami（運営元公式サイトのカフェ開店告知）",
+  "via": "公式サイト"
+ },
+ "naze-66": {
+  "src": "assets/photos/eat-naze-66.jpg",
+  "orig": "https://amami58gp.com/wp-content/uploads/2021/09/kaisen58-space-01.png",
+  "page": "https://amami58gp.com/kaisen-58-2/",
+  "credit": "ごっぱちグループ（公式サイト）",
+  "via": "公式サイト"
+ },
+ "naze-185": {
+  "src": "assets/photos/eat-naze-185.jpg",
+  "orig": "https://amami58gp.com/wp-content/uploads/2021/11/yakiniku58-appearance-01.png",
+  "page": "https://amami58gp.com/syokudou-58/",
+  "credit": "ごっぱちグループ（公式サイト）",
+  "via": "公式サイト"
+ },
+ "kasari-17": {
+  "src": "assets/photos/eat-kasari-17.jpg",
+  "orig": "https://kazboburger.com/wp-content/uploads/2019/06/img_7775.jpg",
+  "page": "https://kazboburger.com/",
+  "credit": "KAZBO Burger（公式サイト）",
+  "via": "公式サイト"
+ },
+ "naze-166": {
+  "src": "assets/photos/eat-naze-166.jpg",
+  "orig": "http://www.office-tora.com/images/tonta_menu1.jpg",
+  "page": "http://www.office-tora.com/tonta.html",
+  "credit": "Office TORA（運営会社公式サイト）",
+  "via": "公式サイト"
  }
 };
