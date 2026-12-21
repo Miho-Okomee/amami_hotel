@@ -495,5 +495,36 @@ window.KANKO_PHOTOS = {
   "page": "https://www.amamionshore.com/",
   "credit": "ON SHORE 公式サイト",
   "via": "公式サイト"
+ },
+ "k-tatsugo-2": {
+  "src": "assets/photos/kanko-k-tatsugo-2.jpg",
+  "orig": "https://inaturalist-open-data.s3.amazonaws.com/photos/431290635/large.jpeg",
+  "page": "https://www.inaturalist.org/observations/241956569",
+  "credit": "iNaturalist",
+  "artist": "Philip Precey",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "via": "iNaturalist"
+ },
+ "miyakozaki": {
+  "src": "assets/photos/kanko-miyakozaki.jpg",
+  "orig": "https://inaturalist-open-data.s3.amazonaws.com/photos/539668603/large.jpg",
+  "page": "https://www.inaturalist.org/observations/299551545",
+  "credit": "iNaturalist",
+  "artist": "Joe (jssnw96)",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "via": "iNaturalist"
+ },
+ "taenhama": {
+  "src": "assets/photos/kanko-taenhama.jpg",
+  "orig": "https://inaturalist-open-data.s3.amazonaws.com/photos/695739364/large.jpg",
+  "page": "https://www.inaturalist.org/observations/380310009",
+  "credit": "iNaturalist",
+  "artist": "林正文",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "via": "iNaturalist",
+  "note": "浜の前の海の中のサンゴ"
  }
 };
