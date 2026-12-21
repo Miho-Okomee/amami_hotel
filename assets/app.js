@@ -425,6 +425,8 @@
     var linkLabel = url ? (LINK_LABEL[f.linkType] || 'WEBサイト') : null;
     var priceKnown = f.priceValue != null;
     var it = ITEMS.stay[INDEX.get(f.id)];
+    // ［ルート］は住所のすぐ横に置く（上の住所の行と、くわしい情報の「所在地」）
+    var routeBtn = '<a class="rc-btn rc-route d-route" href="' + esc(routeUrl(it)) + '" target="_blank" rel="noopener" aria-label="' + esc(f.name) + 'までのルート（Googleマップ）">' + icon('nav') + 'ルート</a>';
 
     $('detail-head').innerHTML =
       '<p class="d-kind">' + icon('bed') + '宿<span class="d-sep" aria-hidden="true">｜</span><a href="#/area/' + esc(f.area) + '">' + esc(place(f)) + '</a></p>' +
@@ -434,11 +436,10 @@
         : '<p class="d-price is-none">料金は宿に電話でご確認ください</p>') +
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(f.tel) + '</span></a>' : '') +
-        '<a class="rc-btn rc-route" href="' + esc(routeUrl(it)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' +
         (FAV ? FAV.big('stay', f.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li>' + icon('pin') + '<span>' + esc(addrText(f)) + '</span></li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + routeBtn + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>WEBサイト：掲載なし</span></li>') +
@@ -446,7 +447,7 @@
       '<p class="detail-lead">' + esc(a.label) + 'の宿泊施設です。料金は1泊1名あたりの目安（税込）で、時期や部屋タイプによって変わります。予約・最新情報は施設へ直接ご確認ください。</p>';
 
     $('info-grid').innerHTML =
-      infoRow('所在地', esc(addrText(f))) +
+      infoRow('所在地', '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
       infoRow('最低料金', priceKnown
         ? esc(f.price) + '<small>1泊1名あたり・税込の目安</small>' + (f.priceNote ? '<small>料金の出どころ：' + esc(f.priceNote) + '</small>' : '')
