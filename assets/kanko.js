@@ -20,6 +20,8 @@
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
   var SITE = '奄美大島 観光マップ';
+  var CARD = window.AmamiCard, NAV = window.AmamiNav;
+  var ITEMS = CARD ? CARD.build.kanko() : []; // 詳細の「近くのスポット」のカード用（さがす画面と同じ形）
   var KEY = 'amami-kanko-stamps-v1';
 
   /* ---------- helpers ---------- */
@@ -306,7 +308,7 @@
   }
   dlg.addEventListener('click', function (e) { if (e.target === dlg && typeof dlg.close === 'function') dlg.close(); });
   function scrollToGuide() {
-    var top = $('guide').getBoundingClientRect().top + window.scrollY - document.querySelector('.site-header').offsetHeight - 12;
+    var top = $('guide').getBoundingClientRect().top + window.scrollY - 12;
     window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
   }
 
@@ -515,25 +517,23 @@
     var c = CAT[s.cat], a = AREA[s.area];
     var url = safeUrl(s.url);
     $('detail-head').innerHTML =
-      '<div class="detail-tags"><span class="tag-cat lg"><span class="bubble">' + icon(catIcon(s)) + '</span>' + esc(typeLabel(s)) + '</span><span class="tag-sub">' + esc(c.label) + '</span></div>' +
-      '<p style="margin-top:16px"><a class="area-pill" href="#/area/' + esc(s.area) + '">' + icon('pin') + esc(a.label + '（' + a.town + '）') + '</a></p>' +
+      '<p class="d-kind">' + icon(catIcon(s)) + esc(typeLabel(s) + '・' + c.label) + '<span class="d-sep" aria-hidden="true">｜</span><a href="#/area/' + esc(s.area) + '">' + esc(a.label) + '</a></p>' +
       '<h1 class="detail-name">' + esc(s.name) + '</h1>' +
       (s.kana ? '<p class="detail-kana">' + esc(s.kana) + '</p>' : '') +
+      '<p class="d-catch">' + esc(s.catch) + '</p>' +
+      '<div class="d-acts">' +
+        (s.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(s.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(s.tel) + '</span></a>' : '') +
+        '<a class="rc-btn rc-route" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' +
+      '</div>' +
       (FAV ? FAV.big('kanko', s.id) : '') +
       '<ul class="detail-facts">' +
         '<li>' + icon('pin') + '<span>' + esc(s.addr || s.place) + '</span></li>' +
-        (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(shortUrl(url)) + '</a></li>' : '') +
-        (s.tel ? '<li>' + icon('tel') + '<a href="' + esc(telHref(s.tel)) + '">' + esc(s.tel) + '</a></li>' : '') +
+        (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + (isAct(s) ? '予約・詳細ページ' : '公式ページ') + '</a></li>' : '') +
         (s.guide ? '<li>' + icon('alert') + '<span>' + esc(s.guide) + '</span></li>' : '') +
         (s.caution ? '<li class="caution">' + icon('alert') + '<span>' + esc(s.caution) + '</span></li>' : '') +
       '</ul>' +
-      '<p class="detail-catch"><span class="catch-label">ひとことで言うと</span><strong>' + esc(s.catch) + '</strong></p>' +
       '<p class="detail-lead">' + esc(s.desc) + '</p>' +
-      stampPanel(s) +
-      '<div class="actions">' +
-        '<a class="btn ghost" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('route') + '道順を見る</a>' +
-        (url ? '<a class="btn ghost" href="' + esc(url) + '" target="_blank" rel="noopener">' + icon('ext') + (isAct(s) ? '予約・詳細ページ' : '公式ページ') + 'を開く</a>' : '') +
-      '</div>';
+      stampPanel(s);
 
     var rows =
       infoRow('種類', esc(typeLabel(s) + '（' + c.label + '）')) +
@@ -566,22 +566,20 @@
         '<span class="mini-body"><b>' + esc(x.name) + '</b><small>' + esc(x.catch) + '</small></span></a>';
     }).join('');
 
-    var near = SP.filter(function (x) { return x.id !== s.id; })
-      .map(function (x) { return { s: x, d: km(s, x) }; })
-      .sort(function (x, y) { return x.d - y.d || byIndex(x.s, y.s); })
-      .slice(0, 8);
-    $('nearby').innerHTML = near.map(function (n) { return favCard(n.s, '<p class="dist">ここから' + fmtKm(n.d) + '（直線）</p>'); }).join('');
+    var near = CARD.nearest(ITEMS, s, 6).map(function (x) { return { s: BY_ID.get(x.it.id), d: x.d }; });
+    $('nearby').innerHTML = CARD.nearCards(ITEMS, s, 6);
     $('detail-map-note').textContent = '赤い円の中がスタンプを押せる範囲（およそ' + radius(s) + 'm）です。小さな点は近くのスポットで、赤い点はスタンプ済みです。';
     return near;
   }
 
-  /* ---------- breadcrumbs ---------- */
-  function crumbs(parts) {
-    var sep = icon('right');
-    $('crumbs').innerHTML = parts.map(function (p, i) {
-      var last = i === parts.length - 1;
-      return (i ? sep : '') + (last || !p[1] ? '<span' + (last ? ' aria-current="page"' : '') + '>' + esc(p[0]) + '</span>' : '<a href="' + esc(p[1]) + '">' + esc(p[0]) + '</a>');
-    }).join('');
+  /* ---------- 一覧にもどる ---------- */
+  // さがす画面から開いたときは、前の条件の一覧へ。そうでなければ、この観光マップの一覧へ
+  var lastListHash = '#/';
+  function setBack() {
+    var b = $('back-link'), fromSearch = NAV && NAV.fromSearch();
+    b.setAttribute('href', fromSearch ? NAV.searchHref('#/kanko') : lastListHash);
+    if (fromSearch) b.setAttribute('data-search', 'back'); else b.removeAttribute('data-search');
+    $('back-t').textContent = fromSearch ? '一覧にもどる' : '観光マップにもどる';
   }
 
   /* ---------- router ---------- */
@@ -590,7 +588,7 @@
     $('view-detail').hidden = which !== 'detail';
   }
   function scrollToFilters() {
-    var top = $('filters').getBoundingClientRect().top + window.scrollY - document.querySelector('.site-header').offsetHeight;
+    var top = $('filters').getBoundingClientRect().top + window.scrollY;
     if (window.scrollY > top) window.scrollTo(0, Math.max(0, top));
   }
   function refresh() {
@@ -605,7 +603,7 @@
     current = null;
     show('list');
     var a = AREA[area];
-    crumbs(a ? [['観光マップ', '#/'], [a.label]] : [['観光マップ']]);
+    lastListHash = a ? '#/area/' + area : '#/';
     document.title = a ? a.label + 'の観光スポット｜' + SITE : SITE;
     renderStatus();
     renderGuide();
@@ -625,8 +623,7 @@
     view = 'detail';
     current = s;
     show('detail');
-    var a = AREA[s.area];
-    crumbs([['観光マップ', '#/'], [a.label, '#/area/' + s.area], [s.name]]);
+    setBack();
     document.title = s.name + '｜' + SITE;
     showDetail(s, false);
   }
@@ -683,9 +680,6 @@
   });
   $('guide-act').addEventListener('change', function () { if (state.here) renderGuide(); });
 
-  var toTop = $('to-top');
-  toTop.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
-  window.addEventListener('scroll', function () { toTop.classList.toggle('show', window.scrollY > 600); }, { passive: true });
   window.addEventListener('hashchange', route);
   // ほかのタブでスタンプを押したときも表示をそろえる
   window.addEventListener('storage', function (e) { if (e.key === KEY) { book = load(); refresh(); } });

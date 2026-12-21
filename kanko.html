@@ -6,13 +6,10 @@
 <title>奄美大島 観光マップ</title>
 <meta name="description" content="奄美大島の観光スポットと、泥染め・藍染め・リトリートなどの体験をまとめた観光マップです。現地でスタンプを集めて称号を上げる、スタンプラリーつき。">
 <meta name="theme-color" content="#006D77">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho:wght@600&display=swap">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20261222d">
+<link rel="stylesheet" href="assets/style.css?v=20261222e">
 </head>
-<body class="theme-kanko">
+<body class="theme-kanko app">
 
 <!-- アイコン: Lucide（https://lucide.dev・ISC License、一部 MIT License）。ライセンス文は assets/LICENSE-lucide.txt -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -47,32 +44,29 @@
   <symbol id="i-fish" viewBox="0 0 24 24"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6s6.06 2.54 7 6c-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6"/><path d="M18 12v.5"/><path d="M16 17.93a9.77 9.77 0 0 1 0-11.86"/><path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/><path d="M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4"/><path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98"/></symbol>
   <symbol id="i-bug" viewBox="0 0 24 24"><path d="M12 20v-9"/><path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z"/><path d="M14.12 3.88 16 2"/><path d="M21 21a4 4 0 0 0-3.81-4"/><path d="M21 5a4 4 0 0 1-3.55 3.97"/><path d="M22 13h-4"/><path d="M3 21a4 4 0 0 1 3.81-4"/><path d="M3 5a4 4 0 0 0 3.55 3.97"/><path d="M6 13H2"/><path d="m8 2 1.88 1.88"/><path d="M9 7.13V6a3 3 0 1 1 6 0v1.13"/></symbol>
   <symbol id="i-wave" viewBox="0 0 120 12"><path d="M0 6c10 0 10-5 20-5s10 5 20 5 10-5 20-5 10 5 20 5 10-5 20-5 10 5 20 5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></symbol>
 </svg>
 
-<header class="site-header">
-  <a class="brand" href="#/" aria-label="奄美大島 観光マップ トップへ">
-    <span class="brand-title">奄美大島<span class="bt-tail"> 観光マップ</span></span>
-    <span class="brand-sub"><span>世界自然遺産 鹿児島県大島郡</span><span>Sightseeing map of Amami Oshima</span></span>
-  </a>
-  <nav class="site-nav" aria-label="宿・飲食店・観光・酒蔵・生き物・クイズの切り替え">
-    <a href="./"><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>泊まる</a>
-    <a href="eat.html"><svg class="icon" aria-hidden="true"><use href="#i-food"/></svg>食べる</a>
-    <a href="kanko.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg>観光</a>
-    <a href="sake.html"><svg class="icon" aria-hidden="true"><use href="#i-sake"/></svg>酒蔵</a>
-    <a href="ikimono.html"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg>生き物</a>
-    <a href="quiz.html"><svg class="icon" aria-hidden="true"><use href="#i-quiz"/></svg>クイズ</a>
-  </nav>
-  <a class="header-btn fav-link" href="fav.html" aria-label="お気に入り"><span class="hb-heart"><svg class="fav-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.2-1.1C6.1 15 3 12.2 3 8.7 3 5.9 5.2 3.8 7.9 3.8c1.6 0 3.1.7 4.1 1.9 1-1.2 2.5-1.9 4.1-1.9 2.7 0 4.9 2.1 4.9 4.9 0 3.5-3.1 6.3-7.8 10.5z"/></svg><span class="fav-count" hidden></span></span><span class="hb-txt">お気に入り</span></a>
+<a class="skip" href="#main">本文へ</a>
+<header class="app-head">
+  <div class="ah-in">
+    <a class="ah-brand" href="./" aria-label="奄美大島 さがす画面のはじめへ">奄美大島<small>宿・お店・観光・酒蔵をさがす</small></a>
+    <nav class="ah-nav" aria-label="メニュー">
+      <a href="./" data-search="nav"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>さがす</span></a>
+      <a class="fav-link" href="fav.html"><span class="ah-ic"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="fav-count" hidden></span></span><span>お気に入り</span></a>
+      <a href="kanko.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-stamp"/></svg><span>スタンプ</span></a>
+      <a href="ikimono.html"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg><span>生き物</span></a>
+    </nav>
+  </div>
 </header>
-
-<nav class="crumbs" id="crumbs" aria-label="パンくずリスト"></nav>
 
 <main id="main">
 
   <!-- ===== 一覧（スタンプ帳） ===== -->
   <section id="view-list">
     <div class="inner intro">
-      <p class="eyebrow">Sightseeing &amp; Stamp rally</p>
       <h1 class="sec-title">奄美大島の観光マップ</h1>
     </div>
 
@@ -115,8 +109,7 @@
     </div>
 
     <section class="inner map-sec all-map-sec" aria-labelledby="all-map-title">
-      <p class="eyebrow">Map</p>
-      <h2 class="sec-title" id="all-map-title">地図で見る</h2>
+      <h2 class="d-h2" id="all-map-title">スポットの地図</h2>
       <div class="detail-map all-map" id="all-map" role="region" aria-label="観光スポットと体験の地図"></div>
       <p class="map-note">青緑の点は観光スポット、オレンジの点は体験、赤い点はスタンプ済みのところです。点を押すと名前が出ます。</p>
     </section>
@@ -124,22 +117,23 @@
 
   <!-- ===== 詳細 ===== -->
   <section id="view-detail" hidden>
+    <div class="s-in d-back"><a class="back-link" id="back-link" href="#/"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg><span id="back-t">一覧にもどる</span></a></div>
     <article class="inner detail">
       <div class="detail-top">
         <figure class="detail-photo" id="detail-photo" hidden></figure>
         <div id="detail-head"></div>
       </div>
       <section class="info" aria-labelledby="info-title">
-        <h2 class="eyebrow" id="info-title">Detailed Information</h2>
+        <h2 class="d-h2" id="info-title">くわしい情報</h2>
         <dl class="info-grid" id="info-grid"></dl>
       </section>
       <section class="info creatures-sec" id="creatures-sec" aria-labelledby="creatures-title" hidden>
-        <h2 class="eyebrow" id="creatures-title">Wildlife nearby</h2>
+        <h2 class="d-h2" id="creatures-title">このあたりの生き物</h2>
         <p class="creatures-lead">このあたりで出会えるかもしれない生き物です。見かけても、さわったり追いかけたりせず、そっと見守ってください。</p>
         <div class="mini-grid" id="creatures"></div>
       </section>
       <section class="info map-sec" aria-labelledby="map-title">
-        <h2 class="eyebrow" id="map-title">Map</h2>
+        <h2 class="d-h2" id="map-title">地図</h2>
         <div class="detail-map" id="detail-map" role="region" aria-label="スポットの位置"></div>
         <p class="map-note" id="detail-map-note"></p>
       </section>
@@ -147,9 +141,8 @@
 
     <section class="paper same-area" aria-labelledby="same-title">
       <div class="inner">
-        <p class="eyebrow">nearby</p>
-        <h2 class="sec-title" id="same-title">近くのスポット</h2>
-        <div class="hscroll" id="nearby"></div>
+        <h2 class="d-h2" id="same-title">近くのスポット</h2>
+        <div class="r-list near-list" id="nearby"></div>
       </div>
     </section>
   </section>
@@ -160,14 +153,14 @@
   <div id="sd-body"></div>
 </dialog>
 
-<button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
-
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="assets/fav.js?v=20261222d"></script>
-<script src="assets/ikimono-data.js?v=20261222d"></script>
-<script src="assets/ikimono-photos.js?v=20261222d"></script>
-<script src="assets/kanko-data.js?v=20261222d"></script>
-<script src="assets/kanko-photos.js?v=20261222d"></script>
-<script src="assets/kanko.js?v=20261222d"></script>
+<script src="assets/fav.js?v=20261222e"></script>
+<script src="assets/appnav.js?v=20261222e"></script>
+<script src="assets/ikimono-data.js?v=20261222e"></script>
+<script src="assets/ikimono-photos.js?v=20261222e"></script>
+<script src="assets/kanko-data.js?v=20261222e"></script>
+<script src="assets/kanko-photos.js?v=20261222e"></script>
+<script src="assets/cards.js?v=20261222e"></script>
+<script src="assets/kanko.js?v=20261222e"></script>
 </body>
 </html>

@@ -1331,8 +1331,8 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
   color: #5b6560; text-decoration: none; font-size: 11px; font-weight: 700; line-height: 1.2;
 }
 .ah-nav .icon { width: 24px; height: 24px; stroke-width: 1.8; }
-.ah-nav a[aria-current="page"] { color: var(--c-sea); }
-.ah-nav a[aria-current="page"] .icon { stroke-width: 2.3; }
+.ah-nav a[aria-current] { color: var(--c-sea); }
+.ah-nav a[aria-current] .icon { stroke-width: 2.3; }
 .ah-nav a:focus-visible { outline: 3px solid var(--c-adan); outline-offset: -3px; }
 .ah-ic { position: relative; display: inline-flex; }
 .ah-nav .fav-count {
@@ -1345,7 +1345,7 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
   .ah-nav { position: static; display: flex; gap: 4px; padding: 0; background: none; border: 0; box-shadow: none; }
   .ah-nav a { flex-direction: row; gap: 6px; min-height: 44px; padding: 0 12px; border-radius: 8px; color: #e3f1ef; font-size: 14px; }
   .ah-nav a:hover { background: rgba(255, 255, 255, .1); }
-  .ah-nav a[aria-current="page"] { color: #fff; background: rgba(255, 255, 255, .16); }
+  .ah-nav a[aria-current] { color: #fff; background: rgba(255, 255, 255, .16); }
   .ah-nav .icon { width: 20px; height: 20px; }
   .ah-nav .fav-count { top: -7px; left: 12px; }
 }
@@ -1512,3 +1512,27 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .ad-close { display: grid; place-items: center; }
 .ad-close .icon { width: 22px; height: 22px; stroke-width: 2.2; }
 .app .ad-title { font-family: var(--sans); font-weight: 800; }
+
+/* ほかのページ（詳細・観光マップ・図鑑・クイズ・お気に入り）も同じ作りに（2026年12月〜）
+   英語の飾り文字・波線・点の模様・明朝体の見出しをやめ、上の帯と下のメニューをそろえる */
+.app .paper { background: none; }
+.app .intro { padding-top: 16px; padding-bottom: 8px; }
+.app .sec-title { margin-top: 0; font-family: var(--sans); font-size: 22px; font-weight: 800; letter-spacing: 0; line-height: 1.4; color: var(--c-green); }
+.app .results { padding: 16px 0 40px; }
+.app .same-area { padding: 8px 0 32px; }
+.app .cv-en, .app .cv .wave { display: none; }
+.app .area-head h2 { font-family: var(--sans); font-weight: 800; letter-spacing: 0; font-size: 20px; }
+.app .detail-kana { margin-top: 0; font-size: 12.5px; color: #6b675e; letter-spacing: .04em; }
+.d-hours { display: flex; gap: 6px; align-items: flex-start; margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--c-black); }
+.d-hours .icon { flex: none; width: 18px; height: 18px; margin-top: 2px; color: var(--c-sea-d); }
+.d-hours small { color: #6b675e; font-size: 12px; }
+.d-hours b { font-weight: 700; }
+.d-brand { margin-top: 4px; font-size: 14px; color: #5f5b52; }
+.d-brand b { font-size: 17px; font-weight: 800; color: var(--c-black); }
+.d-brand small { display: block; font-size: 12.5px; }
+.d-catch { margin-top: 4px; font-size: 15px; font-weight: 700; color: var(--c-green); line-height: 1.6; }
+.app .info { margin-top: 40px; }
+.app .detail-top > * { min-width: 0; }
+.app .detail-name, .d-hours, .detail-facts { overflow-wrap: anywhere; }
+/* 明朝体・英字の飾りの文字は使わない（古い見出しの指定も本文と同じ文字にする） */
+body.app { --mincho: var(--sans); --en: var(--sans); }

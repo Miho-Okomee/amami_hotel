@@ -4,15 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#006D77">
-<title>奄美大島 酒蔵一覧</title>
-<meta name="description" content="奄美大島本島にある奄美黒糖焼酎の酒蔵（蔵元）を、エリア・銘柄・キーワードで探せる一覧です。見学や直売所の情報、地図つき。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho:wght@600&display=swap">
+<title>奄美大島の酒蔵</title>
+<meta name="description" content="奄美大島本島にある奄美黒糖焼酎の酒蔵（蔵元）の詳しい情報（代表銘柄・見学・直売所・電話・ルート・地図）。酒蔵はトップのさがす画面の［酒蔵］で探せます。">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20261222d">
+<link rel="stylesheet" href="assets/style.css?v=20261222e">
 </head>
-<body class="theme-sake">
+<body class="theme-sake app">
 
 <!-- アイコン: Lucide（https://lucide.dev・ISC License、一部 MIT License）。ライセンス文は assets/LICENSE-lucide.txt -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -33,96 +30,58 @@
   <symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></symbol>
   <symbol id="i-wave" viewBox="0 0 120 12"><path d="M0 6c10 0 10-5 20-5s10 5 20 5 10-5 20-5 10 5 20 5 10-5 20-5 10 5 20 5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></symbol>
+  <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13"/><path d="M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z"/><path d="M5 22h14"/></symbol>
 </svg>
 
-<header class="site-header">
-  <a class="brand" href="#/" aria-label="奄美大島 酒蔵一覧 トップへ">
-    <span class="brand-title">奄美大島<span class="bt-tail"> 酒蔵一覧</span></span>
-    <span class="brand-sub"><span>世界自然遺産 鹿児島県大島郡</span><span>Distillery guide of Amami Oshima</span></span>
-  </a>
-  <nav class="site-nav" aria-label="宿・飲食店・観光・酒蔵・生き物・クイズの切り替え">
-    <a href="./"><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>泊まる</a>
-    <a href="eat.html"><svg class="icon" aria-hidden="true"><use href="#i-food"/></svg>食べる</a>
-    <a href="kanko.html"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg>観光</a>
-    <a href="sake.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-sake"/></svg>酒蔵</a>
-    <a href="ikimono.html"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg>生き物</a>
-    <a href="quiz.html"><svg class="icon" aria-hidden="true"><use href="#i-quiz"/></svg>クイズ</a>
-  </nav>
-  <a class="header-btn fav-link" href="fav.html" aria-label="お気に入り"><span class="hb-heart"><svg class="fav-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.2-1.1C6.1 15 3 12.2 3 8.7 3 5.9 5.2 3.8 7.9 3.8c1.6 0 3.1.7 4.1 1.9 1-1.2 2.5-1.9 4.1-1.9 2.7 0 4.9 2.1 4.9 4.9 0 3.5-3.1 6.3-7.8 10.5z"/></svg><span class="fav-count" hidden></span></span><span class="hb-txt">お気に入り</span></a>
+<a class="skip" href="#main">本文へ</a>
+<header class="app-head">
+  <div class="ah-in">
+    <a class="ah-brand" href="./" aria-label="奄美大島 さがす画面のはじめへ">奄美大島<small>宿・お店・観光・酒蔵をさがす</small></a>
+    <nav class="ah-nav" aria-label="メニュー">
+      <a href="./" data-search="nav" aria-current="true"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>さがす</span></a>
+      <a class="fav-link" href="fav.html"><span class="ah-ic"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="fav-count" hidden></span></span><span>お気に入り</span></a>
+      <a href="kanko.html"><svg class="icon" aria-hidden="true"><use href="#i-stamp"/></svg><span>スタンプ</span></a>
+      <a href="ikimono.html"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg><span>生き物</span></a>
+    </nav>
+  </div>
 </header>
-
-<nav class="crumbs" id="crumbs" aria-label="パンくずリスト"></nav>
 
 <main id="main">
 
-  <!-- ===== 一覧 ===== -->
-  <section id="view-list">
-    <div class="inner intro">
-      <p class="eyebrow">Distillery</p>
-      <h1 class="sec-title">奄美大島の酒蔵</h1>
-    </div>
-
-    <div class="filters" id="filters">
-      <div class="inner">
-        <div class="chips" id="chips" role="group" aria-label="エリアで絞り込み"></div>
-        <label class="search">
-          <span class="visually-hidden">蔵元名・銘柄・住所で検索</span>
-          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
-          <input type="search" id="q" placeholder="蔵元名・銘柄・住所で検索…" autocomplete="off">
-        </label>
-        <label class="sort">
-          <span class="visually-hidden">並び順</span>
-          <select id="sort" autocomplete="off">
-            <option value="area">エリア順</option>
-            <option value="distance">距離順（現在地から）</option>
-          </select>
-        </label>
-        <p class="count" aria-live="polite"><b id="count">—</b>件表示</p>
-        <p class="sort-status" id="sort-status" role="status" hidden></p>
-      </div>
-    </div>
-
-    <div class="paper results">
-      <div class="inner" id="results"></div>
-    </div>
-  </section>
-
-  <!-- ===== 詳細 ===== -->
+  <!-- ===== 詳細（一覧はトップのさがす画面のタブ） ===== -->
   <section id="view-detail" hidden>
+    <div class="s-in d-back"><a class="back-link" id="back-link" href="#/"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg><span id="back-t">一覧にもどる</span></a></div>
     <article class="inner detail">
       <div class="detail-top">
         <figure class="detail-photo" id="detail-photo" hidden></figure>
         <div id="detail-head"></div>
       </div>
       <section class="info" aria-labelledby="info-title">
-        <h2 class="eyebrow" id="info-title">Detailed Information</h2>
+        <h2 class="d-h2" id="info-title">くわしい情報</h2>
         <dl class="info-grid" id="info-grid"></dl>
       </section>
       <section class="info map-sec" aria-labelledby="map-title">
-        <h2 class="eyebrow" id="map-title">Map</h2>
+        <h2 class="d-h2" id="map-title">地図</h2>
         <div class="detail-map" id="detail-map" role="region" aria-label="酒蔵の位置"></div>
         <p class="map-note" id="detail-map-note"></p>
       </section>
+      <section class="info" aria-labelledby="same-title">
+        <h2 class="d-h2" id="same-title">近くの酒蔵</h2>
+        <div class="r-list near-list" id="nearby"></div>
+      </section>
     </article>
-
-    <section class="paper same-area" aria-labelledby="same-title">
-      <div class="inner">
-        <p class="eyebrow">in the same area</p>
-        <h2 class="sec-title" id="same-title">近くの酒蔵</h2>
-        <div class="hscroll" id="nearby"></div>
-      </div>
-    </section>
-
   </section>
 
 </main>
 
-<button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
-
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="assets/fav.js?v=20261222d"></script>
-<script src="assets/sake-data.js?v=20261222d"></script>
-<script src="assets/sake-photos.js?v=20261222d"></script>
-<script src="assets/sake.js?v=20261222d"></script>
+<script src="assets/fav.js?v=20261222e"></script>
+<script src="assets/appnav.js?v=20261222e"></script>
+<script src="assets/sake-data.js?v=20261222e"></script>
+<script src="assets/sake-photos.js?v=20261222e"></script>
+<script src="assets/cards.js?v=20261222e"></script>
+<script src="assets/sake.js?v=20261222e"></script>
 </body>
 </html>

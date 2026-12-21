@@ -204,14 +204,8 @@
     $('nearby').innerHTML = same.map(function (x) { return card(x); }).join('');
   }
 
-  /* ---------- breadcrumbs ---------- */
-  function crumbs(parts) {
-    var sep = icon('right');
-    $('crumbs').innerHTML = parts.map(function (p, i) {
-      var last = i === parts.length - 1;
-      return (i ? sep : '') + (last || !p[1] ? '<span' + (last ? ' aria-current="page"' : '') + '>' + esc(p[0]) + '</span>' : '<a href="' + esc(p[1]) + '">' + esc(p[0]) + '</a>');
-    }).join('');
-  }
+  /* ---------- 図鑑にもどる ---------- */
+  var lastListHash = '#/';
 
   /* ---------- router ---------- */
   function show(which) {
@@ -219,7 +213,7 @@
     $('view-detail').hidden = which !== 'detail';
   }
   function scrollToFilters() {
-    var top = $('filters').getBoundingClientRect().top + window.scrollY - document.querySelector('.site-header').offsetHeight;
+    var top = $('filters').getBoundingClientRect().top + window.scrollY;
     if (window.scrollY > top) window.scrollTo(0, Math.max(0, top));
   }
   function goList(group) {
@@ -228,7 +222,7 @@
     view = 'list';
     show('list');
     var g = GROUP[group];
-    crumbs(g ? [['生き物図鑑', '#/'], [g.label]] : [['生き物図鑑']]);
+    lastListHash = g ? '#/group/' + group : '#/';
     document.title = g ? g.label + '｜' + SITE : SITE;
     renderList();
     if (from === 'detail' && !changed) window.scrollTo(0, listScrollY);
@@ -239,8 +233,8 @@
     if (view === 'list') listScrollY = window.scrollY;
     view = 'detail';
     show('detail');
-    var g = GROUP[s.group];
-    crumbs([['生き物図鑑', '#/'], [g.label, '#/group/' + s.group], [s.name]]);
+    $('back-link').setAttribute('href', lastListHash);
+    $('back-t').textContent = '図鑑にもどる';
     document.title = s.name + '｜' + SITE;
     renderDetail(s);
     renderDetailPhoto(s);
@@ -278,9 +272,6 @@
   $('sort').value = 'book';
   $('sort').addEventListener('change', function (e) { state.sort = e.target.value; renderList(); });
 
-  var toTop = $('to-top');
-  toTop.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
-  window.addEventListener('scroll', function () { toTop.classList.toggle('show', window.scrollY > 600); }, { passive: true });
   window.addEventListener('hashchange', route);
 
   route();

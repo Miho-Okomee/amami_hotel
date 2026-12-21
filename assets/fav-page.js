@@ -7,9 +7,9 @@
 
   var CAT = [
     { t: 'stay', label: '泊まる', icon: 'i-bed', page: './', go: '宿をさがす' },
-    { t: 'eat', label: '食べる', icon: 'i-food', page: 'eat.html', go: 'お店をさがす' },
-    { t: 'kanko', label: '観光', icon: 'i-flag', page: 'kanko.html', go: '観光スポットをさがす' },
-    { t: 'sake', label: '酒蔵', icon: 'i-sake', page: 'sake.html', go: '酒蔵をさがす' }
+    { t: 'eat', label: '食べる', icon: 'i-food', page: './#/eat', go: 'お店をさがす' },
+    { t: 'kanko', label: '観光', icon: 'i-flag', page: './#/kanko', go: '観光スポットをさがす' },
+    { t: 'sake', label: '酒蔵', icon: 'i-sake', page: './#/sake', go: '酒蔵をさがす' }
   ];
   var state = { t: 'all' };
 
@@ -94,7 +94,4 @@
   F.onChange(render);
   render();
 
-  var toTop = $('to-top');
-  toTop.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
-  window.addEventListener('scroll', function () { toTop.classList.toggle('show', window.scrollY > 600); }, { passive: true });
 })();

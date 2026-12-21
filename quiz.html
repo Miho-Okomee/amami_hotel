@@ -6,12 +6,9 @@
 <meta name="theme-color" content="#006D77">
 <title>奄美大島 生き物クイズ</title>
 <meta name="description" content="奄美大島にしかいない生き物について、4択で楽しく学べるクイズです。1回10問、写真を見て答える問題もあります。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho:wght@600&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261222d">
+<link rel="stylesheet" href="assets/style.css?v=20261222e">
 </head>
-<body class="theme-quiz">
+<body class="theme-quiz app">
 
 <!-- アイコン: Lucide（https://lucide.dev・ISC License、一部 MIT License）。ライセンス文は assets/LICENSE-lucide.txt -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -24,30 +21,29 @@
   <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
   <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
   <symbol id="i-retry" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+  <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13"/><path d="M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z"/><path d="M5 22h14"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
 </svg>
 
-<header class="site-header">
-  <a class="brand" href="quiz.html" aria-label="奄美大島 生き物クイズ トップへ">
-    <span class="brand-title">奄美大島<span class="bt-tail"> 生き物クイズ</span></span>
-    <span class="brand-sub"><span>世界自然遺産 鹿児島県大島郡</span><span>Wildlife quiz of Amami Oshima</span></span>
-  </a>
-  <nav class="site-nav" aria-label="宿・飲食店・観光・酒蔵・生き物・クイズの切り替え">
-    <a href="./"><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>泊まる</a>
-    <a href="eat.html"><svg class="icon" aria-hidden="true"><use href="#i-food"/></svg>食べる</a>
-    <a href="kanko.html"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg>観光</a>
-    <a href="sake.html"><svg class="icon" aria-hidden="true"><use href="#i-sake"/></svg>酒蔵</a>
-    <a href="ikimono.html"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg>生き物</a>
-    <a href="quiz.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-quiz"/></svg>クイズ</a>
-  </nav>
-  <a class="header-btn fav-link" href="fav.html" aria-label="お気に入り"><span class="hb-heart"><svg class="fav-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.2-1.1C6.1 15 3 12.2 3 8.7 3 5.9 5.2 3.8 7.9 3.8c1.6 0 3.1.7 4.1 1.9 1-1.2 2.5-1.9 4.1-1.9 2.7 0 4.9 2.1 4.9 4.9 0 3.5-3.1 6.3-7.8 10.5z"/></svg><span class="fav-count" hidden></span></span><span class="hb-txt">お気に入り</span></a>
+<a class="skip" href="#main">本文へ</a>
+<header class="app-head">
+  <div class="ah-in">
+    <a class="ah-brand" href="./" aria-label="奄美大島 さがす画面のはじめへ">奄美大島<small>宿・お店・観光・酒蔵をさがす</small></a>
+    <nav class="ah-nav" aria-label="メニュー">
+      <a href="./" data-search="nav"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>さがす</span></a>
+      <a class="fav-link" href="fav.html"><span class="ah-ic"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="fav-count" hidden></span></span><span>お気に入り</span></a>
+      <a href="kanko.html"><svg class="icon" aria-hidden="true"><use href="#i-stamp"/></svg><span>スタンプ</span></a>
+      <a href="ikimono.html" aria-current="true"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg><span>生き物</span></a>
+    </nav>
+  </div>
 </header>
 
-<nav class="crumbs" aria-label="パンくずリスト"><a href="ikimono.html">生き物図鑑</a><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg><span aria-current="page">生き物クイズ</span></nav>
-
 <main id="main">
+  <div class="s-in d-back"><a class="back-link" href="ikimono.html"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg>生き物図鑑にもどる</a></div>
   <section>
     <div class="inner intro">
-      <p class="eyebrow">Quiz</p>
       <h1 class="sec-title">奄美の生き物クイズ</h1>
     </div>
     <div class="paper results">
@@ -58,12 +54,11 @@
   </section>
 </main>
 
-<button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
-
-<script src="assets/fav.js?v=20261222d"></script>
-<script src="assets/ikimono-data.js?v=20261222d"></script>
-<script src="assets/ikimono-photos.js?v=20261222d"></script>
-<script src="assets/quiz-data.js?v=20261222d"></script>
-<script src="assets/quiz.js?v=20261222d"></script>
+<script src="assets/fav.js?v=20261222e"></script>
+<script src="assets/appnav.js?v=20261222e"></script>
+<script src="assets/ikimono-data.js?v=20261222e"></script>
+<script src="assets/ikimono-photos.js?v=20261222e"></script>
+<script src="assets/quiz-data.js?v=20261222e"></script>
+<script src="assets/quiz.js?v=20261222e"></script>
 </body>
 </html>

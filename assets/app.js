@@ -35,9 +35,7 @@
     return s.length > 42 ? s.slice(0, 40) + '…' : s;
   }
   function gmaps(f) { return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(f.name + ' ' + f.fullAddr); }
-  // 電話番号の後ろの注記（「（予約）」や「/」のあとの2つめの番号）は外す
-  function telDigits(t) { return String(t || '').replace(/[（(].*$/, '').replace(/\/.*$/, '').replace(/[^0-9+]/g, ''); }
-  function telHref(t) { return 'tel:' + telDigits(t); }
+  function telHref(t) { return window.AmamiCard.telHref(t); }
   function place(f) { return f.island ? '瀬戸内町（' + f.island + '）' : AREA[f.area].label; }
   function addrText(f) { return f.fullAddr + (f.addrNote ? '（' + f.addrNote + '）' : ''); }
   function norm(s) { return String(s || '').normalize('NFKC').toLowerCase().replace(/[\s\-‐‑–—−]/g, ''); }
@@ -54,6 +52,9 @@
   function okPhoto(p) { return p && (safeUrl(p.src) || /^assets\/photos\/[a-z0-9-]+\.(jpg|png|webp)$/.test(p.src)) ? p : null; }
 
   var FAV = window.AmamiFav || null;
+  var CARD = window.AmamiCard;
+  var card = CARD.card, routeUrl = CARD.routeUrl, GENRE_SHORT = CARD.GENRE_SHORT;
+  function genres() { return (window.EAT_DATA && window.EAT_DATA.genres) || []; }
   function whereText(f) { return f.island ? f.island : SHORT[f.area] + 'エリア'; }
 
   /* ---------- エリア（北から南の順）と、短い説明・空港からの目安 ---------- */
@@ -85,11 +86,6 @@
   var SORT_SHORT = { price: '安い順', area: 'エリア順', distance: '近い順' };
   var SORT_LONG = { price: '料金が安い順', area: 'エリア順（島の北から南へ）', distance: '現在地から近い順' };
 
-  function routeUrl(it) {
-    var dest = it.block ? it.lat + ',' + it.lng : it.addrQ;
-    return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(dest);
-  }
-
   // 宿
   function amenOf(f) { return AMEN[f.id] || {}; }
   function amenLine(f) {
@@ -115,93 +111,8 @@
     };
   }
 
-  // 食べる
-  var EAT_TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '加計呂麻島' };
-  var GENRE_SHORT = { kyodo: '郷土料理', shokudo: '食事処', restaurant: 'レストラン', izakaya: '居酒屋', cafe: 'カフェ', bakery: 'パン', fast: '軽食' };
-  var GENRES = [];
-  function buildEat() {
-    var E = window.EAT_DATA, P = window.EAT_PHOTOS || {}, G = {};
-    E.genres.forEach(function (g, i) { G[g.key] = { label: g.label, order: i }; });
-    GENRES = E.genres;
-    function gl(f) { return G[f.genre] ? G[f.genre].label : ''; }
-    var items = E.facilities.map(function (f, i) {
-      var p = okPhoto(P[f.id]);
-      return {
-        cat: 'eat', id: f.id, name: f.name, area: f.area, lat: f.lat, lng: f.lng, ord: i,
-        gord: G[f.genre] ? G[f.genre].order : 99, genre: f.genre,
-        block: f.geoLevel === 'block', addrQ: f.name + ' ' + f.fullAddr, tel: f.tel,
-        place: f.area === 'rito' ? '加計呂麻島' : SHORT[f.area], ph: f.area === 'rito' ? '加計呂麻' : SHORT[f.area],
-        sub: '<p class="rc-sub">' + (gl(f) ? '<span class="rc-tag">' + esc(GENRE_SHORT[f.genre] || gl(f)) + '</span>' : '') +
-          '<span class="rc-hours">' + icon('clock') + '<span>' + (f.hours ? esc(clip(f.hours, 34)) : '営業時間はお店へ') +
-          (f.holiday ? '<span class="rc-hol">（定休：' + esc(clip(f.holiday, 12)) + '）</span>' : '') + '</span></span></p>',
-        photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
-        href: 'eat.html#/eat/' + f.id, mapSub: [gl(f), f.hours ? clip(f.hours, 30) : ''].filter(Boolean).join('・'),
-        hay: norm([f.name, f.fullAddr, f.addrNote, f.tel, gl(f), f.island, EAT_TAB[f.area], SHORT[f.area], f.price, f.kw, 'お店 飲食店 食事'].join(' '))
-      };
-    });
-    if (FAV) FAV.register('eat', function (id) {
-      var f = E.facilities.filter(function (x) { return x.id === id; })[0], p = f && okPhoto(P[f.id]);
-      return f && { name: f.name, sub: [gl(f), EAT_TAB[f.area]].filter(Boolean).join('・'), img: p ? p.src : '', href: 'eat.html#/eat/' + f.id };
-    });
-    return items;
-  }
-
-  // 観光
-  function buildKanko() {
-    var K = window.KANKO_DATA, P = window.KANKO_PHOTOS || {}, KA = {};
-    K.areas.forEach(function (a) { KA[a.key] = a; });
-    function isAct(s) { return s.cat === 'dye' || s.cat === 'retreat' || s.cat === 'nature'; }
-    function typeLabel(s) { return isAct(s) ? '体験' : '観光スポット'; }
-    var items = K.spots.map(function (s, i) {
-      var p = okPhoto(P[s.id]), c = K.cats[s.cat] || { label: '' };
-      var info = s.fee && s.fee.length <= 14 ? s.fee : s.hours ? clip(s.hours, 26) : s.fee ? clip(s.fee, 26) : '';
-      return {
-        cat: 'kanko', id: s.id, name: s.name, area: s.area, lat: s.lat, lng: s.lng, ord: i, act: isAct(s),
-        block: !s.addrNote, addrQ: s.name + ' ' + (s.addr || s.place || ''), tel: s.tel,
-        place: s.area === 'rito' ? '加計呂麻島' : SHORT[s.area], ph: s.area === 'rito' ? '加計呂麻' : SHORT[s.area],
-        sub: '<p class="rc-sub"><span class="rc-tag' + (isAct(s) ? ' is-act' : '') + '">' + esc(c.label) + '</span>' +
-          (isAct(s) && s.reserve ? '<span class="rc-note">要予約</span>' : '') +
-          (info ? '<span class="rc-hours">' + icon(s.fee && s.fee.length <= 14 ? 'yen' : 'clock') + '<span>' + esc(info) + '</span></span>' : '') + '</p>',
-        photo: p ? { src: p.src, credit: p.artist ? p.artist + '／' + (p.license || '') : (p.via || '公式サイト') + 'より' } : null,
-        href: 'kanko.html#/spot/' + s.id, mapSub: [c.label, s.place].filter(Boolean).join('・'),
-        hay: norm([s.name, s.kana, s.place, s.addr, s.tel, c.label, typeLabel(s), KA[s.area] && KA[s.area].label, SHORT[s.area], s.kw, s.catch, '観光'].join(' '))
-      };
-    });
-    if (FAV) FAV.register('kanko', function (id) {
-      var s = K.spots.filter(function (x) { return x.id === id; })[0], p = s && okPhoto(P[s.id]);
-      return s && { name: s.name, sub: typeLabel(s) + '・' + KA[s.area].label, img: p ? p.src : '', href: 'kanko.html#/spot/' + s.id };
-    });
-    return items;
-  }
-
-  // 酒蔵
-  var SAKE_TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町' };
-  function buildSake() {
-    var S = window.SAKE_DATA, P = window.SAKE_PHOTOS || {};
-    function flagship(f) { return f.brands && f.brands.length ? f.brands[0] : ''; }
-    var items = S.facilities.map(function (f, i) {
-      var p = okPhoto(P[f.id]);
-      return {
-        cat: 'sake', id: f.id, name: f.name, area: f.area, lat: f.lat, lng: f.lng, ord: i,
-        block: f.geoLevel === 'block', addrQ: f.name + ' ' + f.fullAddr, tel: f.tel,
-        place: SHORT[f.area], ph: SHORT[f.area],
-        sub: '<p class="rc-sub"><span class="rc-tag">' + esc(f.kind) + '</span>' +
-          (flagship(f) ? '<span class="rc-brand">代表銘柄：<b>' + esc(flagship(f)) + '</b>' + (f.brands.length > 1 ? 'ほか' : '') + '</span>' : '') + '</p>' +
-          '<p class="rc-sub"><span class="rc-hours">' + icon('clock') + '<span>見学：' + esc(f.tour ? clip(f.tour.short, 24) : '掲載なし') + '</span></span></p>',
-        photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より', fit: p.fit === 'contain', bg: /^#[0-9a-f]{6}$/i.test(p.bg || '') ? p.bg : '#fff' } : null,
-        href: 'sake.html#/sake/' + f.id, mapSub: [f.kind, flagship(f) ? '代表銘柄：' + flagship(f) : ''].filter(Boolean).join('・'),
-        hay: norm([f.name, f.kana, f.fullAddr, f.addrNote, f.tel, f.kind, (f.brands || []).join(' '), SAKE_TAB[f.area], SHORT[f.area], f.kw, '酒蔵 焼酎'].join(' '))
-      };
-    });
-    if (FAV) FAV.register('sake', function (id) {
-      var f = S.facilities.filter(function (x) { return x.id === id; })[0], p = f && okPhoto(P[f.id]);
-      return f && { name: f.name, sub: (flagship(f) ? '代表銘柄：' + flagship(f) + '・' : '') + SAKE_TAB[f.area], img: p ? p.src : '', fit: !!(p && p.fit === 'contain'), href: 'sake.html#/sake/' + f.id };
-    });
-    return items;
-  }
-
   var ITEMS = { stay: FAC.map(stayItem), eat: null, kanko: null, sake: null };
-  var BUILD = { eat: buildEat, kanko: buildKanko, sake: buildSake };
+  var BUILD = CARD.build;
   var loading = {};
   function loadScript(src) {
     return new Promise(function (ok, ng) {
@@ -283,41 +194,10 @@
   }
 
   /* ---------- カード ---------- */
-  // dist：距離の文言（例「約1.2km」）。なければエリア名だけ
-  function card(it, dist) {
-    var c = CATS[it.cat], p = it.photo;
-    var tel = it.tel && telDigits(it.tel).length >= 9;
-    var img = p ? '<img class="ph-img' + (p.fit ? ' ph-fit' : '') + '" src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async"' +
-      (p.fit ? ' style="background:' + esc(p.bg) + '"' : '') + '>' : '';
-    return '<article class="rcard" data-cat="' + it.cat + '">' +
-      '<div class="rc-ph" data-area="' + esc(it.area) + '"><span class="rc-noph" aria-hidden="true">' + icon(c.ic) + '<span>' + esc(it.ph) + '</span></span>' + img + '</div>' +
-      '<div class="rc-body">' +
-        '<h3 class="rc-name"><a href="' + esc(it.href) + '">' + esc(it.name) + '</a></h3>' +
-        '<p class="rc-meta">' + icon('pin') + (dist ? '<b>' + esc(dist) + '</b><span class="rc-dot" aria-hidden="true">・</span>' : '') + '<span>' + esc(it.place) + '</span></p>' +
-        it.sub +
-        (it.cat === 'stay'
-          ? (it.price ? '<p class="rc-price"><b>' + esc(it.price) + '</b><small>／1泊・1名</small></p>' : '<p class="rc-price is-none">料金は宿に電話で確認</p>')
-          : '') +
-      '</div>' +
-      '<div class="rc-acts">' +
-        (tel
-          ? '<a class="rc-btn rc-tel" href="' + esc(telHref(it.tel)) + '" aria-label="' + esc(it.name) + 'に電話する（' + esc(it.tel) + '）">' + icon('tel') + '電話する</a>'
-          : '<a class="rc-btn rc-more" href="' + esc(it.href) + '" aria-label="' + esc(it.name) + 'の詳細を見る">' + icon('right') + '詳細を見る</a>') +
-        '<a class="rc-btn rc-route" href="' + esc(routeUrl(it)) + '" target="_blank" rel="noopener" aria-label="' + esc(it.name) + 'までのルートをGoogleマップで見る">' + icon('nav') + 'ルート</a>' +
-      '</div>' +
-      (p ? '<p class="rc-credit">写真：' + esc(p.credit) + '</p>' : '') +
-      (FAV ? FAV.btn(it.cat, it.id, it.name) : '') +
-    '</article>';
-  }
-  // 読み込めなかった写真は外して、エリアの色の枠に戻す
+  // 詳細の写真が読み込めなかったら、写真の枠ごと隠す（カードの写真は cards.js で外す）
   document.addEventListener('error', function (e) {
     var t = e.target;
-    if (!t || !t.classList || !t.classList.contains('ph-img')) return;
-    var fig = t.closest('#detail-photo');
-    if (fig) { fig.hidden = true; return; }
-    var cardEl = t.closest('.rcard'), cr = cardEl && cardEl.querySelector('.rc-credit');
-    if (cr) cr.remove();
-    t.remove();
+    if (t && t.classList && t.classList.contains('ph-img') && t.closest('#detail-photo')) t.closest('#detail-photo').hidden = true;
   }, true);
 
   /* ---------- さがす画面 ---------- */
@@ -663,7 +543,7 @@
   }
   function renderGenreSheet() {
     var all = baseList('eat', queryTerms(), state.area);
-    $('gs-list').innerHTML = [opt('data-genre', 'all', 'すべてのジャンル', '', all.length, state.genre === 'all')].concat(GENRES.map(function (g) {
+    $('gs-list').innerHTML = [opt('data-genre', 'all', 'すべてのジャンル', '', all.length, state.genre === 'all')].concat(genres().map(function (g) {
       return opt('data-genre', g.key, g.label, '', all.filter(function (it) { return it.genre === g.key; }).length, state.genre === g.key);
     })).join('');
   }
@@ -876,7 +756,7 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
-  // ほかのページ（食べる・観光・酒蔵の詳細）から「戻る」で帰ってきたとき、条件と位置を元に戻す
+  // ほかのページ（食べる・観光・酒蔵の詳細ほか）から戻ってきたとき、条件と位置を元に戻す
   var SKEY = 'amami-search-v1';
   window.addEventListener('pagehide', function () {
     if (view !== 'list') return;
@@ -886,7 +766,10 @@
   });
   function restore() {
     var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
-    if (!nav || nav.type !== 'back_forward') return null;
+    // ブラウザの「戻る」か、ほかのページの「一覧にもどる」・下の［さがす］で来たときだけ（appnav.js）
+    var back = false;
+    try { back = sessionStorage.getItem('amami-search-back') === '1'; sessionStorage.removeItem('amami-search-back'); } catch (e) { /* なくてもよい */ }
+    if (!back && (!nav || nav.type !== 'back_forward')) return null;
     try {
       var s = JSON.parse(sessionStorage.getItem(SKEY));
       if (!s || s.hash !== location.hash || Date.now() - s.t > 3600000) return null;

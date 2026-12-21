@@ -87,7 +87,7 @@
   }
 
   function scrollToQuiz() {
-    var top = $('quiz').getBoundingClientRect().top + window.scrollY - document.querySelector('.site-header').offsetHeight - 12;
+    var top = $('quiz').getBoundingClientRect().top + window.scrollY - 12;
     if (Math.abs(window.scrollY - top) > 40) window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
   }
 
@@ -155,9 +155,6 @@
     scrollToQuiz();
   }
 
-  var toTop = $('to-top');
-  toTop.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
-  window.addEventListener('scroll', function () { toTop.classList.toggle('show', window.scrollY > 600); }, { passive: true });
 
   renderStart();
 })();
