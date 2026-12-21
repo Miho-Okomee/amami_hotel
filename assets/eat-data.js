@@ -653,12 +653,12 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬港町2-10",
    "addrNote": null,
    "tel": "0997-52-2221",
-   "hours": null,
+   "hours": "2026年4月からレストランの通常営業は終わり、完全予約制の宴会場になっています（再開は未定）",
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.amami-kanko-hotel.com/",
+   "linkType": "hotel",
    "src": [
     "ouen"
    ],
@@ -666,7 +666,11 @@ window.EAT_DATA = {
    "asOf": null,
    "lat": 28.380938,
    "lng": 129.49469,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "奄美観光ホテル 公式サイトのお知らせ",
+    "url": "https://www.amami-kanko-hotel.com/post/%E3%80%90%E5%96%B6%E6%A5%AD%E5%BD%A2%E6%85%8B%E5%A4%89%E6%9B%B4%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91"
+   }
   },
   {
    "id": "naze-20",
@@ -2107,8 +2111,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "鶏飯 郷土料理 地鶏 鶏飯 けいはん",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000094/",
-   "linkType": "tabelog",
+   "url": "https://hisakura.synapse-site.jp/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -6953,24 +6957,24 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町10-1",
    "addrNote": null,
    "tel": "0997-69-3773",
-   "hours": "月・日 10:00〜22:00、火〜土 10:00〜24:00",
+   "hours": "モーニング 8:00〜／カフェ・ランチ 11:00〜18:00／ディナー・バー 火〜土 18:00〜24:00、日・月 18:00〜22:00",
    "holiday": null,
    "meal": {
-    "lunch": "10:00〜22:00／10:00〜24:00",
-    "dinner": "10:00〜22:00／10:00〜24:00"
+    "lunch": "11:00〜18:00",
+    "dinner": "18:00〜24:00（日・月は22:00まで）"
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015480/",
-   "linkType": "tabelog",
+   "url": "https://en-amami.com/cafebar/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46015480/",
    "asOf": "2026年12月",
    "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46015480/"
+    "name": "en- Hostel & Cafe bar 公式サイト",
+    "url": "https://en-amami.com/cafebar/"
    },
    "lat": 28.381161,
    "lng": 129.493286,
@@ -7879,24 +7883,23 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬矢之脇町30-1 ホテルサンデイズ奄美 1F",
    "addrNote": null,
    "tel": "0997-53-5151",
-   "hours": "6:30〜9:30、11:30〜14:00、17:30〜21:00",
+   "hours": "朝食 6:30〜9:30／ランチ 11:30〜14:00（L.O. 13:30）／ディナー 17:30〜21:00（L.O. 20:30）。2026年10月からディナーは貸切か15名以上の団体の予約のみ",
    "holiday": null,
    "meal": {
-    "lunch": "11:30〜14:00",
-    "dinner": "17:30〜21:00"
+    "lunch": "11:30〜14:00（L.O. 13:30）"
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016806/",
-   "linkType": "tabelog",
+   "url": "https://hotelsundays.com/amami/restaurant/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016806/",
    "asOf": "2026年12月",
    "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016806/"
+    "name": "ホテルサンデイズ奄美 公式サイト",
+    "url": "https://hotelsundays.com/amami/information/990/"
    },
    "lat": 28.383995,
    "lng": 129.491669,
@@ -10915,8 +10918,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬大字浦上1324-3 T-MAX 奄美大島一号店敷地内",
    "addrNote": null,
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "11:00〜16:00",
+   "holiday": "不定休",
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46018182/",
@@ -10928,7 +10931,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.386848,
    "lng": 129.543976,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "hoursSrc": {
+    "name": "九州とんこつ のげら～ 公式サイト（会社概要の店舗一覧）",
+    "url": "https://nogera.jp/company/"
+   },
+   "meal": {
+    "lunch": "11:00〜16:00"
+   }
   },
   {
    "id": "naze-253",
@@ -12259,23 +12269,23 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町9-2 ホテルニュー奄美",
    "addrNote": null,
    "tel": "0997-52-2000",
-   "hours": "月〜土 6:30〜9:30、18:00〜20:30/日 6:30〜9:30",
+   "hours": "朝食 6:30〜9:30（L.O. 9:00）／夕食 18:00〜21:00（L.O. 20:30）。昼食は休業中",
    "holiday": null,
    "meal": {
-    "dinner": "18:00〜20:30"
+    "dinner": "18:00〜21:00（L.O. 20:30）"
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46009180/",
-   "linkType": "tabelog",
+   "url": "https://www.newamami.com/restaurant.html",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46009180/",
    "asOf": "2026年12月",
    "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46009180/"
+    "name": "ホテルニュー奄美 公式サイト",
+    "url": "https://www.newamami.com/restaurant.html"
    },
    "lat": 28.381546,
    "lng": 129.492996,
@@ -13395,8 +13405,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004675/",
-   "linkType": "tabelog",
+   "url": "https://www.shubell.net/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -15758,8 +15768,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46005049/",
-   "linkType": "tabelog",
+   "url": "https://maedaya.work/shop/tatsugo/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -15989,8 +15999,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016361/",
-   "linkType": "tabelog",
+   "url": "https://r.goope.jp/kesarannpasarann/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],

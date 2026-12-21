@@ -810,5 +810,26 @@ window.EAT_PHOTOS = {
   "page": "https://reefedge.co.jp/gelateria/",
   "credit": "株式会社リーフエッヂ 公式サイト（Tropica Amami ＆ あまみん）",
   "via": "公式サイト"
+ },
+ "tatsugo-4": {
+  "src": "assets/photos/eat-tatsugo-4.jpg",
+  "orig": "https://hisakura.synapse-site.jp/images/slide/101.jpg",
+  "page": "https://hisakura.synapse-site.jp/",
+  "credit": "けいはん ひさ倉 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-33": {
+  "src": "assets/photos/eat-tatsugo-33.jpg",
+  "orig": "https://maedaya.work/wp-content/uploads/2017/11/pr-003.jpg",
+  "page": "https://maedaya.work/shop/tatsugo/",
+  "credit": "まえだ屋本舗（運営会社）公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-313": {
+  "src": "assets/photos/eat-naze-313.jpg",
+  "orig": "https://www.shubell.net/assets/img/image3.jpg",
+  "page": "https://www.shubell.net/",
+  "credit": "洋菓子の店 シューベル 公式サイト",
+  "via": "公式サイト"
  }
 };

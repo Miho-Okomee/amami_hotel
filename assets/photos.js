@@ -2007,5 +2007,12 @@ window.STAY_PHOTOS = {
   "page": "https://takue2.wixsite.com/takue2/untitled-c248p",
   "credit": "エコーアマミ 公式サイト",
   "via": "公式サイト"
+ },
+ "setouchi-69": {
+  "src": "assets/photos/setouchi-69.jpg",
+  "orig": "https://aratonton.com/img/stay/1.jpg",
+  "page": "https://aratonton.com/stay/",
+  "credit": "あらとんとんの館 公式サイト",
+  "via": "公式サイト"
  }
 };
