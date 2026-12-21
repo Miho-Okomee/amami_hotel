@@ -43,8 +43,10 @@
   --ink: var(--c-black);
   --muted: #5f5b52;
   /* 文字：本文はスマホ・パソコンに最初から入っている文字。明朝体（Shippori Mincho）は見出しだけに読み込む */
-  --sans: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Noto Sans CJK JP', 'Yu Gothic UI', 'Meiryo', sans-serif;
-  --mincho: 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+  /* 日本語のフォントを先に並べる（名前が見つからないと、端末によっては中国語用のフォントで漢字の形が変わるため。
+     Windows・Mac・iPhone・Android は前のほうの名前で決まるので見た目は変わらない。後ろは Linux などのための予備） */
+  --sans: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Noto Sans CJK JP', 'Yu Gothic UI', 'Meiryo', 'BIZ UDPGothic', 'Yu Gothic', 'YuGothic', 'Source Han Sans JP', 'IPAexGothic', 'IPAPGothic', 'IPAGothic', 'TakaoPGothic', 'VL PGothic', sans-serif;
+  --mincho: 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', 'Noto Serif JP', 'Noto Serif CJK JP', 'IPAexMincho', 'IPAPMincho', serif;
   --serif: var(--sans); /* 以前は明朝体だった名前。見出し以外は本文と同じ文字にする */
   --en: 'Cormorant Garamond', 'Times New Roman', serif;
   --header-h: 64px;
