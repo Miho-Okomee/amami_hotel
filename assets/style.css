@@ -1275,3 +1275,30 @@ html.sheet-open { overflow: hidden; }
   .lm-item { grid-template-columns: 80px 1fr; gap: 10px; padding: 10px 12px; }
   .lm-ph-img { width: 80px; height: 80px; }
 }
+
+/* ---------- 食べる：一覧のカードの営業時間 ---------- */
+.sc-hours { display: flex; align-items: flex-start; gap: 5px; font-size: 13.5px; line-height: 1.55; color: var(--text); }
+.sc-hours .icon { flex: none; width: 16px; height: 16px; margin-top: 3px; color: var(--c-green); stroke-width: 2; }
+.sc-hol { color: var(--muted); }
+@media (max-width: 640px) {
+  #results .scard .sc-hours {
+    grid-column: 2; margin-top: 6px; font-size: 12.5px; line-height: 1.5;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  }
+  #results .scard .sc-hours .icon { display: none; }
+}
+
+/* ---------- 食べる：件数の帯（［エリア］［ジャンル］［並び替え］［地図］） ---------- */
+.cb-eat .cb-btns { max-width: 780px; grid-template-columns: 1fr 1fr 1fr auto; }
+/* スマホ：1段目に［エリア］［ジャンル］、2段目に件数と［並び替え］［地図］ */
+@media (max-width: 760px) {
+  .cb-eat .cb-btns { display: contents; }
+  .cb-eat .cb-area, .cb-eat .cb-genre { order: 1; flex: 1 1 calc(50% - 5px); }
+  .cb-eat .cb-count { order: 2; flex: 1 1 auto; min-width: 0; }
+  .cb-eat .cb-sort, .cb-eat .cb-map { order: 3; flex: none; min-height: 44px; font-size: 15px; }
+  .cb-eat .cb-list { order: 4; }
+  .cb-eat .sort-status { order: 5; }
+}
+@media (max-width: 374px) {
+  .cb-eat .cb-btn.cb-map { flex-direction: row; gap: 4px; font-size: 15px; }
+}
