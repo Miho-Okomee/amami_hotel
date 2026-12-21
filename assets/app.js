@@ -395,7 +395,7 @@
   /* ---------- 宿の詳細 ---------- */
   function infoRow(label, html) { return '<div class="info-row"><dt>' + label + '</dt><dd>' + html + '</dd></div>'; }
   var AMEN_SRC = { official: '宿の公式サイト', rakuten: '楽天トラベル', jalan: 'じゃらんnet', pub: '観光協会・町村のページ', agoda: 'Agoda', trip: 'Trip.com', stayjapan: 'STAY JAPAN', asat: 'ASATレンタカーの宿泊パックのページ', head: '出どころ：', asOf: '（2026年12月に確認）' };
-  var AMEN_TEXT = { parkingMixed: '駐車場：サイトによって書きが違うため、宿へご確認ください' };
+  var AMEN_TEXT = { parkingMixed: '駐車場：サイトによって書きが違うため、宿へご確認ください', unknown: '宿にご確認ください' };
   function amenRow(f) {
     var m = amenOf(f), parts = [];
     function yn(v) { return v === true ? 'あり' : v === false ? 'なし' : null; }
@@ -408,7 +408,7 @@
     var src = (m.src || []).map(function (k) { return AMEN_SRC[k]; }).filter(Boolean);
     return parts.length ? infoRow('設備', parts.join('<br>') +
       (src.length ? '<small>' + esc(AMEN_SRC.head + src.join('・') + AMEN_SRC.asOf) + '</small>' : '') +
-      '<small>変わることがあるため、予約の前に施設へご確認ください</small>') : '';
+      '<small>変わることがあるため、予約の前に施設へご確認ください</small>') : infoRow('設備', esc(AMEN_TEXT.unknown));
   }
   function renderDetailPhoto(f) {
     var fig = $('detail-photo'), p = photoOf(f);

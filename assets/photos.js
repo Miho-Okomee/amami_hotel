@@ -218,13 +218,6 @@ window.STAY_PHOTOS = {
   "credit": "沖縄離島ドットコム",
   "via": "沖縄離島ドットコム"
  },
- "naze-46": {
-  "src": "assets/photos/naze-46.jpg",
-  "orig": "https://amamitabi.com/wp-content/uploads/2024/12/99b397090ef5a991aee5e4703c8755b088c56aee.47.1.26.2.jpg",
-  "page": "https://amamitabi.com/guesthouse-yamashita/",
-  "credit": "奄美旅（amamitabi.com）",
-  "via": "奄美旅"
- },
  "naze-49": {
   "src": "assets/photos/naze-49.jpg",
   "orig": "https://trvimg.r10s.jp/share/HOTEL/171937/171937.jpg",
@@ -284,12 +277,6 @@ window.STAY_PHOTOS = {
   "page": "https://travel.rakuten.co.jp/HOTEL/44163/44163.html",
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
- },
- "kasari-1": {
-  "src": "assets/photos/kasari-1.jpg",
-  "orig": "https://storage.googleapis.com/production-os-assets/assets/d065abf8-d97c-49c5-bba6-3a89a66d426a",
-  "page": "https://amami-coralpalms.com/",
-  "credit": "奄美大島リゾートコーラルパームス 公式サイト"
  },
  "kasari-2": {
   "src": "assets/photos/kasari-2.jpg",

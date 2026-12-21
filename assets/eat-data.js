@@ -291,10 +291,10 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬幸町20−6",
    "addrNote": null,
    "tel": "090-7608-7833",
-   "hours": "7:30~16:00",
-   "holiday": "日曜日、月曜日",
+   "hours": "月〜金 7:30〜16:00／土 9:00〜14:00",
+   "holiday": "日曜",
    "meal": {
-    "lunch": "7:30〜16:00"
+    "lunch": "7:30〜16:00（土 9:00〜14:00）"
    },
    "price": null,
    "kw": null,
@@ -304,7 +304,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017563/",
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.377682,
    "lng": 129.493408,
    "geoLevel": "block"
@@ -349,11 +349,10 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町12−12",
    "addrNote": null,
    "tel": null,
-   "hours": "8:00~21:00",
-   "holiday": "不定休",
+   "hours": "7:00〜17:00（ランチ 11:00〜14:00）",
+   "holiday": "木曜",
    "meal": {
-    "lunch": "8:00〜21:00",
-    "dinner": "8:00〜21:00"
+    "lunch": "11:00〜14:00"
    },
    "price": null,
    "kw": null,
@@ -363,7 +362,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018686/",
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.37812,
    "lng": 129.496277,
    "geoLevel": "block"
@@ -379,10 +378,11 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町14−7",
    "addrNote": null,
    "tel": "080-1741-5398",
-   "hours": "11:00~14:00",
+   "hours": "11:30〜14:00、18:00〜19:30",
    "holiday": "月曜日",
    "meal": {
-    "lunch": "11:00〜14:00"
+    "lunch": "11:30〜14:00",
+    "dinner": "18:00〜19:30"
    },
    "price": null,
    "kw": null,
@@ -392,7 +392,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017332/",
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.377382,
    "lng": 129.49588,
    "geoLevel": "block"
@@ -623,11 +623,11 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬伊津部町12-6",
    "addrNote": null,
    "tel": "0997-53-6515",
-   "hours": "11:00-22:30",
+   "hours": "11:00〜14:00、17:00〜21:00",
    "holiday": "水曜",
    "meal": {
-    "lunch": "11:00〜22:30",
-    "dinner": "11:00〜22:30"
+    "lunch": "11:00〜14:00",
+    "dinner": "17:00〜21:00"
    },
    "price": null,
    "kw": "鶏飯 黒豚 島料理 郷土料理 黒糖焼酎 焼酎 黒糖 丼 鶏飯 けいはん",
@@ -637,7 +637,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000136/",
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.37833,
    "lng": 129.497269,
    "geoLevel": "block"
@@ -1283,10 +1283,10 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町13-6",
    "addrNote": null,
    "tel": "0997-52-1158",
-   "hours": "17:30～22:30（L.O.22:00）",
+   "hours": "17:00〜23:00（L.O.21:30）",
    "holiday": "日曜（翌月曜が祝日なら日曜も営業）",
    "meal": {
-    "dinner": "17:30〜22:30"
+    "dinner": "17:00〜23:00"
    },
    "price": null,
    "kw": "島料理 創作料理 島食材",
@@ -1296,7 +1296,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000860/",
-   "asOf": "2017年3月",
+   "asOf": "2026年12月",
    "lat": 28.380474,
    "lng": 129.49321,
    "geoLevel": "block"
@@ -1374,10 +1374,10 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町18-27",
    "addrNote": null,
    "tel": "0997-54-4404",
-   "hours": "19:00～翌2:30",
+   "hours": "17:00〜23:00",
    "holiday": "不定休",
    "meal": {
-    "dinner": "19:00〜翌2:30"
+    "dinner": "17:00〜23:00"
    },
    "price": null,
    "kw": "お好み焼き",
@@ -1387,7 +1387,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016073/",
-   "asOf": "2018年11月",
+   "asOf": "2026年12月",
    "lat": 28.380226,
    "lng": 129.492889,
    "geoLevel": "block"
@@ -1432,10 +1432,10 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬柳町12-3",
    "addrNote": null,
    "tel": "0997-53-8333",
-   "hours": "17:00～23:00（L.O.22:00）",
+   "hours": "18:00〜23:00（L.O.22:00）",
    "holiday": "水曜",
    "meal": {
-    "dinner": "17:00〜23:00"
+    "dinner": "18:00〜23:00"
    },
    "price": null,
    "kw": "郷土料理",
@@ -1445,7 +1445,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000139/",
-   "asOf": "2016年3月",
+   "asOf": "2026年12月",
    "lat": 28.379948,
    "lng": 129.489807,
    "geoLevel": "block"
@@ -1611,11 +1611,10 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市住用町西仲間271",
    "addrNote": null,
    "tel": "0997-69-2625",
-   "hours": "昼 11:00〜15:00／夜 17:00〜19:00（夜は予約制）",
-   "holiday": "水曜",
+   "hours": "11:30〜14:00",
+   "holiday": "火曜",
    "meal": {
-    "lunch": "11:00〜15:00",
-    "dinner": "17:00〜19:00（予約制）"
+    "lunch": "11:30〜14:00"
    },
    "price": null,
    "kw": "ランチ",
@@ -1625,7 +1624,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46014148/",
-   "asOf": "2017年3月",
+   "asOf": "2026年12月",
    "lat": 28.266092,
    "lng": 129.40535,
    "geoLevel": "village"
@@ -1675,10 +1674,10 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町手花部3122-1",
    "addrNote": null,
    "tel": "070-6659-7172",
-   "hours": "10:30~17:30",
+   "hours": "10:00〜17:00（天候で変わることあり）",
    "holiday": "不定休",
    "meal": {
-    "lunch": "10:30〜17:30"
+    "lunch": "10:00〜17:00"
    },
    "price": null,
    "kw": "テイクアウト ジュース",
@@ -1688,7 +1687,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017539/",
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.444433,
    "lng": 129.673874,
    "geoLevel": "village"
@@ -2719,10 +2718,10 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町西古見69",
    "addrNote": null,
    "tel": "080-2658-6929",
-   "hours": "金・土・日・祝日 11:00~16:00(L.O.15:00)",
-   "holiday": "月~木",
+   "hours": "11:00〜16:00（料理L.O.15:00）",
+   "holiday": "火曜・水曜",
    "meal": {
-    "lunch": "11:00〜16:00（金・土・日・祝日）"
+    "lunch": "11:00〜16:00"
    },
    "price": null,
    "kw": null,
@@ -2732,7 +2731,7 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016134/",
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.238478,
    "lng": 129.156937,
    "geoLevel": "village"
