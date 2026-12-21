@@ -25,7 +25,7 @@ window.STAY_PHOTOS = {
   "src": "assets/photos/naze-4.jpg",
   "orig": "https://amami-lexton.nisikawa.net/img/img_main01.webp",
   "page": "https://amami-lexton.nisikawa.net/",
-  "credit": "ホテルレクストン奄美セントラル 公式サイト"
+  "credit": "ホテル・レクストン奄美 公式サイト"
  },
  "naze-5": {
   "src": "assets/photos/naze-5.jpg",
