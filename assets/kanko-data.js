@@ -1652,14 +1652,14 @@ window.KANKO_DATA = {
       "lat": 28.471584,
       "lng": 129.713425,
       "geoLevel": "official",
-      "url": "https://www.city.amami.lg.jp/ksomu/shisetsu/kyoiku/005.html",
+      "url": "https://www.city.amami.lg.jp/bunka/kyoiku/bunka/rekishi/index.html",
       "tel": "0997-63-9531",
-      "hours": null,
-      "fee": null,
+      "hours": "9:00〜12:00、13:00〜17:00（入館は16:30まで）。月曜（祝日なら翌日）と12/28〜1/4は休み",
+      "fee": "大人300円、高校・大学生150円、小中学生100円（宇宿貝塚史跡公園との共通券は大人450円）",
       "src": [
         {
           "name": "奄美市",
-          "url": "https://www.city.amami.lg.jp/ksomu/shisetsu/kyoiku/005.html"
+          "url": "https://www.city.amami.lg.jp/bunka/kyoiku/bunka/rekishi/index.html"
         }
       ],
       "asOf": "2026年12月",
@@ -1676,14 +1676,14 @@ window.KANKO_DATA = {
       "lat": 28.453223,
       "lng": 129.713709,
       "geoLevel": "official",
-      "url": "https://www.city.amami.lg.jp/ksomu/shisetsu/kyoiku/006.html",
+      "url": "https://ushuku-kaizuka.amamiisan.com/",
       "tel": "0997-63-0054",
-      "hours": null,
-      "fee": null,
+      "hours": "9:00〜12:00、13:00〜17:00（入館は16:30まで）。月曜、祝日の翌日、12/28〜1/4は休み",
+      "fee": "一般300円、高校・大学生150円、小中学生100円（歴史民俗資料館との共通券は一般450円）",
       "src": [
         {
           "name": "奄美市",
-          "url": "https://www.city.amami.lg.jp/ksomu/shisetsu/kyoiku/006.html"
+          "url": "https://www.city.amami.lg.jp/bunka/kyoiku/bunka/hakubutsukan/usyuku.html"
         }
       ],
       "asOf": "2026年12月",
