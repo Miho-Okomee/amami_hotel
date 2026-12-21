@@ -133,8 +133,8 @@
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(f.tel) + '</span></a>' : '') +
         '<a class="rc-btn rc-route" href="' + esc(CARD.routeUrl(itemOf(f))) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' +
+        (FAV ? FAV.big('sake', f.id) : '') +
       '</div>' +
-      (FAV ? FAV.big('sake', f.id) : '') +
       '<ul class="detail-facts">' +
         '<li>' + icon('pin') + '<span>' + esc(addrText(f)) + '</span></li>' +
         (url

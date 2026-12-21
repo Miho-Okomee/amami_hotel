@@ -524,8 +524,8 @@
       '<div class="d-acts">' +
         (s.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(s.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(s.tel) + '</span></a>' : '') +
         '<a class="rc-btn rc-route" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' +
+        (FAV ? FAV.big('kanko', s.id) : '') +
       '</div>' +
-      (FAV ? FAV.big('kanko', s.id) : '') +
       '<ul class="detail-facts">' +
         '<li>' + icon('pin') + '<span>' + esc(s.addr || s.place) + '</span></li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + (isAct(s) ? '予約・詳細ページ' : '公式ページ') + '</a></li>' : '') +

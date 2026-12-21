@@ -945,18 +945,18 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 /* 観光カードのスタンプは♡と重ならないよう左上へ */
 .spot-card .stamp.on-card { right: auto; left: 10px; }
 
-/* 詳細ページのボタン */
+/* 詳細ページの♡（［電話する］［ルート］の横。文字なし） */
 .fav-big {
-  display: inline-flex; align-items: center; gap: 8px; margin-top: 14px;
-  padding: 8px 18px 8px 14px; border: 1.5px solid var(--c-red); border-radius: 999px;
-  background: #fff; color: var(--c-red-d); font: inherit; font-size: 14.5px; font-weight: 700; line-height: 1.5; cursor: pointer;
+  flex: none; display: grid; place-items: center; width: 50px; min-height: 46px; padding: 0;
+  border: 1.5px solid var(--c-red); border-radius: 10px;
+  background: #fff; color: var(--c-red-d); cursor: pointer;
   transition: background .15s, color .15s;
 }
+.fav-big .fav-ic { width: 24px; height: 24px; stroke-width: 2; }
 .fav-big:hover { background: #fbece8; }
 .fav-big:focus-visible { outline: 3px solid var(--c-sea); outline-offset: 2px; }
-.fav-big.is-on { background: var(--c-red); border-color: var(--c-red); color: #fff; }
-.fav-big.is-on .fav-ic { fill: currentColor; }
-.fav-big.is-on:hover { background: var(--c-red-d); }
+.fav-big[aria-pressed="true"] { background: #fbece8; color: var(--c-red); }
+.fav-big[aria-pressed="true"] .fav-ic { fill: currentColor; }
 
 /* 追加・削除のお知らせ */
 .fav-toast {
@@ -1501,7 +1501,8 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .d-sep { color: #b9b3a6; }
 .d-price { margin: 2px 0 0; font-size: 13px; color: #5f5b52; }
 .d-price b { margin-right: 2px; font-size: 24px; font-weight: 800; color: var(--c-red-d); }
-.d-acts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-width: 480px; margin-top: 12px; }
+.d-acts { display: flex; gap: 8px; max-width: 480px; margin-top: 12px; }
+.d-acts > .rc-btn { flex: 1 1 0; min-width: 0; }
 .d-telno { margin-left: 4px; font-size: 13px; font-weight: 600; }
 @media (max-width: 560px) {
   .d-acts .rc-tel { flex-wrap: wrap; row-gap: 0; padding: 4px 8px; }

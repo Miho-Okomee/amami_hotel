@@ -2,12 +2,31 @@
    お気に入り（全ページ共通）
    - ♡を押した宿・お店・観光スポット・酒蔵を、この端末のブラウザ（localStorage）に保存する
    - 保存するのは一覧に出すための名前・説明・写真・リンク先。各ページを開くたびに最新の内容に更新する
+   - 画面に出す言葉・読み上げ用の名前は、下の TEXT に全部まとめてある（ほかの言語にするときはここだけ訳す）
    ============================================================ */
 (function () {
   'use strict';
   var KEY = 'amami-fav-v1';
   var TYPES = ['stay', 'eat', 'kanko', 'sake'];
   var makers = {};
+
+  /* ---------- 言葉（翻訳するのはここだけ。{name}・{n} はそのまま残す） ---------- */
+  var TEXT = {
+    btn: 'お気に入り',                 // ♡ボタン（詳細ページ）の読み上げ用の名前。押してあるかどうかは別に伝わる
+    btnOf: 'お気に入り：{name}',       // ♡ボタン（カードの写真の右上）の読み上げ用の名前
+    link: 'お気に入り',                // メニューの「お気に入り」の読み上げ用の名前（0件のとき）
+    linkN: 'お気に入り（{n}件）',      // 同じく（1件以上のとき）
+    added: 'お気に入りに追加しました',
+    removed: 'お気に入りから外しました',
+    failed: 'この端末ではお気に入りを保存できませんでした',
+    undo: '元に戻す',
+    seeList: '一覧を見る'
+  };
+  // ほかの言語のファイルが window.AMAMI_TEXT.fav を用意したら、そちらを使う
+  (function (o) { if (o) for (var k in TEXT) if (typeof o[k] === 'string') TEXT[k] = o[k]; })(window.AMAMI_TEXT && window.AMAMI_TEXT.fav);
+  function tx(k, v) {
+    return TEXT[k].replace(/\{(\w+)\}/g, function (m, n) { return v && v[n] != null ? v[n] : m; });
+  }
   var HEART = '<svg class="fav-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>';
 
   function esc(s) {
@@ -46,19 +65,12 @@
   function sync() {
     var n = data.items.length;
     Array.prototype.forEach.call(document.querySelectorAll('[data-fav-t]'), function (b) {
-      var on = has(b.getAttribute('data-fav-t'), b.getAttribute('data-fav-id'));
-      if (b.classList.contains('fav-big')) {
-        b.classList.toggle('is-on', on);
-        var tx = b.querySelector('.fav-txt');
-        if (tx) tx.textContent = on ? 'お気に入りに追加済み' : 'お気に入りに追加';
-      } else {
-        b.setAttribute('aria-pressed', String(on));
-      }
+      b.setAttribute('aria-pressed', String(has(b.getAttribute('data-fav-t'), b.getAttribute('data-fav-id'))));
     });
     Array.prototype.forEach.call(document.querySelectorAll('.fav-link'), function (a) {
       var c = a.querySelector('.fav-count');
       if (c) { c.textContent = n > 99 ? '99+' : String(n); c.hidden = !n; }
-      a.setAttribute('aria-label', n ? 'お気に入り（' + n + '件）' : 'お気に入り');
+      a.setAttribute('aria-label', n ? tx('linkN', { n: n }) : tx('link'));
     });
     listeners.forEach(function (fn) { try { fn(); } catch (e) { /* 他の処理は続ける */ } });
   }
@@ -81,8 +93,8 @@
     clearTimeout(toastTimer);
     toastEl._undo = action && action.undo ? action.undo : null;
     toastEl.innerHTML = '<span>' + esc(msg) + '</span>' +
-      (action && action.undo ? '<button type="button" class="fav-toast-act" data-undo>元に戻す</button>' : '') +
-      (action && action.link ? '<a class="fav-toast-act" href="fav.html">一覧を見る</a>' : '');
+      (action && action.undo ? '<button type="button" class="fav-toast-act" data-undo>' + esc(tx('undo')) + '</button>' : '') +
+      (action && action.link ? '<a class="fav-toast-act" href="fav.html">' + esc(tx('seeList')) + '</a>' : '');
     toastEl.classList.add('show');
     toastTimer = setTimeout(hideToast, 4000);
   }
@@ -114,15 +126,15 @@
     if (has(t, id)) {
       var r = remove(t, id);
       sync();
-      if (r) toast('お気に入りから外しました', { undo: function () { addItem(r.item, r.at); sync(); } });
+      if (r) toast(tx('removed'), { undo: function () { addItem(r.item, r.at); sync(); } });
       return false;
     }
     if (add(t, id)) {
       sync();
-      toast('お気に入りに追加しました', { link: !/fav\.html$/.test(location.pathname) });
+      toast(tx('added'), { link: !/fav\.html$/.test(location.pathname) });
       return true;
     }
-    toast('この端末ではお気に入りを保存できませんでした');
+    toast(tx('failed'));
     return false;
   }
 
@@ -166,13 +178,11 @@
     heart: HEART,
     // カードの写真の右上に重ねる♡
     btn: function (t, id, name) {
-      return '<button type="button" class="fav-btn" data-fav-t="' + esc(t) + '" data-fav-id="' + esc(id) + '" aria-pressed="' + has(t, id) + '" aria-label="お気に入り：' + esc(name) + '">' + HEART + '</button>';
+      return '<button type="button" class="fav-btn" data-fav-t="' + esc(t) + '" data-fav-id="' + esc(id) + '" aria-pressed="' + has(t, id) + '" aria-label="' + esc(tx('btnOf', { name: name })) + '">' + HEART + '</button>';
     },
-    // 詳細ページの名前の下に出すボタン
+    // 詳細ページの［電話する］［ルート］の横に出す♡（文字なし。読み上げ用の名前だけ持つ）
     big: function (t, id) {
-      var on = has(t, id);
-      return '<button type="button" class="fav-big' + (on ? ' is-on' : '') + '" data-fav-t="' + esc(t) + '" data-fav-id="' + esc(id) + '">' + HEART +
-        '<span class="fav-txt" aria-live="polite">' + (on ? 'お気に入りに追加済み' : 'お気に入りに追加') + '</span></button>';
+      return '<button type="button" class="fav-big" data-fav-t="' + esc(t) + '" data-fav-id="' + esc(id) + '" aria-pressed="' + has(t, id) + '" aria-label="' + esc(tx('btn')) + '">' + HEART + '</button>';
     },
     // リンクになっているカード全体を包み、♡をカードの外側（写真の右上）に重ねる
     wrap: function (cardHtml, t, id, name) {
