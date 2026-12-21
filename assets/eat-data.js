@@ -643,36 +643,6 @@ window.EAT_DATA = {
    "geoLevel": "block"
   },
   {
-   "id": "naze-19",
-   "area": "naze",
-   "num": 19,
-   "name": "旬菜酒房 鯨石庵（奄美観光ホテル）",
-   "genre": "izakaya",
-   "island": null,
-   "addr": "名瀬港町2-10",
-   "fullAddr": "鹿児島県奄美市名瀬港町2-10",
-   "addrNote": null,
-   "tel": "0997-52-2221",
-   "hours": "2026年4月からレストランの通常営業は終わり、完全予約制の宴会場になっています（再開は未定）",
-   "holiday": null,
-   "price": null,
-   "kw": null,
-   "url": "https://www.amami-kanko-hotel.com/",
-   "linkType": "hotel",
-   "src": [
-    "ouen"
-   ],
-   "srcPage": null,
-   "asOf": null,
-   "lat": 28.380938,
-   "lng": 129.49469,
-   "geoLevel": "block",
-   "hoursSrc": {
-    "name": "奄美観光ホテル 公式サイトのお知らせ",
-    "url": "https://www.amami-kanko-hotel.com/post/%E3%80%90%E5%96%B6%E6%A5%AD%E5%BD%A2%E6%85%8B%E5%A4%89%E6%9B%B4%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91"
-   }
-  },
-  {
    "id": "naze-20",
    "area": "naze",
    "num": 20,
@@ -5264,32 +5234,6 @@ window.EAT_DATA = {
    "geoLevel": "block"
   },
   {
-   "id": "naze-102",
-   "area": "naze",
-   "num": 102,
-   "name": "つぼ八 あまみ店",
-   "genre": "izakaya",
-   "island": null,
-   "addr": "名瀬金久町7-1",
-   "fullAddr": "鹿児島県奄美市名瀬金久町7-1",
-   "addrNote": null,
-   "tel": null,
-   "hours": null,
-   "holiday": null,
-   "price": null,
-   "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006247/",
-   "linkType": "tabelog",
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46006247/",
-   "asOf": "2026年12月",
-   "lat": 28.380447,
-   "lng": 129.491943,
-   "geoLevel": "block"
-  },
-  {
    "id": "naze-103",
    "area": "naze",
    "num": 103,
@@ -6031,32 +5975,6 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.379541,
    "lng": 129.492477,
-   "geoLevel": "block"
-  },
-  {
-   "id": "naze-127",
-   "area": "naze",
-   "num": 127,
-   "name": "焼政",
-   "genre": "izakaya",
-   "island": null,
-   "addr": "名瀬入舟町2-9 2F",
-   "fullAddr": "鹿児島県奄美市名瀬入舟町2-9 2F",
-   "addrNote": null,
-   "tel": null,
-   "hours": null,
-   "holiday": null,
-   "price": null,
-   "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004521/",
-   "linkType": "tabelog",
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004521/",
-   "asOf": "2026年12月",
-   "lat": 28.381483,
-   "lng": 129.49379,
    "geoLevel": "block"
   },
   {
@@ -17868,40 +17786,6 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
-  },
-  {
-   "id": "setouchi-49",
-   "area": "setouchi",
-   "num": 49,
-   "name": "ピッツアハウス清水ヴィラ",
-   "genre": "restaurant",
-   "island": null,
-   "addr": "瀬戸内町清水122",
-   "fullAddr": "鹿児島県大島郡瀬戸内町清水122",
-   "addrNote": null,
-   "tel": "0997-76-3901",
-   "hours": "火〜日 11:00〜15:00、17:00〜22:30",
-   "holiday": "月曜日",
-   "meal": {
-    "lunch": "11:00〜15:00",
-    "dinner": "17:00〜22:30"
-   },
-   "price": null,
-   "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011544/",
-   "linkType": "tabelog",
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46011544/",
-   "asOf": "2026年12月",
-   "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46011544/"
-   },
-   "lat": 28.141169,
-   "lng": 129.33017,
    "geoLevel": "village"
   },
   {

@@ -33,12 +33,6 @@ window.EAT_PHOTOS = {
   "credit": "Yahoo!トラベル",
   "via": "Yahoo!トラベル"
  },
- "naze-19": {
-  "src": "assets/photos/eat-naze-19.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_1d573cb7bfd248fca7a20a862278e60c~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80,enc_avif,quality_auto/b14abb_1d573cb7bfd248fca7a20a862278e60c~mv2.jpg",
-  "page": "https://www.amami-kanko-hotel.com/",
-  "credit": "奄美観光ホテル 公式サイト"
- },
  "naze-25": {
   "src": "assets/photos/eat-naze-25.jpg",
   "orig": "https://satoake.jp/data2026/wp-content/uploads/2019/11/102d1cd3f20c92580f719fe175056c6c-1000x750.jpg",
