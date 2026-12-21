@@ -101,7 +101,6 @@ window.STAY_AMENITIES = {
   "uken-5": {"parking": true, "parkingNote": "無料", "net": "wifi", "breakfast": true, "src": ["rakuten"]},
   "setouchi-1": {"parking": true, "parkingNote": "宿の前の専用駐車場・1泊500円（楽天では1台・要予約）", "net": "wifi", "src": ["official"]},
   "setouchi-5": {"parking": true, "parkingNote": "専用・有料（要事前確認）", "net": "net", "breakfast": false, "src": ["official"]},
-  "setouchi-6": {"parking": true, "parkingNote": "ホテル駐車場・有料（1泊500円）・先着順", "net": "wifi", "breakfast": true, "src": ["official", "rakuten"]},
   "setouchi-7": {"parking": false, "net": "wifi", "src": ["official", "rakuten"]},
   "setouchi-10": {"parking": true, "parkingNote": "2台・無料（要予約）", "net": "wifi", "breakfast": false, "src": ["official", "rakuten"]},
   "setouchi-11": {"parking": true, "parkingNote": "宿から徒歩1分・2台・無料", "net": "wifi", "src": ["official", "rakuten"]},

@@ -463,13 +463,6 @@ window.STAY_PHOTOS = {
   "page": "https://den-paku.com/f-125",
   "credit": "伝泊 公式サイト"
  },
- "kasari-31": {
-  "src": "assets/photos/kasari-31.jpg",
-  "orig": "https://www.kagoshima-kankou.com/storage/tourism_attractions/70772/responsive_images/0HNxnIiweW22fr4TWgX8FggfVlDOW7fRUex4LBgO__1683_1086.jpg",
-  "page": "https://www.kagoshima-kankou.com/reserve/70772",
-  "credit": "鹿児島県観光サイト「かごしまの旅」",
-  "via": "鹿児島県観光サイト「かごしまの旅」"
- },
  "kasari-32": {
   "src": "assets/photos/kasari-32.jpg",
   "orig": "https://den-paku.com/wp-content/uploads/2023/12/G86A9112-scaled-1.jpg",
@@ -761,12 +754,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.yuinoie.com/",
   "credit": "癒しの宿 ティダ 結の家 公式サイト"
  },
- "tatsugo-24": {
-  "src": "assets/photos/tatsugo-24.jpg",
-  "orig": "https://nabekiya.sakura.ne.jp/_src/511/beranda_banar_5.jpg",
-  "page": "http://nabekiya.sakura.ne.jp/",
-  "credit": "民宿 なべき屋 公式サイト"
- },
  "tatsugo-26": {
   "src": "assets/photos/tatsugo-26.jpg",
   "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y8/Y326438/Y326438078.jpg",
@@ -945,12 +932,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.ritou.com/yado/view-amami-koniyariescurrent.html",
   "credit": "沖縄離島ドットコム",
   "via": "沖縄離島ドットコム"
- },
- "setouchi-6": {
-  "src": "assets/photos/setouchi-6.jpg",
-  "orig": "https://saunastay-amami.com/_cms_/wp-content/uploads/2023/05/9W6A9495-scaled.jpg",
-  "page": "https://saunastay-amami.com/",
-  "credit": "SAUNA&STAY 公式サイト"
  },
  "setouchi-7": {
   "src": "assets/photos/setouchi-7.jpg",
