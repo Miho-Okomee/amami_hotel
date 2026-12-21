@@ -328,12 +328,41 @@
   }
   function renderDetailPhoto(s) {
     var fig = $('detail-photo'), p = photoOf(s);
+    if (!p && AERIAL_CATS.indexOf(s.cat) >= 0) { showAerial(fig, s); return; }
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
     fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(s.name + 'の写真') + '" decoding="async">' +
       '<figcaption>写真：' + (p.artist ? esc(p.artist) + '／' : '') + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || p.via || '公式サイト') + '</a>' : esc(p.credit || '')) +
       (p.license ? '（' + (safeUrl(p.licenseUrl) ? '<a href="' + esc(p.licenseUrl) + '" target="_blank" rel="noopener">' + esc(p.license) + '</a>' : esc(p.license)) + '）' : '') + 'より' + (p.note ? '<br>' + esc(p.note) : '') + '</figcaption>';
     fig.hidden = false;
+  }
+  // 写真のない浜・岬・展望所は、国土地理院の空中写真（地理院タイル）をその場で読み込んで「空から見た様子」を出す
+  var AERIAL_CATS = ['beach', 'cape', 'viewpoint'];
+  var AERIAL_URL = 'https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg';
+  var aerialSpot = null, aerialTimer = 0;
+  window.addEventListener('resize', function () {
+    clearTimeout(aerialTimer);
+    aerialTimer = setTimeout(function () { var fig = $('detail-photo'); if (aerialSpot && fig && fig.querySelector('.aerial-map')) showAerial(fig, aerialSpot); }, 200);
+  });
+  function showAerial(fig, s, tries) {
+    aerialSpot = s;
+    fig.innerHTML = '<div class="aerial-map" role="img" aria-label="' + esc(TEXT.aerialAlt(s.name)) + '"><span class="pin main aerial-pin"></span></div>' +
+      '<figcaption>' + esc(TEXT.aerialCap) + '：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">' + esc(TEXT.aerialSrc) + '</a></figcaption>';
+    fig.hidden = false;
+    var box = fig.querySelector('.aerial-map');
+    var w = Math.round(box.getBoundingClientRect().width), h = Math.round(w * 2 / 3);
+    if (!w) { if ((tries || 0) < 20) requestAnimationFrame(function () { if ($('detail-photo') === fig) showAerial(fig, s, (tries || 0) + 1); }); return; }
+    box.style.height = h + 'px';
+    // タイルを整数の位置に並べる（つなぎ目に線が出ないように）
+    var z = s.cat === 'beach' ? 16 : 15, n = Math.pow(2, z), r = s.lat * Math.PI / 180; // 浜は近く、展望所・岬は少し引いて海岸線まで
+    var cx = (s.lng + 180) / 360 * n * 256, cy = (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n * 256;
+    var x0 = Math.floor((cx - w / 2) / 256), x1 = Math.floor((cx + w / 2) / 256), y0 = Math.floor((cy - h / 2) / 256), y1 = Math.floor((cy + h / 2) / 256);
+    var html = '';
+    for (var ty = y0; ty <= y1; ty++) for (var tx = x0; tx <= x1; tx++) {
+      html += '<img class="aerial-tile" alt="" decoding="async" src="' + AERIAL_URL.replace('{z}', z).replace('{x}', tx).replace('{y}', ty) +
+        '" style="left:' + Math.round(tx * 256 - cx + w / 2) + 'px;top:' + Math.round(ty * 256 - cy + h / 2) + 'px">';
+    }
+    box.insertAdjacentHTML('afterbegin', html);
   }
   document.addEventListener('error', function (e) {
     var t = e.target;
@@ -382,6 +411,8 @@
     count: '件', more: function (n) { return 'もっと見る（あと' + n + '件）'; },
     shownSome: function (t, n) { return t + '件中 ' + n + '件を表示しています'; }, shownAll: function (t) { return t + '件すべてを表示しています'; },
     empty: '条件に合うスポットが見つかりませんでした。エリア・種類・キーワードを変えてお試しください。',
+    aerialCap: '写真がまだ無いため、空から見た様子（空中写真）を出しています', aerialSrc: '国土地理院 地理院タイル（全国最新写真）',
+    aerialAlt: function (n) { return n + 'のあたりを空から見た写真'; },
     locating: '現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）', fallback: '（エリア順で表示しています）'
   }, (window.AMAMI_TEXT || {}).kanko || {});
   var SH = window.AmamiSheet;
