@@ -134,14 +134,14 @@
       var info = s.fee && s.fee.length <= 14 ? s.fee : s.hours ? clip(s.hours, 26) : s.fee ? clip(s.fee, 26) : '';
       return {
         cat: 'kanko', id: s.id, name: s.name, area: s.area, lat: s.lat, lng: s.lng, ord: i, act: isAct(s),
-        block: !s.addrNote, addrQ: s.name + ' ' + (s.addr || s.place || ''), tel: s.tel,
+        block: s.geoLevel ? s.geoLevel !== 'village' : !s.addrNote, addrQ: s.name + ' ' + (s.addr || s.place || ''), tel: s.tel,
         place: s.area === 'rito' ? '加計呂麻島' : SHORT[s.area], ph: s.area === 'rito' ? '加計呂麻' : SHORT[s.area],
         sub: '<p class="rc-sub"><span class="rc-tag' + (isAct(s) ? ' is-act' : '') + '">' + esc(c.label) + '</span>' +
           (isAct(s) && s.reserve ? '<span class="rc-note">要予約</span>' : '') +
           (info ? '<span class="rc-hours">' + icon(s.fee && s.fee.length <= 14 ? 'yen' : 'clock') + '<span>' + esc(info) + '</span></span>' : '') + '</p>',
         photo: p ? { src: p.src, credit: p.artist ? p.artist + '／' + (p.license || '') : (p.via || '公式サイト') + 'より' } : null,
         href: 'kanko.html#/spot/' + s.id, mapSub: [c.label, s.place].filter(Boolean).join('・'),
-        hay: norm([s.name, s.kana, s.place, s.addr, s.tel, c.label, typeLabel(s), KA[s.area] && KA[s.area].label, SHORT[s.area], s.kw, s.catch, '観光'].join(' '))
+        hay: norm([s.name, s.kana, s.yomi, s.place, s.addr, s.tel, c.label, typeLabel(s), KA[s.area] && KA[s.area].label, SHORT[s.area], s.kw, s.catch, s.memo, '観光'].join(' '))
       };
     });
     if (FAV) FAV.register('kanko', function (id) {

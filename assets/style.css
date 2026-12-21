@@ -693,6 +693,8 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   margin-top: 24px; padding: 16px 18px; border: 1px dashed var(--hibiscus); background: #fdf6f5;
 }
 .stamp-panel.done { flex-direction: row; align-items: center; gap: 18px; border-style: solid; }
+.stamp-panel.is-none { border: 1px solid var(--line); background: transparent; }
+.stamp-panel.is-none .sp-sub { color: var(--muted); }
 .sp-title { font-family: var(--mincho); font-weight: 700; font-size: 18px; color: var(--hibiscus-d); }
 .sp-sub { font-size: 13px; color: #555; }
 .menu-list { list-style: none; }

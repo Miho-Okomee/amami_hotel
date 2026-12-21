@@ -1455,6 +1455,3289 @@ window.KANKO_DATA = {
       ],
       "stampSpot": "生間港",
       "asOf": "2026年12月"
+    },
+    {
+      "id": "k-naze-1",
+      "name": "奄美海洋展示館",
+      "yomi": "あまみかいようてんじかん",
+      "area": "naze",
+      "cat": "museum",
+      "place": "奄美市名瀬小宿（大浜海浜公園内）",
+      "addr": "鹿児島県奄美市名瀬小宿大浜701-1",
+      "lat": 28.402656,
+      "lng": 129.455309,
+      "geoLevel": "official",
+      "url": "https://www.ohama.marutani-amami.com/ocean-exhibition-hall",
+      "tel": "0997-55-6000",
+      "hours": "9:30〜18:00（最終入館17:30）／休館：12/31〜1/1、6月・12月中旬に保守休館3日間",
+      "fee": "大人700円・小人400円・幼児150円・3歳以下無料（団体割引あり）",
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10198"
+        },
+        {
+          "name": "奄美市",
+          "url": "https://www.city.amami.lg.jp/kanko/shisetsu/leisure/011.html"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://www.ohama.marutani-amami.com/ocean-exhibition-hall"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "海洋展示館"
+    },
+    {
+      "id": "k-naze-2",
+      "name": "田中一村終焉の家",
+      "yomi": "たなかいっそんしゅうえんのいえ",
+      "area": "naze",
+      "cat": "history",
+      "place": "奄美市名瀬有屋",
+      "addr": "鹿児島県奄美市名瀬有屋38-3、38-4",
+      "lat": 28.389783,
+      "lng": 129.529786,
+      "geoLevel": "official",
+      "url": "https://www.city.amami.lg.jp/kanko/kanko/kanko/guidemap/kanko/naze.html",
+      "tel": "0997-52-1111（奄美市紬観光課）",
+      "hours": "外観見学（通年・無休）",
+      "fee": "無料",
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10202"
+        },
+        {
+          "name": "奄美市",
+          "url": "https://www.city.amami.lg.jp/kanko/kanko/kanko/guidemap/kanko/naze.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "一村の家"
+    },
+    {
+      "id": "k-naze-3",
+      "name": "芦花部の南洲神社",
+      "yomi": "あしけぶのなんしゅうじんじゃ",
+      "area": "naze",
+      "cat": "history",
+      "place": "奄美市名瀬芦花部",
+      "addr": "鹿児島県奄美市名瀬芦花部1233",
+      "lat": 28.437693,
+      "lng": 129.545924,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/70102",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/70102"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "南洲神社"
+    },
+    {
+      "id": "k-kasari-1",
+      "name": "用安海岸",
+      "yomi": "ようあんかいがん",
+      "area": "kasari",
+      "cat": "beach",
+      "place": "奄美市笠利町用安",
+      "addr": "鹿児島県奄美市笠利町用安",
+      "lat": 28.403103,
+      "lng": 129.646783,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/10222",
+      "tel": "0997-52-1111（奄美市紬観光課）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10222"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "用安海岸"
+    },
+    {
+      "id": "k-kasari-2",
+      "name": "アマンデー",
+      "yomi": "あまんでー",
+      "area": "kasari",
+      "cat": "park",
+      "place": "奄美市笠利町平",
+      "addr": "鹿児島県奄美市笠利町平",
+      "lat": 28.428001,
+      "lng": 129.687459,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/52440",
+      "tel": "0997-63-1111（奄美市笠利総合支所産業振興課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/52440"
+        }
+      ],
+      "asOf": "2026年12月",
+      "memo": "桜（約30本）の見頃：例年2月上旬〜中旬",
+      "stamp": "アマンデー"
+    },
+    {
+      "id": "k-kasari-3",
+      "name": "須野ダム",
+      "yomi": "すのだむ",
+      "area": "kasari",
+      "cat": "park",
+      "place": "奄美市笠利町須野",
+      "addr": "鹿児島県奄美市笠利町須野",
+      "lat": 28.473757,
+      "lng": 129.698596,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/52441",
+      "tel": "0997-63-1111（奄美市笠利総合支所産業振興課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/52441"
+        }
+      ],
+      "asOf": "2026年12月",
+      "memo": "桜（約350本）の見頃：例年2月上旬〜中旬",
+      "stamp": "須野ダム"
+    },
+    {
+      "id": "k-kasari-4",
+      "name": "用展望所",
+      "yomi": "ようてんぼうしょ",
+      "area": "kasari",
+      "cat": "viewpoint",
+      "place": "奄美市笠利町用",
+      "addr": "鹿児島県奄美市笠利町用",
+      "lat": 28.529523,
+      "lng": 129.689193,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/52442",
+      "tel": "0997-63-1111（奄美市笠利総合支所産業振興課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/52442"
+        }
+      ],
+      "asOf": "2026年12月",
+      "memo": "桜（約10本）の見頃：例年2月上旬〜中旬",
+      "stamp": "用展望所"
+    },
+    {
+      "id": "k-kasari-5",
+      "name": "奄美市歴史民俗資料館",
+      "yomi": "あまみしれきしみんぞくしりょうかん",
+      "area": "kasari",
+      "cat": "museum",
+      "place": "奄美市笠利町須野",
+      "addr": "鹿児島県奄美市笠利町須野670",
+      "lat": 28.471584,
+      "lng": 129.713425,
+      "geoLevel": "official",
+      "url": "https://www.city.amami.lg.jp/ksomu/shisetsu/kyoiku/005.html",
+      "tel": "0997-63-9531",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美市",
+          "url": "https://www.city.amami.lg.jp/ksomu/shisetsu/kyoiku/005.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "民俗資料館"
+    },
+    {
+      "id": "k-kasari-6",
+      "name": "奄美市宇宿貝塚史跡公園",
+      "yomi": "あまみしうしゅくかいづかしせきこうえん",
+      "area": "kasari",
+      "cat": "history",
+      "place": "奄美市笠利町宇宿",
+      "addr": "鹿児島県奄美市笠利町宇宿2301-1",
+      "lat": 28.453223,
+      "lng": 129.713709,
+      "geoLevel": "official",
+      "url": "https://www.city.amami.lg.jp/ksomu/shisetsu/kyoiku/006.html",
+      "tel": "0997-63-0054",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美市",
+          "url": "https://www.city.amami.lg.jp/ksomu/shisetsu/kyoiku/006.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "宇宿貝塚"
+    },
+    {
+      "id": "k-kasari-7",
+      "name": "原ハブ屋奄美",
+      "yomi": "はらはぶやあまみ",
+      "area": "kasari",
+      "cat": "museum",
+      "place": "奄美市笠利町平（土浜）",
+      "addr": "鹿児島県奄美市笠利町平字土浜1295-1",
+      "lat": 28.407614,
+      "lng": 129.665986,
+      "geoLevel": "official",
+      "url": "https://www.harahabuya.com/",
+      "tel": "0997-63-1826",
+      "hours": "9:30〜18:00（不定休）",
+      "fee": "ハブショー観覧：高校生以上800円・小中学生500円（要予約）",
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/51325"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://www.harahabuya.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "原ハブ屋"
+    },
+    {
+      "id": "k-sumiyou-1",
+      "name": "奄美大島世界遺産センター",
+      "yomi": "あまみおおしませかいいさんせんたー",
+      "area": "sumiyou",
+      "cat": "museum",
+      "place": "奄美市住用町石原（黒潮の森マングローブパーク内）",
+      "addr": "鹿児島県奄美市住用町石原467-1",
+      "lat": 28.258719,
+      "lng": 129.408922,
+      "geoLevel": "official",
+      "url": "https://amami-whcc.jp/",
+      "tel": "0997-69-2281",
+      "hours": "9:00〜17:00（最終入館16:30）／休館：木曜（平日）、12/29〜1/3",
+      "fee": "無料",
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/70543"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://amami-whcc.jp/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "世界遺産C"
+    },
+    {
+      "id": "k-sumiyou-2",
+      "name": "モダマ群生地",
+      "yomi": "もだまぐんせいち",
+      "area": "sumiyou",
+      "cat": "forest",
+      "place": "奄美市住用町東仲間（旧国道・三太郎峠）",
+      "addr": "鹿児島県奄美市住用町東仲間",
+      "lat": 28.288986,
+      "lng": 129.426666,
+      "geoLevel": "village",
+      "url": "https://www.city.amami.lg.jp/ssangyo/kanko/sumiyo.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美市",
+          "url": "https://www.city.amami.lg.jp/ssangyo/kanko/sumiyo.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "memo": "花：4〜5月、豆：7〜8月頃",
+      "nostamp": true
+    },
+    {
+      "id": "k-sumiyou-3",
+      "name": "タンギョの滝",
+      "yomi": "たんぎょのたき",
+      "area": "sumiyou",
+      "cat": "waterfall",
+      "place": "奄美市住用町西仲間",
+      "addr": "鹿児島県奄美市住用町西仲間",
+      "lat": 28.266092,
+      "lng": 129.40535,
+      "geoLevel": "village",
+      "url": "https://www.city.amami.lg.jp/ssangyo/kanko/sumiyo.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美市",
+          "url": "https://www.city.amami.lg.jp/ssangyo/kanko/sumiyo.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-sumiyou-4",
+      "name": "やちゃ坊岩屋",
+      "yomi": "やちゃぼういわや",
+      "area": "sumiyou",
+      "cat": "history",
+      "place": "奄美市住用町川内（集落から車で約5km）",
+      "addr": "鹿児島県奄美市住用町川内",
+      "lat": 28.309387,
+      "lng": 129.421753,
+      "geoLevel": "village",
+      "url": "https://www.city.amami.lg.jp/ssangyo/kanko/sumiyo.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美市",
+          "url": "https://www.city.amami.lg.jp/ssangyo/kanko/sumiyo.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-sumiyou-5",
+      "name": "トビラ島",
+      "yomi": "とびらじま",
+      "area": "sumiyou",
+      "cat": "viewpoint",
+      "place": "奄美市住用町市（集落の正面の小島）",
+      "addr": "鹿児島県奄美市住用町市",
+      "lat": 28.215141,
+      "lng": 129.453705,
+      "geoLevel": "village",
+      "url": "https://www.city.amami.lg.jp/ssangyo/kanko/sumiyo.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美市",
+          "url": "https://www.city.amami.lg.jp/ssangyo/kanko/sumiyo.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-tatsugo-1",
+      "name": "ハートロック",
+      "yomi": "はーとろっく",
+      "area": "tatsugo",
+      "cat": "beach",
+      "place": "龍郷町赤尾木（手広）",
+      "addr": "鹿児島県大島郡龍郷町赤尾木",
+      "lat": 28.406614,
+      "lng": 129.628559,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/kanko/heartrock.html",
+      "tel": "0997-69-4512（龍郷町企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/34.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/51255"
+        },
+        {
+          "name": "龍郷町（ハートロックについて）",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/kanko/heartrock.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "memo": "干潮時に見える",
+      "stamp": "ハートロック"
+    },
+    {
+      "id": "k-tatsugo-2",
+      "name": "ソテツ・イトバショウ群落（安木屋場）",
+      "yomi": "そてつ・いとばしょうぐんらく（あんきゃば）",
+      "area": "tatsugo",
+      "cat": "forest",
+      "place": "龍郷町安木屋場",
+      "addr": "鹿児島県大島郡龍郷町安木屋場",
+      "lat": 28.473428,
+      "lng": 129.609876,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/51.html",
+      "tel": "0997-62-3111（龍郷町）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/51.html"
+        },
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/50.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/11099"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "ソテツ群落"
+    },
+    {
+      "id": "k-tatsugo-3",
+      "name": "りゅうがく館（西郷松）",
+      "yomi": "りゅうがくかん（さいごうまつ）",
+      "area": "tatsugo",
+      "cat": "museum",
+      "place": "龍郷町瀬留",
+      "addr": "鹿児島県大島郡龍郷町瀬留968-1",
+      "lat": 28.41206,
+      "lng": 129.589669,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/52509",
+      "tel": "0997-62-3110",
+      "hours": "9:00〜22:00（日曜9:00〜17:00、島ミュージアム（文化財展示室）は毎日17:00まで）／休館：年末年始",
+      "fee": "無料",
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/52509"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "りゅうがく館"
+    },
+    {
+      "id": "k-tatsugo-4",
+      "name": "西郷松跡",
+      "yomi": "さいごうまつあと",
+      "area": "tatsugo",
+      "cat": "history",
+      "place": "龍郷町久場",
+      "addr": "鹿児島県大島郡龍郷町久場886",
+      "lat": 28.435932,
+      "lng": 129.604234,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/52879",
+      "tel": "0997-69-4512（龍郷町企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/52879"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "西郷松跡"
+    },
+    {
+      "id": "k-tatsugo-5",
+      "name": "愛加那の泉",
+      "yomi": "あいかなのいずみ",
+      "area": "tatsugo",
+      "cat": "history",
+      "place": "龍郷町龍郷",
+      "addr": "鹿児島県大島郡龍郷町龍郷",
+      "lat": 28.448174,
+      "lng": 129.603387,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/03.html",
+      "tel": "0997-69-4512（龍郷町企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/03.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/52880"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "愛加那の泉"
+    },
+    {
+      "id": "k-tatsugo-6",
+      "name": "かがんばなトンネル（龍の目）",
+      "yomi": "かがんばなとんねる（りゅうのめ）",
+      "area": "tatsugo",
+      "cat": "viewpoint",
+      "place": "龍郷町円（県道沿い）",
+      "addr": "鹿児島県大島郡龍郷町円",
+      "lat": 28.469063,
+      "lng": 129.589292,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/kanko/ryunome.html",
+      "tel": "0997-57-7215（大島支庁総務企画課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/46.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/53492"
+        },
+        {
+          "name": "鹿児島県",
+          "url": "http://www.pref.kagoshima.jp/aq01/chiiki/oshima/chiiki/amami/kaganbana202009.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "memo": "春分の日・秋分の日の前後数日間の夕方（トンネルに夕日が入る）",
+      "stamp": "龍の目"
+    },
+    {
+      "id": "k-tatsugo-7",
+      "name": "加世間峠（2つの海が見える丘）",
+      "yomi": "かせまとうげ",
+      "area": "tatsugo",
+      "cat": "viewpoint",
+      "place": "龍郷町赤尾木・手広の高台",
+      "addr": "鹿児島県大島郡龍郷町",
+      "lat": 28.404605,
+      "lng": 129.612756,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/02.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/02.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "加世間峠"
+    },
+    {
+      "id": "k-tatsugo-8",
+      "name": "奄美クレーター（赤尾木湾）",
+      "yomi": "あまみくれーたー（あかおぎわん）",
+      "area": "tatsugo",
+      "cat": "viewpoint",
+      "place": "龍郷町赤尾木",
+      "addr": "鹿児島県大島郡龍郷町赤尾木",
+      "lat": 28.422293,
+      "lng": 129.629921,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/01.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/01.html"
+        },
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/54.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "クレーター"
+    },
+    {
+      "id": "k-tatsugo-9",
+      "name": "今井崎灯台",
+      "yomi": "いまいざきとうだい",
+      "area": "tatsugo",
+      "cat": "cape",
+      "place": "龍郷町安木屋場",
+      "addr": "鹿児島県大島郡龍郷町安木屋場",
+      "lat": 28.476397,
+      "lng": 129.621213,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/04.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/04.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "今井崎灯台"
+    },
+    {
+      "id": "k-tatsugo-10",
+      "name": "安木屋場立神",
+      "yomi": "あんきゃばたちがみ",
+      "area": "tatsugo",
+      "cat": "viewpoint",
+      "place": "龍郷町安木屋場",
+      "addr": "鹿児島県大島郡龍郷町安木屋場",
+      "lat": 28.47879,
+      "lng": 129.615783,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/55.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/55.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "安木屋場立神"
+    },
+    {
+      "id": "k-tatsugo-11",
+      "name": "鯨浜",
+      "yomi": "くじらはま",
+      "area": "tatsugo",
+      "cat": "beach",
+      "place": "龍郷町安木屋場（笠利湾側）",
+      "addr": "鹿児島県大島郡龍郷町安木屋場",
+      "lat": 28.471223,
+      "lng": 129.619616,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/56.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/56.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "鯨浜"
+    },
+    {
+      "id": "k-tatsugo-12",
+      "name": "久場立神・千年松跡地",
+      "yomi": "くばたちがみ・せんねんまつあとち",
+      "area": "tatsugo",
+      "cat": "history",
+      "place": "龍郷町久場",
+      "addr": "鹿児島県大島郡龍郷町久場",
+      "lat": 28.432754,
+      "lng": 129.597658,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/05.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/05.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "久場立神"
+    },
+    {
+      "id": "k-tatsugo-13",
+      "name": "サキシマスオウノキ（久場）",
+      "yomi": "さきしますおうのき",
+      "area": "tatsugo",
+      "cat": "forest",
+      "place": "龍郷町久場",
+      "addr": "鹿児島県大島郡龍郷町久場",
+      "lat": 28.435922,
+      "lng": 129.600239,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/06.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/06.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "スオウノキ"
+    },
+    {
+      "id": "k-tatsugo-14",
+      "name": "瀬留カトリック教会聖堂・司祭館",
+      "yomi": "せどめかとりっくきょうかい",
+      "area": "tatsugo",
+      "cat": "history",
+      "place": "龍郷町瀬留",
+      "addr": "鹿児島県大島郡龍郷町瀬留",
+      "lat": 28.423865,
+      "lng": 129.591584,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/10.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/10.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "瀬留教会"
+    },
+    {
+      "id": "k-tatsugo-15",
+      "name": "白糖工場跡",
+      "yomi": "はくとうこうじょうあと",
+      "area": "tatsugo",
+      "cat": "history",
+      "place": "龍郷町瀬留",
+      "addr": "鹿児島県大島郡龍郷町瀬留",
+      "lat": 28.424138,
+      "lng": 129.591982,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/17.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/17.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "白糖工場跡"
+    },
+    {
+      "id": "k-tatsugo-16",
+      "name": "奇岩群（手広）",
+      "yomi": "きがんぐん",
+      "area": "tatsugo",
+      "cat": "beach",
+      "place": "龍郷町手広（赤尾木東海岸）",
+      "addr": "鹿児島県大島郡龍郷町手広",
+      "lat": 28.40429,
+      "lng": 129.624202,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/35.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/35.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "手広奇岩"
+    },
+    {
+      "id": "k-tatsugo-17",
+      "name": "ウフタ遺跡竪穴住居復元",
+      "yomi": "うふたいせきたてあなじゅうきょふくげん",
+      "area": "tatsugo",
+      "cat": "history",
+      "place": "龍郷町赤尾木",
+      "addr": "鹿児島県大島郡龍郷町赤尾木",
+      "lat": 28.414841,
+      "lng": 129.624223,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/40.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/40.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "ウフタ遺跡"
+    },
+    {
+      "id": "k-tatsugo-18",
+      "name": "島のブルース歌碑",
+      "yomi": "しまのぶるーすかひ",
+      "area": "tatsugo",
+      "cat": "history",
+      "place": "龍郷町龍郷",
+      "addr": "鹿児島県大島郡龍郷町龍郷",
+      "lat": 28.446533,
+      "lng": 129.604975,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/66.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/66.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "ブルース碑"
+    },
+    {
+      "id": "k-tatsugo-19",
+      "name": "特攻基地跡（屋入）",
+      "yomi": "とっこうきちあと",
+      "area": "tatsugo",
+      "cat": "history",
+      "place": "龍郷町屋入",
+      "addr": "鹿児島県大島郡龍郷町屋入",
+      "lat": 28.419727,
+      "lng": 129.602487,
+      "geoLevel": "official",
+      "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/21.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/21.html"
+        },
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/miru/22.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "屋入"
+    },
+    {
+      "id": "k-yamato-1",
+      "name": "奄美野生生物保護センター",
+      "yomi": "あまみやせいせいぶつほごせんたー",
+      "area": "yamato",
+      "cat": "museum",
+      "place": "大和村思勝",
+      "addr": "鹿児島県大島郡大和村思勝字腰ノ畑551",
+      "lat": 28.355741,
+      "lng": 129.393102,
+      "geoLevel": "official",
+      "url": "http://kyushu.env.go.jp/okinawa/awcc/",
+      "tel": "0997-55-8620",
+      "hours": "9:30〜16:30／休館：月曜（祝日の場合は翌日）、12/29〜1/3",
+      "fee": "無料",
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10258"
+        },
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/031.html"
+        },
+        {
+          "name": "環境省 奄美野生生物保護センター",
+          "url": "http://kyushu.env.go.jp/okinawa/awcc/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "保護センター"
+    },
+    {
+      "id": "k-yamato-2",
+      "name": "徳浜の断崖",
+      "yomi": "とくはまのだんがい",
+      "area": "yamato",
+      "cat": "viewpoint",
+      "place": "大和村名音（徳浜）",
+      "addr": "鹿児島県大島郡大和村名音30",
+      "lat": 28.343194,
+      "lng": 129.312944,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/017.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/017.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10262"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "徳浜の断崖"
+    },
+    {
+      "id": "k-yamato-3",
+      "name": "嶺山公園",
+      "yomi": "みねやまこうえん",
+      "area": "yamato",
+      "cat": "viewpoint",
+      "place": "大和村大金久",
+      "addr": "鹿児島県大島郡大和村大金久1280",
+      "lat": 28.365111,
+      "lng": 129.340722,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/013.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/013.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10263"
+        }
+      ],
+      "asOf": "2026年12月",
+      "memo": "展望台まで駐車場から徒歩約10分",
+      "stamp": "嶺山公園"
+    },
+    {
+      "id": "k-yamato-4",
+      "name": "開饒神社・高千穂神社",
+      "yomi": "ひらとみじんじゃ・たかちほじんじゃ",
+      "area": "yamato",
+      "cat": "history",
+      "place": "大和村思勝",
+      "addr": "鹿児島県大島郡大和村思勝14",
+      "lat": 28.356389,
+      "lng": 129.396917,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/007.html",
+      "tel": "0997-57-2111",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/007.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/11781"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "開饒神社"
+    },
+    {
+      "id": "k-yamato-5",
+      "name": "戸円ふれあいパーク",
+      "yomi": "とえんふれあいぱーく",
+      "area": "yamato",
+      "cat": "viewpoint",
+      "place": "大和村戸円",
+      "addr": "鹿児島県大島郡大和村戸円140",
+      "lat": 28.352222,
+      "lng": 129.328306,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/014.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/014.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/50992"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "戸円"
+    },
+    {
+      "id": "k-yamato-6",
+      "name": "国直サンセットパーク",
+      "yomi": "くになおさんせっとぱーく",
+      "area": "yamato",
+      "cat": "viewpoint",
+      "place": "大和村国直",
+      "addr": "鹿児島県大島郡大和村国直598-1",
+      "lat": 28.374417,
+      "lng": 129.405278,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/003.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/003.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "サンセット"
+    },
+    {
+      "id": "k-yamato-7",
+      "name": "国直ウミガメ公園",
+      "yomi": "くになおうみがめこうえん",
+      "area": "yamato",
+      "cat": "park",
+      "place": "大和村国直",
+      "addr": "鹿児島県大島郡大和村国直554",
+      "lat": 28.372944,
+      "lng": 129.406889,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/004.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/004.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/70284"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "ウミガメ公園"
+    },
+    {
+      "id": "k-yamato-8",
+      "name": "国直のフクギ並木",
+      "yomi": "くになおのふくぎなみき",
+      "area": "yamato",
+      "cat": "village",
+      "place": "大和村国直",
+      "addr": "鹿児島県大島郡大和村国直",
+      "lat": 28.375336,
+      "lng": 129.408768,
+      "geoLevel": "village",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/039.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/039.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-yamato-9",
+      "name": "今里立神",
+      "yomi": "いまざとたちがみ",
+      "area": "yamato",
+      "cat": "viewpoint",
+      "place": "大和村今里",
+      "addr": "鹿児島県大島郡大和村今里",
+      "lat": 28.331917,
+      "lng": 129.273972,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/029.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/029.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/70287"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "今里立神"
+    },
+    {
+      "id": "k-yamato-10",
+      "name": "ヒエン浜",
+      "yomi": "ひえんはま",
+      "area": "yamato",
+      "cat": "beach",
+      "place": "大和村戸円",
+      "addr": "鹿児島県大島郡大和村戸円161地先",
+      "lat": 28.348222,
+      "lng": 129.319472,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/015.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/015.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "ヒエン浜"
+    },
+    {
+      "id": "k-yamato-11",
+      "name": "磯平パーク",
+      "yomi": null,
+      "area": "yamato",
+      "cat": "history",
+      "place": "大和村戸円",
+      "addr": "鹿児島県大島郡大和村戸円150-1",
+      "lat": 28.356694,
+      "lng": 129.329972,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/016.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/016.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "磯平パーク"
+    },
+    {
+      "id": "k-yamato-12",
+      "name": "大和浜のオキナワウラジロガシ林",
+      "yomi": "やまとはまのおきなわうらじろがしりん",
+      "area": "yamato",
+      "cat": "forest",
+      "place": "大和村大和浜",
+      "addr": "鹿児島県大島郡大和村大和浜地内",
+      "lat": 28.360139,
+      "lng": 129.395389,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kyoiku/shisetsu/kanko-spot/010.html",
+      "tel": "0997-57-2154",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kyoiku/shisetsu/kanko-spot/010.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "memo": "遊歩道入口から徒歩約15分",
+      "stamp": "ウラジロガシ"
+    },
+    {
+      "id": "k-yamato-13",
+      "name": "まほろば水と森公園",
+      "yomi": "まほろばみずともりこうえん",
+      "area": "yamato",
+      "cat": "park",
+      "place": "大和村思勝",
+      "addr": "鹿児島県大島郡大和村思勝539",
+      "lat": 28.356306,
+      "lng": 129.392917,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/009.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/009.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "まほろば"
+    },
+    {
+      "id": "k-yamato-14",
+      "name": "名音のテラ",
+      "yomi": "なおんのてら",
+      "area": "yamato",
+      "cat": "village",
+      "place": "大和村名音",
+      "addr": "鹿児島県大島郡大和村名音",
+      "lat": 28.336389,
+      "lng": 129.315278,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/018.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/018.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "名音のテラ"
+    },
+    {
+      "id": "k-yamato-15",
+      "name": "大金久トゥルス公園",
+      "yomi": "おおがねくとぅるすこうえん",
+      "area": "yamato",
+      "cat": "park",
+      "place": "大和村大金久",
+      "addr": "鹿児島県大島郡大和村大金久249地先",
+      "lat": 28.361583,
+      "lng": 129.351,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/012.html",
+      "tel": "0997-57-2117（大和村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/012.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "トゥルス公園"
+    },
+    {
+      "id": "k-yamato-16",
+      "name": "大金久ふれあいパーク",
+      "yomi": "おおがねくふれあいぱーく",
+      "area": "yamato",
+      "cat": "viewpoint",
+      "place": "大和村大金久",
+      "addr": "鹿児島県大島郡大和村大金久1142",
+      "lat": 28.364389,
+      "lng": 129.350583,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/011.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/011.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "大金久"
+    },
+    {
+      "id": "k-yamato-17",
+      "name": "蛸ごもり",
+      "yomi": "とほごもり",
+      "area": "yamato",
+      "cat": "history",
+      "place": "大和村津名久（県道79号沿い）",
+      "addr": "鹿児島県大島郡大和村津名久",
+      "lat": 28.362833,
+      "lng": 129.405667,
+      "geoLevel": "official",
+      "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/006.html",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/006.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "蛸ごもり"
+    },
+    {
+      "id": "k-uken-1",
+      "name": "屋鈍海岸",
+      "yomi": "やどんかいがん",
+      "area": "uken",
+      "cat": "beach",
+      "place": "宇検村屋鈍",
+      "addr": "鹿児島県大島郡宇検村屋鈍",
+      "lat": 28.26234,
+      "lng": 129.190782,
+      "geoLevel": "official",
+      "url": "https://www.uken.net/kankou/kanko/spot/kaisuiyokujo.html",
+      "tel": "0997-67-2218（宇検村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "宇検村",
+          "url": "https://www.uken.net/kankou/kanko/spot/kaisuiyokujo.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10188"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "屋鈍海岸"
+    },
+    {
+      "id": "k-uken-2",
+      "name": "船越海岸",
+      "yomi": "ふなこしかいがん",
+      "area": "uken",
+      "cat": "beach",
+      "place": "宇検村宇検",
+      "addr": "鹿児島県大島郡宇検村宇検1649",
+      "lat": 28.30296,
+      "lng": 129.21621,
+      "geoLevel": "official",
+      "url": "https://www.uken.net/kankou/shisetsu/taiken/034.html",
+      "tel": "0997-67-2218（宇検村企画観光課）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "宇検村",
+          "url": "https://www.uken.net/kankou/kanko/spot/kaisuiyokujo.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10191"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "船越海岸"
+    },
+    {
+      "id": "k-uken-3",
+      "name": "峰田山公園（峰田山展望台）",
+      "yomi": "みねたやまこうえん",
+      "area": "uken",
+      "cat": "viewpoint",
+      "place": "宇検村生勝（芦検と生勝の間）",
+      "addr": "鹿児島県大島郡宇検村生勝",
+      "lat": 28.290203,
+      "lng": 129.251955,
+      "geoLevel": "official",
+      "url": "https://www.uken.net/kankou/kanko/spot/daishizen.html",
+      "tel": "0997-67-2211（宇検村）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "宇検村",
+          "url": "https://www.uken.net/kankou/kanko/spot/daishizen.html"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/11207"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "峰田山"
+    },
+    {
+      "id": "k-uken-4",
+      "name": "田検ケンムン公園（田検バス停・ガジュマルの大木）",
+      "yomi": "たけんけんむんこうえん",
+      "area": "uken",
+      "cat": "park",
+      "place": "宇検村田検",
+      "addr": "鹿児島県大島郡宇検村田検",
+      "lat": 28.284884,
+      "lng": 129.291706,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/71113",
+      "tel": "0997-67-2218（宇検村企画観光課）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/71113"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "ケンムン公園"
+    },
+    {
+      "id": "k-uken-5",
+      "name": "佐念モーヤ",
+      "yomi": "さねんもーや",
+      "area": "uken",
+      "cat": "history",
+      "place": "宇検村佐念",
+      "addr": "鹿児島県大島郡宇検村佐念",
+      "lat": 28.260168,
+      "lng": 129.232086,
+      "geoLevel": "village",
+      "url": "https://www.uken.net/kankou/kanko/spot/tokiwokoete.html",
+      "tel": "0997-67-2218（宇検村企画観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "宇検村",
+          "url": "https://www.uken.net/kankou/kanko/spot/tokiwokoete.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-1",
+      "name": "嘉徳海岸",
+      "yomi": "かとくかいがん",
+      "area": "setouchi",
+      "cat": "beach",
+      "place": "瀬戸内町嘉徳",
+      "addr": "鹿児島県大島郡瀬戸内町嘉徳",
+      "lat": 28.1914,
+      "lng": 129.4032,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/10253",
+      "tel": "0997-72-1111（瀬戸内町役場）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10253"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "嘉徳海岸"
+    },
+    {
+      "id": "k-setouchi-2",
+      "name": "篠穂の滝",
+      "yomi": null,
+      "area": "setouchi",
+      "cat": "waterfall",
+      "place": "瀬戸内町嘉徳",
+      "addr": "鹿児島県大島郡瀬戸内町嘉徳",
+      "lat": 28.194998,
+      "lng": 129.407974,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E7%AF%A0%E7%A9%82%E3%81%AE%E6%BB%9D",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E7%AF%A0%E7%A9%82%E3%81%AE%E6%BB%9D"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-3",
+      "name": "サキシマスオウノキ（油井）",
+      "yomi": "さきしますおうのき",
+      "area": "setouchi",
+      "cat": "forest",
+      "place": "瀬戸内町油井",
+      "addr": "鹿児島県大島郡瀬戸内町油井",
+      "lat": 28.183029,
+      "lng": 129.300812,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B5%E3%82%AD%E3%82%B7%E3%83%9E%E3%82%B9%E3%82%AA%E3%82%A6%E3%83%8E%E3%82%AD",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B5%E3%82%AD%E3%82%B7%E3%83%9E%E3%82%B9%E3%82%AA%E3%82%A6%E3%83%8E%E3%82%AD"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-4",
+      "name": "西古見掩蓋式観測所",
+      "yomi": "にしこみえんがいしきかんそくじょ",
+      "area": "setouchi",
+      "cat": "history",
+      "place": "瀬戸内町西古見",
+      "addr": "鹿児島県大島郡瀬戸内町西古見",
+      "lat": 28.238478,
+      "lng": 129.156937,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E6%8E%A9%E8%93%8B%E5%BC%8F%E8%A6%B3%E6%B8%AC%E6%89%80",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E6%8E%A9%E8%93%8B%E5%BC%8F%E8%A6%B3%E6%B8%AC%E6%89%80"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/52176"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-5",
+      "name": "西古見のサンゴの石垣",
+      "yomi": "にしこみのさんごのいしがき",
+      "area": "setouchi",
+      "cat": "village",
+      "place": "瀬戸内町西古見",
+      "addr": "鹿児島県大島郡瀬戸内町西古見56",
+      "lat": 28.238478,
+      "lng": 129.156937,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E8%A5%BF%E5%8F%A4%E8%A6%8B%E3%80%80%E3%82%B5%E3%83%B3%E3%82%B4%E3%81%AE%E7%9F%B3%E5%9E%A3",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E8%A5%BF%E5%8F%A4%E8%A6%8B%E3%80%80%E3%82%B5%E3%83%B3%E3%82%B4%E3%81%AE%E7%9F%B3%E5%9E%A3"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-6",
+      "name": "旧陸軍弾薬庫跡",
+      "yomi": "きゅうりくぐんだんやくこあと",
+      "area": "setouchi",
+      "cat": "history",
+      "place": "瀬戸内町手安",
+      "addr": "鹿児島県大島郡瀬戸内町手安540",
+      "lat": 28.15686,
+      "lng": 129.301682,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E6%97%A7%E9%99%B8%E8%BB%8D%E5%BC%BE%E8%96%AC%E5%BA%AB%E8%B7%A1",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E6%97%A7%E9%99%B8%E8%BB%8D%E5%BC%BE%E8%96%AC%E5%BA%AB%E8%B7%A1"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-7",
+      "name": "古仁屋 奄美大島要塞司令部跡",
+      "yomi": "こにや あまみおおしまようさいしれいぶあと",
+      "area": "setouchi",
+      "cat": "history",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋399-1",
+      "lat": 28.15291,
+      "lng": 129.313324,
+      "geoLevel": "block",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E5%8F%A4%E4%BB%81%E5%B1%8B%E3%80%80%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6%E8%A6%81%E5%A1%9E%E5%8F%B8%E4%BB%A4%E9%83%A8%E8%B7%A1",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%8F%A4%E4%BB%81%E5%B1%8B%E3%80%80%E5%A5%84%E7%BE%8E%E5%A4%A7%E5%B3%B6%E8%A6%81%E5%A1%9E%E5%8F%B8%E4%BB%A4%E9%83%A8%E8%B7%A1"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-8",
+      "name": "古仁屋高千穂神社",
+      "yomi": "こにやたかちほじんじゃ",
+      "area": "setouchi",
+      "cat": "history",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋868",
+      "lat": 28.152178,
+      "lng": 129.318085,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E5%8F%A4%E4%BB%81%E5%B1%8B%E9%AB%98%E5%8D%83%E7%A9%82%E7%A5%9E%E7%A4%BE",
+      "tel": "090-2078-6147 / 0997-74-0108",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%8F%A4%E4%BB%81%E5%B1%8B%E9%AB%98%E5%8D%83%E7%A9%82%E7%A5%9E%E7%A4%BE"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-9",
+      "name": "瀬戸内町立図書館・郷土館",
+      "yomi": "せとうちちょうりつとしょかん・きょうどかん",
+      "area": "setouchi",
+      "cat": "museum",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋1283-17",
+      "lat": 28.149094,
+      "lng": 129.322876,
+      "geoLevel": "block",
+      "url": "http://www.setouchi-lib.jp/",
+      "tel": "0997-72-3799",
+      "hours": "火〜土 9:00〜18:00、日・祝 9:00〜17:00／休館：月曜、資料整理日（4/1）、年末年始、特別資料整理日（年1回・14日以内）",
+      "fee": "無料",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E7%80%AC%E6%88%B8%E5%86%85%E7%94%BA%E7%AB%8B%E5%9B%B3%E6%9B%B8%E9%A4%A8%E3%83%BB%E9%83%B7%E5%9C%9F%E9%A4%A8"
+        },
+        {
+          "name": "公式サイト",
+          "url": "http://www.setouchi-lib.jp/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-10",
+      "name": "マネン崎展望台",
+      "yomi": "まねんざきてんぼうだい",
+      "area": "setouchi",
+      "cat": "viewpoint",
+      "place": "瀬戸内町嘉鉄",
+      "addr": "鹿児島県大島郡瀬戸内町嘉鉄",
+      "lat": 28.141426,
+      "lng": 129.343277,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%9E%E3%83%8D%E3%83%B3%E5%B4%8E%E5%B1%95%E6%9C%9B%E5%8F%B0",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%9E%E3%83%8D%E3%83%B3%E5%B4%8E%E5%B1%95%E6%9C%9B%E5%8F%B0"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-11",
+      "name": "嘉鉄のハート湾",
+      "yomi": "かてつのはーとわん",
+      "area": "setouchi",
+      "cat": "viewpoint",
+      "place": "瀬戸内町嘉鉄",
+      "addr": "鹿児島県大島郡瀬戸内町嘉鉄",
+      "lat": 28.140933,
+      "lng": 129.350797,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/53579",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/53579"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "ハート湾"
+    },
+    {
+      "id": "k-rito-1",
+      "name": "スリ浜",
+      "yomi": "すりはま",
+      "area": "rito",
+      "cat": "beach",
+      "place": "瀬戸内町諸数（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町諸数",
+      "lat": 28.116428,
+      "lng": 129.30434,
+      "geoLevel": "official",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B9%E3%83%AA%E6%B5%9C%E3%83%93%E3%83%BC%E3%83%81",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B9%E3%83%AA%E6%B5%9C%E3%83%93%E3%83%BC%E3%83%81"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10243"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "スリ浜"
+    },
+    {
+      "id": "k-rito-2",
+      "name": "渡連海岸",
+      "yomi": "どれんかいがん",
+      "area": "rito",
+      "cat": "beach",
+      "place": "瀬戸内町渡連（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町渡連",
+      "lat": 28.1102,
+      "lng": 129.33711,
+      "geoLevel": "official",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E6%B8%A1%E9%80%A3%E3%83%93%E3%83%BC%E3%83%81",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E6%B8%A1%E9%80%A3%E3%83%93%E3%83%BC%E3%83%81"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10255"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "渡連海岸"
+    },
+    {
+      "id": "k-rito-3",
+      "name": "徳浜海岸",
+      "yomi": "とくはまかいがん",
+      "area": "rito",
+      "cat": "beach",
+      "place": "瀬戸内町諸鈍徳浜（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町諸鈍徳浜",
+      "lat": 28.072692,
+      "lng": 129.327943,
+      "geoLevel": "official",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E5%BE%B3%E6%B5%9C%E3%83%93%E3%83%BC%E3%83%81",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%BE%B3%E6%B5%9C%E3%83%93%E3%83%BC%E3%83%81"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/51279"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "徳浜海岸"
+    },
+    {
+      "id": "k-rito-4",
+      "name": "須子茂海岸",
+      "yomi": "すこもかいがん",
+      "area": "rito",
+      "cat": "beach",
+      "place": "瀬戸内町須子茂（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町須子茂331",
+      "lat": 28.146491,
+      "lng": 129.209892,
+      "geoLevel": "official",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E9%A0%88%E5%AD%90%E8%8C%82",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E9%A0%88%E5%AD%90%E8%8C%82"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/51689"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "須子茂海岸"
+    },
+    {
+      "id": "k-rito-5",
+      "name": "島尾敏雄文学碑（呑之浦）",
+      "yomi": "しまおとしおぶんがくひ（のみのうら）",
+      "area": "rito",
+      "cat": "history",
+      "place": "瀬戸内町呑之浦（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町押角（呑之浦）",
+      "lat": 28.122066,
+      "lng": 129.267497,
+      "geoLevel": "official",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E5%91%91%E4%B9%8B%E6%B5%A6%E3%80%80%E5%B3%B6%E5%B0%BE%E6%95%8F%E9%9B%84%E6%96%87%E5%AD%A6%E8%A8%98%E5%BF%B5%E7%A2%91",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": "無料",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%91%91%E4%B9%8B%E6%B5%A6%E3%80%80%E5%B3%B6%E5%B0%BE%E6%95%8F%E9%9B%84%E6%96%87%E5%AD%A6%E8%A8%98%E5%BF%B5%E7%A2%91"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10246"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "島尾文学碑"
+    },
+    {
+      "id": "k-rito-6",
+      "name": "於斉のガジュマル",
+      "yomi": "おさいのがじゅまる",
+      "area": "rito",
+      "cat": "village",
+      "place": "瀬戸内町於斉（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町於斉589",
+      "lat": 28.111355,
+      "lng": 129.25176,
+      "geoLevel": "official",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E6%96%BC%E6%96%89%E3%81%AE%E3%82%AC%E3%82%B8%E3%83%A5%E3%83%9E%E3%83%AB",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E6%96%BC%E6%96%89%E3%81%AE%E3%82%AC%E3%82%B8%E3%83%A5%E3%83%9E%E3%83%AB"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/51688"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "於斉"
+    },
+    {
+      "id": "k-rito-7",
+      "name": "西阿室の夕日",
+      "yomi": "にしあむろのゆうひ",
+      "area": "rito",
+      "cat": "viewpoint",
+      "place": "瀬戸内町西阿室（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町西阿室",
+      "lat": 28.092245,
+      "lng": 129.226023,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/51252",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/51252"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "西阿室"
+    },
+    {
+      "id": "k-rito-8",
+      "name": "夕日の丘（実久）",
+      "yomi": "ゆうひのおか（さねく）",
+      "area": "rito",
+      "cat": "viewpoint",
+      "place": "瀬戸内町実久（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町実久",
+      "lat": 28.173931,
+      "lng": 129.190369,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E5%A4%95%E6%97%A5%E3%81%AE%E4%B8%98",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%A4%95%E6%97%A5%E3%81%AE%E4%B8%98"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-9",
+      "name": "嘉入の滝",
+      "yomi": "かにゅうのたき",
+      "area": "rito",
+      "cat": "waterfall",
+      "place": "瀬戸内町嘉入（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町嘉入",
+      "lat": 28.137568,
+      "lng": 129.225403,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E5%98%89%E5%85%A5%E3%81%AE%E6%BB%9D",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%98%89%E5%85%A5%E3%81%AE%E6%BB%9D"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-10",
+      "name": "大屯神社",
+      "yomi": "おおちょんじんじゃ",
+      "area": "rito",
+      "cat": "history",
+      "place": "瀬戸内町諸鈍（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町諸鈍繰原253",
+      "lat": 28.082241,
+      "lng": 129.329758,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E5%A4%A7%E5%B1%AF%E7%A5%9E%E7%A4%BE",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%A4%A7%E5%B1%AF%E7%A5%9E%E7%A4%BE"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-11",
+      "name": "実久三次郎神社",
+      "yomi": "さねくさんじろうじんじゃ",
+      "area": "rito",
+      "cat": "history",
+      "place": "瀬戸内町実久（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町実久",
+      "lat": 28.173931,
+      "lng": 129.190369,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E5%AE%9F%E4%B9%85%E4%B8%89%E6%AC%A1%E9%83%8E%E7%A5%9E%E7%A4%BE",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%AE%9F%E4%B9%85%E4%B8%89%E6%AC%A1%E9%83%8E%E7%A5%9E%E7%A4%BE"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-12",
+      "name": "ムチャカナ神社",
+      "yomi": "むちゃかなじんじゃ",
+      "area": "rito",
+      "cat": "history",
+      "place": "瀬戸内町渡連（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町渡連",
+      "lat": 28.106859,
+      "lng": 129.341522,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%A0%E3%83%81%E3%83%A3%E3%82%AB%E3%83%8A%E7%A5%9E%E7%A4%BE",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%A0%E3%83%81%E3%83%A3%E3%82%AB%E3%83%8A%E7%A5%9E%E7%A4%BE"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-13",
+      "name": "西阿室カトリック教会",
+      "yomi": "にしあむろかとりっくきょうかい",
+      "area": "rito",
+      "cat": "history",
+      "place": "瀬戸内町西阿室（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町西阿室81",
+      "lat": 28.117949,
+      "lng": 129.226395,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E8%A5%BF%E9%98%BF%E5%AE%A4%E3%82%AB%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF%E6%95%99%E4%BC%9A",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E8%A5%BF%E9%98%BF%E5%AE%A4%E3%82%AB%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF%E6%95%99%E4%BC%9A"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-14",
+      "name": "高千穂神社（瀬武）",
+      "yomi": "たかちほじんじゃ（せたけ）",
+      "area": "rito",
+      "cat": "history",
+      "place": "瀬戸内町瀬武（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町瀬武",
+      "lat": 28.167187,
+      "lng": 129.206528,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E9%AB%98%E5%8D%83%E7%A9%82%E7%A5%9E%E7%A4%BE%28%E7%80%AC%E6%AD%A6%EF%BC%89",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E9%AB%98%E5%8D%83%E7%A9%82%E7%A5%9E%E7%A4%BE%28%E7%80%AC%E6%AD%A6%EF%BC%89"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-15",
+      "name": "花富峠",
+      "yomi": "けどみとうげ",
+      "area": "rito",
+      "cat": "viewpoint",
+      "place": "瀬戸内町花富（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町花富",
+      "lat": 28.092054,
+      "lng": 129.227158,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E8%8A%B1%E5%AF%8C%E5%B3%A0",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E8%8A%B1%E5%AF%8C%E5%B3%A0"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-16",
+      "name": "芝の石垣",
+      "yomi": "しばのいしがき",
+      "area": "rito",
+      "cat": "village",
+      "place": "瀬戸内町芝（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町芝",
+      "lat": 28.192516,
+      "lng": 129.202118,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E8%8A%9D%E3%81%AE%E7%9F%B3%E5%9E%A3",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E8%8A%9D%E3%81%AE%E7%9F%B3%E5%9E%A3"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-17",
+      "name": "阿多地のデイゴ",
+      "yomi": "あたちのでいご",
+      "area": "rito",
+      "cat": "village",
+      "place": "瀬戸内町阿多地（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町阿多地",
+      "lat": 28.15457,
+      "lng": 129.202164,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E9%98%BF%E5%A4%9A%E5%9C%B0%E3%81%AE%E3%83%87%E3%82%A4%E3%82%B4",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E9%98%BF%E5%A4%9A%E5%9C%B0%E3%81%AE%E3%83%87%E3%82%A4%E3%82%B4"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-18",
+      "name": "加計呂麻島展示・体験交流館",
+      "yomi": "かけろまじまてんじ・たいけんこうりゅうかん",
+      "area": "rito",
+      "cat": "museum",
+      "place": "瀬戸内町諸鈍（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町諸鈍316",
+      "lat": 28.082241,
+      "lng": 129.329758,
+      "geoLevel": "village",
+      "url": "https://kakeromataiken.amamin.jp/",
+      "tel": "0997-76-0676",
+      "hours": "9:00〜17:00／休館：年末年始",
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BB%E5%B3%B6%E5%B1%95%E7%A4%BA%E3%83%BB%E4%BD%93%E9%A8%93%E4%BA%A4%E6%B5%81%E9%A4%A8"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-19",
+      "name": "請島 クンマ海岸",
+      "yomi": "うけじま くんまかいがん",
+      "area": "rito",
+      "cat": "beach",
+      "place": "瀬戸内町池地（請島）",
+      "addr": "鹿児島県大島郡瀬戸内町池地",
+      "lat": 28.036669,
+      "lng": 129.218384,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E8%AB%8B%E5%B3%B6%E3%80%80%E3%82%AF%E3%83%B3%E3%83%9E%E6%B5%B7%E5%B2%B8",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E8%AB%8B%E5%B3%B6%E3%80%80%E3%82%AF%E3%83%B3%E3%83%9E%E6%B5%B7%E5%B2%B8"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-20",
+      "name": "請島 ミヨチョン岳",
+      "yomi": "うけじま みよちょんだけ",
+      "area": "rito",
+      "cat": "forest",
+      "place": "瀬戸内町池地（請島）",
+      "addr": "鹿児島県大島郡瀬戸内町池地",
+      "lat": 28.036669,
+      "lng": 129.218384,
+      "geoLevel": "village",
+      "url": "http://www.town.setouchi.lg.jp/joho/cho/kurashi/koseki/shinsesho/documents/nyuzanshinsei.pdf",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E8%AB%8B%E5%B3%B6%E3%80%80%E3%83%9F%E3%83%A8%E3%83%81%E3%83%A7%E3%83%B3%E5%B2%B3"
+        }
+      ],
+      "asOf": "2026年12月",
+      "caution": "入山には瀬戸内町への入山申請が必要",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-21",
+      "name": "きゅらじま神社",
+      "yomi": "きゅらじまじんじゃ",
+      "area": "rito",
+      "cat": "history",
+      "place": "瀬戸内町請阿室（請島）",
+      "addr": "鹿児島県大島郡瀬戸内町請阿室",
+      "lat": 28.022894,
+      "lng": 129.255493,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E3%81%8D%E3%82%85%E3%82%89%E3%81%98%E3%81%BE%E7%A5%9E%E7%A4%BE",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%81%8D%E3%82%85%E3%82%89%E3%81%98%E3%81%BE%E7%A5%9E%E7%A4%BE"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-22",
+      "name": "与路島",
+      "yomi": "よろじま",
+      "area": "rito",
+      "cat": "village",
+      "place": "瀬戸内町与路",
+      "addr": "鹿児島県大島郡瀬戸内町与路",
+      "lat": 28.048803,
+      "lng": 129.162827,
+      "geoLevel": "official",
+      "url": "https://yorojima.jp/",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/13195"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://yorojima.jp/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "与路島"
+    },
+    {
+      "id": "k-rito-23",
+      "name": "与路島のサンゴの石垣",
+      "yomi": "よろじまのさんごのいしがき",
+      "area": "rito",
+      "cat": "village",
+      "place": "瀬戸内町与路（与路島）",
+      "addr": "鹿児島県大島郡瀬戸内町与路",
+      "lat": 28.044857,
+      "lng": 129.164275,
+      "geoLevel": "official",
+      "url": "https://www.kagoshima-kankou.com/guide/70615",
+      "tel": "0997-72-1115（瀬戸内町役場水産観光課）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/70615"
+        }
+      ],
+      "asOf": "2026年12月",
+      "stamp": "与路の石垣"
+    },
+    {
+      "id": "k-rito-24",
+      "name": "ハミャ島",
+      "yomi": "はみゃじま",
+      "area": "rito",
+      "cat": "beach",
+      "place": "瀬戸内町与路（与路島沖の小島）",
+      "addr": "鹿児島県大島郡瀬戸内町与路",
+      "lat": 28.041458,
+      "lng": 129.157242,
+      "geoLevel": "village",
+      "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%8F%E3%83%9F%E3%83%A3%E5%B3%B6",
+      "tel": "0997-72-1199（奄美せとうち観光協会）",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%8F%E3%83%9F%E3%83%A3%E5%B3%B6"
+        }
+      ],
+      "asOf": "2026年12月",
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-12",
+      "name": "水中観光船「マリンビューワーせと」",
+      "yomi": "すいちゅうかんこうせん まりんびゅーわーせと",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町古仁屋（せとうち海の駅1階）",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋大湊26-14 せとうち海の駅1階",
+      "lat": 28.145299,
+      "lng": 129.308897,
+      "geoLevel": "official",
+      "url": "https://amamiseto.jp/",
+      "tel": "0997-72-1326",
+      "hours": "8:30〜17:30（1日7便、年中無休、天候で欠航あり・電話予約推奨）",
+      "fee": "大人2,500円・小人（小学生）1,250円（遊覧約35分）",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E6%B0%B4%E4%B8%AD%E8%A6%B3%E5%85%89%E8%88%B9%E3%80%80%E3%81%9B%E3%81%A8"
+        },
+        {
+          "name": "かごしまの旅",
+          "url": "https://www.kagoshima-kankou.com/guide/10249"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://amamiseto.jp/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "stamp": "水中観光船"
+    },
+    {
+      "id": "k-setouchi-13",
+      "name": "ONE LOOP（ダイビングサービス）",
+      "yomi": "わんるーぷ",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋大湊9-10",
+      "lat": 28.152178,
+      "lng": 129.318085,
+      "geoLevel": "village",
+      "url": "https://amami-oneloop.com/",
+      "tel": "080-5024-4658",
+      "hours": "受付8:00〜17:00",
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/one%E3%80%80loop"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://amami-oneloop.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-14",
+      "name": "リバティーオーシャン",
+      "yomi": "りばてぃーおーしゃん",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋大湊6-2",
+      "lat": 28.152178,
+      "lng": 129.318085,
+      "geoLevel": "village",
+      "url": "http://libertyocean.ocnk.me/",
+      "tel": "0997-72-4786",
+      "hours": "9:00〜19:00（火曜休）",
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%AA%E3%83%90%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3"
+        },
+        {
+          "name": "公式サイト",
+          "url": "http://libertyocean.ocnk.me/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-15",
+      "name": "素泊まり＆海遊び with DiO",
+      "yomi": "うぃずでぃお",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋1283-270",
+      "lat": 28.149094,
+      "lng": 129.322876,
+      "geoLevel": "block",
+      "url": "https://withdio-amami.com/",
+      "tel": "090-3050-6968",
+      "hours": null,
+      "fee": "ツアー（3時間）大人9,000円・こども5,000円",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E7%B4%A0%E6%B3%8A%E3%81%BE%E3%82%8A%EF%BC%86%E6%B5%B7%E9%81%8A%E3%81%B3%E3%80%80with-dio"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://withdio-amami.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-16",
+      "name": "マリンアクティビティminami",
+      "yomi": "まりんあくてぃびてぃみなみ",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋大島1283-115",
+      "lat": 28.152178,
+      "lng": 129.318085,
+      "geoLevel": "village",
+      "url": "https://www.minami-activity.com/",
+      "tel": "090-4988-3730（観光協会）／080-5207-1950（公式サイト）",
+      "hours": null,
+      "fee": "2〜3時間コース大人8,000円、1日コース大人12,000円（観光協会掲載）",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%9E%E3%83%AA%E3%83%B3%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3minami"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://www.minami-activity.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-17",
+      "name": "奄美ブルーブリッジ",
+      "yomi": "あまみぶるーぶりっじ",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋",
+      "lat": 28.152178,
+      "lng": 129.318085,
+      "geoLevel": "village",
+      "url": "https://www.amamibluebridge.com/",
+      "tel": "080-3906-8614",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/bluebridge"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://www.amamibluebridge.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-18",
+      "name": "Sea Goblin’s（シーゴブリンズ）",
+      "yomi": "しーごぶりんず",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋松江2-10 1階",
+      "lat": 28.152178,
+      "lng": 129.318085,
+      "geoLevel": "village",
+      "url": "https://seagoblins.com/",
+      "tel": "090-9895-9447（観光協会）／0997-76-3703（公式サイト）",
+      "hours": "受付8:00〜22:00",
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/sea%E3%80%80goblin%E2%80%99%EF%BD%93"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://seagoblins.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-19",
+      "name": "ダイビングサービス スタジオーネ",
+      "yomi": "だいびんぐさーびす すたじおーね",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋船津5-6",
+      "lat": 28.152178,
+      "lng": 129.318085,
+      "geoLevel": "village",
+      "url": "https://stagione-amami.com/",
+      "tel": "0997-72-4546",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%80%E3%82%A4%E3%83%93%E3%83%B3%E3%82%B0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%83%BC%E3%83%8D"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://stagione-amami.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-20",
+      "name": "ケーイングマリーン奄美",
+      "yomi": "けーいんぐまりーんあまみ",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町古仁屋",
+      "addr": "鹿児島県大島郡瀬戸内町古仁屋春日10-7",
+      "lat": 28.148746,
+      "lng": 129.311279,
+      "geoLevel": "block",
+      "url": "https://mishimashigehisa.wixsite.com/k-ing",
+      "tel": "0997-72-0023",
+      "hours": null,
+      "fee": "体験ダイビング13,500円（観光協会掲載）",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B1%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%B3%E5%A5%84%E7%BE%8E"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-21",
+      "name": "エンピークマリン奄美",
+      "yomi": "えんぴーくまりんあまみ",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町清水",
+      "addr": "鹿児島県大島郡瀬戸内町清水瀬久井東188-2",
+      "lat": 28.141169,
+      "lng": 129.33017,
+      "geoLevel": "village",
+      "url": "https://enpeak-marine-amami.com/",
+      "tel": "090-7152-9553",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/enpeak"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://enpeak-marine-amami.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-22",
+      "name": "アクアダイブコホロ",
+      "yomi": "あくあだいぶこほろ",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町久根津",
+      "addr": "鹿児島県大島郡瀬戸内町久根津820-3",
+      "lat": 28.169443,
+      "lng": 129.306213,
+      "geoLevel": "village",
+      "url": "https://kohollo.jp/",
+      "tel": "0997-72-4969",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%A2%E3%82%AF%E3%82%A2%E3%83%80%E3%82%A4%E3%83%96%E3%82%B3%E3%83%9B%E3%83%AD"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://kohollo.jp/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-23",
+      "name": "リゾートダイブ・シーガル",
+      "yomi": "りぞーとだいぶ・しーがる",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町手安",
+      "addr": "鹿児島県大島郡瀬戸内町手安470",
+      "lat": 28.15686,
+      "lng": 129.301682,
+      "geoLevel": "village",
+      "url": "https://kyorajima.com/",
+      "tel": "0997-72-3088",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E3%83%80%E3%82%A4%E3%83%96%E3%83%BB%E3%82%B7%E3%83%BC%E3%82%AC%E3%83%AB"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://kyorajima.com/access/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-24",
+      "name": "Feel AMAMI",
+      "yomi": "ふぃーるあまみ",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町嘉徳",
+      "addr": "鹿児島県大島郡瀬戸内町嘉徳89",
+      "lat": 28.194998,
+      "lng": 129.407974,
+      "geoLevel": "village",
+      "url": "https://feelamami.com/",
+      "tel": "070-2683-2252",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/feel--amami"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://feelamami.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-setouchi-25",
+      "name": "山さんツアー（アマミノクロウサギ・ナイトツアー）",
+      "yomi": "やまさんつあー",
+      "area": "setouchi",
+      "cat": "nature",
+      "place": "瀬戸内町阿木名",
+      "addr": "鹿児島県大島郡瀬戸内町阿木名",
+      "lat": 28.17498,
+      "lng": 129.327271,
+      "geoLevel": "village",
+      "url": "https://yamakyu.main.jp/rabbit.html",
+      "tel": "070-4344-3559",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E5%B1%B1%E3%81%95%E3%82%93%E3%83%84%E3%82%A2%E3%83%BC"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://yamakyu.main.jp/rabbit.html"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-25",
+      "name": "ゴリマリン",
+      "yomi": "ごりまりん",
+      "area": "rito",
+      "cat": "nature",
+      "place": "瀬戸内町諸数（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町諸数601",
+      "lat": 28.111061,
+      "lng": 129.304199,
+      "geoLevel": "village",
+      "url": "https://gorimarine.jp/",
+      "tel": "080-6966-6313 / 0997-76-3337",
+      "hours": null,
+      "fee": "1日15,000円・半日8,000円（観光協会掲載）",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B4%E3%83%AA%E3%83%9E%E3%83%AA%E3%83%B3"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://gorimarine.jp/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-26",
+      "name": "ダイビングショップRIKI",
+      "yomi": "だいびんぐしょっぷりき",
+      "area": "rito",
+      "cat": "nature",
+      "place": "瀬戸内町諸数（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町諸数527-1",
+      "lat": 28.111061,
+      "lng": 129.304199,
+      "geoLevel": "village",
+      "url": "https://rikikakeroma.net/",
+      "tel": "0997-76-0069",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%80%E3%82%A4%E3%83%93%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97riki"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://rikikakeroma.net/access/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-27",
+      "name": "カケロマドットコム",
+      "yomi": "かけろまどっとこむ",
+      "area": "rito",
+      "cat": "nature",
+      "place": "瀬戸内町諸鈍（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町諸鈍417",
+      "lat": 28.082241,
+      "lng": 129.329758,
+      "geoLevel": "village",
+      "url": "http://www.kakeroma.com/",
+      "tel": "080-5247-4425 / 0997-76-0419",
+      "hours": "8:00〜21:00（諸鈍集落の豊年祭の日は休み）",
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%AB%E3%82%B1%E3%83%AD%E3%83%9E%E3%83%89%E3%83%83%E3%83%88%E3%82%B3%E3%83%A0"
+        },
+        {
+          "name": "公式サイト",
+          "url": "http://www.kakeroma.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-rito-28",
+      "name": "巡／里めぐみ",
+      "yomi": "めぐり／さとめぐみ",
+      "area": "rito",
+      "cat": "retreat",
+      "place": "瀬戸内町渡連（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町渡連",
+      "lat": 28.106859,
+      "lng": 129.341522,
+      "geoLevel": "village",
+      "url": "https://meguri-amami.jimdofree.com/",
+      "tel": null,
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/satomegu"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://meguri-amami.jimdofree.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-naze-4",
+      "name": "絆ガイドサービス",
+      "yomi": "きずながいどさーびす",
+      "area": "naze",
+      "cat": "nature",
+      "place": "奄美市名瀬鳩浜町（SUPは瀬戸内町嘉鉄で実施）",
+      "addr": "鹿児島県奄美市名瀬鳩浜町235",
+      "lat": 28.398369,
+      "lng": 129.520218,
+      "geoLevel": "block",
+      "url": "https://kizunaguideservice.vercel.app/",
+      "tel": "090-5769-9103",
+      "hours": "9:00〜20:00",
+      "fee": "SUPガイド（約2時間）大人2〜4名12,000円〜、1名のみ17,000円〜",
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E7%B5%86%E3%82%AC%E3%82%A4%E3%83%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://kizunaguideservice.vercel.app/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-naze-5",
+      "name": "アマニコ",
+      "yomi": "あまにこ",
+      "area": "naze",
+      "cat": "nature",
+      "place": "奄美市名瀬朝仁",
+      "addr": "鹿児島県奄美市名瀬大字朝仁455-10",
+      "lat": 28.399321,
+      "lng": 129.477631,
+      "geoLevel": "block",
+      "url": "https://www.amami-occ.com/",
+      "tel": "0997-58-7879 / 080-8391-3122",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "公式サイト",
+          "url": "https://www.amami-occ.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-naze-6",
+      "name": "観光ネットワーク奄美",
+      "yomi": "かんこうねっとわーくあまみ",
+      "area": "naze",
+      "cat": "nature",
+      "place": "奄美市名瀬幸町",
+      "addr": "鹿児島県奄美市名瀬幸町19-5",
+      "lat": 28.377672,
+      "lng": 129.493973,
+      "geoLevel": "block",
+      "url": "https://www.amami.com/",
+      "tel": "0997-54-4991",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "公式サイト",
+          "url": "https://www.amami.com/about/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-sumiyou-6",
+      "name": "マングローブ茶屋",
+      "yomi": "まんぐろーぶちゃや",
+      "area": "sumiyou",
+      "cat": "nature",
+      "place": "奄美市住用町役勝",
+      "addr": "鹿児島県奄美市住用町役勝7",
+      "lat": 28.238171,
+      "lng": 129.372742,
+      "geoLevel": "village",
+      "url": "https://mangroveamami.com/",
+      "tel": "0997-69-2189",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "公式サイト",
+          "url": "https://mangroveamami.com/about"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-sumiyou-7",
+      "name": "スローガイド奄美",
+      "yomi": "すろーがいどあまみ",
+      "area": "sumiyou",
+      "cat": "nature",
+      "place": "奄美市住用町摺勝（わだつみ館）",
+      "addr": "鹿児島県奄美市住用町摺勝555-13",
+      "lat": 28.304489,
+      "lng": 129.442673,
+      "geoLevel": "village",
+      "url": "https://www.amami-guide.com/",
+      "tel": "090-7288-5980",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "奄美せとうち観光協会",
+          "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B9%E3%83%AD%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89%E5%A5%84%E7%BE%8E"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://www.amami-guide.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-kasari-8",
+      "name": "OCEANZ（オーシャンズ）",
+      "yomi": "おーしゃんず",
+      "area": "kasari",
+      "cat": "nature",
+      "place": "奄美市笠利町平",
+      "addr": "鹿児島県奄美市笠利町平1295-4",
+      "lat": 28.416056,
+      "lng": 129.673019,
+      "geoLevel": "village",
+      "url": "https://www.oceanz-jp.com/",
+      "tel": "050-1726-8206 / 0997-57-1987",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "公式サイト",
+          "url": "https://www.oceanz-jp.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-kasari-9",
+      "name": "奄美海族塾",
+      "yomi": "あまみかいぞくじゅく",
+      "area": "kasari",
+      "cat": "nature",
+      "place": "奄美市笠利町手花部",
+      "addr": "鹿児島県奄美市笠利町手花部2991-7",
+      "lat": 28.444433,
+      "lng": 129.673874,
+      "geoLevel": "village",
+      "url": "https://kaizokujuku.in/",
+      "tel": "070-5539-0248",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "公式サイト",
+          "url": "https://kaizokujuku.in/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-kasari-10",
+      "name": "あすびや",
+      "yomi": "あすびや",
+      "area": "kasari",
+      "cat": "nature",
+      "place": "奄美市笠利町和野",
+      "addr": "鹿児島県奄美市笠利町和野315-1",
+      "lat": 28.430063,
+      "lng": 129.70314,
+      "geoLevel": "village",
+      "url": "https://asubiya.com/",
+      "tel": "0997-63-1651 / 090-7988-9116",
+      "hours": "9:30〜16:00（年中無休）",
+      "fee": null,
+      "src": [
+        {
+          "name": "公式サイト",
+          "url": "https://asubiya.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-tatsugo-20",
+      "name": "ダイビングサービスティーダ",
+      "yomi": "だいびんぐさーびすてぃーだ",
+      "area": "tatsugo",
+      "cat": "nature",
+      "place": "龍郷町龍郷",
+      "addr": "鹿児島県大島郡龍郷町龍郷68-4",
+      "lat": 28.444929,
+      "lng": 129.605041,
+      "geoLevel": "official",
+      "url": "https://www.ds-teeda.net/",
+      "tel": "0997-62-5311",
+      "hours": "8:00〜21:00（休業日なし）",
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/asobu/07.html"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://www.ds-teeda.net/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "stamp": "ティーダ"
+    },
+    {
+      "id": "k-tatsugo-21",
+      "name": "ダイビングショップ ルプラ",
+      "yomi": "だいびんぐしょっぷ るぷら",
+      "area": "tatsugo",
+      "cat": "nature",
+      "place": "龍郷町龍郷",
+      "addr": "鹿児島県大島郡龍郷町龍郷1545",
+      "lat": 28.453901,
+      "lng": 129.604392,
+      "geoLevel": "official",
+      "url": "https://www.amami-diving.jp/",
+      "tel": "0997-62-5880",
+      "hours": "7:00〜20:00（不定休）",
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/asobu/08.html"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://www.amami-diving.jp/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "stamp": "ルプラ"
+    },
+    {
+      "id": "k-tatsugo-22",
+      "name": "ダイブサービス ブルーゲート",
+      "yomi": "だいぶさーびす ぶるーげーと",
+      "area": "tatsugo",
+      "cat": "nature",
+      "place": "龍郷町赤尾木",
+      "addr": "鹿児島県大島郡龍郷町赤尾木196-5",
+      "lat": 28.413021,
+      "lng": 129.630188,
+      "geoLevel": "official",
+      "url": "http://www.ds-bluegate.jp/",
+      "tel": "090-9408-5609",
+      "hours": "8:00〜18:00（不定休）",
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/asobu/09.html"
+        },
+        {
+          "name": "公式サイト",
+          "url": "http://www.ds-bluegate.jp/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "stamp": "ブルーゲート"
+    },
+    {
+      "id": "k-tatsugo-23",
+      "name": "ダイビングショップ ネイティブシー奄美",
+      "yomi": "ねいてぃぶしーあまみ",
+      "area": "tatsugo",
+      "cat": "nature",
+      "place": "龍郷町芦徳",
+      "addr": "鹿児島県大島郡龍郷町芦徳423",
+      "lat": 28.436186,
+      "lng": 129.62866,
+      "geoLevel": "official",
+      "url": "https://amami-diving.com/",
+      "tel": "0997-55-4600",
+      "hours": "8:00〜20:00（休業日なし）",
+      "fee": null,
+      "src": [
+        {
+          "name": "龍郷町",
+          "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/asobu/16.html"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://amami-diving.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "stamp": "ネイティブシー"
+    },
+    {
+      "id": "k-tatsugo-24",
+      "name": "奄美シーランド",
+      "yomi": "あまみしーらんど",
+      "area": "tatsugo",
+      "cat": "nature",
+      "place": "龍郷町赤尾木",
+      "addr": "鹿児島県大島郡龍郷町赤尾木189-1",
+      "lat": 28.413584,
+      "lng": 129.631088,
+      "geoLevel": "block",
+      "url": "https://www.amami-sealand.com/",
+      "tel": "080-1227-1173",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "公式サイト",
+          "url": "https://www.amami-sealand.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-tatsugo-25",
+      "name": "とおしめマリンリゾート",
+      "yomi": "とおしめまりんりぞーと",
+      "area": "tatsugo",
+      "cat": "nature",
+      "place": "龍郷町芦徳",
+      "addr": "鹿児島県大島郡龍郷町芦徳367-2",
+      "lat": 28.422201,
+      "lng": 129.618805,
+      "geoLevel": "village",
+      "url": "https://www.tmr-amami.com/",
+      "tel": "080-1118-7000",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "公式サイト",
+          "url": "https://www.tmr-amami.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-yamato-18",
+      "name": "NPO法人TAMASU（まるごと大和村）",
+      "yomi": "たます",
+      "area": "yamato",
+      "cat": "nature",
+      "place": "大和村国直",
+      "addr": "鹿児島県大島郡大和村国直85-1",
+      "lat": 28.375336,
+      "lng": 129.408768,
+      "geoLevel": "village",
+      "url": "https://www.amami.org/",
+      "tel": "0997-57-2828",
+      "hours": null,
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/032.html"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://amami.org/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
+    },
+    {
+      "id": "k-yamato-19",
+      "name": "ACtive-Amami",
+      "yomi": "あくてぃぶあまみ",
+      "area": "yamato",
+      "cat": "nature",
+      "place": "大和村津名久（津名久漁港発着）",
+      "addr": "鹿児島県大島郡大和村津名久",
+      "lat": 28.345055,
+      "lng": 129.41037,
+      "geoLevel": "village",
+      "url": "https://active-amami.com/",
+      "tel": "080-6173-7931",
+      "hours": "ツアーによる",
+      "fee": null,
+      "src": [
+        {
+          "name": "大和村",
+          "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/40.html"
+        },
+        {
+          "name": "公式サイト",
+          "url": "https://active-amami.com/"
+        }
+      ],
+      "asOf": "2026年12月",
+      "reserve": null,
+      "nostamp": true
     }
   ]
 };
