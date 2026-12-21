@@ -238,13 +238,6 @@ window.STAY_PHOTOS = {
   "credit": "奄美旅（amamitabi.com）",
   "via": "奄美旅"
  },
- "naze-47": {
-  "src": "assets/photos/naze-47.jpg",
-  "orig": "https://static.stayjapan.com/room/cad/538/bcb/212488_x_large.png?1583008271",
-  "page": "https://stayjapan.com/area/kagoshima/amami/pr/12732",
-  "credit": "STAY JAPAN",
-  "via": "STAY JAPAN"
- },
  "naze-49": {
   "src": "assets/photos/naze-49.jpg",
   "orig": "https://trvimg.r10s.jp/share/HOTEL/171937/171937.jpg",
@@ -290,13 +283,6 @@ window.STAY_PHOTOS = {
   "orig": "https://static.wixstatic.com/media/b14abb_09e193d9c03f465d8a48d48a679987e2~mv2_d_3840_2160_s_2.jpg/v1/fill/w_1366,h_701,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b14abb_09e193d9c03f465d8a48d48a679987e2~mv2_d_3840_2160_s_2.jpg",
   "page": "https://www.lupinsuzume.com/",
   "credit": "ルパン爺とすずめの宿 公式サイト"
- },
- "sumiyou-4": {
-  "src": "assets/photos/sumiyou-4.jpg",
-  "orig": "https://static.stayjapan.com/room/ab8/598/90a/183009_x_large.jpg?1582945956",
-  "page": "https://stayjapan.com/area/kagoshima/amami/pr/11332",
-  "credit": "STAY JAPAN",
-  "via": "STAY JAPAN"
  },
  "sumiyou-5": {
   "src": "assets/photos/sumiyou-5.jpg",
@@ -367,12 +353,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.losfee.net/losfee-resort",
   "credit": "ロスフィーリゾート 公式サイト"
  },
- "kasari-12": {
-  "src": "assets/photos/kasari-12.jpg",
-  "orig": "https://img01.amamin.jp/usr/cottageamami/cattage01.jpg",
-  "page": "https://oasis.amamin.jp/e287182.html",
-  "credit": "コテージ・オアシス 公式サイト"
- },
  "kasari-13": {
   "src": "assets/photos/kasari-13.jpg",
   "orig": "https://thevillakazbo.com/wp-content/uploads/2022/03/IMG_5988.jpg",
@@ -426,12 +406,6 @@ window.STAY_PHOTOS = {
   "credit": "Booking.com",
   "via": "Booking.com"
  },
- "kasari-24": {
-  "src": "assets/photos/kasari-24.jpg",
-  "orig": "https://den-paku.com/wp-content/uploads/2023/10/030.jpg",
-  "page": "https://den-paku.com/030",
-  "credit": "伝泊 公式サイト"
- },
  "kasari-25": {
   "src": "assets/photos/kasari-25.jpg",
   "orig": "https://den-paku.com/wp-content/uploads/2023/11/room001-4-1030x687.jpg",
@@ -456,12 +430,6 @@ window.STAY_PHOTOS = {
   "orig": "https://den-paku.com/wp-content/uploads/2023/10/DSC05349-1-1-845x684.jpg",
   "page": "https://den-paku.com/portfolio-item/hotel_amami",
   "credit": "伝泊 ホテル・赤木名 公式サイト"
- },
- "kasari-30": {
-  "src": "assets/photos/kasari-30.jpg",
-  "orig": "https://den-paku.com/wp-content/uploads/2022/04/F-125-scaled.jpg",
-  "page": "https://den-paku.com/f-125",
-  "credit": "伝泊 公式サイト"
  },
  "kasari-32": {
   "src": "assets/photos/kasari-32.jpg",
@@ -555,19 +523,6 @@ window.STAY_PHOTOS = {
   "orig": "https://den-paku.com/wp-content/uploads/2023/12/0018-845x684.jpg",
   "page": "https://den-paku.com/portfolio-item/kominka_you",
   "credit": "伝泊 水平線と朝陽の宿 公式サイト"
- },
- "kasari-49": {
-  "src": "assets/photos/kasari-49.jpg",
-  "orig": "https://pix10.agoda.net/hotelImages/9078388/0/a76784ddb2cfd30d0a08e1b22e1ce0a7.jpg?va=1&ca=25&ce=0&s=414x232&ar=16x9",
-  "page": "https://www.rurubu.travel/hotel/japan/amamioshima/amami-long-beach",
-  "credit": "るるぶトラベル",
-  "via": "るるぶトラベル"
- },
- "kasari-50": {
-  "src": "assets/photos/kasari-50.jpg",
-  "orig": "https://den-paku.com/wp-content/uploads/2024/03/IMG_4027-1500x1000.jpg",
-  "page": "https://den-paku.com/portfolio-item/maehida_s",
-  "credit": "伝泊 プライベートビーチのある宿 公式サイト"
  },
  "kasari-51": {
   "src": "assets/photos/kasari-51.jpg",
@@ -811,13 +766,6 @@ window.STAY_PHOTOS = {
   "orig": "https://amami-sango-beach.com/wp-content/uploads/2022/01/header-slide-04.png",
   "page": "https://amami-sango-beach.com/",
   "credit": "民宿 さんごビーチ 公式サイト"
- },
- "yamato-2": {
-  "src": "assets/photos/yamato-2.jpg",
-  "orig": "https://amami.org/wp-content/uploads/2022/02/yamatosou-1.jpeg",
-  "page": "https://amami.org/degitalmap",
-  "credit": "まるごと大和村",
-  "via": "まるごと大和村"
  },
  "yamato-3": {
   "src": "assets/photos/yamato-3.jpg",
