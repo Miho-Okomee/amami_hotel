@@ -394,7 +394,7 @@
 
   /* ---------- 宿の詳細 ---------- */
   function infoRow(label, html) { return '<div class="info-row"><dt>' + label + '</dt><dd>' + html + '</dd></div>'; }
-  var AMEN_SRC = { official: '宿の公式サイト', rakuten: '楽天トラベル', jalan: 'じゃらんnet', pub: '観光協会・町村のページ', head: '出どころ：', asOf: '（2026年12月に確認）' };
+  var AMEN_SRC = { official: '宿の公式サイト', rakuten: '楽天トラベル', jalan: 'じゃらんnet', pub: '観光協会・町村のページ', agoda: 'Agoda', trip: 'Trip.com', stayjapan: 'STAY JAPAN', asat: 'ASATレンタカーの宿泊パックのページ', head: '出どころ：', asOf: '（2026年12月に確認）' };
   var AMEN_TEXT = { parkingMixed: '駐車場：サイトによって書きが違うため、宿へご確認ください' };
   function amenRow(f) {
     var m = amenOf(f), parts = [];
