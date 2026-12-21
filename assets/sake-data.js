@@ -205,6 +205,7 @@ window.SAKE_DATA = {
   },
   {
    "id": "tatsugo-1",
+   "guide": true,
    "area": "tatsugo",
    "num": 1,
    "kind": "黒糖焼酎",
