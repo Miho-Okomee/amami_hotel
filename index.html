@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho:wght@600&display=swap">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20261221y">
+<link rel="stylesheet" href="assets/style.css?v=20261221z">
 </head>
 <body class="theme-stay">
 
@@ -77,6 +77,10 @@
             <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
             <input type="search" id="q" placeholder="宿泊施設名・エリアから検索" autocomplete="off" enterkeyhint="search">
           </label>
+          <div class="fp-head-row">
+            <p class="fp-head">奄美大島のエリアの場所</p>
+            <button type="button" class="fp-areamap" id="area-guide-btn" aria-haspopup="dialog" aria-controls="area-dialog"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg>地図で確認</button>
+          </div>
           <p class="visually-hidden" aria-live="polite"><b id="count">—</b>件表示</p>
         </div>
       </div>
@@ -89,6 +93,7 @@
           <div class="cb-btns">
             <button type="button" class="cb-btn" id="area-btn" aria-haspopup="dialog" aria-controls="area-sheet"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="cb-btn-t" id="area-btn-t">エリア</span><svg class="icon cb-dn" aria-hidden="true"><use href="#i-down"/></svg></button>
             <button type="button" class="cb-btn" id="sort-btn" aria-haspopup="dialog" aria-controls="sort-sheet"><svg class="icon" aria-hidden="true"><use href="#i-sort"/></svg><span class="cb-btn-t" id="sort-btn-t">安い順</span><svg class="icon cb-dn" aria-hidden="true"><use href="#i-down"/></svg></button>
+            <button type="button" class="cb-btn cb-map" id="map-btn" aria-haspopup="dialog" aria-label="今の一覧の宿を地図で見る"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span class="cb-btn-t">地図<span class="cb-long">で見る</span></span></button>
           </div>
           <ul class="cb-list" id="cb-list" aria-label="検索しているキーワード"></ul>
           <p class="sort-status" id="sort-status" role="status" hidden></p>
@@ -170,10 +175,11 @@
 <button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="assets/fav.js?v=20261221y"></script>
-<script src="assets/data.js?v=20261221y"></script>
-<script src="assets/photos.js?v=20261221y"></script>
-<script src="assets/amenities.js?v=20261221y"></script>
-<script src="assets/app.js?v=20261221y"></script>
+<script src="assets/fav.js?v=20261221z"></script>
+<script src="assets/data.js?v=20261221z"></script>
+<script src="assets/photos.js?v=20261221z"></script>
+<script src="assets/amenities.js?v=20261221z"></script>
+<script src="assets/listmap.js?v=20261221z"></script>
+<script src="assets/app.js?v=20261221z"></script>
 </body>
 </html>

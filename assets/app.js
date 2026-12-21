@@ -506,6 +506,7 @@
   }
 
   function route() {
+    if (window.AmamiListMap) window.AmamiListMap.close();
     var h = decodeURIComponent(location.hash.replace(/^#/, ''));
     var m = h.match(/^\/stay\/([a-z]+-\d+)\/?$/);
     if (m && BY_ID.has(m[1])) return goDetail(BY_ID.get(m[1]));
@@ -589,6 +590,27 @@
     resetShown();
     renderList();
     toListTop();
+  });
+  // 検索の下の「地図で確認」：奄美大島全体のエリアの場所を地図で見る
+  $('area-guide-btn').addEventListener('click', function () { openAreaGuide(this); });
+  // ［地図］：今の一覧（エリア・キーワードで絞った宿）を地図の上に並べる
+  $('map-btn').addEventListener('click', function () {
+    if (!window.AmamiListMap) return;
+    var where = state.area === 'all' ? 'すべてのエリア' : (SHORT[state.area] || '');
+    var items = lastList.map(function (f) {
+      var p = photoOf(f);
+      return {
+        name: f.name, href: '#/stay/' + f.id, lat: f.lat, lng: f.lng,
+        place: whereText(f), sub: hereDist(f) || null,
+        price: f.priceValue != null ? f.price : null, priceNote: f.priceValue != null ? '／1泊・1名' : null,
+        photo: p ? p.src : null, tel: f.tel
+      };
+    });
+    window.AmamiListMap.open({
+      title: where + 'の宿 ' + items.length + '件',
+      note: '数字は同じ場所にある宿の数です。ピンを押すと、その場所の宿が下に出ます。ピンは住所から割り出した目安の位置です。',
+      items: items, here: state.here ? [state.here.lat, state.here.lng] : null, opener: this, emptyIcon: 'bed'
+    });
   });
   $('ad-close').addEventListener('click', closeAreaGuide);
   $('area-dialog').addEventListener('close', function () {
