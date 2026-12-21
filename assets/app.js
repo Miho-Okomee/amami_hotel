@@ -591,7 +591,7 @@
     renderList();
     toListTop();
   });
-  // 検索の下の「地図で確認」：奄美大島全体のエリアの場所を地図で見る
+  // 検索の下の［エリア地図］：奄美大島全体のエリアの場所を地図で見る
   $('area-guide-btn').addEventListener('click', function () { openAreaGuide(this); });
   // ［地図］：今の一覧（エリア・キーワードで絞った宿）を地図の上に並べる
   $('map-btn').addEventListener('click', function () {

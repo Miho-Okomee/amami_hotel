@@ -882,7 +882,6 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
   .cb-count b { font-size: 17px; }
   .cb-list { order: 3; }
   .cb-inner .sort-status { order: 4; }
-  .cb-long { display: none; }
   .cb-btn.cb-map { padding: 0 12px; }
 }
 /* スマホの多くの幅：ボタンの中の余白を少し詰める */
@@ -1009,7 +1008,7 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 }
 
 
-/* ---------- 宿：エリアの場所（エリアを選ぶ画面の「地図で見る」から開く地図） ---------- */
+/* ---------- 宿：エリア地図（検索の下の［エリア地図］と、エリアを選ぶ画面の「エリア地図を見る」から開く地図） ---------- */
 html.ad-open { overflow: hidden; }
 .area-dialog {
   margin: auto; padding: 0; border: none; border-top: 5px solid var(--c-sea); border-radius: 14px;
@@ -1191,7 +1190,7 @@ html.sheet-open { overflow: hidden; }
   #results .scard .sc-btns .btn.sc-tel { grid-column: auto; }
 }
 
-/* ---------- 宿：検索の下の「地図で確認」（奄美大島全体のエリアの場所を地図で見る） ---------- */
+/* ---------- 宿：検索の下の［エリア地図］（奄美大島全体のエリアの場所を地図で見る） ---------- */
 .fp-head-row { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; margin-top: 14px; }
 .fp-head { font-weight: 700; font-size: 15px; letter-spacing: .03em; color: var(--c-green); line-height: 1.5; }
 .fp-areamap {
