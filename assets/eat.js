@@ -14,7 +14,9 @@
 
   var TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '加計呂麻島' };
   var LINK_LABEL = { official: '公式サイト', instagram: 'Instagram', facebook: 'Facebook', dmo: 'あまみの（DMO）紹介ページ', sw: '奄美せとうち観光協会 紹介ページ', ym: 'まるごと大和村 紹介ページ',
-    mag: 'あまみの WEBマガジンの記事', kk: 'かごしまの旅 紹介ページ', michi: '九州の道の駅 紹介ページ' };
+    mag: 'あまみの WEBマガジンの記事', kk: 'かごしまの旅 紹介ページ', michi: '九州の道の駅 紹介ページ',
+    tabelog: '食べログ 掲載ページ', hotpepper: 'ホットペッパーグルメ 掲載ページ', retty: 'Retty 掲載ページ', gnavi: 'ぐるなび 掲載ページ',
+    city: '奄美市 紹介ページ', tatsugo: '龍郷町 紹介ページ', uken: '宇検村 紹介ページ', hotel: 'ホテルの紹介ページ' };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
   var CARD = window.AmamiCard, NAV = window.AmamiNav;

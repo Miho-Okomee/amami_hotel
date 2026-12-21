@@ -16,7 +16,9 @@
   var SHORT = { naze: '名瀬', kasari: '笠利', tatsugo: '龍郷', uken: '宇検', setouchi: '瀬戸内', sumiyou: '住用', yamato: '大和', rito: '加計呂麻ほか' };
   var TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '瀬戸内町（離島）' };
   var LINK_LABEL = { official: '公式サイト', dmo: 'あまみの（DMO）紹介ページ', yamato: 'まるごと大和村 紹介ページ', booking: 'booking.com',
-    jalan: 'じゃらんnet 掲載ページ', rakuten: '楽天トラベル 掲載ページ', setouchi: '奄美せとうち観光協会 紹介ページ', insta: 'Instagram' };
+    jalan: 'じゃらんnet 掲載ページ', rakuten: '楽天トラベル 掲載ページ', setouchi: '奄美せとうち観光協会 紹介ページ', insta: 'Instagram',
+    fb: 'Facebook', ikyu: '一休.com 掲載ページ', yahoo: 'Yahoo!トラベル 掲載ページ', rurubu: 'るるぶトラベル 掲載ページ', relux: 'Relux 掲載ページ',
+    city: '奄美市 紹介ページ', tatsugo: '龍郷町 紹介ページ', uken: '宇検村 紹介ページ', kk: 'かごしまの旅 紹介ページ' };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
   var SITE = '奄美大島 宿・お店・観光・酒蔵をさがす';
@@ -139,7 +141,7 @@
   function loadAll() { return Promise.all(['eat', 'kanko', 'sake', 'car'].map(function (c) { return loadCat(c).catch(function () {}); })); }
 
   /* ---------- state ---------- */
-  var state = { cat: 'stay', area: 'all', q: '', here: null, genre: 'all', kind: 'all', meal: 'all', tg: { parking: false, wifi: false, breakfast: false, pickup: false } };
+  var state = { cat: 'stay', area: 'all', q: '', here: null, genre: 'all', kind: 'all', meal: 'all', tg: { parking: false, wifi: false, pickup: false } };
   var wantSort = { stay: 'price', eat: 'area', kanko: 'area', sake: 'area', car: 'airport' };
   var sortChosen = false; // 自分で並び方を選んだら、現在地が分かっても勝手に変えない
   var PAGE = 20;
@@ -174,7 +176,7 @@
   }
   function filtered(cat) {
     var list = baseList(cat, queryTerms(), state.area);
-    if (cat === 'stay') ['parking', 'wifi', 'breakfast'].forEach(function (k) { if (state.tg[k]) list = list.filter(function (it) { return it.tg[k]; }); });
+    if (cat === 'stay') ['parking', 'wifi'].forEach(function (k) { if (state.tg[k]) list = list.filter(function (it) { return it.tg[k]; }); });
     if (cat === 'eat' && state.genre !== 'all') list = list.filter(function (it) { return it.genre === state.genre; });
     if (cat === 'eat' && state.meal !== 'all') list = list.filter(function (it) { return it.meal && it.meal[state.meal]; });
     if (cat === 'kanko' && state.kind !== 'all') list = list.filter(function (it) { return state.kind === 'act' ? it.act : !it.act; });
@@ -238,7 +240,7 @@
     var html = chip('sort-btn', 'sort', SORT_SHORT[wantSort[cat] === 'distance' ? 'distance' : s], wantSort[cat] === 'distance', '並び替え：' + SORT_SHORT[s] + '（押すと並び方を選べます）') +
       chip('area-btn', 'pin', state.area === 'all' ? 'エリア' : btnAreaName(cat, state.area), state.area !== 'all', 'エリア：' + (state.area === 'all' ? 'すべて' : areaName(cat, state.area)) + '（押すとエリアを選べます）');
     if (cat === 'stay') {
-      html += toggle('data-tg', 'parking', 'parking', '駐車場', state.tg.parking) + toggle('data-tg', 'wifi', 'wifi', 'Wi-Fi', state.tg.wifi) + toggle('data-tg', 'breakfast', 'cup', '朝食', state.tg.breakfast);
+      html += toggle('data-tg', 'parking', 'parking', '駐車場', state.tg.parking) + toggle('data-tg', 'wifi', 'wifi', 'Wi-Fi', state.tg.wifi);
     } else if (cat === 'eat') {
       html += chip('genre-btn', 'food', state.genre === 'all' ? 'ジャンル' : (GENRE_SHORT[state.genre] || 'ジャンル'), state.genre !== 'all', 'ジャンル：' + (state.genre === 'all' ? 'すべて' : (GENRE_SHORT[state.genre] || '')) + '（押すとジャンルを選べます）');
     } else if (cat === 'kanko') {
@@ -812,7 +814,7 @@
       state.q = String(s.q || ''); $('q').value = state.q;
       CAT_KEYS.forEach(function (c) { if (CATS[c].sorts.indexOf(s.sort[c]) >= 0) wantSort[c] = s.sort[c]; });
       sortChosen = !!s.chosen;
-      ['parking', 'wifi', 'breakfast'].forEach(function (k) { state.tg[k] = !!(s.tg && s.tg[k]); });
+      ['parking', 'wifi'].forEach(function (k) { state.tg[k] = !!(s.tg && s.tg[k]); });
       state.genre = typeof s.genre === 'string' ? s.genre : 'all';
       state.kind = s.kind === 'spot' || s.kind === 'act' ? s.kind : 'all';
       state.meal = s.meal === 'lunch' || s.meal === 'dinner' ? s.meal : 'all';
