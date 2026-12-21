@@ -127,7 +127,7 @@
     for (var i = 0; i < terms.length; i++) if (h.indexOf(terms[i]) === -1 && hk.indexOf(terms[i]) === -1) return false;
     return true;
   }
-  function matchesType(s) { return state.type === 'all' || (state.type === 'act') === isAct(s); }
+  function matchesType(s) { return CARD.kankoKindMatch(s, state.type); }
   function matchesSt(s) { return state.st === 'all' || (state.st === 'done' ? !!stampOf(s) : !s.nostamp && !stampOf(s)); }
   function byIndex(a, b) { return INDEX.get(a.id) - INDEX.get(b.id); }
   function byDistance() { return state.sort === 'distance' && state.here; }
@@ -402,8 +402,7 @@
     var d = byDistance();
     var html = SH.chip('k-sort-btn', 'sort', d ? TEXT.sortDist : TEXT.sortArea, d, TEXT.sort + '：' + (d ? TEXT.sortDistLong : TEXT.sortAreaLong)) +
       SH.chip('k-area-btn', 'pin', state.area === 'all' ? TEXT.area : areaShort(state.area), state.area !== 'all', TEXT.area + '：' + (state.area === 'all' ? TEXT.allAreas : AREA[state.area].label)) +
-      SH.toggle('data-kind', 'spot', 'flag', TEXT.spot, state.type === 'spot') +
-      SH.toggle('data-kind', 'act', 'drop', TEXT.act, state.type === 'act') +
+      SH.chip('k-kind-btn', kindIcon(state.type), state.type === 'all' ? KK.title : CARD.kankoKindLabel(state.type), state.type !== 'all', KK.title + '：' + (state.type === 'all' ? KK.all : CARD.kankoKindLabel(state.type))) +
       SH.chip('k-st-btn', 'stamp', state.st === 'all' ? TEXT.stamp : state.st === 'todo' ? TEXT.stTodo : TEXT.stDone, state.st !== 'all', TEXT.stamp + '：' + (state.st === 'all' ? TEXT.stAll : state.st === 'todo' ? TEXT.stTodo : TEXT.stDone));
     var box = $('s-chips'), ae = document.activeElement, sel = null;
     if (ae && box.contains(ae)) sel = ae.id ? '#' + ae.id : ae.hasAttribute('data-kind') ? '[data-kind="' + ae.getAttribute('data-kind') + '"]' : null;
@@ -418,7 +417,7 @@
   function renderCount(n) {
     var parts = [];
     if (state.area !== 'all') parts.push(AREA[state.area].label);
-    if (state.type !== 'all') parts.push(state.type === 'act' ? TEXT.act : TEXT.spot);
+    if (state.type !== 'all') parts.push(CARD.kankoKindLabel(state.type));
     if (state.st !== 'all') parts.push(state.st === 'todo' ? TEXT.stTodo : TEXT.stDone);
     parts.push(byDistance() ? TEXT.sortDist : TEXT.sortArea);
     $('s-count').innerHTML = '<b>' + n + '</b>' + esc(TEXT.count) + '<span>・' + esc(parts.join('・')) + '</span>';
@@ -707,6 +706,24 @@
     resetShown();
     location.hash = target;
   });
+  // 観光の［種類］：観光スポット7種・体験5種（さがす画面と同じ分け方）
+  var KK = CARD.KANKO_KIND_TEXT;
+  function kindIcon(kind) {
+    var k = CARD.KANKO_KINDS.filter(function (x) { return x.key === kind; })[0];
+    return k ? k.ic : kind === 'act' ? 'backpack' : 'flag';
+  }
+  var kindSheet = SH.make('k-kind-sheet', 'flag', KK.title, 'data-kkind', function (k) {
+    state.type = k; resetShown(); renderList(); scrollToFilters();
+  });
+  function kindRows() {
+    var inAS = function (s) { return matchesSt(s) && (state.area === 'all' || s.area === state.area); };
+    function row(kind, label, ic) { return SH.opt('data-kkind', kind, label, '', countWhere(function (s) { return inAS(s) && CARD.kankoKindMatch(s, kind); }), state.type === kind, ic); }
+    function grp(g, head, allLabel) {
+      return ['<li class="sh-sec" role="presentation">' + esc(head) + '</li>', row(g, allLabel, g === 'act' ? 'backpack' : 'flag')]
+        .concat(CARD.KANKO_KINDS.filter(function (k) { return k.grp === g; }).map(function (k) { return row(k.key, k.label, k.ic); }));
+    }
+    return [row('all', KK.all, '')].concat(grp('spot', KK.spot, KK.spotAll), grp('act', KK.act, KK.actAll)).join('');
+  }
   var stSheet = SH.make('k-st-sheet', 'stamp', TEXT.stamp, 'data-st', function (k) {
     state.st = k; resetShown(); renderList(); scrollToFilters();
   });
@@ -725,6 +742,7 @@
           return SH.opt('data-area', a.key, a.label, a.town, countWhere(function (s) { return s.area === a.key && inType(s); }), state.area === a.key);
         }).join(''), b);
     }
+    if (b.id === 'k-kind-btn') return kindSheet.open(kindRows(), b);
     if (b.id === 'k-st-btn') {
       var inAT = function (s) { return matchesType(s) && (state.area === 'all' || s.area === state.area); };
       return stSheet.open(SH.opt('data-st', 'all', TEXT.stAll, '', countWhere(inAT), state.st === 'all') +

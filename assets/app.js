@@ -179,7 +179,7 @@
     if (cat === 'stay') ['parking', 'wifi'].forEach(function (k) { if (state.tg[k]) list = list.filter(function (it) { return it.tg[k]; }); });
     if (cat === 'eat' && state.genre !== 'all') list = list.filter(function (it) { return it.genre === state.genre; });
     if (cat === 'eat' && state.meal !== 'all') list = list.filter(function (it) { return it.meal && it.meal[state.meal]; });
-    if (cat === 'kanko' && state.kind !== 'all') list = list.filter(function (it) { return state.kind === 'act' ? it.act : !it.act; });
+    if (cat === 'kanko' && state.kind !== 'all') list = list.filter(function (it) { return CARD.kankoKindMatch(it, state.kind); });
     if (cat === 'car' && state.tg.pickup) list = list.filter(function (it) { return it.tg.pickup; });
     return list;
   }
@@ -244,7 +244,7 @@
     } else if (cat === 'eat') {
       html += chip('genre-btn', 'food', state.genre === 'all' ? 'ジャンル' : (GENRE_SHORT[state.genre] || 'ジャンル'), state.genre !== 'all', 'ジャンル：' + (state.genre === 'all' ? 'すべて' : (GENRE_SHORT[state.genre] || '')) + '（押すとジャンルを選べます）');
     } else if (cat === 'kanko') {
-      html += toggle('data-kind', 'spot', 'flag', '観光スポット', state.kind === 'spot') + toggle('data-kind', 'act', 'drop', '体験', state.kind === 'act');
+      html += chip('kind-btn', kindIcon(state.kind), state.kind === 'all' ? KK_TEXT.title : CARD.kankoKindLabel(state.kind), state.kind !== 'all', KK_TEXT.title + '：' + (state.kind === 'all' ? KK_TEXT.all : CARD.kankoKindLabel(state.kind)) + '（押すと種類を選べます）');
     } else if (cat === 'car') {
       html += toggle('data-tg', 'pickup', 'plane', '空港送迎', state.tg.pickup);
     }
@@ -282,6 +282,7 @@
   function renderCount(n) {
     var cat = state.cat, parts = [];
     if (mealMode()) parts.push(MEAL_TEXT[state.meal]);
+    if (cat === 'kanko' && state.kind !== 'all') parts.push(CARD.kankoKindLabel(state.kind));
     if (state.area !== 'all') parts.push(areaName(cat, state.area));
     parts.push(SORT_LONG[sortOf(cat)].replace(/（.*）/, ''));
     $('s-count').innerHTML = '<b>' + n + '</b>件<span>・' + esc(parts.join('・')) + '</span>';
@@ -580,6 +581,24 @@
     })).join('');
   }
 
+  // 観光の［種類］：観光スポット7種・体験5種（見出しで分ける）
+  var KK_TEXT = CARD.KANKO_KIND_TEXT;
+  function kindIcon(kind) {
+    var k = CARD.KANKO_KINDS.filter(function (x) { return x.key === kind; })[0];
+    return k ? k.ic : kind === 'act' ? 'backpack' : 'flag';
+  }
+  function renderKindSheet() {
+    var all = baseList('kanko', queryTerms(), state.area);
+    function n(kind) { return all.filter(function (it) { return CARD.kankoKindMatch(it, kind); }).length; }
+    function row(kind, label, ic) { return opt('data-kkind', kind, label, '', n(kind), state.kind === kind, ic); }
+    function grp(g, allKey, allLabel, head) {
+      return ['<li class="sh-sec" role="presentation">' + esc(head) + '</li>', row(allKey, allLabel, g === 'act' ? 'backpack' : 'flag')]
+        .concat(CARD.KANKO_KINDS.filter(function (k) { return k.grp === g; }).map(function (k) { return row(k.key, k.label, k.ic); }));
+    }
+    $('ks-list').innerHTML = [row('all', KK_TEXT.all, '')]
+      .concat(grp('spot', 'spot', KK_TEXT.spotAll, KK_TEXT.spot), grp('act', 'act', KK_TEXT.actAll, KK_TEXT.act)).join('');
+  }
+
   /* ---------- router ---------- */
   function show(which) {
     $('view-list').hidden = which !== 'list';
@@ -688,6 +707,7 @@
     if (b.id === 'sort-btn') { renderSortSheet(); return openSheet($('sort-sheet'), b); }
     if (b.id === 'area-btn') { renderAreaSheet(); return openSheet($('area-sheet'), b); }
     if (b.id === 'genre-btn') { renderGenreSheet(); return openSheet($('genre-sheet'), b); }
+    if (b.id === 'kind-btn') { renderKindSheet(); return openSheet($('kind-sheet'), b); }
     var k = b.getAttribute('data-tg');
     if (k) { state.tg[k] = !state.tg[k]; }
     var kd = b.getAttribute('data-kind');
@@ -738,6 +758,15 @@
     if (v === 'distance') { if (state.here) { wantSort[state.cat] = 'distance'; resetShown(); renderList(); toListTop(); return; } return useHere(false); }
     wantSort[state.cat] = v;
     sortStatus('');
+    resetShown();
+    renderList();
+    toListTop();
+  });
+  $('ks-list').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-kkind]');
+    if (!b) return;
+    state.kind = b.getAttribute('data-kkind');
+    closeSheet($('kind-sheet'));
     resetShown();
     renderList();
     toListTop();
@@ -817,7 +846,7 @@
       sortChosen = !!s.chosen;
       ['parking', 'wifi'].forEach(function (k) { state.tg[k] = !!(s.tg && s.tg[k]); });
       state.genre = typeof s.genre === 'string' ? s.genre : 'all';
-      state.kind = s.kind === 'spot' || s.kind === 'act' ? s.kind : 'all';
+      state.kind = typeof s.kind === 'string' && (s.kind === 'spot' || s.kind === 'act' || CARD.kankoKindLabel(s.kind)) ? s.kind : 'all';
       state.meal = s.meal === 'lunch' || s.meal === 'dinner' ? s.meal : 'all';
       return s;
     } catch (e) { return null; }

@@ -123,6 +123,44 @@
     return items;
   }
 
+  // 観光の［種類］：観光スポット7種・体験5種（自然体験は s.acts で 海あそび・カヌー・夜の生き物ガイド に振り分け）
+  var KANKO_KINDS = [
+    { key: 'sea', grp: 'spot', label: '海・ビーチ', ic: 'waves', cats: ['beach'] },
+    { key: 'view', grp: 'spot', label: '絶景・展望台・岬', ic: 'mountain', cats: ['viewpoint', 'cape'] },
+    { key: 'green', grp: 'spot', label: '森・滝', ic: 'trees', cats: ['forest', 'waterfall'] },
+    { key: 'history', grp: 'spot', label: '歴史・史跡', ic: 'scroll', cats: ['history'] },
+    { key: 'museum', grp: 'spot', label: '博物館・美術館', ic: 'landmark', cats: ['museum'] },
+    { key: 'village', grp: 'spot', label: '集落・並木', ic: 'houses', cats: ['village'] },
+    { key: 'park', grp: 'spot', label: '公園', ic: 'palm', cats: ['park'] },
+    { key: 'marine', grp: 'act', label: 'ダイビング・シュノーケル・海あそび', ic: 'fish2', acts: 'marine' },
+    { key: 'canoe', grp: 'act', label: 'カヌー・マングローブ', ic: 'boat', acts: 'canoe' },
+    { key: 'night', grp: 'act', label: '森・夜の生き物ガイド', ic: 'moon', acts: 'night' },
+    { key: 'dye', grp: 'act', label: '染め・織り', ic: 'drop', cats: ['dye'] },
+    { key: 'retreat', grp: 'act', label: 'リトリート', ic: 'lotus', cats: ['retreat'] }
+  ];
+  var KANKO_KIND_TEXT = { title: '種類', all: 'すべての種類', spot: '観光スポット', spotAll: '観光スポットすべて', act: '体験', actAll: '体験すべて' };
+  function kankoKinds(s) {
+    return KANKO_KINDS.filter(function (k) {
+      return k.cats ? k.cats.indexOf(s.cat) >= 0 : (s.acts || []).indexOf(k.acts) >= 0;
+    }).map(function (k) { return k.key; });
+  }
+  function kankoIsAct(s) { return s.cat === 'dye' || s.cat === 'retreat' || s.cat === 'nature'; }
+  // kind: 'all' | 'spot' | 'act' | 種類のkey。x は観光データ（s）でも、さがす画面の項目（it）でもよい
+  function kankoKindMatch(x, kind) {
+    if (!kind || kind === 'all') return true;
+    var act = x.cat === 'kanko' ? x.act : kankoIsAct(x);
+    if (kind === 'spot') return !act;
+    if (kind === 'act') return act;
+    var ks = x.cat === 'kanko' ? x.kinds : kankoKinds(x);
+    return ks.indexOf(kind) >= 0;
+  }
+  function kankoKindLabel(kind) {
+    if (kind === 'spot') return KANKO_KIND_TEXT.spot;
+    if (kind === 'act') return KANKO_KIND_TEXT.act;
+    var k = KANKO_KINDS.filter(function (x) { return x.key === kind; })[0];
+    return k ? k.label : '';
+  }
+
   // 観光
   function buildKanko() {
     var K = window.KANKO_DATA, P = window.KANKO_PHOTOS || {}, KA = {};
@@ -133,7 +171,7 @@
       var p = okPhoto(P[s.id]), c = K.cats[s.cat] || { label: '' };
       var info = s.fee && s.fee.length <= 14 ? s.fee : s.hours ? clip(s.hours, 26) : s.fee ? clip(s.fee, 26) : '';
       return {
-        cat: 'kanko', id: s.id, name: s.name, area: s.area, lat: s.lat, lng: s.lng, ord: i, act: isAct(s),
+        cat: 'kanko', id: s.id, name: s.name, area: s.area, lat: s.lat, lng: s.lng, ord: i, act: isAct(s), kinds: kankoKinds(s),
         block: s.geoLevel ? s.geoLevel !== 'village' : !s.addrNote, addrQ: s.name + ' ' + (s.addr || s.place || ''), tel: s.tel,
         place: s.area === 'rito' ? '加計呂麻島' : SHORT[s.area], ph: s.area === 'rito' ? '加計呂麻' : SHORT[s.area],
         sub: '<p class="rc-sub"><span class="rc-tag' + (isAct(s) ? ' is-act' : '') + '">' + esc(c.label) + '</span>' +
@@ -141,7 +179,7 @@
           (info ? '<span class="rc-hours">' + icon(s.fee && s.fee.length <= 14 ? 'yen' : 'clock') + '<span>' + esc(info) + '</span></span>' : '') + '</p>',
         photo: p ? { src: p.src, credit: p.artist ? p.artist + '／' + (p.license || '') : (p.via || '公式サイト') + 'より' } : null,
         href: 'kanko.html#/spot/' + s.id, mapSub: [c.label, s.place].filter(Boolean).join('・'),
-        hay: norm([s.name, s.kana, s.yomi, s.place, s.addr, s.tel, c.label, typeLabel(s), KA[s.area] && KA[s.area].label, SHORT[s.area], s.kw, s.catch, s.memo, '観光'].join(' '))
+        hay: norm([s.name, s.kana, s.yomi, s.place, s.addr, s.tel, c.label, typeLabel(s), kankoKinds(s).map(kankoKindLabel).join(' '), KA[s.area] && KA[s.area].label, SHORT[s.area], s.kw, s.catch, s.memo, '観光'].join(' '))
       };
     });
     if (FAV) FAV.register('kanko', function (id) {
@@ -224,6 +262,7 @@
     build: { eat: buildEat, kanko: buildKanko, sake: buildSake, car: buildCar },
     CAR_TEXT: CAR_TEXT, CAR_TAB: CAR_TAB, carKind: carKind,
     MEAL_TEXT: MEAL_TEXT,
-    GENRE_SHORT: GENRE_SHORT
+    GENRE_SHORT: GENRE_SHORT,
+    KANKO_KINDS: KANKO_KINDS, KANKO_KIND_TEXT: KANKO_KIND_TEXT, kankoKinds: kankoKinds, kankoKindMatch: kankoKindMatch, kankoKindLabel: kankoKindLabel
   };
 })();
