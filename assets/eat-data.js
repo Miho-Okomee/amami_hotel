@@ -1,5 +1,5 @@
 /* 奄美大島 飲食店データ（2026年12月20日調査）
-   出典：あまみの（奄美大島DMO・WEBマガジン）／奄美せとうち観光協会／まるごと大和村／鹿児島県「かごしま食の健康応援店」「和牛日本一鹿児島応援店」／かごしまの旅／九州の道の駅
+   出典：お店の公式サイト・公式SNS／食べログ／ホットペッパーグルメ／奄美せとうち観光協会／まるごと大和村／鹿児島県「かごしま食の健康応援店」「和牛日本一鹿児島応援店」／かごしまの旅／九州の道の駅
    meal：ランチ（lunch）・夜ご飯（dinner）に営業している時間。片方だけのお店は片方だけ、同じ時間なら昼から夜まで通し。meal がないお店は営業時間が分からないお店
    名瀬の居酒屋（naze-46〜）：2026年12月に追加。候補は鹿児島県「飲食店第三者認証」の認証店一覧（2023年5月時点）と飲食店の掲載サイトから集め、2025〜2026年に営業している様子を2か所以上で確かめたお店だけを載せる（店名・住所・電話・営業時間などの事実のみ。文章・写真は使わない）
    名瀬の居酒屋（naze-74〜）：2026年12月に追加。食べログの奄美市の居酒屋一覧（名瀬120件）のうち、まだ載っていなかったお店。各店のページで閉店・移転・休業の印がないことを確かめ、店名・住所・電話・営業時間・定休日の事実だけを載せる（src: tabelog。文章・写真は使わない）
@@ -81,10 +81,6 @@ window.EAT_DATA = {
   }
  ],
  "sources": {
-  "dmo": {
-   "name": "あまみの（奄美大島DMO）",
-   "url": "https://www.amami-tourism.org/gourmet/"
-  },
   "sw": {
    "name": "奄美せとうち観光協会",
    "url": "https://www.setouchi-welcome.com/eat"
@@ -100,10 +96,6 @@ window.EAT_DATA = {
   "wagyu": {
    "name": "鹿児島県「和牛日本一鹿児島応援店」大島地域",
    "url": "https://www.pref.kagoshima.jp/ag07/wagyu-o.html"
-  },
-  "mag": {
-   "name": "あまみの（奄美大島DMO）WEBマガジン",
-   "url": "https://www.amami-tourism.org/magazine/"
   },
   "kk": {
    "name": "鹿児島県観光サイト かごしまの旅",
@@ -124,6 +116,17 @@ window.EAT_DATA = {
   "tabelog": {
    "name": "食べログ（奄美市・龍郷町・大和村・宇検村・瀬戸内町のお店の一覧と各店のページ。2026年12月に確認）",
    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/rstLst/"
+  },
+  "hotpepper": {
+   "name": "ホットペッパーグルメ",
+   "url": "https://www.hotpepper.jp/"
+  },
+  "own": {
+   "name": "お店の公式サイト・公式SNS"
+  },
+  "pubassoc": {
+   "name": "鹿児島県社交飲食業生活衛生同業組合",
+   "url": "https://www.kagoshima-pub.or.jp/"
   }
  },
  "facilities": [
@@ -138,23 +141,27 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町2-1 1階",
    "addrNote": null,
    "tel": "090-4274-2894",
-   "hours": "日~木17:00~23:00/金、土17:00~24:00",
-   "holiday": "不定休",
+   "hours": "月・水・木・日 17:00〜23:00／金・土 17:00〜翌0:00",
+   "holiday": "火曜",
    "meal": {
-    "dinner": "17:00〜23:00（金・土は24:00まで）"
+    "dinner": "17:00〜23:00（金・土は翌0:00まで）"
    },
    "price": null,
    "kw": "魚",
    "url": "https://www.instagram.com/roots_naze/",
    "linkType": "instagram",
    "src": [
-    "dmo"
+    "hotpepper"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/25236/",
-   "asOf": null,
+   "srcPage": "https://www.hotpepper.jp/strJ004723519/",
+   "asOf": "2026年12月",
    "lat": 28.381483,
    "lng": 129.49379,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "ホットペッパーグルメ",
+    "url": "https://www.hotpepper.jp/strJ004723519/"
+   }
   },
   {
    "id": "naze-2",
@@ -177,9 +184,9 @@ window.EAT_DATA = {
    "url": "https://www.instagram.com/amami_dining_harukaze_41/",
    "linkType": "instagram",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/25213/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46019407/",
    "asOf": null,
    "lat": 28.380548,
    "lng": 129.490997,
@@ -203,12 +210,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "魚",
-   "url": "https://www.amami-tourism.org/gourmet/24915/",
-   "linkType": "dmo",
+   "url": "https://nominchusuisan.owst.jp/",
+   "linkType": "official",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/24915/",
+   "srcPage": "https://nominchusuisan.owst.jp/",
    "asOf": null,
    "lat": 28.379324,
    "lng": 129.492218,
@@ -232,12 +239,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "黒糖焼酎 焼酎 魚 黒糖",
-   "url": "https://www.instagram.com/nominchusuisan/?hl=ja",
-   "linkType": "instagram",
+   "url": "https://www.hotpepper.jp/strJ001295333/",
+   "linkType": "hotpepper",
    "src": [
-    "dmo"
+    "hotpepper"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/24901/",
+   "srcPage": "https://www.hotpepper.jp/strJ001295333/",
    "asOf": null,
    "lat": 28.382769,
    "lng": 129.49295,
@@ -262,12 +269,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://www.amami-tourism.org/gourmet/23786/",
-   "linkType": "dmo",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012656/",
+   "linkType": "tabelog",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/23786/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46012656/",
    "asOf": null,
    "lat": 28.398199,
    "lng": 129.468658,
@@ -291,12 +298,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://www.amami-tourism.org/gourmet/23406/",
-   "linkType": "dmo",
+   "url": "https://www.instagram.com/sandeatme/",
+   "linkType": "instagram",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/23406/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017563/",
    "asOf": null,
    "lat": 28.377682,
    "lng": 129.493408,
@@ -320,12 +327,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://www.amami-tourism.org/gourmet/23404/",
-   "linkType": "dmo",
+   "url": "https://cheesecake-nico.com/",
+   "linkType": "official",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/23404/",
+   "srcPage": "https://cheesecake-nico.com/",
    "asOf": null,
    "lat": 28.378939,
    "lng": 129.494629,
@@ -350,12 +357,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://www.amami-tourism.org/gourmet/23403/",
-   "linkType": "dmo",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018686/",
+   "linkType": "tabelog",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/23403/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018686/",
    "asOf": null,
    "lat": 28.37812,
    "lng": 129.496277,
@@ -379,12 +386,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://www.amami-tourism.org/gourmet/23401/",
-   "linkType": "dmo",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017332/",
+   "linkType": "tabelog",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/23401/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017332/",
    "asOf": null,
    "lat": 28.377382,
    "lng": 129.49588,
@@ -397,27 +404,31 @@ window.EAT_DATA = {
    "name": "居酒屋 脇田丸",
    "genre": "izakaya",
    "island": null,
-   "addr": "名瀬有屋町17-8",
-   "fullAddr": "鹿児島県奄美市名瀬有屋町17-8",
+   "addr": "名瀬金久町3-11-1",
+   "fullAddr": "鹿児島県奄美市名瀬金久町3-11-1",
    "addrNote": null,
    "tel": "0997-52-5008",
    "hours": "17:00~24:00",
-   "holiday": "無休",
+   "holiday": "不定休",
    "meal": {
     "dinner": "17:00〜24:00"
    },
    "price": null,
    "kw": "魚",
-   "url": "https://www.amami-tourism.org/gourmet/19328/",
-   "linkType": "dmo",
+   "url": "https://www.hotpepper.jp/strJ000971530/",
+   "linkType": "hotpepper",
    "src": [
-    "dmo"
+    "hotpepper"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19328/",
-   "asOf": null,
-   "lat": 28.393419,
-   "lng": 129.529327,
-   "geoLevel": "block"
+   "srcPage": "https://www.hotpepper.jp/strJ000971530/",
+   "asOf": "2026年12月",
+   "lat": 28.380617,
+   "lng": 129.492264,
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "ホットペッパーグルメ",
+    "url": "https://www.hotpepper.jp/strJ000971530/"
+   }
   },
   {
    "id": "naze-11",
@@ -430,24 +441,27 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬港町1-2",
    "addrNote": null,
    "tel": "0997-58-8100",
-   "hours": "11:30~22:30(FOOD&BEER) 9:00~17:00(コワーク)",
-   "holiday": "不定休",
+   "hours": "15:00〜22:00",
+   "holiday": "水曜",
    "meal": {
-    "lunch": "11:30〜22:30",
-    "dinner": "11:30〜22:30"
+    "dinner": "15:00〜22:00"
    },
    "price": null,
    "kw": null,
    "url": "https://amamibrewpub.jp/",
    "linkType": "official",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19322/",
-   "asOf": null,
+   "srcPage": "https://amamibrewpub.jp/",
+   "asOf": "2026年12月",
    "lat": 28.380859,
    "lng": 129.494232,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "お店の公式サイト",
+    "url": "https://amamibrewpub.jp/"
+   }
   },
   {
    "id": "naze-12",
@@ -456,10 +470,10 @@ window.EAT_DATA = {
    "name": "夢来夢来 むくむく",
    "genre": "bakery",
    "island": null,
-   "addr": "名瀬西仲勝314番地6",
-   "fullAddr": "鹿児島県奄美市名瀬西仲勝314番地6",
+   "addr": "名瀬小浜町24-8",
+   "fullAddr": "鹿児島県奄美市名瀬小浜町24-8",
    "addrNote": null,
-   "tel": "0997-69-3055",
+   "tel": "0997-69-3005",
    "hours": "9:00~18:30",
    "holiday": "日曜・祝日",
    "meal": {
@@ -470,13 +484,17 @@ window.EAT_DATA = {
    "url": "https://mukumuku.sankansya.com/",
    "linkType": "official",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19320/",
-   "asOf": null,
-   "lat": 28.319143,
-   "lng": 129.509766,
-   "geoLevel": "village"
+   "srcPage": "https://mukumuku.sankansya.com/",
+   "asOf": "2026年12月",
+   "lat": 28.385834,
+   "lng": 129.501495,
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "お店の公式サイト",
+    "url": "https://mukumuku.sankansya.com/"
+   }
   },
   {
    "id": "naze-13",
@@ -496,12 +514,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "ジェラート",
-   "url": "https://www.amami-tourism.org/gourmet/19318/",
-   "linkType": "dmo",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007733/",
+   "linkType": "tabelog",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19318/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46007733/",
    "asOf": null,
    "lat": 28.380295,
    "lng": 129.495026,
@@ -525,12 +543,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "島料理 黒糖焼酎 焼酎 島唄 黒糖",
-   "url": "https://www.amami-tourism.org/gourmet/19314/",
-   "linkType": "dmo",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002563/",
+   "linkType": "tabelog",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19314/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46002563/",
    "asOf": null,
    "lat": 28.380894,
    "lng": 129.491684,
@@ -557,9 +575,9 @@ window.EAT_DATA = {
    "url": "https://www.muchakana.com/",
    "linkType": "official",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19312/",
+   "srcPage": "https://www.muchakana.com/",
    "asOf": null,
    "lat": 28.3811,
    "lng": 129.49205,
@@ -583,12 +601,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "鶏飯 ラーメン 焼鳥 島料理 郷土料理 地鶏 丼 鶏飯 けいはん",
-   "url": "https://www.amami-tourism.org/gourmet/19307/",
-   "linkType": "dmo",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002383/",
+   "linkType": "tabelog",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19307/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46002383/",
    "asOf": null,
    "lat": 28.38031,
    "lng": 129.494476,
@@ -616,9 +634,9 @@ window.EAT_DATA = {
    "url": "http://www.torishin.co.jp",
    "linkType": "official",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19305/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000136/",
    "asOf": null,
    "lat": 28.37833,
    "lng": 129.497269,
@@ -1231,24 +1249,28 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬柳町9-13",
    "addrNote": null,
    "tel": "0997-52-0618",
-   "hours": "11:00～14:00、17:00～21:00",
+   "hours": "11:00〜14:00、17:00〜20:30",
    "holiday": "日曜",
    "meal": {
     "lunch": "11:00〜14:00",
-    "dinner": "17:00〜21:00"
+    "dinner": "17:00〜20:30"
    },
    "price": null,
    "kw": "うなぎ 鰻",
-   "url": "https://www.amami-tourism.org/magazine/5540/",
-   "linkType": "mag",
+   "url": "https://sanshoutei.com/",
+   "linkType": "official",
    "src": [
-    "mag"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/5540/",
-   "asOf": "2017年5月",
+   "srcPage": "https://sanshoutei.com/",
+   "asOf": "2026年12月",
    "lat": 28.379732,
    "lng": 129.490723,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "お店の公式サイト",
+    "url": "https://sanshoutei.com/"
+   }
   },
   {
    "id": "naze-38",
@@ -1268,12 +1290,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "島料理 創作料理 島食材",
-   "url": "https://www.amami-tourism.org/magazine/5059/",
-   "linkType": "mag",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000860/",
+   "linkType": "tabelog",
    "src": [
-    "mag"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/5059/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000860/",
    "asOf": "2017年3月",
    "lat": 28.380474,
    "lng": 129.49321,
@@ -1297,12 +1319,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "コーヒー 喫茶",
-   "url": "https://www.amami-tourism.org/magazine/12923/",
-   "linkType": "mag",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004560/",
+   "linkType": "tabelog",
    "src": [
-    "mag"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/12923/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004560/",
    "asOf": "2019年4月",
    "lat": 28.380894,
    "lng": 129.491684,
@@ -1319,23 +1341,27 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町4-11",
    "addrNote": null,
    "tel": "0997-53-6167",
-   "hours": "17:30～23:30（ラストオーダー）",
-   "holiday": "日曜日",
+   "hours": "17:30〜23:00（料理L.O.22:30）",
+   "holiday": "日曜",
    "meal": {
-    "dinner": "17:30〜23:30"
+    "dinner": "17:30〜23:00"
    },
    "price": null,
    "kw": "島料理 郷土料理 黒糖焼酎",
-   "url": "https://www.amami-izakaya-wakadaishou.com/",
+   "url": "https://wakadaisyo.owst.jp/",
    "linkType": "official",
    "src": [
-    "mag"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/12875/",
-   "asOf": "2019年4月",
+   "srcPage": "https://wakadaisyo.owst.jp/",
+   "asOf": "2026年12月",
    "lat": 28.3811,
    "lng": 129.49205,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "お店の公式サイト",
+    "url": "https://wakadaisyo.owst.jp/"
+   }
   },
   {
    "id": "naze-41",
@@ -1355,12 +1381,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "お好み焼き",
-   "url": "https://www.amami-tourism.org/magazine/10143/",
-   "linkType": "mag",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016073/",
+   "linkType": "tabelog",
    "src": [
-    "mag"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/10143/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016073/",
    "asOf": "2018年11月",
    "lat": 28.380226,
    "lng": 129.492889,
@@ -1384,12 +1410,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "郷土料理 島唄",
-   "url": "https://www.amami-tourism.org/magazine/5223/",
-   "linkType": "mag",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000825/",
+   "linkType": "tabelog",
    "src": [
-    "mag"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/5223/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000825/",
    "asOf": "2017年4月",
    "lat": 28.377195,
    "lng": 129.495422,
@@ -1413,12 +1439,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "郷土料理",
-   "url": "https://www.amami-tourism.org/magazine/1194/",
-   "linkType": "mag",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000139/",
+   "linkType": "tabelog",
    "src": [
-    "mag"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/1194/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000139/",
    "asOf": "2016年3月",
    "lat": 28.379948,
    "lng": 129.489807,
@@ -1434,24 +1460,28 @@ window.EAT_DATA = {
    "addr": "名瀬金久町16-6",
    "fullAddr": "鹿児島県奄美市名瀬金久町16-6",
    "addrNote": null,
-   "tel": "070-5817-0493",
-   "hours": "18:00〜深夜",
-   "holiday": "不定休（行く前に電話での確認がおすすめ）",
+   "tel": "0997-58-8618",
+   "hours": "18:00〜23:00",
+   "holiday": "日曜（月曜が祝日なら営業。イベント出店で休むこともあり）",
    "meal": {
-    "dinner": "18:00〜深夜"
+    "dinner": "18:00〜23:00"
    },
    "price": null,
    "kw": "黒豚 島豚 洋食",
-   "url": "https://www.amami-tourism.org/magazine/1030/",
-   "linkType": "mag",
+   "url": "https://www.hotpepper.jp/strJ003916418/",
+   "linkType": "hotpepper",
    "src": [
-    "mag"
+    "hotpepper"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/1030/",
-   "asOf": "2016年3月",
+   "srcPage": "https://www.hotpepper.jp/strJ003916418/",
+   "asOf": "2026年12月",
    "lat": 28.379616,
    "lng": 129.491608,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "ホットペッパーグルメ",
+    "url": "https://www.hotpepper.jp/strJ003916418/"
+   }
   },
   {
    "id": "naze-45",
@@ -1475,9 +1505,9 @@ window.EAT_DATA = {
    "url": "https://www.instagram.com/durgadining/",
    "linkType": "instagram",
    "src": [
-    "mag"
+    "pubassoc"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/14253/",
+   "srcPage": "https://www.kagoshima-pub.or.jp/kumiai-member/%e3%83%89%e3%82%a5%e3%83%ab%e3%82%ac%e3%83%80%e3%82%a4%e3%83%8b%e3%83%b3%e3%82%b0/",
    "asOf": "2020年3月",
    "lat": 28.378939,
    "lng": 129.494629,
@@ -1504,9 +1534,9 @@ window.EAT_DATA = {
    "url": "http://tsumugian.amamisp.net/",
    "linkType": "official",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19324/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018313/",
    "asOf": null,
    "lat": 28.304489,
    "lng": 129.442673,
@@ -1562,9 +1592,9 @@ window.EAT_DATA = {
    "url": "https://mangroveamami.com/",
    "linkType": "official",
    "src": [
-    "mag"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/11146/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46008364/",
    "asOf": "2019年1月",
    "lat": 28.238171,
    "lng": 129.372742,
@@ -1589,12 +1619,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "ランチ",
-   "url": "https://www.amami-tourism.org/magazine/4838/",
-   "linkType": "mag",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014148/",
+   "linkType": "tabelog",
    "src": [
-    "mag"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/4838/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46014148/",
    "asOf": "2017年3月",
    "lat": 28.266092,
    "lng": 129.40535,
@@ -1611,24 +1641,28 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町大字用安1246−1",
    "addrNote": null,
    "tel": "0997-63-1178",
-   "hours": "11:00~20:00",
+   "hours": "11:00〜21:00（L.O.20:00）",
    "holiday": "年中無休",
    "meal": {
-    "lunch": "11:00〜20:00",
-    "dinner": "11:00〜20:00"
+    "lunch": "11:00〜21:00（L.O.20:00）",
+    "dinner": "11:00〜21:00（L.O.20:00）"
    },
    "price": null,
    "kw": null,
-   "url": "https://www.amami-tourism.org/gourmet/23780/",
-   "linkType": "dmo",
+   "url": "http://basyayama-mura.com/restaurant",
+   "linkType": "official",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/23780/",
-   "asOf": null,
+   "srcPage": "http://basyayama-mura.com/restaurant",
+   "asOf": "2026年12月",
    "lat": 28.405819,
    "lng": 129.649109,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "hoursSrc": {
+    "name": "お店の公式サイト",
+    "url": "http://basyayama-mura.com/restaurant"
+   }
   },
   {
    "id": "kasari-2",
@@ -1651,9 +1685,9 @@ window.EAT_DATA = {
    "url": "https://www.instagram.com/amami.sunnyside.cafe/",
    "linkType": "instagram",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/20640/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017539/",
    "asOf": null,
    "lat": 28.444433,
    "lng": 129.673874,
@@ -1677,12 +1711,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "鶏飯 郷土料理 鶏飯 けいはん",
-   "url": "https://minatoya.amamin.jp/",
+   "url": "https://minatoya-amami.netlify.app/",
    "linkType": "official",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19303/",
+   "srcPage": "https://minatoya-amami.netlify.app/",
    "asOf": null,
    "lat": 28.463863,
    "lng": 129.677979,
@@ -1838,12 +1872,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "バニラ スイーツ カフェ",
-   "url": "https://www.amami-tourism.org/magazine/24430/",
-   "linkType": "mag",
+   "url": "https://www.instagram.com/vanilla_farm_cafe_polepole/",
+   "linkType": "instagram",
    "src": [
-    "mag"
+    "hotpepper"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/24430/",
+   "srcPage": "https://www.hotpepper.jp/strJ004470149/",
    "asOf": "2026年3月",
    "lat": 28.430063,
    "lng": 129.70314,
@@ -1867,12 +1901,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "パン",
-   "url": "https://ameblo.jp/hareru-bakery/",
+   "url": "https://hareru-amami.com/",
    "linkType": "official",
    "src": [
-    "mag"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/3297/",
+   "srcPage": "https://hareru-amami.com/",
    "asOf": "2016年8月",
    "lat": 28.405819,
    "lng": 129.649109,
@@ -1899,9 +1933,9 @@ window.EAT_DATA = {
    "url": "https://yamadacoffee.net/",
    "linkType": "official",
    "src": [
-    "mag"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/5438/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017490/",
    "asOf": "2017年5月",
    "lat": 28.430063,
    "lng": 129.70314,
@@ -1928,9 +1962,9 @@ window.EAT_DATA = {
    "url": "https://maedaya.work/shop/kasari/",
    "linkType": "official",
    "src": [
-    "mag"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/4954/",
+   "srcPage": "https://maedaya.work/shop/kasari/",
    "asOf": "2017年3月",
    "lat": 28.455927,
    "lng": 129.709244,
@@ -1957,9 +1991,9 @@ window.EAT_DATA = {
    "url": "https://kyoraumi.com/pages/kasari",
    "linkType": "official",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19316/",
+   "srcPage": "https://kyoraumi.com/pages/kasari",
    "asOf": null,
    "lat": 28.405819,
    "lng": 129.649109,
@@ -1983,12 +2017,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://www.amami-tourism.org/gourmet/23781/",
-   "linkType": "dmo",
+   "url": "https://hamatidorikan.studio.site/",
+   "linkType": "official",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/23781/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46005044/",
    "asOf": null,
    "lat": 28.411707,
    "lng": 129.594055,
@@ -2015,9 +2049,9 @@ window.EAT_DATA = {
    "url": "https://www.instagram.com/tatsugohyosha_dory/",
    "linkType": "instagram",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/20630/",
+   "srcPage": "https://www.instagram.com/tatsugohyosha_dory/",
    "asOf": null,
    "lat": 28.416618,
    "lng": 129.590195,
@@ -2030,12 +2064,12 @@ window.EAT_DATA = {
    "name": "あらば食堂",
    "genre": "kyodo",
    "island": null,
-   "addr": "秋名1767-1",
-   "fullAddr": "鹿児島県大島郡龍郷町秋名1767-1",
+   "addr": "幾里423",
+   "fullAddr": "鹿児島県大島郡龍郷町幾里423",
    "addrNote": null,
    "tel": "0997-58-8842",
-   "hours": "11:30~14:00(L.O.13:30 ) カフェ14:00~17:30",
-   "holiday": "水、木曜日",
+   "hours": "ランチ 11:30〜14:00／カフェ 14:00〜17:00",
+   "holiday": "木曜（日曜・祝日は不定休）",
    "meal": {
     "lunch": "11:30〜14:00"
    },
@@ -2044,13 +2078,17 @@ window.EAT_DATA = {
    "url": "https://yado.e-akina.com/shima-syoku/",
    "linkType": "official",
    "src": [
-    "dmo"
+    "own"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19326/",
-   "asOf": null,
-   "lat": 28.447042,
-   "lng": 129.558365,
-   "geoLevel": "village"
+   "srcPage": "https://yado.e-akina.com/shima-syoku/",
+   "asOf": "2026年12月",
+   "lat": 28.446148,
+   "lng": 129.562927,
+   "geoLevel": "village",
+   "hoursSrc": {
+    "name": "お店の公式サイト",
+    "url": "https://yado.e-akina.com/shima-syoku/"
+   }
   },
   {
    "id": "tatsugo-4",
@@ -2070,12 +2108,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "鶏飯 郷土料理 地鶏 鶏飯 けいはん",
-   "url": "https://www.amami-tourism.org/gourmet/19309/",
-   "linkType": "dmo",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000094/",
+   "linkType": "tabelog",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/19309/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46000094/",
    "asOf": null,
    "lat": 28.414635,
    "lng": 129.601303,
@@ -2322,12 +2360,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "イタリアン パスタ 島野菜",
-   "url": "https://fiore.amamin.jp/",
-   "linkType": "official",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46010858/",
+   "linkType": "tabelog",
    "src": [
-    "mag"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/magazine/1484/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46010858/",
    "asOf": "2016年4月",
    "lat": 28.408747,
    "lng": 129.586792,
@@ -2344,25 +2382,29 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡大和村大棚1233",
    "addrNote": null,
    "tel": "0997-55-8711",
-   "hours": "10:00 ~ 22:00(21:30 L.O.)",
-   "holiday": "無休",
+   "hours": "11:00〜20:00（L.O.19:30）",
+   "holiday": "水曜（天候などで臨時休業あり）",
    "meal": {
-    "lunch": "10:00〜22:00",
-    "dinner": "10:00〜22:00"
+    "lunch": "11:00〜20:00",
+    "dinner": "11:00〜20:00"
    },
    "price": null,
    "kw": "鶏飯 カレー 島豚 郷土料理 ビール 黒糖焼酎 焼酎 黒糖 鶏飯 けいはん",
    "url": "https://www.amamihanahana.com/kawasemitoogla",
    "linkType": "official",
    "src": [
-    "dmo",
+    "own",
     "ym"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/20346/",
-   "asOf": null,
+   "srcPage": "https://www.amamihanahana.com/onsen-restaurant",
+   "asOf": "2026年12月",
    "lat": 28.338531,
    "lng": 129.355026,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "hoursSrc": {
+    "name": "お店の公式サイト",
+    "url": "https://www.amamihanahana.com/onsen-restaurant"
+   }
   },
   {
    "id": "yamato-2",
@@ -2374,26 +2416,30 @@ window.EAT_DATA = {
    "addr": "大棚1233",
    "fullAddr": "鹿児島県大島郡大和村大棚1233",
    "addrNote": null,
-   "tel": "0997-55-8711",
-   "hours": "10:00 ~ 22:00(21:30 L.O.)",
-   "holiday": "無休",
+   "tel": "0997-69-3838",
+   "hours": "11:00〜20:00（L.O.19:30）",
+   "holiday": "水曜（天候などで臨時休業あり）",
    "meal": {
-    "lunch": "10:00〜22:00",
-    "dinner": "10:00〜22:00"
+    "lunch": "11:00〜20:00",
+    "dinner": "11:00〜20:00"
    },
    "price": null,
    "kw": "鶏飯 カレー ステーキ 島料理 魚 BBQ 鶏飯 けいはん",
    "url": "https://www.amamihanahana.com/gajutoogla",
    "linkType": "official",
    "src": [
-    "dmo",
+    "own",
     "ym"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/20296/",
-   "asOf": null,
+   "srcPage": "https://www.amamihanahana.com/beach-restaurant",
+   "asOf": "2026年12月",
    "lat": 28.338531,
    "lng": 129.355026,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "hoursSrc": {
+    "name": "お店の公式サイト",
+    "url": "https://www.amamihanahana.com/beach-restaurant"
+   }
   },
   {
    "id": "yamato-3",
@@ -2654,10 +2700,9 @@ window.EAT_DATA = {
    "url": "http://www.umi-eki.jp/uminoeki/setouchi.html",
    "linkType": "official",
    "src": [
-    "dmo",
     "sw"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/23784/",
+   "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%9B%E3%81%A8%E3%81%86%E3%81%A1%E6%B5%B7%E3%81%AE%E9%A7%85%E3%80%80%E3%82%B7%E3%83%BC%E3%83%95%E3%83%BC%E3%83%89%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%EF%BC%882%E9%9A%8E%EF%BC%89",
    "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
@@ -2681,12 +2726,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://www.amami-tourism.org/gourmet/21153/",
-   "linkType": "dmo",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016134/",
+   "linkType": "tabelog",
    "src": [
-    "dmo"
+    "tabelog"
    ],
-   "srcPage": "https://www.amami-tourism.org/gourmet/21153/",
+   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016134/",
    "asOf": null,
    "lat": 28.238478,
    "lng": 129.156937,
