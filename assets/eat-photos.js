@@ -1,40 +1,12 @@
-/* 奄美大島 飲食店の写真（各店の公式サイト、または ホットペッパーグルメ などのグルメ/旅行サイトの店舗ページより。お客さんが投稿した口コミ写真・ぐるなびの写真は使わない。「無断転載禁止」などの書きがあるサイトの写真は使わない。掲載許可は運営者が確認）
+/* 奄美大島 飲食店の写真（各店の公式サイト、またはホテル・宿の公式サイトや予約サイトの店舗紹介より。お客さんが投稿した口コミ写真・ぐるなびやホットペッパーグルメの写真は使わない。「無断転載禁止」などの書きがあるサイトの写真は使わない。掲載許可は運営者が確認）
    src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス（公式サイトがhttpのみの店は assets/photos/ に保存）／page: 写真のあるページ／credit: 出典の表記／via: 一覧カードに出す出典名（無いときは「公式サイト」）*/
 window.EAT_PHOTOS = {
- "naze-1": {
-  "src": "assets/photos/eat-naze-1.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/98/87/P051449887/P051449887_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004723519/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-3": {
-  "src": "assets/photos/eat-naze-3.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/46/52/P051644652/P051644652_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004410003/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-4": {
-  "src": "assets/photos/eat-naze-4.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/49/35/P051644935/P051644935_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ001295333/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
  "naze-6": {
   "src": "assets/photos/eat-naze-6.jpg",
   "orig": "https://www.amami-nazemachi.com/wp-content/uploads/2025/07/07645AFCAD9E66DCAC7FCC964B9BA06A51E2C514.jpeg",
   "page": "https://www.amami-nazemachi.com/shops/16119/",
   "credit": "奄美なぜまち商店街",
   "via": "奄美なぜまち商店街"
- },
- "naze-10": {
-  "src": "assets/photos/eat-naze-10.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/94/76/P022209476/P022209476_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ000971530/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
  },
  "naze-11": {
   "src": "assets/photos/eat-naze-11.jpg",
@@ -94,20 +66,6 @@ window.EAT_PHOTOS = {
   "credit": "里の曙（町田酒造）",
   "via": "里の曙（町田酒造）"
  },
- "naze-31": {
-  "src": "assets/photos/eat-naze-31.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/55/68/P030095568/P030095568_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003433151/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-33": {
-  "src": "assets/photos/eat-naze-33.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/23/03/P050532303/P050532303_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004634354/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
  "naze-34": {
   "src": "assets/photos/eat-naze-34.jpg",
   "orig": "https://satoake.jp/data2026/wp-content/uploads/2018/07/45fc89c9af3da6f785d7001143f04a12-1000x750.jpg",
@@ -129,32 +87,11 @@ window.EAT_PHOTOS = {
   "credit": "奄美なぜまち商店街",
   "via": "奄美なぜまち商店街"
  },
- "naze-37": {
-  "src": "assets/photos/eat-naze-37.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/12/44/P051511244/P051511244_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ000596204/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
  "naze-38": {
   "src": "assets/photos/eat-naze-38.jpg",
   "orig": "https://static.wixstatic.com/media/b14abb_559649f5d0714c5c8a04eefa363e1916~mv2.jpg/v1/fill/w_739,h_554,al_c,q_85,enc_avif,quality_auto/b14abb_559649f5d0714c5c8a04eefa363e1916~mv2.jpg",
   "page": "https://www.hokorashiya-amami.com/",
   "credit": "誇羅司屋 公式サイト"
- },
- "naze-40": {
-  "src": "assets/photos/eat-naze-40.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/18/20/P045081820/P045081820_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ000113936/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-44": {
-  "src": "assets/photos/eat-naze-44.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/55/36/P045505536/P045505536_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003916418/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
  },
  "sumiyou-1": {
   "src": "assets/photos/eat-sumiyou-1.jpg",
@@ -166,13 +103,6 @@ window.EAT_PHOTOS = {
   "orig": "https://mangroveamami.com/files/theme_configs/main_image_1.jpg",
   "page": "https://mangroveamami.com/",
   "credit": "マングローブ茶屋 公式サイト"
- },
- "kasari-1": {
-  "src": "assets/photos/eat-kasari-1.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/33/59/P038093359/P038093359_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ001276666/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
  },
  "kasari-5": {
   "src": "assets/photos/eat-kasari-5.jpg",
@@ -186,13 +116,6 @@ window.EAT_PHOTOS = {
   "page": "https://amamitabi.com/mishoran-cafe/",
   "credit": "奄美旅",
   "via": "奄美旅"
- },
- "kasari-8": {
-  "src": "assets/photos/eat-kasari-8.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/76/36/P048367636/P048367636_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004470149/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
  },
  "kasari-9": {
   "src": "assets/photos/eat-kasari-9.jpg",
@@ -249,13 +172,6 @@ window.EAT_PHOTOS = {
   "page": "https://amamitabi.com/joyfull-amami-tatsugo/",
   "credit": "奄美旅",
   "via": "奄美旅"
- },
- "tatsugo-9": {
-  "src": "assets/photos/eat-tatsugo-9.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/90/78/P051159078/P051159078_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003671781/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
  },
  "tatsugo-12": {
   "src": "assets/photos/eat-tatsugo-12.jpg",
@@ -360,138 +276,12 @@ window.EAT_PHOTOS = {
   "credit": "加計呂麻島の観光情報サイト",
   "via": "加計呂麻島の観光情報サイト"
  },
- "naze-50": {
-  "src": "assets/photos/eat-naze-50.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/15/85/P040781585/P040781585_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ001245337/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-49": {
-  "src": "assets/photos/eat-naze-49.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/52/46/P046075246/P046075246_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003473153/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-57": {
-  "src": "assets/photos/eat-naze-57.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/92/86/P050769286/P050769286_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003581535/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-72": {
-  "src": "assets/photos/eat-naze-72.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/15/13/P052311513/P052311513_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003599475/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-66": {
-  "src": "assets/photos/eat-naze-66.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/23/11/P044372311/P044372311_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003806607/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-105": {
-  "src": "assets/photos/eat-naze-105.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/90/75/P052129075/P052129075_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003916300/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-56": {
-  "src": "assets/photos/eat-naze-56.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/88/29/P049188829/P049188829_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004536346/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-48": {
-  "src": "assets/photos/eat-naze-48.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/35/02/P049223502/P049223502_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004558345/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-78": {
-  "src": "assets/photos/eat-naze-78.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/38/22/P049673822/P049673822_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004576804/photo/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-76": {
-  "src": "assets/photos/eat-naze-76.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/79/04/P051147904/P051147904_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004698221/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
  "naze-74": {
   "src": "assets/photos/eat-naze-74.jpg",
   "orig": "https://static.wixstatic.com/media/3805d5_a6f61287044540cf8067b0865b9389f1~mv2.jpg/v1/fit/w_960,h_720,q_90/3805d5_a6f61287044540cf8067b0865b9389f1~mv2.jpg",
   "page": "https://www.sakesakanamiyagawa.com/",
   "credit": "日本酒と肴 みや川 公式サイト",
   "via": "公式サイト"
- },
- "naze-47": {
-  "src": "assets/photos/eat-naze-47.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/22/17/P041052217/P041052217_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003473537/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "kasari-13": {
-  "src": "assets/photos/eat-kasari-13.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/19/09/P051101909/P051101909_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004698350/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-163": {
-  "src": "assets/photos/eat-naze-163.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/06/58/P043340658/P043340658_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003715347/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-218": {
-  "src": "assets/photos/eat-naze-218.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/48/27/P048084827/P048084827_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004444756/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "kasari-53": {
-  "src": "assets/photos/eat-kasari-53.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/02/11/P045500211/P045500211_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003806197/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "naze-348": {
-  "src": "assets/photos/eat-naze-348.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/96/88/P048279688/P048279688_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004469667/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "tatsugo-18": {
-  "src": "assets/photos/eat-tatsugo-18.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/01/50/P049360150/P049360150_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ004537006/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
- },
- "kasari-17": {
-  "src": "assets/photos/eat-kasari-17.jpg",
-  "orig": "https://imgfp.hotp.jp/IMGH/02/38/P045930238/P045930238_480.jpg",
-  "page": "https://www.hotpepper.jp/strJ003958256/",
-  "credit": "ホットペッパーグルメ",
-  "via": "ホットペッパーグルメ"
  },
  "tatsugo-20": {
   "src": "assets/photos/eat-tatsugo-20.jpg",
