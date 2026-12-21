@@ -394,6 +394,7 @@
 
   /* ---------- 宿の詳細 ---------- */
   function infoRow(label, html) { return '<div class="info-row"><dt>' + label + '</dt><dd>' + html + '</dd></div>'; }
+  var AMEN_SRC = { official: '宿の公式サイト', rakuten: '楽天トラベル', jalan: 'じゃらんnet', pub: '観光協会・町村のページ', head: '出どころ：', asOf: '（2026年12月に確認）' };
   function amenRow(f) {
     var m = amenOf(f), parts = [];
     function yn(v) { return v === true ? 'あり' : v === false ? 'なし' : null; }
@@ -402,7 +403,10 @@
     else if (m.net === 'net') parts.push('インターネット環境：あり');
     else if (m.net === false) parts.push('Wi-Fi・インターネット：なし');
     if (yn(m.breakfast)) parts.push('朝食：' + yn(m.breakfast));
-    return parts.length ? infoRow('設備', parts.join('<br>') + '<small>変わることがあるため、予約の前に施設へご確認ください</small>') : '';
+    var src = (m.src || []).map(function (k) { return AMEN_SRC[k]; }).filter(Boolean);
+    return parts.length ? infoRow('設備', parts.join('<br>') +
+      (src.length ? '<small>' + esc(AMEN_SRC.head + src.join('・') + AMEN_SRC.asOf) + '</small>' : '') +
+      '<small>変わることがあるため、予約の前に施設へご確認ください</small>') : '';
   }
   function renderDetailPhoto(f) {
     var fig = $('detail-photo'), p = photoOf(f);

@@ -73,7 +73,8 @@
   function typeLabel(s) { return isAct(s) ? '体験' : '観光スポット'; }
   // 集落の中心あたりまでしか分からない場所は、座標ではなく名前と住所で地図を開く
   function mapQ(s) { return s.geoLevel === 'village' ? encodeURIComponent(s.name + ' ' + (s.addr || s.place || '')) : s.lat + ',' + s.lng; }
-  function dirUrl(s) { return 'https://www.google.com/maps/dir/?api=1&destination=' + mapQ(s) + '&travelmode=driving'; }
+  // 道順：施設名＋住所で Google マップの道案内（ほかのページの［ルート］と同じ）
+  function dirUrl(s) { return CARD.routeUrl({ name: s.name, addrQ: s.name + ' ' + (s.addr || s.place || '') }) + '&travelmode=driving'; }
   function gmaps(s) { return 'https://www.google.com/maps/search/?api=1&query=' + mapQ(s); }
   function reserveShort(s) { return s.reserve === true ? '要予約' : s.reserve === false ? '予約なしでOK' : '予約はお店に確認'; }
 

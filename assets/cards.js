@@ -31,16 +31,17 @@
     return 2 * R * Math.asin(Math.sqrt(h));
   }
 
-  // ［ルート］：番地まで分かる所は緯度経度、それ以外は名前と住所で Google マップの道案内を開く
+  // Google マップに渡す「施設名＋住所」。名前の（ ）書きは検索の邪魔になるので外す
+  function placeQ(it) { return String(it.addrQ || it.name || '').replace(/[（(][^）)]*[）)]/g, ' ').replace(/\s+/g, ' ').trim(); }
+  // ［ルート］：施設名＋住所で Google マップの道案内を開く（Google が知っている施設の場所へ。載っていなければ住所へ）
+  // こちらで住所から割り出した緯度経度は少しずれることがあるので、道案内のゴールには使わない
   function routeUrl(it) {
-    var dest = it.block ? it.lat + ',' + it.lng : it.addrQ;
-    return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(dest);
+    return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(placeQ(it));
   }
   // ［Googleマップ］：施設名＋住所で Google マップの検索を開く。Google に載っている施設なら、その施設のページ
-  // （口コミ・営業時間・予約サイトへのリンク）が出る。名前の（ ）書きは検索の邪魔になるので外す
+  // （口コミ・営業時間・予約サイトへのリンク）が出る
   function placeUrl(it) {
-    var q = String(it.addrQ || it.name || '').replace(/[（(][^）)]*[）)]/g, ' ').replace(/\s+/g, ' ').trim();
-    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(placeQ(it));
   }
   var ADDR_TEXT = { gmap: 'Googleマップ', gmapAria: '{name}をGoogleマップで開く（口コミ・営業時間・予約）', route: 'ルート', routeAria: '{name}までのルート（Googleマップ）' };
   // 住所のすぐ横に置くボタン2つ：［Googleマップ］［ルート］
