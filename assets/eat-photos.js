@@ -566,5 +566,89 @@ window.EAT_PHOTOS = {
   "page": "https://www.kakeroma-welcome.com/lunch/369.html",
   "credit": "加計呂麻島の観光情報サイト",
   "via": "加計呂麻島の観光情報サイト"
+ },
+ "naze-50": {
+  "src": "assets/photos/eat-naze-50.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/15/85/P040781585/P040781585_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ001245337/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-49": {
+  "src": "assets/photos/eat-naze-49.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/52/46/P046075246/P046075246_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ003473153/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-57": {
+  "src": "assets/photos/eat-naze-57.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/92/86/P050769286/P050769286_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ003581535/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-72": {
+  "src": "assets/photos/eat-naze-72.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/15/13/P052311513/P052311513_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ003599475/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-66": {
+  "src": "assets/photos/eat-naze-66.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/23/11/P044372311/P044372311_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ003806607/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-105": {
+  "src": "assets/photos/eat-naze-105.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/90/75/P052129075/P052129075_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ003916300/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-56": {
+  "src": "assets/photos/eat-naze-56.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/88/29/P049188829/P049188829_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ004536346/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-48": {
+  "src": "assets/photos/eat-naze-48.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/35/02/P049223502/P049223502_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ004558345/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-78": {
+  "src": "assets/photos/eat-naze-78.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/38/22/P049673822/P049673822_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ004576804/photo/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-76": {
+  "src": "assets/photos/eat-naze-76.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/79/04/P051147904/P051147904_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ004698221/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-74": {
+  "src": "assets/photos/eat-naze-74.jpg",
+  "orig": "https://static.wixstatic.com/media/3805d5_a6f61287044540cf8067b0865b9389f1~mv2.jpg/v1/fit/w_960,h_720,q_90/3805d5_a6f61287044540cf8067b0865b9389f1~mv2.jpg",
+  "page": "https://www.sakesakanamiyagawa.com/",
+  "credit": "日本酒と肴 みや川 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-47": {
+  "src": "assets/photos/eat-naze-47.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/22/17/P041052217/P041052217_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ003473537/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
  }
 };

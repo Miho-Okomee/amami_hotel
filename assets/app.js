@@ -15,7 +15,8 @@
   // エリアの短い名前（ボタン・選ぶ画面・カードに出す）
   var SHORT = { naze: '名瀬', kasari: '笠利', tatsugo: '龍郷', uken: '宇検', setouchi: '瀬戸内', sumiyou: '住用', yamato: '大和', rito: '加計呂麻ほか' };
   var TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '瀬戸内町（離島）' };
-  var LINK_LABEL = { official: '公式サイト', dmo: 'あまみの（DMO）紹介ページ', yamato: 'まるごと大和村 紹介ページ', booking: 'booking.com' };
+  var LINK_LABEL = { official: '公式サイト', dmo: 'あまみの（DMO）紹介ページ', yamato: 'まるごと大和村 紹介ページ', booking: 'booking.com',
+    jalan: 'じゃらんnet 掲載ページ', rakuten: '楽天トラベル 掲載ページ', setouchi: '奄美せとうち観光協会 紹介ページ', insta: 'Instagram' };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
   var SITE = '奄美大島 宿・お店・観光・酒蔵をさがす';
@@ -74,17 +75,21 @@
   AREA_GUIDE.forEach(function (g, i) { GUIDE[g.key] = g; g.order = i; });
   function areaOrder(k) { return GUIDE[k] ? GUIDE[k].order : 99; }
 
-  /* ---------- さがすものの種類（宿・食べる・観光・酒蔵） ---------- */
-  // 宿のデータは最初から読む。ほかの3つは、最初の表示のあとに読む（ページを軽くするため）
+  /* ---------- さがすものの種類（宿・食べる・観光・酒蔵・レンタカー） ---------- */
+  // 宿のデータは最初から読む。ほかの4つは、最初の表示のあとに読む（ページを軽くするため）
   var CATS = {
     stay: { label: '泊まる', noun: '宿', ic: 'bed', sorts: ['price', 'distance'], def: 'price', files: null },
     eat: { label: '食べる', noun: 'お店', ic: 'food', sorts: ['area', 'distance'], def: 'area', files: ['eat-data.js', 'eat-photos.js'] },
     kanko: { label: '観光', noun: '観光スポット・体験', ic: 'flag', sorts: ['area', 'distance'], def: 'area', files: ['kanko-data.js', 'kanko-photos.js'] },
-    sake: { label: '酒蔵', noun: '酒蔵', ic: 'sake', sorts: ['area', 'distance'], def: 'area', files: ['sake-data.js', 'sake-photos.js'] }
+    sake: { label: '酒蔵', noun: '酒蔵', ic: 'sake', sorts: ['area', 'distance'], def: 'area', files: ['sake-data.js', 'sake-photos.js'] },
+    car: { label: 'レンタカー', noun: 'レンタカーのお店', ic: 'car', sorts: ['airport', 'area', 'distance'], def: 'airport', files: ['car-data.js'] }
   };
-  var CAT_KEYS = ['stay', 'eat', 'kanko', 'sake'];
-  var SORT_SHORT = { price: '安い順', area: 'エリア順', distance: '近い順' };
-  var SORT_LONG = { price: '料金が安い順', area: 'エリア順（島の北から南へ）', distance: '現在地から近い順' };
+  var CAT_KEYS = ['stay', 'eat', 'kanko', 'sake', 'car'];
+  var SORT_SHORT = { price: '安い順', area: 'エリア順', distance: '近い順', airport: '空港に近い順' };
+  var SORT_LONG = { price: '料金が安い順', area: 'エリア順（島の北から南へ）', distance: '現在地から近い順', airport: '奄美空港に近い順' };
+  var SORT_SUB = { distance: '位置情報の利用を許可すると、近い順に並びます', area: '島の北（空港のある笠利）から南へ', airport: '奄美空港（笠利）からの直線のきょりの順' };
+  var SORT_IC = { price: 'yen', area: 'pin', distance: 'nav', airport: 'plane' };
+  var AIRPORT_PT = { lat: AIRPORT[0], lng: AIRPORT[1] };
 
   // 宿
   function amenOf(f) { return AMEN[f.id] || {}; }
@@ -107,11 +112,11 @@
       tg: { parking: m.parking === true, wifi: m.net === 'wifi' || m.net === 'net', breakfast: m.breakfast === true },
       photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
       href: '#/stay/' + f.id, mapSub: f.island || whereText(f),
-      hay: norm([f.name, f.fullAddr, f.addrNote, f.tel, f.island, AREA[f.area].label, TAB[f.area], SHORT[f.area], whereText(f), '宿 宿泊 ホテル'].join(' '))
+      hay: norm([f.name, f.kana, f.fullAddr, f.addrNote, f.tel, f.island, AREA[f.area].label, TAB[f.area], SHORT[f.area], whereText(f), f.kw, '宿 宿泊 ホテル'].join(' '))
     };
   }
 
-  var ITEMS = { stay: FAC.map(stayItem), eat: null, kanko: null, sake: null };
+  var ITEMS = { stay: FAC.map(stayItem), eat: null, kanko: null, sake: null, car: null };
   var BUILD = CARD.build;
   var loading = {};
   function loadScript(src) {
@@ -131,11 +136,11 @@
     }
     return loading[cat];
   }
-  function loadAll() { return Promise.all(['eat', 'kanko', 'sake'].map(function (c) { return loadCat(c).catch(function () {}); })); }
+  function loadAll() { return Promise.all(['eat', 'kanko', 'sake', 'car'].map(function (c) { return loadCat(c).catch(function () {}); })); }
 
   /* ---------- state ---------- */
-  var state = { cat: 'stay', area: 'all', q: '', here: null, genre: 'all', kind: 'all', meal: 'all', tg: { parking: false, wifi: false, breakfast: false } };
-  var wantSort = { stay: 'price', eat: 'area', kanko: 'area', sake: 'area' };
+  var state = { cat: 'stay', area: 'all', q: '', here: null, genre: 'all', kind: 'all', meal: 'all', tg: { parking: false, wifi: false, breakfast: false, pickup: false } };
+  var wantSort = { stay: 'price', eat: 'area', kanko: 'area', sake: 'area', car: 'airport' };
   var sortChosen = false; // 自分で並び方を選んだら、現在地が分かっても勝手に変えない
   var PAGE = 20;
   var shown = PAGE, lastList = [];
@@ -173,12 +178,14 @@
     if (cat === 'eat' && state.genre !== 'all') list = list.filter(function (it) { return it.genre === state.genre; });
     if (cat === 'eat' && state.meal !== 'all') list = list.filter(function (it) { return it.meal && it.meal[state.meal]; });
     if (cat === 'kanko' && state.kind !== 'all') list = list.filter(function (it) { return state.kind === 'act' ? it.act : !it.act; });
+    if (cat === 'car' && state.tg.pickup) list = list.filter(function (it) { return it.tg.pickup; });
     return list;
   }
   function sorted(cat, list) {
     var s = sortOf(cat);
-    if (s === 'distance') {
-      var d = new Map(list.map(function (it) { return [it.id, km(state.here, it)]; }));
+    if (s === 'distance' || s === 'airport') {
+      var from = s === 'airport' ? AIRPORT_PT : state.here;
+      var d = new Map(list.map(function (it) { return [it.id, km(from, it)]; }));
       return list.slice().sort(function (a, b) { return d.get(a.id) - d.get(b.id) || a.ord - b.ord; });
     }
     if (s === 'price') {
@@ -236,6 +243,8 @@
       html += chip('genre-btn', 'food', state.genre === 'all' ? 'ジャンル' : (GENRE_SHORT[state.genre] || 'ジャンル'), state.genre !== 'all', 'ジャンル：' + (state.genre === 'all' ? 'すべて' : (GENRE_SHORT[state.genre] || '')) + '（押すとジャンルを選べます）');
     } else if (cat === 'kanko') {
       html += toggle('data-kind', 'spot', 'flag', '観光スポット', state.kind === 'spot') + toggle('data-kind', 'act', 'drop', '体験', state.kind === 'act');
+    } else if (cat === 'car') {
+      html += toggle('data-tg', 'pickup', 'plane', '空港送迎', state.tg.pickup);
     }
     // 描き直しても、押したボタンにフォーカスを残す（キーボード・読み上げで迷わないように）
     var box = $('s-chips'), ae = document.activeElement, sel = null;
@@ -399,6 +408,15 @@
       '<figcaption>写真：' + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name + ' 公式サイト') + '</a>' : esc(p.credit || '')) + 'より</figcaption>';
     fig.hidden = false;
   }
+  /* 宿ごとの情報の出どころ（洗い直しで足した宿だけが持つ） */
+  function srcRow(f) {
+    if (!f.src || !f.src.length) return '';
+    var links = f.src.map(function (s) {
+      var u = safeUrl(s.url);
+      return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>' : esc(s.name);
+    });
+    return infoRow('情報の出どころ', links.join('<br>') + (f.asOf ? '<small>' + esc(f.asOf) + 'に確認</small>' : ''));
+  }
   function renderDetail(f) {
     var a = AREA[f.area];
     var url = safeUrl(f.url);
@@ -428,12 +446,15 @@
     $('info-grid').innerHTML =
       infoRow('所在地', esc(addrText(f))) +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
-      infoRow('最低料金', esc(f.price) + '<small>1泊1名あたり・税込の目安</small>') +
+      infoRow('最低料金', priceKnown
+        ? esc(f.price) + '<small>1泊1名あたり・税込の目安</small>' + (f.priceNote ? '<small>料金の出どころ：' + esc(f.priceNote) + '</small>' : '')
+        : esc(f.price || '掲載なし') + '<small>宿に電話でご確認ください</small>') +
       amenRow(f) +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : '掲載なし') +
       infoRow('エリア', '<a href="#/area/' + esc(f.area) + '">' + esc(a.label) + '</a>' + (f.island ? '<small>' + esc(f.island) + '</small>' : '') + (GUIDE[f.area] ? '<small>' + esc(GUIDE[f.area].time) + '</small>' : '')) +
       infoRow('地図', '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' +
-        (f.geoLevel === 'block' ? 'ピン位置：住所の番地付近（目安）' : 'ピン位置：集落の中心あたり（目安）') + '</small>');
+        (f.geoLevel === 'block' ? 'ピン位置：住所の番地付近（目安）' : 'ピン位置：集落の中心あたり（目安）') + '</small>') +
+      srcRow(f);
 
     var near = FAC.filter(function (g) { return g.id !== f.id; })
       .map(function (g) { return { f: g, d: km(f, g) }; })
@@ -546,9 +567,7 @@
   function renderSortSheet() {
     var cat = state.cat, cur = wantSort[cat];
     $('ss-list').innerHTML = CATS[cat].sorts.map(function (s) {
-      return opt('data-sort', s, SORT_LONG[s].replace(/（.*）/, ''),
-        s === 'distance' ? '位置情報の利用を許可すると、近い順に並びます' : s === 'area' ? '島の北（空港のある笠利）から南へ' : '', null, cur === s,
-        s === 'price' ? 'yen' : s === 'area' ? 'pin' : 'nav');
+      return opt('data-sort', s, SORT_LONG[s].replace(/（.*）/, ''), SORT_SUB[s] || '', null, cur === s, SORT_IC[s]);
     }).join('');
   }
   function renderGenreSheet() {
@@ -604,7 +623,7 @@
     if (m && BY_ID.has(m[1])) return goDetail(BY_ID.get(m[1]));
     m = h.match(/^\/area\/([a-z]+)\/?$/);
     if (m && GUIDE[m[1]]) return goList('stay', m[1]);
-    m = h.match(/^\/(eat|kanko|sake)(?:\/area\/([a-z]+))?\/?$/);
+    m = h.match(/^\/(eat|kanko|sake|car)(?:\/area\/([a-z]+))?\/?$/);
     if (m) goList(m[1], m[2] && GUIDE[m[2]] ? m[2] : 'all');
     else goList('stay', 'all');
     if (tabFocus) { tabFocus = false; var t = document.querySelector('#cat-tabs .s-tab[aria-current="page"]'); if (t) t.focus({ preventScroll: true }); }

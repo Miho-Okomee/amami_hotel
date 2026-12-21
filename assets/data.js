@@ -4645,6 +4645,3850 @@ window.STAY_DATA = {
    "lat": 28.041458,
    "lng": 129.157242,
    "geoLevel": "village"
+  },
+  {
+   "id": "naze-53",
+   "area": "naze",
+   "num": 53,
+   "name": "ホテルウエストコート奄美",
+   "url": "https://www.westcourt.co.jp/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬入舟町9-1",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町9-1",
+   "addrNote": null,
+   "price": "¥3,625〜",
+   "priceValue": 3625,
+   "tel": "0997-52-8080",
+   "lat": 28.381546,
+   "lng": 129.492996,
+   "geoLevel": "block",
+   "kana": "ホテルウェストコートアマミ",
+   "kw": "ホテル",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad339062/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/75290/75290.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-54",
+   "area": "naze",
+   "num": 54,
+   "name": "Hotel Yui-ness-Amami マリンタウン（ホテルゆい-ネス-奄美）",
+   "url": "https://yui-ness-amami.jp/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬矢之脇町2221-1",
+   "fullAddr": "鹿児島県奄美市名瀬矢之脇町2221-1",
+   "addrNote": null,
+   "price": "¥3,700〜",
+   "priceValue": 3700,
+   "tel": "0997-52-2000",
+   "lat": 28.383995,
+   "lng": 129.491669,
+   "geoLevel": "village",
+   "kana": "ホテルユイネスアマミ",
+   "kw": "ホテル",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad355584/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/193468/193468.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-55",
+   "area": "naze",
+   "num": 55,
+   "name": "奄美の宿 海んぶち小湊",
+   "url": "https://www.jalan.net/yad353868/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "名瀬小湊12-1",
+   "fullAddr": "鹿児島県奄美市名瀬小湊12-1",
+   "addrNote": null,
+   "price": "¥5,000〜",
+   "priceValue": 5000,
+   "tel": "0997-58-4400",
+   "lat": 28.30909,
+   "lng": 129.519791,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "民宿",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad353868/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/199302/199302.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-56",
+   "area": "naze",
+   "num": 56,
+   "name": "ゲストハウス奄美ロングビーチⅡ",
+   "url": "https://amami-guesthouse.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬小宿284-2",
+   "fullAddr": "鹿児島県奄美市名瀬小宿284-2",
+   "addrNote": null,
+   "price": "¥4,500〜",
+   "priceValue": 4500,
+   "tel": "090-8407-8500",
+   "lat": 28.38316,
+   "lng": 129.467789,
+   "geoLevel": "village",
+   "kana": "ゲストハウスアマミロングビーチツー",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad398162/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/184271/184271.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-57",
+   "area": "naze",
+   "num": 57,
+   "name": "HOOD",
+   "url": "https://www.jalan.net/yad375489/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "名瀬幸町8-12",
+   "fullAddr": "鹿児島県奄美市名瀬幸町8-12",
+   "addrNote": null,
+   "price": "¥4,150〜",
+   "priceValue": 4150,
+   "tel": "090-7243-1215",
+   "lat": 28.379225,
+   "lng": 129.494217,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad375489/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/189539/189539.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-58",
+   "area": "naze",
+   "num": 58,
+   "name": "GOLDEN MILE HOSTEL",
+   "url": "https://travel.rakuten.co.jp/HOTEL/165605/165605.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬幸町2-7",
+   "fullAddr": "鹿児島県奄美市名瀬幸町2-7",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-58-8366",
+   "lat": 28.380096,
+   "lng": 129.494171,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/165605/165605.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-59",
+   "area": "naze",
+   "num": 59,
+   "name": "ゲストハウス vivace（ビバーチェ）",
+   "url": "https://travel.rakuten.co.jp/HOTEL/188190/188190.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬末広町1-6 あらがきビル2F",
+   "fullAddr": "鹿児島県奄美市名瀬末広町1-6 あらがきビル2F",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-7982-9454",
+   "lat": 28.378939,
+   "lng": 129.494629,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/188190/188190.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-60",
+   "area": "naze",
+   "num": 60,
+   "name": "YADO・Kukkal（ヤド・クッカル）",
+   "url": "https://travel.rakuten.co.jp/HOTEL/170697/170697.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬入舟町11-13",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町11-13",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": null,
+   "lat": 28.380882,
+   "lng": 129.493469,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/170697/170697.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-61",
+   "area": "naze",
+   "num": 61,
+   "name": "en- Hostel & Café bar",
+   "url": "https://dotwhy.my.canva.site/en",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬入舟町10-1",
+   "fullAddr": "鹿児島県奄美市名瀬入舟町10-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-69-3773",
+   "lat": 28.381161,
+   "lng": 129.493286,
+   "geoLevel": "block",
+   "kana": "エンホステルアンドカフェバー",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad379155/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/187604/187604.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-62",
+   "area": "naze",
+   "num": 62,
+   "name": "ゲストハウス矢之脇町",
+   "url": "http://dotwhy.my.canva.site/yanowakicho",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬矢之脇町11-12",
+   "fullAddr": "鹿児島県奄美市名瀬矢之脇町11-12",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": null,
+   "lat": 28.383608,
+   "lng": 129.491959,
+   "geoLevel": "block",
+   "kana": "ゲストハウスヤノワキチョウ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-63",
+   "area": "naze",
+   "num": 63,
+   "name": "Tomaru Ananas（トマルアナナス）",
+   "url": "https://tomaru511.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬末広町5-11 2階",
+   "fullAddr": "鹿児島県奄美市名瀬末広町5-11 2階",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-1391-3057",
+   "lat": 28.379095,
+   "lng": 129.49617,
+   "geoLevel": "block",
+   "kana": "トマルアナナス",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/197476/197476.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-64",
+   "area": "naze",
+   "num": 64,
+   "name": "Amami JOOOY HOTEL",
+   "url": "https://www.instagram.com/joooyhotel_amami/",
+   "linkType": "insta",
+   "island": null,
+   "addr": "名瀬久里町9-13 JOOOYビル2階",
+   "fullAddr": "鹿児島県奄美市名瀬久里町9-13 JOOOYビル2階",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-69-3881",
+   "lat": 28.37504,
+   "lng": 129.497406,
+   "geoLevel": "block",
+   "kana": "アマミジョイホテル",
+   "kw": "ホテル",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/192615/192615.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-65",
+   "area": "naze",
+   "num": 65,
+   "name": "ナガハマハウス",
+   "url": "https://travel.rakuten.co.jp/HOTEL/192179/192179.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬長浜町28-16",
+   "fullAddr": "鹿児島県奄美市名瀬長浜町28-16",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-9509-6183",
+   "lat": 28.396847,
+   "lng": 129.494278,
+   "geoLevel": "block",
+   "kana": "ナガハマハウス",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/192179/192179.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-66",
+   "area": "naze",
+   "num": 66,
+   "name": "BY THE TREE ROOM（By The Tree Coffee）",
+   "url": "https://www.bythetreecoffee.com/single-project",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬幸町4-1 染川ビル",
+   "fullAddr": "鹿児島県奄美市名瀬幸町4-1 染川ビル",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-5013-9396",
+   "lat": 28.37985,
+   "lng": 129.493393,
+   "geoLevel": "block",
+   "kana": "バイザツリールーム",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/203126/203126.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-67",
+   "area": "naze",
+   "num": 67,
+   "name": "ゲストハウス奄美ルリカケス",
+   "url": "https://travel.rakuten.co.jp/HOTEL/188827/188827.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬金久町15-4",
+   "fullAddr": "鹿児島県奄美市名瀬金久町15-4",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-2675-6648",
+   "lat": 28.380095,
+   "lng": 129.491287,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/188827/188827.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-68",
+   "area": "naze",
+   "num": 68,
+   "name": "奄美の宿 AZUMAX",
+   "url": "https://www.jalan.net/yad361912/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "名瀬金久町16-2",
+   "fullAddr": "鹿児島県奄美市名瀬金久町16-2",
+   "addrNote": null,
+   "price": "¥3,300〜",
+   "priceValue": 3300,
+   "tel": "080-2426-0007",
+   "lat": 28.379616,
+   "lng": 129.491608,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "民宿",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad361912/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-69",
+   "area": "naze",
+   "num": 69,
+   "name": "MATATABI STAY 瑠璃橿鳥（RURIKAKESU）",
+   "url": "https://www.jalan.net/yad397268/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "名瀬柳町11-18",
+   "fullAddr": "鹿児島県奄美市名瀬柳町11-18",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "050-6877-5947",
+   "lat": 28.380344,
+   "lng": 129.490295,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad397268/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/200701/200701.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-70",
+   "area": "naze",
+   "num": 70,
+   "name": "宿あかざき",
+   "url": "https://travel.rakuten.co.jp/HOTEL/201167/201167.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬井根町5-3",
+   "fullAddr": "鹿児島県奄美市名瀬井根町5-3",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-5088-2300",
+   "lat": 28.377377,
+   "lng": 129.491486,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/201167/201167.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-71",
+   "area": "naze",
+   "num": 71,
+   "name": "禅",
+   "url": "https://travel.rakuten.co.jp/HOTEL/192921/192921.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬井根町20-11",
+   "fullAddr": "鹿児島県奄美市名瀬井根町20-11",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-6358-5828",
+   "lat": 28.37557,
+   "lng": 129.490417,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/192921/192921.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-72",
+   "area": "naze",
+   "num": 72,
+   "name": "ゲストハウス凪人",
+   "url": "https://nagibito.amami.jp/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬柳町9-42",
+   "fullAddr": "鹿児島県奄美市名瀬柳町9-42",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-3174-4995",
+   "lat": 28.379732,
+   "lng": 129.490723,
+   "geoLevel": "block",
+   "kana": "ゲストハウスナギビト",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-73",
+   "area": "naze",
+   "num": 73,
+   "name": "ゲストハウス なないろ",
+   "url": null,
+   "linkType": null,
+   "island": null,
+   "addr": "名瀬柳町20-11",
+   "fullAddr": "鹿児島県奄美市名瀬柳町20-11",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": null,
+   "lat": 28.380156,
+   "lng": 129.487595,
+   "geoLevel": "block",
+   "kana": "ゲストハウスナナイロ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-74",
+   "area": "naze",
+   "num": 74,
+   "name": "奄美ゲストハウス iroha",
+   "url": "https://iroha-amami.com",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬久里町1-11",
+   "fullAddr": "鹿児島県奄美市名瀬久里町1-11",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-3064-8833",
+   "lat": 28.375896,
+   "lng": 129.497147,
+   "geoLevel": "block",
+   "kana": "アマミゲストハウスイロハ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-75",
+   "area": "naze",
+   "num": 75,
+   "name": "一棟貸しの宿 Mi-Casa 奄実くらふと",
+   "url": "https://travel.rakuten.co.jp/HOTEL/186141/186141.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬小俣町13-10",
+   "fullAddr": "鹿児島県奄美市名瀬小俣町13-10",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": null,
+   "lat": 28.370289,
+   "lng": 129.502609,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/186141/186141.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-76",
+   "area": "naze",
+   "num": 76,
+   "name": "一棟貸しの宿 E-ren 奄実くらふと2",
+   "url": "https://travel.rakuten.co.jp/HOTEL/194662/194662.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬小俣町13-10",
+   "fullAddr": "鹿児島県奄美市名瀬小俣町13-10",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-9241-9297",
+   "lat": 28.370289,
+   "lng": 129.502609,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/194662/194662.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-77",
+   "area": "naze",
+   "num": 77,
+   "name": "楽暮-Luck 奄美大島",
+   "url": "https://luck-life.biz/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬和光町40-1",
+   "fullAddr": "鹿児島県奄美市名瀬和光町40-1",
+   "addrNote": null,
+   "price": "¥13,680〜",
+   "priceValue": 13680,
+   "tel": "050-5236-0438",
+   "lat": 28.386389,
+   "lng": 129.519485,
+   "geoLevel": "block",
+   "kana": "ラックアマミオオシマ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad357261/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/195925/195925.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-78",
+   "area": "naze",
+   "num": 78,
+   "name": "ウィークリーマンション かりゆし 末広別館",
+   "url": "https://www.kariyushiamami.net/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬末広町2-10 かりゆしビル2階",
+   "fullAddr": "鹿児島県奄美市名瀬末広町2-10 かりゆしビル2階",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-53-3430",
+   "lat": 28.379322,
+   "lng": 129.494934,
+   "geoLevel": "block",
+   "kana": "ウィークリーマンションカリユシスエヒロベッカン",
+   "kw": "コンドミニアム ウィークリー 長期滞在",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/198384/198384.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-79",
+   "area": "naze",
+   "num": 79,
+   "name": "ウィークリーマンション かりゆし 平田町",
+   "url": "https://www.kariyushiamami.net/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬平田町11-11",
+   "fullAddr": "鹿児島県奄美市名瀬平田町11-11",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-53-3430",
+   "lat": 28.362242,
+   "lng": 129.500473,
+   "geoLevel": "block",
+   "kana": "ウィークリーマンションカリユシヒラタチョウ",
+   "kw": "コンドミニアム ウィークリー 長期滞在",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-80",
+   "area": "naze",
+   "num": 80,
+   "name": "ウィークリーマンション かりゆし 港町",
+   "url": "https://www.kariyushiamami.net/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬港町24-4",
+   "fullAddr": "鹿児島県奄美市名瀬港町24-4",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-53-3430",
+   "lat": 28.380468,
+   "lng": 129.49736,
+   "geoLevel": "block",
+   "kana": "ウィークリーマンションカリユシミナトマチ",
+   "kw": "コンドミニアム ウィークリー 長期滞在",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-81",
+   "area": "naze",
+   "num": 81,
+   "name": "ウィークリーマンション かりゆし 朝仁新町",
+   "url": "https://www.kariyushiamami.net/",
+   "linkType": "official",
+   "island": null,
+   "addr": "名瀬朝仁新町25-10",
+   "fullAddr": "鹿児島県奄美市名瀬朝仁新町25-10",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-53-3430",
+   "lat": 28.396385,
+   "lng": 129.487289,
+   "geoLevel": "block",
+   "kana": "ウィークリーマンションカリユシアサニシンマチ",
+   "kw": "コンドミニアム ウィークリー 長期滞在",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "naze-82",
+   "area": "naze",
+   "num": 82,
+   "name": "軽キャン＆ガレージハウス ガラパゴスアマミ",
+   "url": "https://travel.rakuten.co.jp/HOTEL/192116/192116.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名瀬小宿平河2100",
+   "fullAddr": "鹿児島県奄美市名瀬小宿平河2100",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-4774-5984",
+   "lat": 28.38316,
+   "lng": 129.467789,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": null,
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/192116/192116.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "sumiyou-8",
+   "area": "sumiyou",
+   "num": 8,
+   "name": "一棟貸し宿 稲和志の家",
+   "url": "https://www.jalan.net/yad394624/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "住用町見里35",
+   "fullAddr": "鹿児島県奄美市住用町見里35",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-9015-1927",
+   "lat": 28.27828,
+   "lng": 129.440857,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad394624/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/185687/185687.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "sumiyou-9",
+   "area": "sumiyou",
+   "num": 9,
+   "name": "ゲスト イン シャルマン",
+   "url": null,
+   "linkType": null,
+   "island": null,
+   "addr": "住用町見里46",
+   "fullAddr": "鹿児島県奄美市住用町見里46",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-56-2201",
+   "lat": 28.27828,
+   "lng": 129.440857,
+   "geoLevel": "village",
+   "kana": "ゲストインシャルマン",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-61",
+   "area": "kasari",
+   "num": 61,
+   "name": "ブルーライト奄美（Blue Light Amami）",
+   "url": "https://bluelightamami.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "用安1264-5",
+   "fullAddr": "鹿児島県奄美市笠利町用安1264-5",
+   "addrNote": null,
+   "price": "¥14,300〜",
+   "priceValue": 14300,
+   "tel": "0997-69-4958",
+   "lat": 28.405819,
+   "lng": 129.649109,
+   "geoLevel": "village",
+   "kana": "ブルーライトアマミ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad343444/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/181094/181094.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-62",
+   "area": "kasari",
+   "num": 62,
+   "name": "与庵",
+   "url": "https://amami-yoan.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "用安上金久1052-1",
+   "fullAddr": "鹿児島県奄美市笠利町用安上金久1052-1",
+   "addrNote": null,
+   "price": "¥16,648〜",
+   "priceValue": 16648,
+   "tel": "0997-58-8999",
+   "lat": 28.405819,
+   "lng": 129.649109,
+   "geoLevel": "village",
+   "kana": "ヨアン",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad354725/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-63",
+   "area": "kasari",
+   "num": 63,
+   "name": "奄美ラッキー海の家",
+   "url": "https://amami-lucky-uminoie.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "用安長川1236-5",
+   "fullAddr": "鹿児島県奄美市笠利町用安長川1236-5",
+   "addrNote": null,
+   "price": "¥4,785〜",
+   "priceValue": 4785,
+   "tel": "0997-58-8608",
+   "lat": 28.405819,
+   "lng": 129.649109,
+   "geoLevel": "village",
+   "kana": "アマミラッキーウミノイエ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad379123/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/191938/191938.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-64",
+   "area": "kasari",
+   "num": 64,
+   "name": "奄美星宿 -AMAMI HOSHIYADO-",
+   "url": "https://www.jalan.net/yad364055/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "喜瀬マカリ3529-1",
+   "fullAddr": "鹿児島県奄美市笠利町喜瀬マカリ3529-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-6995-5002",
+   "lat": 28.439337,
+   "lng": 129.656418,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad364055/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/188025/188025.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-65",
+   "area": "kasari",
+   "num": 65,
+   "name": "A-MAMI 315",
+   "url": "https://www.jalan.net/yad303048/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "外金久念崎210",
+   "fullAddr": "鹿児島県奄美市笠利町外金久念崎210",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-9570-4436",
+   "lat": 28.463863,
+   "lng": 129.677979,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad303048/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/197999/197999.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-66",
+   "area": "kasari",
+   "num": 66,
+   "name": "guesthouse minka",
+   "url": "https://travel.rakuten.co.jp/HOTEL/192363/192363.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "和野1381-3",
+   "fullAddr": "鹿児島県奄美市笠利町和野1381-3",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-6670-3139",
+   "lat": 28.430063,
+   "lng": 129.70314,
+   "geoLevel": "village",
+   "kana": "ゲストハウスミンカ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/192363/192363.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-67",
+   "area": "kasari",
+   "num": 67,
+   "name": "HOLLY CAMP CASA",
+   "url": "https://www.hollycamp-casa.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "外金久898",
+   "fullAddr": "鹿児島県奄美市笠利町外金久898",
+   "addrNote": null,
+   "price": "¥9,500〜",
+   "priceValue": 9500,
+   "tel": "090-5252-9729",
+   "lat": 28.463863,
+   "lng": 129.677979,
+   "geoLevel": "village",
+   "kana": "ホリーキャンプカーサ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad365851/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/196004/196004.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-68",
+   "area": "kasari",
+   "num": 68,
+   "name": "ULUANA",
+   "url": "https://www.jalan.net/yad368191/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "外金久135",
+   "fullAddr": "鹿児島県奄美市笠利町外金久135",
+   "addrNote": null,
+   "price": "¥9,500〜",
+   "priceValue": 9500,
+   "tel": "070-9055-2939",
+   "lat": 28.463863,
+   "lng": 129.677979,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad368191/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/198316/198316.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-69",
+   "area": "kasari",
+   "num": 69,
+   "name": "あすびやど",
+   "url": "https://travel.rakuten.co.jp/HOTEL/195312/195312.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "和野311",
+   "fullAddr": "鹿児島県奄美市笠利町和野311",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-63-1651",
+   "lat": 28.430063,
+   "lng": 129.70314,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/195312/195312.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-70",
+   "area": "kasari",
+   "num": 70,
+   "name": "ama-oto",
+   "url": "https://travel.rakuten.co.jp/HOTEL/197896/197896.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "用132-1",
+   "fullAddr": "鹿児島県奄美市笠利町用132-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-7656-5178",
+   "lat": 28.515137,
+   "lng": 129.688141,
+   "geoLevel": "village",
+   "kana": "アマオト",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/197896/197896.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-71",
+   "area": "kasari",
+   "num": 71,
+   "name": "Lidth's jay（リッツジェイ）",
+   "url": "https://www.jalan.net/yad373661/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "須野里83-10",
+   "fullAddr": "鹿児島県奄美市笠利町須野里83-10",
+   "addrNote": null,
+   "price": "¥14,800〜",
+   "priceValue": 14800,
+   "tel": "090-3901-4140",
+   "lat": 28.468012,
+   "lng": 129.703079,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad373661/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/199239/199239.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-72",
+   "area": "kasari",
+   "num": 72,
+   "name": "古民家 UMUI",
+   "url": "https://www.jalan.net/yad320444/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "笠利70-1",
+   "fullAddr": "鹿児島県奄美市笠利町笠利70-1",
+   "addrNote": null,
+   "price": "¥12,500〜",
+   "priceValue": 12500,
+   "tel": "090-9570-0602",
+   "lat": 28.487978,
+   "lng": 129.689621,
+   "geoLevel": "village",
+   "kana": "コミンカウムイ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad320444/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/187286/187286.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-73",
+   "area": "kasari",
+   "num": 73,
+   "name": "Cabochon Camp",
+   "url": "https://travel.rakuten.co.jp/HOTEL/189169/189169.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "宇宿土盛2222",
+   "fullAddr": "鹿児島県奄美市笠利町宇宿土盛2222",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-3338-8144",
+   "lat": 28.455927,
+   "lng": 129.709244,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": null,
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/189169/189169.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-74",
+   "area": "kasari",
+   "num": 74,
+   "name": "奄美北マングローブの宿",
+   "url": "https://travel.rakuten.co.jp/HOTEL/189804/189804.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "手花部294-2",
+   "fullAddr": "鹿児島県奄美市笠利町手花部294-2",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-1462-3198",
+   "lat": 28.444433,
+   "lng": 129.673874,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/189804/189804.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-75",
+   "area": "kasari",
+   "num": 75,
+   "name": "けしき なす（なす邸）",
+   "url": "https://travel.rakuten.co.jp/HOTEL/196827/196827.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "佐仁34-1",
+   "fullAddr": "鹿児島県奄美市笠利町佐仁34-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "050-1721-8310",
+   "lat": 28.512499,
+   "lng": 129.674576,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/196827/196827.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-76",
+   "area": "kasari",
+   "num": 76,
+   "name": "けしき たまり（たまり邸）",
+   "url": "https://travel.rakuten.co.jp/HOTEL/196828/196828.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "佐仁22",
+   "fullAddr": "鹿児島県奄美市笠利町佐仁22",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "050-1721-8310",
+   "lat": 28.512499,
+   "lng": 129.674576,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/196828/196828.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-77",
+   "area": "kasari",
+   "num": 77,
+   "name": "けしき やまもと（やまもと邸）",
+   "url": "https://travel.rakuten.co.jp/HOTEL/201720/201720.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "宇宿半川原2599-4",
+   "fullAddr": "鹿児島県奄美市笠利町宇宿半川原2599-4",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "050-1721-8310",
+   "lat": 28.455927,
+   "lng": 129.709244,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/201720/201720.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-78",
+   "area": "kasari",
+   "num": 78,
+   "name": "Through Time Amami",
+   "url": "https://travel.rakuten.co.jp/HOTEL/201460/201460.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "用1739-1",
+   "fullAddr": "鹿児島県奄美市笠利町用1739-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-1927-4102",
+   "lat": 28.515137,
+   "lng": 129.688141,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/201460/201460.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-79",
+   "area": "kasari",
+   "num": 79,
+   "name": "斗和-Towa Amami",
+   "url": "https://www.jalan.net/yad329556/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "手花部3234-1",
+   "fullAddr": "鹿児島県奄美市笠利町手花部3234-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "070-9068-6824",
+   "lat": 28.444433,
+   "lng": 129.673874,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad329556/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/198991/198991.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-80",
+   "area": "kasari",
+   "num": 80,
+   "name": "AZHotel奄美",
+   "url": "https://travel.rakuten.co.jp/HOTEL/171606/171606.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "万屋中間313-1",
+   "fullAddr": "鹿児島県奄美市笠利町万屋中間313-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "070-8932-4125",
+   "lat": 28.44241,
+   "lng": 129.704346,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/171606/171606.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-81",
+   "area": "kasari",
+   "num": 81,
+   "name": "奄美をマルっと楽しむコテージ アヤマルソウ",
+   "url": "https://travel.rakuten.co.jp/HOTEL/170810/170810.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "須野崎原744-2",
+   "fullAddr": "鹿児島県奄美市笠利町須野崎原744-2",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-7349-1600",
+   "lat": 28.468012,
+   "lng": 129.703079,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/170810/170810.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-82",
+   "area": "kasari",
+   "num": 82,
+   "name": "GOLDEN MILE VILLA",
+   "url": "https://travel.rakuten.co.jp/HOTEL/183736/183736.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "宇宿半川原2572-3",
+   "fullAddr": "鹿児島県奄美市笠利町宇宿半川原2572-3",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-58-8366",
+   "lat": 28.455927,
+   "lng": 129.709244,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/183736/183736.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-83",
+   "area": "kasari",
+   "num": 83,
+   "name": "Sunnyshore",
+   "url": "https://www.jalan.net/yad377962/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "佐仁2716",
+   "fullAddr": "鹿児島県奄美市笠利町佐仁2716",
+   "addrNote": null,
+   "price": "¥11,900〜",
+   "priceValue": 11900,
+   "tel": "090-1191-5948",
+   "lat": 28.512499,
+   "lng": 129.674576,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad377962/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/196883/196883.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-84",
+   "area": "kasari",
+   "num": 84,
+   "name": "奄晴 -amaharashi-（一棟貸し古民家）",
+   "url": "https://travel.rakuten.co.jp/HOTEL/200210/200210.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "喜瀬75",
+   "fullAddr": "鹿児島県奄美市笠利町喜瀬75",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-9566-6580",
+   "lat": 28.439337,
+   "lng": 129.656418,
+   "geoLevel": "village",
+   "kana": "アマミコミンカイットウガシヤドアマハラシ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/200210/200210.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-85",
+   "area": "kasari",
+   "num": 85,
+   "name": "奄美うったばるの宿",
+   "url": "https://www.jalan.net/yad331931/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "喜瀬3389",
+   "fullAddr": "鹿児島県奄美市笠利町喜瀬3389",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-9548-3644",
+   "lat": 28.439337,
+   "lng": 129.656418,
+   "geoLevel": "village",
+   "kana": "アマミウッタバルノヤド",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad331931/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/194589/194589.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-86",
+   "area": "kasari",
+   "num": 86,
+   "name": "Piano AMAMI",
+   "url": "https://travel.rakuten.co.jp/HOTEL/185123/185123.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "手花部3233-1",
+   "fullAddr": "鹿児島県奄美市笠利町手花部3233-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-1108-2028",
+   "lat": 28.444433,
+   "lng": 129.673874,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/185123/185123.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-87",
+   "area": "kasari",
+   "num": 87,
+   "name": "大人数で泊まれる宿 㐂瀬 -KISE-",
+   "url": "https://r.goope.jp/kise/",
+   "linkType": "official",
+   "island": null,
+   "addr": "喜瀬2443-4",
+   "fullAddr": "鹿児島県奄美市笠利町喜瀬2443-4",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "070-1503-6023",
+   "lat": 28.439337,
+   "lng": 129.656418,
+   "geoLevel": "village",
+   "kana": "キセ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/190317/190317.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-88",
+   "area": "kasari",
+   "num": 88,
+   "name": "Lucia Seaside Villa Amami（ルシア シーサイド ヴィラ アマミ）",
+   "url": "https://travel.rakuten.co.jp/HOTEL/203157/203157.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "辺留814-1",
+   "fullAddr": "鹿児島県奄美市笠利町辺留814-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-4434-2798",
+   "lat": 28.478575,
+   "lng": 129.694626,
+   "geoLevel": "village",
+   "kana": "ルチアシーサイドヴィラアマミ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/203157/203157.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-89",
+   "area": "kasari",
+   "num": 89,
+   "name": "Dei Amami",
+   "url": "https://travel.rakuten.co.jp/HOTEL/197311/197311.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "用安885-1",
+   "fullAddr": "鹿児島県奄美市笠利町用安885-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-8500-9217",
+   "lat": 28.405819,
+   "lng": 129.649109,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/197311/197311.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-90",
+   "area": "kasari",
+   "num": 90,
+   "name": "古民家 Guest House UMINOYADOKARI",
+   "url": "https://uminoyadokari.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "用95",
+   "fullAddr": "鹿児島県奄美市笠利町用95",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-8450-8250",
+   "lat": 28.515137,
+   "lng": 129.688141,
+   "geoLevel": "village",
+   "kana": "ゲストハウス ウミノヤドカリ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/170097/170097.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-91",
+   "area": "kasari",
+   "num": 91,
+   "name": "8inn",
+   "url": "https://travel.rakuten.co.jp/HOTEL/197960/197960.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "須野83-1",
+   "fullAddr": "鹿児島県奄美市笠利町須野83-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-2716-4309",
+   "lat": 28.468012,
+   "lng": 129.703079,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/197960/197960.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-92",
+   "area": "kasari",
+   "num": 92,
+   "name": "villiv AMAMI",
+   "url": "https://travel.rakuten.co.jp/HOTEL/199422/199422.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "用安1178",
+   "fullAddr": "鹿児島県奄美市笠利町用安1178",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-5071-3169",
+   "lat": 28.405819,
+   "lng": 129.649109,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/199422/199422.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-93",
+   "area": "kasari",
+   "num": 93,
+   "name": "Guesthouse あいみ",
+   "url": "https://www.instagram.com/guesthouseaimi",
+   "linkType": "insta",
+   "island": null,
+   "addr": "平1135-22",
+   "fullAddr": "鹿児島県奄美市笠利町平1135-22",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-7004-2350",
+   "lat": 28.416056,
+   "lng": 129.673019,
+   "geoLevel": "village",
+   "kana": "ゲストハウスアイミ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-94",
+   "area": "kasari",
+   "num": 94,
+   "name": "しま暮らし体験ハウス INN・INORI",
+   "url": "https://npo-nr.org/amakumatch_house/inori",
+   "linkType": "official",
+   "island": null,
+   "addr": "中金久19",
+   "fullAddr": "鹿児島県奄美市笠利町中金久19",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "070-6656-0278",
+   "lat": 28.444548,
+   "lng": 129.682129,
+   "geoLevel": "village",
+   "kana": "シマグラシタイケンハウスインイノリ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-95",
+   "area": "kasari",
+   "num": 95,
+   "name": "terya",
+   "url": null,
+   "linkType": null,
+   "island": null,
+   "addr": "平1871-1",
+   "fullAddr": "鹿児島県奄美市笠利町平1871-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-1790-6897",
+   "lat": 28.416056,
+   "lng": 129.673019,
+   "geoLevel": "village",
+   "kana": "テリャ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-96",
+   "area": "kasari",
+   "num": 96,
+   "name": "奄美ゲストハウス宇宿サンライズビーチ",
+   "url": null,
+   "linkType": null,
+   "island": null,
+   "addr": "宇宿2573-6",
+   "fullAddr": "鹿児島県奄美市笠利町宇宿2573-6",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-6988-1454",
+   "lat": 28.455927,
+   "lng": 129.709244,
+   "geoLevel": "village",
+   "kana": "アマミゲストハウスウスキサンライズビーチ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-97",
+   "area": "kasari",
+   "num": 97,
+   "name": "Bird Logg Amami",
+   "url": "https://logg-hostel.site/",
+   "linkType": "official",
+   "island": null,
+   "addr": "手花部3318",
+   "fullAddr": "鹿児島県奄美市笠利町手花部3318",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-7272-0800",
+   "lat": 28.444433,
+   "lng": 129.673874,
+   "geoLevel": "village",
+   "kana": "バードログアマミ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-98",
+   "area": "kasari",
+   "num": 98,
+   "name": "喜瀬しーばなゲストハウス",
+   "url": null,
+   "linkType": null,
+   "island": null,
+   "addr": "喜瀬368",
+   "fullAddr": "鹿児島県奄美市笠利町喜瀬368",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "070-4393-5783",
+   "lat": 28.439337,
+   "lng": 129.656418,
+   "geoLevel": "village",
+   "kana": "キセシーバナゲストハウス",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-99",
+   "area": "kasari",
+   "num": 99,
+   "name": "みじょらしーばなコテージ",
+   "url": null,
+   "linkType": null,
+   "island": null,
+   "addr": "外金久868-7",
+   "fullAddr": "鹿児島県奄美市笠利町外金久868-7",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "070-4393-5783",
+   "lat": 28.463863,
+   "lng": 129.677979,
+   "geoLevel": "village",
+   "kana": "ミジョラシーバナコテージ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-100",
+   "area": "kasari",
+   "num": 100,
+   "name": "Slow Life Kasari",
+   "url": null,
+   "linkType": null,
+   "island": null,
+   "addr": "外金久863-8",
+   "fullAddr": "鹿児島県奄美市笠利町外金久863-8",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-5021-0564",
+   "lat": 28.463863,
+   "lng": 129.677979,
+   "geoLevel": "village",
+   "kana": "スローライフカサリ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-101",
+   "area": "kasari",
+   "num": 101,
+   "name": "ハレアマミ",
+   "url": "https://haleamami.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "万屋297-5",
+   "fullAddr": "鹿児島県奄美市笠利町万屋297-5",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-6606-2599",
+   "lat": 28.44241,
+   "lng": 129.704346,
+   "geoLevel": "village",
+   "kana": "ハレアマミ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-102",
+   "area": "kasari",
+   "num": 102,
+   "name": "Les Bleu AMAMI",
+   "url": "https://lesbleuamami.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "手花部前肥田原3022-1",
+   "fullAddr": "鹿児島県奄美市笠利町手花部前肥田原3022-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-7981-9301",
+   "lat": 28.444433,
+   "lng": 129.673874,
+   "geoLevel": "village",
+   "kana": "レブルーアマミ",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-103",
+   "area": "kasari",
+   "num": 103,
+   "name": "AMAMI笑",
+   "url": "https://amamieoide.boyfriend.jp/wp-cs1/",
+   "linkType": "official",
+   "island": null,
+   "addr": "節田241-2",
+   "fullAddr": "鹿児島県奄美市笠利町節田241-2",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-57-1936",
+   "lat": 28.421741,
+   "lng": 129.693466,
+   "geoLevel": "village",
+   "kana": "アマミエ",
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-104",
+   "area": "kasari",
+   "num": 104,
+   "name": "古民家ふうす",
+   "url": "https://ushuku-kyorazukurikai.com/stay/",
+   "linkType": "official",
+   "island": null,
+   "addr": "宇宿85-4",
+   "fullAddr": "鹿児島県奄美市笠利町宇宿85-4",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-9577-9978",
+   "lat": 28.455927,
+   "lng": 129.709244,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "kasari-105",
+   "area": "kasari",
+   "num": 105,
+   "name": "Private Villa su-ime",
+   "url": "https://su-ime.com",
+   "linkType": "official",
+   "island": null,
+   "addr": "用154-1",
+   "fullAddr": "鹿児島県奄美市笠利町用154-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": null,
+   "lat": 28.515137,
+   "lng": 129.688141,
+   "geoLevel": "village",
+   "kana": "プライベートヴィラ スイム",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
+     "url": "https://amamicity-shukuhakuwari.jp/stay/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-34",
+   "area": "tatsugo",
+   "num": 34,
+   "name": "LUXE TECH VILLA ASHITOKU",
+   "url": "https://www.jalan.net/yad303800/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "芦徳81-1",
+   "fullAddr": "鹿児島県大島郡龍郷町芦徳81-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-1125-8047",
+   "lat": 28.414381,
+   "lng": 129.621063,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad303800/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/188909/188909.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-35",
+   "area": "tatsugo",
+   "num": 35,
+   "name": "戸口アウンリゾート KUSUMARU",
+   "url": "https://travel.rakuten.co.jp/HOTEL/185610/185610.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "戸口343-18",
+   "fullAddr": "鹿児島県大島郡龍郷町戸口343-18",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-1125-8047",
+   "lat": 28.367895,
+   "lng": 129.582016,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/185610/185610.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-36",
+   "area": "tatsugo",
+   "num": 36,
+   "name": "戸口アウンリゾート Kanasha（A・B棟）",
+   "url": "https://www.jalan.net/yad341290/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "戸口343-67",
+   "fullAddr": "鹿児島県大島郡龍郷町戸口343-67",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-1125-8047",
+   "lat": 28.367895,
+   "lng": 129.582016,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad341290/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/198683/198683.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-37",
+   "area": "tatsugo",
+   "num": 37,
+   "name": "BEYOND THE SEA",
+   "url": "https://www.jalan.net/yad362782/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "戸口343-63",
+   "fullAddr": "鹿児島県大島郡龍郷町戸口343-63",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-57-0727",
+   "lat": 28.367895,
+   "lng": 129.582016,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad362782/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/196896/196896.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-38",
+   "area": "tatsugo",
+   "num": 38,
+   "name": "Mar San広場",
+   "url": "https://travel.rakuten.co.jp/HOTEL/179395/179395.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "赤尾木1735",
+   "fullAddr": "鹿児島県大島郡龍郷町赤尾木1735",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-3196-4022",
+   "lat": 28.412792,
+   "lng": 129.629883,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/179395/179395.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-39",
+   "area": "tatsugo",
+   "num": 39,
+   "name": "ゲストハウス NENE",
+   "url": "https://travel.rakuten.co.jp/HOTEL/188696/188696.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "瀬留玉里1731-1",
+   "fullAddr": "鹿児島県大島郡龍郷町瀬留玉里1731-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-2716-4651",
+   "lat": 28.421967,
+   "lng": 129.59111,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/188696/188696.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-40",
+   "area": "tatsugo",
+   "num": 40,
+   "name": "COCOYADO",
+   "url": "https://travel.rakuten.co.jp/HOTEL/192409/192409.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "赤尾木193-7",
+   "fullAddr": "鹿児島県大島郡龍郷町赤尾木193-7",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-5027-8259",
+   "lat": 28.412792,
+   "lng": 129.629883,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/192409/192409.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-41",
+   "area": "tatsugo",
+   "num": 41,
+   "name": "低価格×便利なゲストハウス「やちゃ坊」",
+   "url": "https://travel.rakuten.co.jp/HOTEL/184981/184981.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "瀬留1410",
+   "fullAddr": "鹿児島県大島郡龍郷町瀬留1410",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": null,
+   "lat": 28.421967,
+   "lng": 129.59111,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/184981/184981.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-42",
+   "area": "tatsugo",
+   "num": 42,
+   "name": "奄美 Palm Tree Terrace",
+   "url": "https://travel.rakuten.co.jp/HOTEL/201763/201763.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "戸口1970",
+   "fullAddr": "鹿児島県大島郡龍郷町戸口1970",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-2242-9353",
+   "lat": 28.367895,
+   "lng": 129.582016,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/201763/201763.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-43",
+   "area": "tatsugo",
+   "num": 43,
+   "name": "宿龍宮",
+   "url": "https://travel.rakuten.co.jp/HOTEL/196110/196110.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "中勝1233-1",
+   "fullAddr": "鹿児島県大島郡龍郷町中勝1233-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-6633-0873",
+   "lat": 28.384666,
+   "lng": 129.573242,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/196110/196110.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-44",
+   "area": "tatsugo",
+   "num": 44,
+   "name": "villa tumugu",
+   "url": "https://travel.rakuten.co.jp/HOTEL/184881/184881.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "赤尾木1219-5",
+   "fullAddr": "鹿児島県大島郡龍郷町赤尾木1219-5",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-8389-9273",
+   "lat": 28.412792,
+   "lng": 129.629883,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/184881/184881.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-45",
+   "area": "tatsugo",
+   "num": 45,
+   "name": "Guest house yamahide",
+   "url": "https://travel.rakuten.co.jp/HOTEL/187606/187606.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "赤尾木星久保1525-1",
+   "fullAddr": "鹿児島県大島郡龍郷町赤尾木星久保1525-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "03-6231-0330",
+   "lat": 28.412792,
+   "lng": 129.629883,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/187606/187606.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-46",
+   "area": "tatsugo",
+   "num": 46,
+   "name": "SANU 2nd Home 奄美大島1st",
+   "url": "https://www.jalan.net/yad303848/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "赤尾木松崎620-1",
+   "fullAddr": "鹿児島県大島郡龍郷町赤尾木松崎620-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "050-1807-2687",
+   "lat": 28.412792,
+   "lng": 129.629883,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad303848/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/199258/199258.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-47",
+   "area": "tatsugo",
+   "num": 47,
+   "name": "BIRDLAND NATURE RESORT（Birdland Villa, Buena Vista ほか）",
+   "url": "https://www.jalan.net/yad388182/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "芦徳1802",
+   "fullAddr": "鹿児島県大島郡龍郷町芦徳1802",
+   "addrNote": null,
+   "price": "¥6,600〜",
+   "priceValue": 6600,
+   "tel": "090-7136-0312",
+   "lat": 28.422201,
+   "lng": 129.618805,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad388182/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/194292/194292.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-48",
+   "area": "tatsugo",
+   "num": 48,
+   "name": "一棟貸し宿 草本",
+   "url": "https://travel.rakuten.co.jp/HOTEL/200612/200612.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "嘉渡2514-2",
+   "fullAddr": "鹿児島県大島郡龍郷町嘉渡2514-2",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "070-3172-2735",
+   "lat": 28.455561,
+   "lng": 129.568085,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/200612/200612.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-49",
+   "area": "tatsugo",
+   "num": 49,
+   "name": "琉球ヴィラ（Ryukyu Villa）",
+   "url": "https://www.jalan.net/yad307111/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "芦徳当原1647-5",
+   "fullAddr": "鹿児島県大島郡龍郷町芦徳当原1647-5",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-6185-2188",
+   "lat": 28.422201,
+   "lng": 129.618805,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad307111/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/171721/171721.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-50",
+   "area": "tatsugo",
+   "num": 50,
+   "name": "Mare Blu Amami",
+   "url": "https://www.jalan.net/yad315940/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "龍郷碇濱1949-1",
+   "fullAddr": "鹿児島県大島郡龍郷町龍郷碇濱1949-1",
+   "addrNote": null,
+   "price": "¥37,800〜",
+   "priceValue": 37800,
+   "tel": "0997-58-9090",
+   "lat": 28.45105,
+   "lng": 129.604355,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad315940/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/202099/202099.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-51",
+   "area": "tatsugo",
+   "num": 51,
+   "name": "グランピングリゾートアンジュ奄美大島",
+   "url": "https://www.jalan.net/yad374332/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "芦徳人目田44-1",
+   "fullAddr": "鹿児島県大島郡龍郷町芦徳人目田44-1",
+   "addrNote": null,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
+   "tel": "080-9527-3256",
+   "lat": 28.422201,
+   "lng": 129.618805,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": null,
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad374332/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/188463/188463.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-52",
+   "area": "tatsugo",
+   "num": 52,
+   "name": "グランピングリゾートアンジュ奄美大島 浦別館",
+   "url": "https://travel.rakuten.co.jp/HOTEL/187994/187994.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "浦41-2",
+   "fullAddr": "鹿児島県大島郡龍郷町浦41-2",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-9527-3256",
+   "lat": 28.408747,
+   "lng": 129.586792,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": null,
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/187994/187994.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-53",
+   "area": "tatsugo",
+   "num": 53,
+   "name": "ロジーのおうち",
+   "url": "https://travel.rakuten.co.jp/HOTEL/186290/186290.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "瀬留1491-1",
+   "fullAddr": "鹿児島県大島郡龍郷町瀬留1491-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-4247-0773",
+   "lat": 28.414562,
+   "lng": 129.589401,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/186290/186290.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-54",
+   "area": "tatsugo",
+   "num": 54,
+   "name": "BEACH DOREN（Cabin Comfort DORENT）",
+   "url": "https://travel.rakuten.co.jp/HOTEL/188855/188855.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "安木屋場2887",
+   "fullAddr": "鹿児島県大島郡龍郷町安木屋場2887",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-62-4115",
+   "lat": 28.475376,
+   "lng": 129.610001,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/188855/188855.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-55",
+   "area": "tatsugo",
+   "num": 55,
+   "name": "Hale Amaloha",
+   "url": "https://travel.rakuten.co.jp/HOTEL/191915/191915.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "赤尾木1574-2",
+   "fullAddr": "鹿児島県大島郡龍郷町赤尾木1574-2",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-5734-0955",
+   "lat": 28.407648,
+   "lng": 129.620163,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/191915/191915.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-56",
+   "area": "tatsugo",
+   "num": 56,
+   "name": "Dragon Bay villa",
+   "url": "https://travel.rakuten.co.jp/HOTEL/194135/194135.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "赤尾木134-1、134-3",
+   "fullAddr": "鹿児島県大島郡龍郷町赤尾木134-1、134-3",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-4805-0833",
+   "lat": 28.412792,
+   "lng": 129.629883,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/194135/194135.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-57",
+   "area": "tatsugo",
+   "num": 57,
+   "name": "倉崎ビーチハウス",
+   "url": "https://travel.rakuten.co.jp/HOTEL/194649/194649.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "芦徳885-1",
+   "fullAddr": "鹿児島県大島郡龍郷町芦徳885-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-4833-8552",
+   "lat": 28.422201,
+   "lng": 129.618805,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/194649/194649.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-58",
+   "area": "tatsugo",
+   "num": 58,
+   "name": "ゲストハウス sou",
+   "url": "https://travel.rakuten.co.jp/HOTEL/197318/197318.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "芦徳352-2",
+   "fullAddr": "鹿児島県大島郡龍郷町芦徳352-2",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-7108-5607",
+   "lat": 28.422201,
+   "lng": 129.618805,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/197318/197318.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-59",
+   "area": "tatsugo",
+   "num": 59,
+   "name": "奄美大島の宿",
+   "url": "https://www.jalan.net/yad384852/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "赤尾木416-7",
+   "fullAddr": "鹿児島県大島郡龍郷町赤尾木416-7",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-6249-8562",
+   "lat": 28.412792,
+   "lng": 129.629883,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad384852/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/197482/197482.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-60",
+   "area": "tatsugo",
+   "num": 60,
+   "name": "isola base amami（イゾラベース奄美）",
+   "url": "https://www.jalan.net/yad345644/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "芦徳431-1",
+   "fullAddr": "鹿児島県大島郡龍郷町芦徳431-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-5710-0070",
+   "lat": 28.422201,
+   "lng": 129.618805,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad345644/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/183363/183363.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "tatsugo-61",
+   "area": "tatsugo",
+   "num": 61,
+   "name": "IRINSYOURE 瀬留",
+   "url": "https://www.jalan.net/yad374193/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "瀬留893-5",
+   "fullAddr": "鹿児島県大島郡龍郷町瀬留893-5",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-7802-0720",
+   "lat": 28.421967,
+   "lng": 129.59111,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad374193/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/192758/192758.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "yamato-12",
+   "area": "yamato",
+   "num": 12,
+   "name": "奄美フォレストポリス",
+   "url": "https://travel.rakuten.co.jp/HOTEL/191143/191143.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "名音1476",
+   "fullAddr": "鹿児島県大島郡大和村名音1476",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-58-3166",
+   "lat": 28.314432,
+   "lng": 129.329803,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": null,
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/191143/191143.html"
+    },
+    {
+     "name": "大和村公式サイト",
+     "url": "https://www.vill.yamato.lg.jp/hpkanri/kanko/shukuhaku.html"
+    },
+    {
+     "name": "かごしまの旅（鹿児島県観光サイト）",
+     "url": "https://www.kagoshima-kankou.com/guide/10257"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "yamato-13",
+   "area": "yamato",
+   "num": 13,
+   "name": "秘境の楽園 COCOS HARBOR奄美",
+   "url": "https://travel.rakuten.co.jp/HOTEL/192616/192616.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "今里223-3",
+   "fullAddr": "鹿児島県大島郡大和村今里223-3",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "050-1725-0502",
+   "lat": 28.31852,
+   "lng": 129.272934,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/192616/192616.html"
+    },
+    {
+     "name": "大和村公式サイト",
+     "url": "https://www.vill.yamato.lg.jp/hpkanri/kanko/shukuhaku.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "yamato-14",
+   "area": "yamato",
+   "num": 14,
+   "name": "奄美 一棟貸し 大和宿 〜翠〜",
+   "url": "https://travel.rakuten.co.jp/HOTEL/200400/200400.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "今里369",
+   "fullAddr": "鹿児島県大島郡大和村今里369",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "070-5593-0888",
+   "lat": 28.31852,
+   "lng": 129.272934,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/200400/200400.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "yamato-15",
+   "area": "yamato",
+   "num": 15,
+   "name": "一棟貸し 奄美大和宿 〜茜〜",
+   "url": "https://travel.rakuten.co.jp/HOTEL/190634/190634.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "戸円279",
+   "fullAddr": "鹿児島県大島郡大和村戸円279",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "070-5593-0888",
+   "lat": 28.338078,
+   "lng": 129.3311,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/190634/190634.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "uken-7",
+   "area": "uken",
+   "num": 7,
+   "name": "アンマーの家",
+   "url": "https://travel.rakuten.co.jp/HOTEL/194955/194955.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "湯湾717-2",
+   "fullAddr": "鹿児島県大島郡宇検村湯湾717-2",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-8289-8566",
+   "lat": 28.265137,
+   "lng": 129.338379,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/194955/194955.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "uken-8",
+   "area": "uken",
+   "num": 8,
+   "name": "まーじん家（Majin-ya Inn）",
+   "url": "https://travel.rakuten.co.jp/HOTEL/200138/200138.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "芦検523",
+   "fullAddr": "鹿児島県大島郡宇検村芦検523",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-8579-5982",
+   "lat": 28.291685,
+   "lng": 129.266769,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/200138/200138.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-55",
+   "area": "setouchi",
+   "num": 55,
+   "name": "ライベストイン奄美 アネックス",
+   "url": "https://www.jalan.net/yad383685/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "古仁屋大湊34",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊34",
+   "addrNote": null,
+   "price": "¥6,061〜",
+   "priceValue": 6061,
+   "tel": "0997-76-3356",
+   "lat": 28.152178,
+   "lng": 129.318085,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "ホテル",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad383685/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/196008/196008.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-56",
+   "area": "setouchi",
+   "num": 56,
+   "name": "月の隠れ家",
+   "url": "https://travel.rakuten.co.jp/HOTEL/196332/196332.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "阿木名2135-2",
+   "fullAddr": "鹿児島県大島郡瀬戸内町阿木名2135-2",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-5274-3836",
+   "lat": 28.17498,
+   "lng": 129.327271,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/196332/196332.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-57",
+   "area": "setouchi",
+   "num": 57,
+   "name": "Villa mirai",
+   "url": "https://www.jalan.net/yad377063/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "古仁屋1283-46",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1283-46",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-2425-0701",
+   "lat": 28.149094,
+   "lng": 129.322876,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad377063/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/202238/202238.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-58",
+   "area": "setouchi",
+   "num": 58,
+   "name": "奄美Yo-JyoYado",
+   "url": "https://travel.rakuten.co.jp/HOTEL/197410/197410.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "古仁屋船津10 2階",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津10 2階",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "0997-76-3707",
+   "lat": 28.152178,
+   "lng": 129.318085,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/197410/197410.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-59",
+   "area": "setouchi",
+   "num": 59,
+   "name": "西古見の宿 達磨",
+   "url": "https://travel.rakuten.co.jp/HOTEL/197592/197592.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "西古見40-1",
+   "fullAddr": "鹿児島県大島郡瀬戸内町西古見40-1",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-6890-9342",
+   "lat": 28.238478,
+   "lng": 129.156937,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/197592/197592.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-60",
+   "area": "setouchi",
+   "num": 60,
+   "name": "古民家ハウス ゆめいろ",
+   "url": "https://travel.rakuten.co.jp/HOTEL/172149/172149.html",
+   "linkType": "rakuten",
+   "island": null,
+   "addr": "網野子192",
+   "fullAddr": "鹿児島県大島郡瀬戸内町網野子192",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-6131-5445",
+   "lat": 28.175793,
+   "lng": 129.36528,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/172149/172149.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-61",
+   "area": "setouchi",
+   "num": 61,
+   "name": "ルアナステイ",
+   "url": "https://www.jalan.net/yad394293/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "古仁屋船津32-4",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津32-4",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-1500-3186",
+   "lat": 28.152178,
+   "lng": 129.318085,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad394293/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-62",
+   "area": "setouchi",
+   "num": 62,
+   "name": "ゲストハウス・シマジン",
+   "url": "https://www.jalan.net/yad344182/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "古仁屋春日3-12",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋春日3-12",
+   "addrNote": null,
+   "price": "¥4,200〜",
+   "priceValue": 4200,
+   "tel": "090-4903-0528",
+   "lat": 28.147346,
+   "lng": 129.310654,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9%E3%83%BB%E3%82%B7%E3%83%9E%E3%82%B8%E3%83%B3"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad344182/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/199270/199270.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-63",
+   "area": "setouchi",
+   "num": 63,
+   "name": "ゲストハウス minami",
+   "url": "http://www.amami-minami.com",
+   "linkType": "official",
+   "island": null,
+   "addr": "古仁屋1283-115",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1283-115",
+   "addrNote": null,
+   "price": "¥3,000〜",
+   "priceValue": 3000,
+   "tel": "090-4988-3730",
+   "lat": 28.149094,
+   "lng": 129.322876,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": "奄美せとうち観光協会の紹介ページ",
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9-minami"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/171967/171967.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-64",
+   "area": "setouchi",
+   "num": 64,
+   "name": "ベイトゥンキャン",
+   "url": "https://www.bay-twonkyan.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "古仁屋1368-3",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1368-3",
+   "addrNote": null,
+   "price": "¥16,000〜",
+   "priceValue": 16000,
+   "tel": "080-1500-3186",
+   "lat": 28.152178,
+   "lng": 129.318085,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%99%E3%82%A4%E3%83%88%E3%82%A5%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%B3"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad322537/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-65",
+   "area": "setouchi",
+   "num": 65,
+   "name": "LeaOHaNa（レア・オハナ）",
+   "url": "https://www.jalan.net/yad310162/",
+   "linkType": "jalan",
+   "island": null,
+   "addr": "古仁屋大湊16-3",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊16-3",
+   "addrNote": null,
+   "price": "¥7,500〜",
+   "priceValue": 7500,
+   "tel": "080-1500-3186",
+   "lat": 28.152178,
+   "lng": 129.318085,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/leaohana%EF%BC%88%E3%83%AC%E3%82%A2%E3%83%BB%E3%82%AA%E3%83%8F%E3%83%8A%EF%BC%89"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad310162/"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-66",
+   "area": "setouchi",
+   "num": 66,
+   "name": "cafe&stay notA",
+   "url": "https://not-a.net/",
+   "linkType": "official",
+   "island": null,
+   "addr": "古仁屋大湊19-3",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊19-3",
+   "addrNote": null,
+   "price": "¥4,800〜",
+   "priceValue": 4800,
+   "tel": "0997-76-3017",
+   "lat": 28.152178,
+   "lng": 129.318085,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/cafe%26stay%E3%80%80nota"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad342237/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/193378/193378.html"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-67",
+   "area": "setouchi",
+   "num": 67,
+   "name": "Resthouse BLOOM.",
+   "url": "https://www.setouchi-welcome.com/spotinfo/resthouse-bloom",
+   "linkType": "setouchi",
+   "island": null,
+   "addr": "古仁屋1283-172",
+   "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1283-172",
+   "addrNote": null,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
+   "tel": "090-1705-1675",
+   "lat": 28.149094,
+   "lng": 129.322876,
+   "geoLevel": "block",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": "奄美せとうち観光協会の紹介ページ",
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/resthouse-bloom"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-68",
+   "area": "setouchi",
+   "num": 68,
+   "name": "一棟貸し宿「めぐりて」",
+   "url": "https://amami-megurite.com/",
+   "linkType": "official",
+   "island": null,
+   "addr": "阿室釜558",
+   "fullAddr": "鹿児島県大島郡瀬戸内町阿室釜558",
+   "addrNote": null,
+   "price": "¥6,500〜",
+   "priceValue": 6500,
+   "tel": "080-6209-5454",
+   "lat": 28.202656,
+   "lng": 129.274536,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": "奄美せとうち観光協会の紹介ページ",
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/%E4%B8%80%E6%A3%9F%E8%B2%B8%E3%81%97%E5%AE%BF%E3%80%8C%E3%82%81%E3%81%90%E3%82%8A%E3%81%A6%E3%80%8D"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "setouchi-69",
+   "area": "setouchi",
+   "num": 69,
+   "name": "あらとんとんの宿",
+   "url": "https://www.setouchi-welcome.com/spotinfo/aratonton",
+   "linkType": "setouchi",
+   "island": null,
+   "addr": "久慈255、257",
+   "fullAddr": "鹿児島県大島郡瀬戸内町久慈255、257",
+   "addrNote": null,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
+   "tel": "090-5040-1910",
+   "lat": 28.23406,
+   "lng": 129.248917,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "ゲストハウス 素泊まり",
+   "priceNote": "奄美せとうち観光協会の紹介ページ",
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/aratonton"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "rito-38",
+   "area": "rito",
+   "num": 38,
+   "name": "一棟貸し宿 villaとうとがなし",
+   "url": "https://villatoutoganasi.com/",
+   "linkType": "official",
+   "island": "加計呂麻島",
+   "addr": "西阿室22",
+   "fullAddr": "鹿児島県大島郡瀬戸内町西阿室22",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "080-1149-0404",
+   "lat": 28.117949,
+   "lng": 129.226395,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/%E4%B8%80%E6%A3%9F%E8%B2%B8%E3%81%97%E5%AE%BF%E3%80%80villa%E3%81%A8%E3%81%86%E3%81%A8%E3%81%8C%E3%81%AA%E3%81%97"
+    }
+   ],
+   "asOf": "2026年12月"
+  },
+  {
+   "id": "rito-39",
+   "area": "rito",
+   "num": 39,
+   "name": "加計呂麻島 星のふる里",
+   "url": "https://www.setouchi-welcome.com/spotinfo/%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BB%E5%B3%B6%E3%80%80%E6%98%9F%E3%81%AE%E3%81%B5%E3%82%8B%E9%87%8C",
+   "linkType": "setouchi",
+   "island": "加計呂麻島",
+   "addr": "諸鈍903",
+   "fullAddr": "鹿児島県大島郡瀬戸内町諸鈍903",
+   "addrNote": null,
+   "price": null,
+   "priceValue": null,
+   "tel": "090-2703-1529",
+   "lat": 28.082241,
+   "lng": 129.329758,
+   "geoLevel": "village",
+   "kana": null,
+   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "priceNote": null,
+   "src": [
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BB%E5%B3%B6%E3%80%80%E6%98%9F%E3%81%AE%E3%81%B5%E3%82%8B%E9%87%8C"
+    }
+   ],
+   "asOf": "2026年12月"
   }
  ]
 };

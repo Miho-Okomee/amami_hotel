@@ -1,4 +1,4 @@
-/* 宿・お店・観光・酒蔵のカード — さがす画面の一覧と、各詳細ページの「近くの〜」で同じ形を使う */
+/* 宿・お店・観光・酒蔵・レンタカーのカード — さがす画面の一覧と、各詳細ページの「近くの〜」で同じ形を使う */
 (function () {
   'use strict';
 
@@ -6,7 +6,7 @@
   // エリアの短い名前（カードに出す）
   var SHORT = { naze: '名瀬', kasari: '笠利', tatsugo: '龍郷', uken: '宇検', setouchi: '瀬戸内', sumiyou: '住用', yamato: '大和', rito: '加計呂麻ほか' };
   // 写真がないときに出す種類のアイコン
-  var IC = { stay: 'bed', eat: 'food', kanko: 'flag', sake: 'sake' };
+  var IC = { stay: 'bed', eat: 'food', kanko: 'flag', sake: 'sake', car: 'car' };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -178,6 +178,36 @@
   }
 
 
+  // レンタカー（言葉はここ。ほかの言語にするときはここを訳す）
+  var CAR_TEXT = { car: 'レンタカー', bike: 'バイク', both: '車・バイク', pickup: '空港送迎', hoursUnknown: '営業時間はお店へ', holiday: '定休：' };
+  var CAR_TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '加計呂麻島' };
+  function carKind(f) { return f.kind === 'bike' ? CAR_TEXT.bike : f.kind === 'car+bike' ? CAR_TEXT.both : CAR_TEXT.car; }
+  function buildCar() {
+    var C = window.CAR_DATA, P = window.CAR_PHOTOS || {};
+    var items = C.shops.map(function (f, i) {
+      var p = okPhoto(P[f.id]);
+      return {
+        cat: 'car', id: f.id, name: f.name, area: f.area, lat: f.lat, lng: f.lng, ord: i,
+        block: f.geoLevel === 'block', addrQ: f.name + ' ' + f.fullAddr, tel: f.tel,
+        place: f.area === 'rito' ? '加計呂麻島' : SHORT[f.area], ph: f.area === 'rito' ? '加計呂麻' : SHORT[f.area],
+        tg: { pickup: f.pickup === true },
+        sub: '<p class="rc-sub"><span class="rc-tag">' + esc(carKind(f)) + '</span>' +
+          (f.pickup === true ? '<span class="rc-note is-pick">' + icon('plane') + esc(CAR_TEXT.pickup) + '</span>' : '') + '</p>' +
+          '<p class="rc-sub"><span class="rc-hours">' + icon('clock') + '<span>' + (f.hours ? esc(clip(f.hours, 30)) : esc(CAR_TEXT.hoursUnknown)) +
+          (f.holiday ? '<span class="rc-hol">（' + esc(CAR_TEXT.holiday + clip(f.holiday, 12)) + '）</span>' : '') + '</span></span></p>',
+        photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
+        href: 'car.html#/car/' + f.id, mapSub: [carKind(f), f.pickup === true ? CAR_TEXT.pickup : '', f.hours ? clip(f.hours, 24) : ''].filter(Boolean).join('・'),
+        hay: norm([f.name, f.company, f.kana, f.fullAddr, f.addrNote, f.tel, carKind(f), f.pickup === true ? '空港送迎 空港' : '', CAR_TAB[f.area], SHORT[f.area], f.kw, 'レンタカー 車 くるま 借りる'].join(' '))
+      };
+    });
+    if (FAV) FAV.register('car', function (id) {
+      var f = C.shops.filter(function (x) { return x.id === id; })[0], p = f && okPhoto(P[f.id]);
+      return f && { name: f.name, sub: carKind(f) + '・' + CAR_TAB[f.area], img: p ? p.src : '', href: 'car.html#/car/' + f.id };
+    });
+    return items;
+  }
+
+
   // 近い順に n 件（自分は外す）。カードの「ここから約◯km」用
   function nearest(items, f, n) {
     return items.filter(function (it) { return it.id !== f.id; })
@@ -191,7 +221,8 @@
 
   window.AmamiCard = {
     card: card, routeUrl: routeUrl, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
-    build: { eat: buildEat, kanko: buildKanko, sake: buildSake },
+    build: { eat: buildEat, kanko: buildKanko, sake: buildSake, car: buildCar },
+    CAR_TEXT: CAR_TEXT, CAR_TAB: CAR_TAB, carKind: carKind,
     MEAL_TEXT: MEAL_TEXT,
     GENRE_SHORT: GENRE_SHORT
   };
