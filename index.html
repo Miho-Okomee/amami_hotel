@@ -4,15 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#006D77">
-<title>奄美大島 宿泊施設一覧</title>
-<meta name="description" content="奄美大島（奄美市・龍郷町・大和村・宇検村・瀬戸内町／加計呂麻島・請島・与路島）の宿泊施設253件を、エリア別・キーワードで探せる一覧です。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho:wght@600&display=swap">
+<title>奄美大島 宿・お店・観光・酒蔵をさがす</title>
+<meta name="description" content="奄美大島（奄美市・龍郷町・大和村・宇検村・瀬戸内町／加計呂麻島・請島・与路島）の宿泊施設253件・飲食店・観光スポット・酒蔵を、現在地から近い順やエリア・キーワードで探せます。">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20261222c">
+<link rel="stylesheet" href="assets/style.css?v=20261222d">
 </head>
-<body class="theme-stay">
+<body class="theme-stay app">
 
 <!-- アイコン: Lucide（https://lucide.dev・ISC License、一部 MIT License）。ライセンス文は assets/LICENSE-lucide.txt -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -41,96 +38,85 @@
   <symbol id="i-yen" viewBox="0 0 24 24"><path d="M12 12v8"/><path d="m6 4 6 8 6-8"/><path d="M8 13h8"/><path d="M8 17h8"/></symbol>
   <symbol id="i-nav" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/></symbol>
   <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+  <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13"/><path d="M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z"/><path d="M5 22h14"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-parking" viewBox="0 0 24 24"><path d="M9 12h4a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V16"/><circle cx="12" cy="12" r="10"/></symbol>
+  <symbol id="i-locate" viewBox="0 0 24 24"><line /><line /><line /><line /><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7"/></symbol>
   <symbol id="i-wave" viewBox="0 0 120 12"><path d="M0 6c10 0 10-5 20-5s10 5 20 5 10-5 20-5 10 5 20 5 10-5 20-5 10 5 20 5"/></symbol>
 </svg>
 
-<header class="site-header">
-  <a class="brand" href="#/" aria-label="奄美大島 宿泊施設一覧 トップへ">
-    <span class="brand-title">奄美大島<span class="bt-tail"> 宿泊施設一覧</span></span>
-    <span class="brand-sub"><span>世界自然遺産 鹿児島県大島郡</span><span>Stay guide of Amami Oshima</span></span>
-  </a>
-  <nav class="site-nav" aria-label="宿・飲食店・観光・酒蔵・生き物・クイズの切り替え">
-    <a href="./" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>泊まる</a>
-    <a href="eat.html"><svg class="icon" aria-hidden="true"><use href="#i-food"/></svg>食べる</a>
-    <a href="kanko.html"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg>観光</a>
-    <a href="sake.html"><svg class="icon" aria-hidden="true"><use href="#i-sake"/></svg>酒蔵</a>
-    <a href="ikimono.html"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg>生き物</a>
-    <a href="quiz.html"><svg class="icon" aria-hidden="true"><use href="#i-quiz"/></svg>クイズ</a>
-  </nav>
-  <a class="header-btn fav-link" href="fav.html" aria-label="お気に入り"><span class="hb-heart"><svg class="fav-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.2-1.1C6.1 15 3 12.2 3 8.7 3 5.9 5.2 3.8 7.9 3.8c1.6 0 3.1.7 4.1 1.9 1-1.2 2.5-1.9 4.1-1.9 2.7 0 4.9 2.1 4.9 4.9 0 3.5-3.1 6.3-7.8 10.5z"/></svg><span class="fav-count" hidden></span></span><span class="hb-txt">お気に入り</span></a>
+<a class="skip" href="#main">本文へ</a>
+<header class="app-head">
+  <div class="ah-in">
+    <a class="ah-brand" href="./" aria-label="奄美大島 さがす画面のはじめへ">奄美大島<small>宿・お店・観光・酒蔵をさがす</small></a>
+    <nav class="ah-nav" aria-label="メニュー">
+      <a href="./" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>さがす</span></a>
+      <a class="fav-link" href="fav.html"><span class="ah-ic"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="fav-count" hidden></span></span><span>お気に入り</span></a>
+      <a href="kanko.html"><svg class="icon" aria-hidden="true"><use href="#i-stamp"/></svg><span>スタンプ</span></a>
+      <a href="ikimono.html"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg><span>生き物</span></a>
+    </nav>
+  </div>
 </header>
-
-<nav class="crumbs" id="crumbs" aria-label="パンくずリスト"></nav>
 
 <main id="main">
 
-  <!-- ===== 一覧 ===== -->
+  <!-- ===== さがす画面（宿・食べる・観光・酒蔵の一覧） ===== -->
   <section id="view-list">
-    <div class="inner intro">
-      <p class="eyebrow">Stay</p>
-      <h1 class="sec-title">奄美大島の宿泊施設</h1>
-    </div>
-
-    <div class="filters fpanel" id="filters">
-      <div class="inner">
-        <div class="fp-box">
-          <label class="fp-search">
-            <span class="visually-hidden">宿泊施設名・エリアから検索</span>
-            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
-            <input type="search" id="q" placeholder="宿泊施設名・エリアから検索" autocomplete="off" enterkeyhint="search">
-          </label>
-          <div class="fp-head-row">
-            <p class="fp-head">奄美大島のエリアの場所</p>
-            <button type="button" class="fp-areamap" id="area-guide-btn" aria-haspopup="dialog" aria-controls="area-dialog"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg>エリア地図</button>
-          </div>
-          <p class="visually-hidden" aria-live="polite"><b id="count">—</b>件表示</p>
-        </div>
+    <div class="s-top">
+      <div class="s-in">
+        <h1 class="visually-hidden">奄美大島の宿・お店・観光スポット・酒蔵をさがす</h1>
+        <label class="s-box">
+          <span class="visually-hidden">名前・地名・料理などでさがす</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input type="search" id="q" placeholder="宿・お店・地名でさがす" autocomplete="off" enterkeyhint="search">
+        </label>
       </div>
     </div>
 
-    <div class="paper results">
-      <div class="cond-bar" id="cond-bar">
-        <div class="inner cb-inner">
-          <p class="cb-count"><span class="cb-lbl">宿泊施設 </span><b id="cb-n">—</b>件</p>
-          <div class="cb-btns">
-            <button type="button" class="cb-btn" id="area-btn" aria-haspopup="dialog" aria-controls="area-sheet"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="cb-btn-t" id="area-btn-t">エリア</span><svg class="icon cb-dn" aria-hidden="true"><use href="#i-down"/></svg></button>
-            <button type="button" class="cb-btn" id="sort-btn" aria-haspopup="dialog" aria-controls="sort-sheet"><svg class="icon" aria-hidden="true"><use href="#i-sort"/></svg><span class="cb-btn-t" id="sort-btn-t">安い順</span><svg class="icon cb-dn" aria-hidden="true"><use href="#i-down"/></svg></button>
-            <button type="button" class="cb-btn cb-map" id="map-btn" aria-haspopup="dialog" aria-label="今の一覧の宿を地図で見る"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span class="cb-btn-t">地図</span></button>
-          </div>
-          <ul class="cb-list" id="cb-list" aria-label="検索しているキーワード"></ul>
-          <p class="sort-status" id="sort-status" role="status" hidden></p>
-        </div>
-      </div>
-      <div class="inner" id="results"></div>
+    <div class="s-bar" id="cond-bar">
+      <nav class="s-tabs" id="cat-tabs" aria-label="さがすものの種類">
+        <a class="s-tab" href="#/" data-cat="stay"><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg><span>泊まる</span><small id="n-stay"></small></a>
+        <a class="s-tab" href="#/eat" data-cat="eat"><svg class="icon" aria-hidden="true"><use href="#i-food"/></svg><span>食べる</span><small id="n-eat"></small></a>
+        <a class="s-tab" href="#/kanko" data-cat="kanko"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><span>観光</span><small id="n-kanko"></small></a>
+        <a class="s-tab" href="#/sake" data-cat="sake"><svg class="icon" aria-hidden="true"><use href="#i-sake"/></svg><span>酒蔵</span><small id="n-sake"></small></a>
+      </nav>
+      <div class="s-chips" id="s-chips" role="group" aria-label="並び替えと絞り込み"></div>
     </div>
+
+    <div class="s-in s-res">
+      <div class="s-where" id="s-where"></div>
+      <p class="s-count" id="s-count" aria-live="polite"></p>
+      <ul class="cb-list" id="cb-list" aria-label="検索しているキーワード"></ul>
+      <p class="sort-status" id="sort-status" role="status" hidden></p>
+      <div id="results"></div>
+    </div>
+    <button type="button" class="fab" id="map-btn" aria-haspopup="dialog" aria-label="今の一覧を地図で見る"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg>地図</button>
   </section>
 
-  <!-- ===== 詳細 ===== -->
+  <!-- ===== 宿の詳細 ===== -->
   <section id="view-detail" hidden>
+    <div class="s-in d-back"><a class="back-link" id="back-link" href="#/"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg>一覧にもどる</a></div>
     <article class="inner detail">
       <div class="detail-top">
         <figure class="detail-photo" id="detail-photo" hidden></figure>
         <div id="detail-head"></div>
       </div>
       <section class="info" aria-labelledby="info-title">
-        <h2 class="eyebrow" id="info-title">Detailed Information</h2>
+        <h2 class="d-h2" id="info-title">くわしい情報</h2>
         <dl class="info-grid" id="info-grid"></dl>
       </section>
       <section class="info map-sec" aria-labelledby="map-title">
-        <h2 class="eyebrow" id="map-title">Map</h2>
+        <h2 class="d-h2" id="map-title">地図</h2>
         <div class="detail-map" id="detail-map" role="region" aria-label="施設の位置"></div>
         <p class="map-note" id="detail-map-note"></p>
       </section>
+      <section class="info" aria-labelledby="same-title">
+        <h2 class="d-h2" id="same-title">近くの宿</h2>
+        <div class="r-list near-list" id="nearby"></div>
+      </section>
     </article>
-
-    <section class="paper same-area" aria-labelledby="same-title">
-      <div class="inner">
-        <p class="eyebrow">in the same area</p>
-        <h2 class="sec-title" id="same-title">近くの宿泊施設</h2>
-        <div class="hscroll" id="nearby"></div>
-      </div>
-    </section>
-
   </section>
 
 </main>
@@ -153,35 +139,37 @@
     <h2 class="sh-title" id="ss-title"><svg class="icon" aria-hidden="true"><use href="#i-sort"/></svg>並び替え</h2>
     <button type="button" class="sh-close" data-close aria-label="並び替えを閉じる"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
   </div>
-  <div class="sh-body">
-    <ul class="sh-list" id="ss-list">
-      <li><button type="button" class="sh-opt" data-sort="price"><svg class="icon" aria-hidden="true"><use href="#i-yen"/></svg><span class="sh-txt">料金が安い順</span><svg class="icon sh-ck" aria-hidden="true"><use href="#i-check"/></svg></button></li>
-      <li><button type="button" class="sh-opt" data-sort="distance"><svg class="icon" aria-hidden="true"><use href="#i-nav"/></svg><span class="sh-txt">現在地から近い順<small>位置情報の利用を許可すると、近い順に並びます</small></span><svg class="icon sh-ck" aria-hidden="true"><use href="#i-check"/></svg></button></li>
-    </ul>
+  <div class="sh-body"><ul class="sh-list" id="ss-list"></ul></div>
+</dialog>
+
+<dialog class="sheet" id="genre-sheet" aria-labelledby="gs-title">
+  <div class="sh-grab" aria-hidden="true"></div>
+  <div class="sh-head">
+    <h2 class="sh-title" id="gs-title"><svg class="icon" aria-hidden="true"><use href="#i-food"/></svg>ジャンル</h2>
+    <button type="button" class="sh-close" data-close aria-label="ジャンルの選択を閉じる"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
   </div>
+  <div class="sh-body"><ul class="sh-list" id="gs-list"></ul></div>
 </dialog>
 
 <dialog class="area-dialog" id="area-dialog" aria-labelledby="ad-title">
   <div class="ad-head">
     <h2 class="ad-title" id="ad-title">エリア地図</h2>
-    <button type="button" class="ad-close" id="ad-close" aria-label="エリア地図を閉じる">×</button>
+    <button type="button" class="ad-close" id="ad-close" aria-label="エリア地図を閉じる"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
   </div>
   <div class="ad-body">
-    <p class="ad-lead">奄美空港は、島の北のはし（笠利）にあります。エリアの名前を押すと、そのエリアの宿だけを表示します。</p>
+    <p class="ad-lead">奄美空港は、島の北のはし（笠利）にあります。エリアの名前を押すと、そのエリアだけを表示します。</p>
     <div class="ad-map" id="ad-map" role="region" aria-label="エリアの位置の地図"></div>
     <ul class="ad-list" id="ad-list"></ul>
     <p class="ad-note">車の時間は、道のりから出したおおよその目安です。道の混み具合や寄り道で変わります。</p>
   </div>
 </dialog>
 
-<button type="button" class="to-top" id="to-top" aria-label="ページの先頭へ"><span class="c"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></span>page top</button>
-
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="assets/fav.js?v=20261222c"></script>
-<script src="assets/data.js?v=20261222c"></script>
-<script src="assets/photos.js?v=20261222c"></script>
-<script src="assets/amenities.js?v=20261222c"></script>
-<script src="assets/listmap.js?v=20261222c"></script>
-<script src="assets/app.js?v=20261222c"></script>
+<script src="assets/fav.js?v=20261222d"></script>
+<script src="assets/data.js?v=20261222d"></script>
+<script src="assets/photos.js?v=20261222d"></script>
+<script src="assets/amenities.js?v=20261222d"></script>
+<script src="assets/listmap.js?v=20261222d"></script>
+<script src="assets/app.js?v=20261222d"></script>
 </body>
 </html>
