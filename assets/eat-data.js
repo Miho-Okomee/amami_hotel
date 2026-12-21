@@ -1,5 +1,7 @@
 /* 奄美大島 飲食店データ（2026年12月20日調査）
    出典：あまみの（奄美大島DMO・WEBマガジン）／奄美せとうち観光協会／まるごと大和村／鹿児島県「かごしま食の健康応援店」「和牛日本一鹿児島応援店」／かごしまの旅／九州の道の駅
+   meal：ランチ（lunch）・夜ご飯（dinner）に営業している時間。片方だけのお店は片方だけ、同じ時間なら昼から夜まで通し。meal がないお店は営業時間が分からないお店
+   hoursSrc：営業時間をあとから調べたお店の出典（2026年12月に、お店・ホテル・チェーンの公式サイトや県のページなどで確認）
    lat/lng は国土地理院の住所検索APIで住所から割り出した目安。geoLevel: block=番地付近 / village=集落の中心あたり / town=町の中心あたり */
 window.EAT_DATA = {
  "surveyDate": "2026年12月20日",
@@ -123,6 +125,9 @@ window.EAT_DATA = {
    "tel": "090-4274-2894",
    "hours": "日~木17:00~23:00/金、土17:00~24:00",
    "holiday": "不定休",
+   "meal": {
+    "dinner": "17:00〜23:00（金・土は24:00まで）"
+   },
    "price": null,
    "kw": "魚",
    "url": "https://www.instagram.com/roots_naze/",
@@ -149,6 +154,9 @@ window.EAT_DATA = {
    "tel": "090-8737-4567",
    "hours": "18:00~24:00",
    "holiday": "不定休",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
    "price": null,
    "kw": "郷土料理 島唄",
    "url": "https://www.instagram.com/amami_dining_harukaze_41/",
@@ -175,6 +183,9 @@ window.EAT_DATA = {
    "tel": "0997-69-3467",
    "hours": "15:00~22:30(ラストオーダー:料理21:30、ドリンク22:00)",
    "holiday": "なし",
+   "meal": {
+    "dinner": "15:00〜22:30"
+   },
    "price": null,
    "kw": "魚",
    "url": "https://www.amami-tourism.org/gourmet/24915/",
@@ -201,6 +212,9 @@ window.EAT_DATA = {
    "tel": "0997-69-3192",
    "hours": "15:00~23:00",
    "holiday": "なし",
+   "meal": {
+    "dinner": "15:00〜23:00"
+   },
    "price": null,
    "kw": "黒糖焼酎 焼酎 魚 黒糖",
    "url": "https://www.instagram.com/nominchusuisan/?hl=ja",
@@ -227,6 +241,10 @@ window.EAT_DATA = {
    "tel": "0997-54-2608",
    "hours": "11:00~21:00",
    "holiday": "なし",
+   "meal": {
+    "lunch": "11:00〜21:00",
+    "dinner": "11:00〜21:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.amami-tourism.org/gourmet/23786/",
@@ -253,6 +271,9 @@ window.EAT_DATA = {
    "tel": "090-7608-7833",
    "hours": "7:30~16:00",
    "holiday": "日曜日、月曜日",
+   "meal": {
+    "lunch": "7:30〜16:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.amami-tourism.org/gourmet/23406/",
@@ -279,6 +300,9 @@ window.EAT_DATA = {
    "tel": "070-9307-2125",
    "hours": "12:00~18:00",
    "holiday": "月曜日",
+   "meal": {
+    "lunch": "12:00〜18:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.amami-tourism.org/gourmet/23404/",
@@ -305,6 +329,10 @@ window.EAT_DATA = {
    "tel": null,
    "hours": "8:00~21:00",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "8:00〜21:00",
+    "dinner": "8:00〜21:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.amami-tourism.org/gourmet/23403/",
@@ -331,6 +359,9 @@ window.EAT_DATA = {
    "tel": "080-1741-5398",
    "hours": "11:00~14:00",
    "holiday": "月曜日",
+   "meal": {
+    "lunch": "11:00〜14:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.amami-tourism.org/gourmet/23401/",
@@ -357,6 +388,9 @@ window.EAT_DATA = {
    "tel": "0997-52-5008",
    "hours": "17:00~24:00",
    "holiday": "無休",
+   "meal": {
+    "dinner": "17:00〜24:00"
+   },
    "price": null,
    "kw": "魚",
    "url": "https://www.amami-tourism.org/gourmet/19328/",
@@ -383,6 +417,10 @@ window.EAT_DATA = {
    "tel": "0997-58-8100",
    "hours": "11:30~22:30(FOOD&BEER) 9:00~17:00(コワーク)",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "11:30〜22:30",
+    "dinner": "11:30〜22:30"
+   },
    "price": null,
    "kw": null,
    "url": "https://amamibrewpub.jp/",
@@ -409,6 +447,9 @@ window.EAT_DATA = {
    "tel": "0997-69-3055",
    "hours": "9:00~18:30",
    "holiday": "日曜・祝日",
+   "meal": {
+    "lunch": "9:00〜18:30"
+   },
    "price": null,
    "kw": "パン 島料理 郷土料理 ケーキ 弁当",
    "url": "https://mukumuku.sankansya.com/",
@@ -435,6 +476,9 @@ window.EAT_DATA = {
    "tel": "0997-69-3345",
    "hours": "10:30~19:00",
    "holiday": "無休",
+   "meal": {
+    "lunch": "10:30〜19:00"
+   },
    "price": null,
    "kw": "ジェラート",
    "url": "https://www.amami-tourism.org/gourmet/19318/",
@@ -461,6 +505,9 @@ window.EAT_DATA = {
    "tel": "0997-52-9646",
    "hours": "18:00~22:00",
    "holiday": "不定休",
+   "meal": {
+    "dinner": "18:00〜22:00"
+   },
    "price": null,
    "kw": "島料理 黒糖焼酎 焼酎 島唄 黒糖",
    "url": "https://www.amami-tourism.org/gourmet/19314/",
@@ -487,6 +534,9 @@ window.EAT_DATA = {
    "tel": "0997-52-8505",
    "hours": "17:00~23:00",
    "holiday": "水曜日",
+   "meal": {
+    "dinner": "17:00〜23:00"
+   },
    "price": null,
    "kw": "刺身 島料理 黒糖焼酎 焼酎 夜光貝 黒糖",
    "url": "https://www.muchakana.com/",
@@ -513,6 +563,9 @@ window.EAT_DATA = {
    "tel": "0997-53-1300(名瀬店)/0997-62-5178(龍郷店)",
    "hours": "15:00~22:30",
    "holiday": "月曜(龍郷店) 月,火曜(名瀬店)",
+   "meal": {
+    "dinner": "15:00〜22:30"
+   },
    "price": null,
    "kw": "鶏飯 ラーメン 焼鳥 島料理 郷土料理 地鶏 丼 鶏飯 けいはん",
    "url": "https://www.amami-tourism.org/gourmet/19307/",
@@ -539,6 +592,10 @@ window.EAT_DATA = {
    "tel": "0997-53-6515",
    "hours": "11:00-22:30",
    "holiday": "水曜",
+   "meal": {
+    "lunch": "11:00〜22:30",
+    "dinner": "11:00〜22:30"
+   },
    "price": null,
    "kw": "鶏飯 黒豚 島料理 郷土料理 黒糖焼酎 焼酎 黒糖 丼 鶏飯 けいはん",
    "url": "http://www.torishin.co.jp",
@@ -589,17 +646,25 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬朝日町3-1",
    "addrNote": null,
    "tel": "0997-53-0881",
-   "hours": null,
+   "hours": "9:00〜23:00（土・日・祝日は持ち帰りのみ）",
    "holiday": null,
+   "meal": {
+    "lunch": "9:00〜23:00",
+    "dinner": "9:00〜23:00"
+   },
+   "hoursSrc": {
+    "name": "モスバーガー 店舗情報",
+    "url": "https://www.mos.jp/shop/detail/?shop_cd=04460"
+   },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.mos.jp/shop/detail/?shop_cd=04460",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.396706,
    "lng": 129.525833,
    "geoLevel": "block"
@@ -615,17 +680,24 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬長浜町27-1",
    "addrNote": null,
    "tel": "0997-53-1321",
-   "hours": null,
-   "holiday": null,
+   "hours": "朝食 6:00〜9:30／夕食 17:00〜21:15（L.O.20:45）※ランチは休止中",
+   "holiday": "年中無休",
+   "meal": {
+    "dinner": "17:00〜21:15"
+   },
+   "hoursSrc": {
+    "name": "ホテル ビッグマリン奄美 お食事のページ",
+    "url": "https://www.bigmarine.co.jp/meal"
+   },
    "price": null,
    "kw": "郷土料理",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.bigmarine.co.jp/meal",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.396544,
    "lng": 129.495087,
    "geoLevel": "block"
@@ -641,8 +713,16 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町1-11",
    "addrNote": null,
    "tel": "0997-52-1034",
-   "hours": null,
-   "holiday": null,
+   "hours": "9:30〜20:00",
+   "holiday": "なし",
+   "meal": {
+    "lunch": "9:30〜20:00",
+    "dinner": "9:30〜20:00"
+   },
+   "hoursSrc": {
+    "name": "奄美なぜまち商店街 店舗ページ",
+    "url": "https://www.amami-nazemachi.com/shops/73/"
+   },
    "price": null,
    "kw": "黒豚 定食 島野菜 ハンバーグ オムライス",
    "url": null,
@@ -651,7 +731,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.378939,
    "lng": 129.494629,
    "geoLevel": "block"
@@ -667,17 +747,25 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬長浜町14-8",
    "addrNote": null,
    "tel": "0997-57-7500",
-   "hours": null,
+   "hours": "11:00〜24:00",
    "holiday": null,
+   "meal": {
+    "lunch": "11:00〜24:00",
+    "dinner": "11:00〜24:00"
+   },
+   "hoursSrc": {
+    "name": "ジョイフル 店舗情報",
+    "url": "https://www.joyfull.co.jp/shop/386"
+   },
    "price": null,
    "kw": "ハンバーグ",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.joyfull.co.jp/shop/386",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.394146,
    "lng": 129.494827,
    "geoLevel": "block"
@@ -693,17 +781,25 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町10-8",
    "addrNote": "2F",
    "tel": "0997-57-6699",
-   "hours": null,
+   "hours": "11:00〜21:00（朝はホテル宿泊者の朝食のみ）",
    "holiday": null,
+   "meal": {
+    "lunch": "11:00〜21:00",
+    "dinner": "11:00〜21:00"
+   },
+   "hoursSrc": {
+    "name": "ジョイフル 店舗情報",
+    "url": "https://www.joyfull.co.jp/shop/389"
+   },
    "price": null,
    "kw": "ハンバーグ",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.joyfull.co.jp/shop/389",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.381161,
    "lng": 129.493286,
    "geoLevel": "block"
@@ -719,8 +815,15 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬柳町11-26",
    "addrNote": null,
    "tel": "090-5292-6123",
-   "hours": null,
-   "holiday": null,
+   "hours": "18:30〜22:00（前日までの予約制）",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "18:30〜22:00（前日までに予約）"
+   },
+   "hoursSrc": {
+    "name": "るるぶ&more.",
+    "url": "https://rurubu.jp/andmore/spot/80121433"
+   },
    "price": null,
    "kw": "島料理",
    "url": null,
@@ -729,7 +832,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.380344,
    "lng": 129.490295,
    "geoLevel": "block"
@@ -745,17 +848,24 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬伊津部町10-13",
    "addrNote": "迫田ビル1F",
    "tel": "0997-57-1333",
-   "hours": null,
-   "holiday": null,
+   "hours": "12:00〜18:00（食事は15:00まで・カレーが売り切れたら終了）",
+   "holiday": "不定休",
+   "meal": {
+    "lunch": "12:00〜15:00（売り切れで終了）"
+   },
+   "hoursSrc": {
+    "name": "NOMAD AMAMI 公式サイト",
+    "url": "https://nomad-amami.wixsite.com/nomad"
+   },
    "price": null,
    "kw": "カレー",
-   "url": null,
-   "linkType": null,
+   "url": "https://nomad-amami.wixsite.com/nomad",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.378716,
    "lng": 129.49675,
    "geoLevel": "block"
@@ -771,8 +881,16 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬和光町5-20",
    "addrNote": null,
    "tel": "0997-54-1254",
-   "hours": null,
-   "holiday": null,
+   "hours": "11:00〜21:00（水曜は15:00まで）",
+   "holiday": "木曜日",
+   "meal": {
+    "lunch": "11:00〜21:00（水曜は15:00まで）",
+    "dinner": "11:00〜21:00（水曜は15:00まで）"
+   },
+   "hoursSrc": {
+    "name": "みしょらんガイド",
+    "url": "https://mishoran.com/shop/noa-noa/"
+   },
    "price": null,
    "kw": "カレー",
    "url": null,
@@ -781,7 +899,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.38961,
    "lng": 129.522842,
    "geoLevel": "block"
@@ -796,9 +914,16 @@ window.EAT_DATA = {
    "addr": "名瀬金久町3-1",
    "fullAddr": "鹿児島県奄美市名瀬金久町3-1",
    "addrNote": "ゆいハウス102",
-   "tel": null,
-   "hours": null,
-   "holiday": null,
+   "tel": "0997-69-4405",
+   "hours": "17:00〜",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:00〜"
+   },
+   "hoursSrc": {
+    "name": "町田酒造 取扱店ページ",
+    "url": "https://satoake.jp/shop/3196/"
+   },
    "price": null,
    "kw": null,
    "url": null,
@@ -807,7 +932,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.380617,
    "lng": 129.492264,
    "geoLevel": "block"
@@ -822,18 +947,25 @@ window.EAT_DATA = {
    "addr": "名瀬幸町4-3",
    "fullAddr": "鹿児島県奄美市名瀬幸町4-3",
    "addrNote": null,
-   "tel": null,
-   "hours": null,
-   "holiday": null,
+   "tel": "0997-52-5333",
+   "hours": "17:30〜24:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "17:30〜24:00"
+   },
+   "hoursSrc": {
+    "name": "極 公式サイト",
+    "url": "https://kiwami-izakaya.com/"
+   },
    "price": null,
    "kw": "しゃぶしゃぶ すき焼き",
-   "url": null,
-   "linkType": null,
+   "url": "https://kiwami-izakaya.com/",
+   "linkType": "official",
    "src": [
     "wagyu"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.37985,
    "lng": 129.493393,
    "geoLevel": "block"
@@ -849,8 +981,16 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町2-10",
    "addrNote": "2階",
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "11:30〜14:00（昼は予約制）／17:30〜22:30",
+   "holiday": "月曜日（12月は不定休）",
+   "meal": {
+    "lunch": "11:30〜14:00（予約制）",
+    "dinner": "17:30〜22:30"
+   },
+   "hoursSrc": {
+    "name": "鹿児島県 和牛日本一鹿児島応援店",
+    "url": "https://www.pref.kagoshima.jp/ag07/ouen/548.html"
+   },
    "price": null,
    "kw": null,
    "url": null,
@@ -859,7 +999,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.381483,
    "lng": 129.49379,
    "geoLevel": "block"
@@ -875,17 +1015,25 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬有屋町19-5",
    "addrNote": null,
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "11:30〜14:30（L.O.14:00）／17:00〜22:00（L.O.21:30）",
+   "holiday": "なし（臨時休業あり）",
+   "meal": {
+    "lunch": "11:30〜14:30",
+    "dinner": "17:00〜22:00"
+   },
+   "hoursSrc": {
+    "name": "神戸唐唐亭 奄美大島店 公式サイト",
+    "url": "https://amami-norizo.com/amamioshima"
+   },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://amami-norizo.com/amamioshima",
+   "linkType": "official",
    "src": [
     "wagyu"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.39286,
    "lng": 129.52951,
    "geoLevel": "block"
@@ -901,17 +1049,25 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町10-8",
    "addrNote": "ホテル・レクストン奄美1階",
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "ランチ 11:30〜14:30／カフェ 14:30〜18:00／ディナー 18:00〜21:00（L.O.20:15）",
+   "holiday": "不定休",
+   "meal": {
+    "lunch": "11:30〜14:30",
+    "dinner": "18:00〜21:00"
+   },
+   "hoursSrc": {
+    "name": "ホテル・レクストン奄美 レストランのページ",
+    "url": "https://amami-lexton.nisikawa.net/restaurant/"
+   },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://amami-lexton.nisikawa.net/restaurant/",
+   "linkType": "official",
    "src": [
     "wagyu"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.381161,
    "lng": 129.493286,
    "geoLevel": "block"
@@ -927,8 +1083,16 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬幸町3-25",
    "addrNote": null,
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "11:00〜21:00",
+   "holiday": "不定休",
+   "meal": {
+    "lunch": "11:00〜21:00",
+    "dinner": "11:00〜21:00"
+   },
+   "hoursSrc": {
+    "name": "鹿児島県 和牛日本一鹿児島応援店",
+    "url": "https://www.pref.kagoshima.jp/ag07/ouen/576.html"
+   },
    "price": null,
    "kw": "ステーキ",
    "url": null,
@@ -937,7 +1101,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.379795,
    "lng": 129.493973,
    "geoLevel": "block"
@@ -953,8 +1117,15 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町11-1",
    "addrNote": null,
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "17:30〜23:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "17:30〜23:00"
+   },
+   "hoursSrc": {
+    "name": "鹿児島県 和牛日本一鹿児島応援店",
+    "url": "https://www.pref.kagoshima.jp/ag07/ouen/585.html"
+   },
    "price": null,
    "kw": null,
    "url": null,
@@ -963,7 +1134,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.380274,
    "lng": 129.491623,
    "geoLevel": "block"
@@ -979,8 +1150,15 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町11-1",
    "addrNote": "2F",
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "17:30〜23:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "17:30〜23:00"
+   },
+   "hoursSrc": {
+    "name": "鹿児島県 和牛日本一鹿児島応援店",
+    "url": "https://www.pref.kagoshima.jp/ag07/ouen/588.html"
+   },
    "price": null,
    "kw": "島料理",
    "url": null,
@@ -989,7 +1167,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.380274,
    "lng": 129.491623,
    "geoLevel": "block"
@@ -1005,8 +1183,15 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町16-3",
    "addrNote": "久礼ビル201",
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "18:00〜24:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "hoursSrc": {
+    "name": "鹿児島県 和牛日本一鹿児島応援店",
+    "url": "https://www.pref.kagoshima.jp/ag07/ouen/600.html"
+   },
    "price": null,
    "kw": null,
    "url": null,
@@ -1015,7 +1200,7 @@ window.EAT_DATA = {
     "wagyu"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.38117,
    "lng": 129.492371,
    "geoLevel": "block"
@@ -1033,6 +1218,10 @@ window.EAT_DATA = {
    "tel": "0997-52-0618",
    "hours": "11:00～14:00、17:00～21:00",
    "holiday": "日曜",
+   "meal": {
+    "lunch": "11:00〜14:00",
+    "dinner": "17:00〜21:00"
+   },
    "price": null,
    "kw": "うなぎ 鰻",
    "url": "https://www.amami-tourism.org/magazine/5540/",
@@ -1059,6 +1248,9 @@ window.EAT_DATA = {
    "tel": "0997-52-1158",
    "hours": "17:30～22:30（L.O.22:00）",
    "holiday": "日曜（翌月曜が祝日なら日曜も営業）",
+   "meal": {
+    "dinner": "17:30〜22:30"
+   },
    "price": null,
    "kw": "島料理 創作料理 島食材",
    "url": "https://www.amami-tourism.org/magazine/5059/",
@@ -1085,6 +1277,9 @@ window.EAT_DATA = {
    "tel": "0997-52-4988",
    "hours": "19:00～翌1:00",
    "holiday": "日曜日",
+   "meal": {
+    "dinner": "19:00〜翌1:00"
+   },
    "price": null,
    "kw": "コーヒー 喫茶",
    "url": "https://www.amami-tourism.org/magazine/12923/",
@@ -1111,6 +1306,9 @@ window.EAT_DATA = {
    "tel": "0997-53-6167",
    "hours": "17:30～23:30（ラストオーダー）",
    "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:30〜23:30"
+   },
    "price": null,
    "kw": "島料理 郷土料理 黒糖焼酎",
    "url": "https://www.amami-izakaya-wakadaishou.com/",
@@ -1137,6 +1335,9 @@ window.EAT_DATA = {
    "tel": "0997-54-4404",
    "hours": "19:00～翌2:30",
    "holiday": "不定休",
+   "meal": {
+    "dinner": "19:00〜翌2:30"
+   },
    "price": null,
    "kw": "お好み焼き",
    "url": "https://www.amami-tourism.org/magazine/10143/",
@@ -1163,6 +1364,9 @@ window.EAT_DATA = {
    "tel": "0997-52-5414",
    "hours": "17:00～23:00",
    "holiday": "不定休",
+   "meal": {
+    "dinner": "17:00〜23:00"
+   },
    "price": null,
    "kw": "郷土料理 島唄",
    "url": "https://www.amami-tourism.org/magazine/5223/",
@@ -1189,6 +1393,9 @@ window.EAT_DATA = {
    "tel": "0997-53-8333",
    "hours": "17:00～23:00（L.O.22:00）",
    "holiday": "水曜",
+   "meal": {
+    "dinner": "17:00〜23:00"
+   },
    "price": null,
    "kw": "郷土料理",
    "url": "https://www.amami-tourism.org/magazine/1194/",
@@ -1215,6 +1422,9 @@ window.EAT_DATA = {
    "tel": "070-5817-0493",
    "hours": "18:00〜深夜",
    "holiday": "不定休（行く前に電話での確認がおすすめ）",
+   "meal": {
+    "dinner": "18:00〜深夜"
+   },
    "price": null,
    "kw": "黒豚 島豚 洋食",
    "url": "https://www.amami-tourism.org/magazine/1030/",
@@ -1241,6 +1451,10 @@ window.EAT_DATA = {
    "tel": "0997-57-1888",
    "hours": "ランチ 11:00～15:00、ディナー 17:00～23:00",
    "holiday": null,
+   "meal": {
+    "lunch": "11:00〜15:00",
+    "dinner": "17:00〜23:00"
+   },
    "price": null,
    "kw": "カレー インド料理 ネパール料理 ナン エスニック",
    "url": "https://www.instagram.com/durgadining/",
@@ -1267,6 +1481,9 @@ window.EAT_DATA = {
    "tel": "0997-69-5077",
    "hours": "11:00-14:00(お食事) 14:00-17:00(喫茶)",
    "holiday": "旧盆15日・年末年始",
+   "meal": {
+    "lunch": "11:00〜14:00"
+   },
    "price": null,
    "kw": "そば 島料理 薬膳",
    "url": "http://tsumugian.amamisp.net/",
@@ -1293,6 +1510,9 @@ window.EAT_DATA = {
    "tel": "0997-56-3355",
    "hours": "ランチ 11:00～14:00、ティータイム 11:00～16:00",
    "holiday": "1月1日～1月3日",
+   "meal": {
+    "lunch": "11:00〜14:00"
+   },
    "price": null,
    "kw": "ランチ 道の駅 マングローブ",
    "url": "https://www.qsr.mlit.go.jp/n-michi/michi_no_eki/kobetu/amami/amami.html",
@@ -1319,6 +1539,9 @@ window.EAT_DATA = {
    "tel": "0997-69-2189",
    "hours": "夏 9:00～17:30、冬 9:00～17:00",
    "holiday": "年中無休",
+   "meal": {
+    "lunch": "9:00〜17:30（冬は17:00まで）"
+   },
    "price": null,
    "kw": "うどん モクズガニ",
    "url": "https://mangroveamami.com/",
@@ -1345,6 +1568,10 @@ window.EAT_DATA = {
    "tel": "0997-69-2625",
    "hours": "昼 11:00〜15:00／夜 17:00〜19:00（夜は予約制）",
    "holiday": "水曜",
+   "meal": {
+    "lunch": "11:00〜15:00",
+    "dinner": "17:00〜19:00（予約制）"
+   },
    "price": null,
    "kw": "ランチ",
    "url": "https://www.amami-tourism.org/magazine/4838/",
@@ -1371,6 +1598,10 @@ window.EAT_DATA = {
    "tel": "0997-63-1178",
    "hours": "11:00~20:00",
    "holiday": "年中無休",
+   "meal": {
+    "lunch": "11:00〜20:00",
+    "dinner": "11:00〜20:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.amami-tourism.org/gourmet/23780/",
@@ -1397,6 +1628,9 @@ window.EAT_DATA = {
    "tel": "070-6659-7172",
    "hours": "10:30~17:30",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "10:30〜17:30"
+   },
    "price": null,
    "kw": "テイクアウト ジュース",
    "url": "https://www.instagram.com/amami.sunnyside.cafe/",
@@ -1423,6 +1657,9 @@ window.EAT_DATA = {
    "tel": "0997-63-0023",
    "hours": "11:30から受付（1組ずつ順に案内・売り切れで終了）",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "11:30から（売り切れで終了）"
+   },
    "price": null,
    "kw": "鶏飯 郷土料理 鶏飯 けいはん",
    "url": "https://minatoya.amamin.jp/",
@@ -1446,9 +1683,16 @@ window.EAT_DATA = {
    "addr": "笠利町里45-2",
    "fullAddr": "鹿児島県奄美市笠利町里45-2",
    "addrNote": null,
-   "tel": "0997-63-1381",
-   "hours": null,
-   "holiday": null,
+   "tel": "070-4346-1336",
+   "hours": "17:30〜21:30",
+   "holiday": "水曜日",
+   "meal": {
+    "dinner": "17:30〜21:30"
+   },
+   "hoursSrc": {
+    "name": "奄美旅 店舗ページ",
+    "url": "https://amamitabi.com/gajumaru-no-ki-no-shita-de/"
+   },
    "price": null,
    "kw": "刺身 もずく 魚",
    "url": null,
@@ -1457,7 +1701,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.449841,
    "lng": 129.688873,
    "geoLevel": "village"
@@ -1466,24 +1710,31 @@ window.EAT_DATA = {
    "id": "kasari-5",
    "area": "kasari",
    "num": 5,
-   "name": "ジョイフルジュニア 奄美空港店",
+   "name": "ジョイフル 奄美空港店",
    "genre": "fast",
    "island": null,
    "addr": "笠利町和野374-4",
    "fullAddr": "鹿児島県奄美市笠利町和野374-4",
    "addrNote": "奄美空港ターミナルビル2F",
    "tel": "0997-55-2555",
-   "hours": null,
+   "hours": "10:00〜18:30",
    "holiday": null,
+   "meal": {
+    "lunch": "10:00〜18:30"
+   },
+   "hoursSrc": {
+    "name": "ジョイフル 店舗情報",
+    "url": "https://www.joyfull.co.jp/shop/388"
+   },
    "price": null,
    "kw": "ハンバーグ",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.joyfull.co.jp/shop/388",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.430063,
    "lng": 129.70314,
    "geoLevel": "village"
@@ -1499,8 +1750,15 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野682",
    "addrNote": null,
    "tel": "0997-63-8885",
-   "hours": null,
-   "holiday": null,
+   "hours": "9:30〜17:00（水曜は13:00から）",
+   "holiday": "不定休",
+   "meal": {
+    "lunch": "9:30〜17:00"
+   },
+   "hoursSrc": {
+    "name": "るるぶ&more.",
+    "url": "https://rurubu.jp/andmore/article/24052"
+   },
    "price": null,
    "kw": "黒豚",
    "url": null,
@@ -1509,7 +1767,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village"
@@ -1518,24 +1776,31 @@ window.EAT_DATA = {
    "id": "kasari-7",
    "area": "kasari",
    "num": 7,
-   "name": "魚匠",
+   "name": "奄美魚匠",
    "genre": "shokudo",
    "island": null,
    "addr": "笠利町外金久988-2",
    "fullAddr": "鹿児島県奄美市笠利町外金久988-2",
    "addrNote": null,
    "tel": "0997-58-8400",
-   "hours": null,
-   "holiday": null,
+   "hours": "11:00〜14:00（L.O.13:30）※営業は火・木・土",
+   "holiday": "月・水・金・日曜日",
+   "meal": {
+    "lunch": "11:00〜14:00（火・木・土）"
+   },
+   "hoursSrc": {
+    "name": "奄美魚匠 公式サイト",
+    "url": "https://amamigyosho.com/access/"
+   },
    "price": null,
    "kw": "定食 魚 丼",
-   "url": null,
-   "linkType": null,
+   "url": "https://amamigyosho.com/",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.463863,
    "lng": 129.677979,
    "geoLevel": "village"
@@ -1553,6 +1818,9 @@ window.EAT_DATA = {
    "tel": "080-8367-8754",
    "hours": "11:00～16:00（L.O.15:00、ドリンクL.O.15:30）",
    "holiday": "火曜（祝日は営業することも）",
+   "meal": {
+    "lunch": "11:00〜16:00"
+   },
    "price": null,
    "kw": "バニラ スイーツ カフェ",
    "url": "https://www.amami-tourism.org/magazine/24430/",
@@ -1579,6 +1847,9 @@ window.EAT_DATA = {
    "tel": "0997-63-2383",
    "hours": "10:00～17:00",
    "holiday": "水・木（月ごとに変更あり。店のブログに掲載）",
+   "meal": {
+    "lunch": "10:00〜17:00"
+   },
    "price": null,
    "kw": "パン",
    "url": "https://ameblo.jp/hareru-bakery/",
@@ -1605,6 +1876,9 @@ window.EAT_DATA = {
    "tel": "090-2590-0900",
    "hours": "11:00〜17:00（入店は13歳から）",
    "holiday": "火・水・木",
+   "meal": {
+    "lunch": "11:00〜17:00"
+   },
    "price": null,
    "kw": "コーヒー",
    "url": "https://yamadacoffee.net/",
@@ -1631,6 +1905,9 @@ window.EAT_DATA = {
    "tel": "0997-63-1502",
    "hours": "ブルーシールカフェ 10:00～18:00",
    "holiday": "水曜（カフェ）",
+   "meal": {
+    "lunch": "10:00〜18:00"
+   },
    "price": null,
    "kw": "ブルーシール アイスクリーム",
    "url": "https://maedaya.work/shop/kasari/",
@@ -1657,6 +1934,9 @@ window.EAT_DATA = {
    "tel": "0997-63-2208",
    "hours": "レストラン11:00~17:00(LO16:30)／お土産9:00~17:30（パンは10:00~）",
    "holiday": "水曜日",
+   "meal": {
+    "lunch": "11:00〜17:00"
+   },
    "price": null,
    "kw": "黒糖 塩 ピザ パスタ パン お土産 きょら海工房",
    "url": "https://kyoraumi.com/pages/kasari",
@@ -1683,6 +1963,9 @@ window.EAT_DATA = {
    "tel": "0997-62-3778",
    "hours": "11:00~15:00",
    "holiday": "水曜日",
+   "meal": {
+    "lunch": "11:00〜15:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.amami-tourism.org/gourmet/23781/",
@@ -1709,6 +1992,9 @@ window.EAT_DATA = {
    "tel": "090-3875-7697",
    "hours": "11:00~17:00",
    "holiday": "水曜日",
+   "meal": {
+    "lunch": "11:00〜17:00"
+   },
    "price": null,
    "kw": "かき氷",
    "url": "https://www.instagram.com/tatsugohyosha_dory/",
@@ -1735,6 +2021,9 @@ window.EAT_DATA = {
    "tel": "0997-58-8842",
    "hours": "11:30~14:00(L.O.13:30 ) カフェ14:00~17:30",
    "holiday": "水、木曜日",
+   "meal": {
+    "lunch": "11:30〜14:00"
+   },
    "price": null,
    "kw": "定食",
    "url": "https://yado.e-akina.com/shima-syoku/",
@@ -1761,6 +2050,9 @@ window.EAT_DATA = {
    "tel": "0997-62-2988",
    "hours": "11:00〜16:00（L.O.15:30、スープが売り切れたら閉店）",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "11:00〜16:00（売り切れで終了）"
+   },
    "price": null,
    "kw": "鶏飯 郷土料理 地鶏 鶏飯 けいはん",
    "url": "https://www.amami-tourism.org/gourmet/19309/",
@@ -1785,8 +2077,15 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町龍郷8-2",
    "addrNote": null,
    "tel": "0997-62-2125",
-   "hours": null,
-   "holiday": null,
+   "hours": "11:30〜14:30（夜は予約の宴会のみ）",
+   "holiday": "水曜日",
+   "meal": {
+    "lunch": "11:30〜14:30"
+   },
+   "hoursSrc": {
+    "name": "Yahoo!マップ",
+    "url": "https://map.yahoo.co.jp/v3/place/ENNTLnhQC_d"
+   },
    "price": null,
    "kw": null,
    "url": null,
@@ -1795,7 +2094,7 @@ window.EAT_DATA = {
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.45105,
    "lng": 129.604355,
    "geoLevel": "village"
@@ -1811,17 +2110,24 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町中勝1561-1",
    "addrNote": null,
    "tel": "0997-55-4411",
-   "hours": null,
-   "holiday": null,
+   "hours": "11:00〜18:00（食事のL.O.17:00）",
+   "holiday": "不定休",
+   "meal": {
+    "lunch": "11:00〜17:00"
+   },
+   "hoursSrc": {
+    "name": "島とうふ屋 公式サイト",
+    "url": "https://shimatoufuya.jp/"
+   },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://shimatoufuya.jp/",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.375654,
    "lng": 129.571136,
    "geoLevel": "block"
@@ -1837,17 +2143,25 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳835",
    "addrNote": null,
    "tel": "0997-62-2385",
-   "hours": null,
-   "holiday": null,
+   "hours": "11:30〜14:30（L.O.14:00）／18:00〜21:00（L.O.20:30）",
+   "holiday": "年中無休",
+   "meal": {
+    "lunch": "11:30〜14:30",
+    "dinner": "18:00〜21:00"
+   },
+   "hoursSrc": {
+    "name": "ネイティブシー奄美 レストランのページ",
+    "url": "https://www.native-sea.com/restaurant/index.html"
+   },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.native-sea.com/restaurant/index.html",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village"
@@ -1863,17 +2177,24 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町中勝649",
    "addrNote": null,
    "tel": "0997-62-5900",
-   "hours": null,
-   "holiday": null,
+   "hours": "11:00〜16:00（当面の間。ふだんは11:00〜21:00）",
+   "holiday": "木曜日（当面の間）",
+   "meal": {
+    "lunch": "11:00〜16:00"
+   },
+   "hoursSrc": {
+    "name": "ジョイフル 店舗情報",
+    "url": "https://www.joyfull.co.jp/shop/387"
+   },
    "price": null,
    "kw": "ハンバーグ",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.joyfull.co.jp/shop/387",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.384666,
    "lng": 129.573242,
    "geoLevel": "village"
@@ -1888,18 +2209,26 @@ window.EAT_DATA = {
    "addr": "芦徳508",
    "fullAddr": "鹿児島県大島郡龍郷町芦徳508",
    "addrNote": "コースは前日までに予約が必要",
-   "tel": "0997-62-5554",
-   "hours": null,
-   "holiday": null,
+   "tel": "0997-62-5504",
+   "hours": "カフェ 12:00〜15:00（金〜月）／ランチコース 12:00〜14:00（予約制）／ディナーコース 19:00〜（予約制）",
+   "holiday": "火・水・木曜日（カフェ）",
+   "meal": {
+    "lunch": "12:00〜15:00（金〜月）",
+    "dinner": "19:00〜（予約制）"
+   },
+   "hoursSrc": {
+    "name": "ヴィラゆりむん 公式サイト",
+    "url": "https://hpdsp.jp/villayurimun/restaurant"
+   },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://hpdsp.jp/villayurimun/restaurant",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village"
@@ -1943,6 +2272,9 @@ window.EAT_DATA = {
    "tel": "0997-62-3935",
    "hours": "11:00～17:00",
    "holiday": "公式サイトに掲載",
+   "meal": {
+    "lunch": "11:00〜17:00"
+   },
    "price": null,
    "kw": "ジェラート パッションフルーツ マンゴー 黒糖 スイーツ",
    "url": "https://lafonte-amami.com/",
@@ -1969,6 +2301,10 @@ window.EAT_DATA = {
    "tel": "0997-62-3187",
    "hours": "11:30～16:00（L.O.15:00）、18:00～22:00（L.O.21:00）",
    "holiday": "火曜",
+   "meal": {
+    "lunch": "11:30〜16:00",
+    "dinner": "18:00〜22:00"
+   },
    "price": null,
    "kw": "イタリアン パスタ 島野菜",
    "url": "https://fiore.amamin.jp/",
@@ -1995,6 +2331,10 @@ window.EAT_DATA = {
    "tel": "0997-55-8711",
    "hours": "10:00 ~ 22:00(21:30 L.O.)",
    "holiday": "無休",
+   "meal": {
+    "lunch": "10:00〜22:00",
+    "dinner": "10:00〜22:00"
+   },
    "price": null,
    "kw": "鶏飯 カレー 島豚 郷土料理 ビール 黒糖焼酎 焼酎 黒糖 鶏飯 けいはん",
    "url": "https://www.amamihanahana.com/kawasemitoogla",
@@ -2022,6 +2362,10 @@ window.EAT_DATA = {
    "tel": "0997-55-8711",
    "hours": "10:00 ~ 22:00(21:30 L.O.)",
    "holiday": "無休",
+   "meal": {
+    "lunch": "10:00〜22:00",
+    "dinner": "10:00〜22:00"
+   },
    "price": null,
    "kw": "鶏飯 カレー ステーキ 島料理 魚 BBQ 鶏飯 けいはん",
    "url": "https://www.amamihanahana.com/gajutoogla",
@@ -2049,6 +2393,10 @@ window.EAT_DATA = {
    "tel": "090-7720-1308",
    "hours": "11:00〜20:00ごろ",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "11:00〜20:00ごろ",
+    "dinner": "11:00〜20:00ごろ"
+   },
    "price": "グリーンカレー・ガパオライス 850円、トルティーヤ 900円、ラーメン 750円",
    "kw": "カレー ラーメン そば コーヒー ビール ランチ エスニック ガパオ ジュース",
    "url": "https://amami.org/sightseeing/bee-lunch",
@@ -2075,6 +2423,9 @@ window.EAT_DATA = {
    "tel": "0997-55-8070",
    "hours": "8:30〜日没ごろ",
    "holiday": null,
+   "meal": {
+    "lunch": "8:30〜日没ごろ"
+   },
    "price": null,
    "kw": "カレー コーヒー",
    "url": "https://amami.org/sightseeing/%e5%96%ab%e8%8c%b6%e5%b7%a5%e6%88%bf%e3%81%a6%e3%82%8b%e3%81%bc%e3%83%bc%e3%81%9a",
@@ -2101,6 +2452,9 @@ window.EAT_DATA = {
    "tel": "0997-56-6260",
    "hours": "9:30~18:00頃",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "9:30〜18:00ごろ"
+   },
    "price": null,
    "kw": "カレー コーヒー 島野菜",
    "url": "https://amami.org/sightseeing/%e3%82%a6%e3%82%a7%e3%82%b9%e3%82%bf%e3%83%8a%e3%83%bc%e3%82%ba%e3%82%ab%e3%83%95%e3%82%a7",
@@ -2127,6 +2481,9 @@ window.EAT_DATA = {
    "tel": "0997-58-3166",
    "hours": "11:00〜15:00",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "11:00〜15:00"
+   },
    "price": null,
    "kw": "ピザ かき氷 ホットサンド",
    "url": "http://www.amamiforest.com",
@@ -2153,6 +2510,9 @@ window.EAT_DATA = {
    "tel": "080-6349-8799",
    "hours": "11:00~14:00",
    "holiday": "土曜日、日曜日、祝日",
+   "meal": {
+    "lunch": "11:00〜14:00"
+   },
    "price": null,
    "kw": "そば 定食 タコライス 沖縄そば",
    "url": "https://www.instagram.com/cafe_amaboshi/",
@@ -2179,6 +2539,9 @@ window.EAT_DATA = {
    "tel": "0997-57-2201",
    "hours": "11:00〜14:00",
    "holiday": "無休",
+   "meal": {
+    "lunch": "11:00〜14:00"
+   },
    "price": null,
    "kw": "ラーメン 定食 弁当 中華 丼",
    "url": "https://amami.org/sightseeing/%e5%85%ab%e6%96%b9%e5%9c%92",
@@ -2205,6 +2568,9 @@ window.EAT_DATA = {
    "tel": "0997-57-1196",
    "hours": "9:30~16:30",
    "holiday": "月曜日",
+   "meal": {
+    "lunch": "9:30〜16:30"
+   },
    "price": "くるぐる茶 300円、くるぐるソーダ 450円、きびレモンスカッシュ 400円、コーヒー 350円",
    "kw": "コーヒー ベーグル 黒糖",
    "url": "https://www.vill.yamato.lg.jp/quruguru/index.html",
@@ -2229,17 +2595,25 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡宇検村湯湾2937-86",
    "addrNote": null,
    "tel": "0997-56-5656",
-   "hours": null,
+   "hours": "11:30〜13:50／17:30〜21:00（食事のL.O.19:50）",
    "holiday": null,
+   "meal": {
+    "lunch": "11:30〜13:50",
+    "dinner": "17:30〜21:00"
+   },
+   "hoursSrc": {
+    "name": "開運の郷 やけうちの宿 宇検食堂のページ",
+    "url": "https://yakeuchinoyado.jp/restaurant/"
+   },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://yakeuchinoyado.jp/restaurant/",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
    "srcPage": null,
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.265137,
    "lng": 129.338379,
    "geoLevel": "village"
@@ -2257,6 +2631,9 @@ window.EAT_DATA = {
    "tel": "0997-72-4633",
    "hours": "11:00~14:00",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "11:00〜14:00"
+   },
    "price": null,
    "kw": null,
    "url": "http://www.umi-eki.jp/uminoeki/setouchi.html",
@@ -2284,6 +2661,9 @@ window.EAT_DATA = {
    "tel": "080-2658-6929",
    "hours": "金・土・日・祝日 11:00~16:00(L.O.15:00)",
    "holiday": "月~木",
+   "meal": {
+    "lunch": "11:00〜16:00（金・土・日・祝日）"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.amami-tourism.org/gourmet/21153/",
@@ -2310,6 +2690,10 @@ window.EAT_DATA = {
    "tel": "0997-76-3439",
    "hours": "11:00~15:00、18:00~21:00",
    "holiday": "木曜日",
+   "meal": {
+    "lunch": "11:00〜15:00",
+    "dinner": "18:00〜21:00"
+   },
    "price": "カレー 850〜900円（鶏と野菜のカレー、キーマカレーなど）",
    "kw": "カレー 島豚 テイクアウト",
    "url": "https://www.instagram.com/spice_mafia_news/",
@@ -2336,6 +2720,9 @@ window.EAT_DATA = {
    "tel": "0997-76-3017",
    "hours": "10:00~18:00",
    "holiday": "水曜日",
+   "meal": {
+    "lunch": "10:00〜18:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://not-a.net/",
@@ -2362,6 +2749,9 @@ window.EAT_DATA = {
    "tel": "0997-72-0031",
    "hours": "17:00~23:00(L.O.22:30) 日曜営業",
    "holiday": "不定休",
+   "meal": {
+    "dinner": "17:00〜23:00"
+   },
    "price": null,
    "kw": "刺身 もずく 島料理 黒糖焼酎 焼酎 黒糖",
    "url": "https://kuishinboushun.amamin.jp/",
@@ -2388,6 +2778,10 @@ window.EAT_DATA = {
    "tel": "0997-72-4814",
    "hours": "昼 11:00〜14:00／夜 18:00〜翌1:00（土曜は翌3:00まで）",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "11:00〜14:00",
+    "dinner": "18:00〜翌1:00"
+   },
    "price": "昼 1,000円前後／夜 2,000〜3,000円ほど",
    "kw": "ランチ",
    "url": "https://www.setouchi-welcome.com/spotinfo/juice",
@@ -2414,6 +2808,9 @@ window.EAT_DATA = {
    "tel": "0997-72-0278",
    "hours": "8:00~19:00",
    "holiday": "日曜日",
+   "meal": {
+    "lunch": "8:00〜19:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.ocha-fujien.com/",
@@ -2440,6 +2837,9 @@ window.EAT_DATA = {
    "tel": "0997-72-1596",
    "hours": "9:00~17:00",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "9:00〜17:00"
+   },
    "price": null,
    "kw": "海鮮 魚 マグロ 丼 海鮮丼",
    "url": "https://www.setouchi-welcome.com/spotinfo/%E3%81%9B%E3%81%A8%E3%81%86%E3%81%A1%E6%B5%B7%E3%81%AE%E9%A7%85%E3%80%80%E6%B5%B7%E5%8A%9B%EF%BC%88%E3%82%AB%E3%82%A4%E3%83%AA%E3%82%AD%EF%BC%89%EF%BC%881%E9%9A%8E%EF%BC%89",
@@ -2466,6 +2866,10 @@ window.EAT_DATA = {
    "tel": "0997-72-3057",
    "hours": "11:00~14:00 18:00~21:30",
    "holiday": "火曜日",
+   "meal": {
+    "lunch": "11:00〜14:00",
+    "dinner": "18:00〜21:30"
+   },
    "price": null,
    "kw": "郷土料理 定食",
    "url": "https://www.setouchi-welcome.com/spotinfo/%E4%B8%B8%E5%B1%8B%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3",
@@ -2492,6 +2896,9 @@ window.EAT_DATA = {
    "tel": "070-4321-9556",
    "hours": "18:00〜（テイクアウトもあり）",
    "holiday": "日曜日",
+   "meal": {
+    "dinner": "18:00〜"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.instagram.com/tazuki031/",
@@ -2518,6 +2925,9 @@ window.EAT_DATA = {
    "tel": "090-7585-5487",
    "hours": "12:00~15:00(水・木・金のみ)",
    "holiday": null,
+   "meal": {
+    "lunch": "12:00〜15:00（水・木・金）"
+   },
    "price": null,
    "kw": "薬膳 ランチ",
    "url": "https://www.instagram.com/anthurium763707/",
@@ -2544,6 +2954,9 @@ window.EAT_DATA = {
    "tel": "0997-72-1280",
    "hours": "10:00~19:00",
    "holiday": "日曜日",
+   "meal": {
+    "lunch": "10:00〜19:00"
+   },
    "price": null,
    "kw": "海鮮 刺身 魚 マグロ 丼 海鮮丼",
    "url": "https://www.amami-sakana.com/",
@@ -2570,6 +2983,10 @@ window.EAT_DATA = {
    "tel": "0997-72-1919",
    "hours": "11:00~14:00 17:00~23:00",
    "holiday": "元旦のみ",
+   "meal": {
+    "lunch": "11:00〜14:00",
+    "dinner": "17:00〜23:00"
+   },
    "price": null,
    "kw": "島料理 定食 鍋",
    "url": "https://www.setouchi-welcome.com/spotinfo/%E7%A5%9E%E9%B7%B9",
@@ -2596,6 +3013,9 @@ window.EAT_DATA = {
    "tel": "0997-72-2765",
    "hours": "17:30~22:30",
    "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:30〜22:30"
+   },
    "price": null,
    "kw": "黒糖焼酎 焼酎 魚 黒糖",
    "url": "https://www.setouchi-welcome.com/spotinfo/%E5%B1%85%E9%85%92%E5%B1%8B%E5%A4%AA%E5%8A%A9",
@@ -2620,8 +3040,15 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町大字古仁屋春日7−7",
    "addrNote": null,
    "tel": "0997-72-2398",
-   "hours": null,
-   "holiday": null,
+   "hours": "17:30〜24:00",
+   "holiday": "不定休",
+   "meal": {
+    "dinner": "17:30〜24:00"
+   },
+   "hoursSrc": {
+    "name": "Yahoo!マップ",
+    "url": "https://map.yahoo.co.jp/v3/place/ezjmnVhYb1M"
+   },
    "price": null,
    "kw": "ランチ",
    "url": "https://www.setouchi-welcome.com/spotinfo/%E5%B1%85%E9%85%92%E5%B1%8B%E3%83%AA%E3%83%83%E3%82%AD%E3%83%BC",
@@ -2630,7 +3057,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E5%B1%85%E9%85%92%E5%B1%8B%E3%83%AA%E3%83%83%E3%82%AD%E3%83%BC",
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.148392,
    "lng": 129.310776,
    "geoLevel": "block"
@@ -2646,8 +3073,16 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町嘉鉄472-1",
    "addrNote": null,
    "tel": "0997-76-3431",
-   "hours": null,
+   "hours": "ランチ 土・日・祝 11:30〜15:00／夕食 18:00〜22:00（L.O.21:30）",
    "holiday": null,
+   "meal": {
+    "lunch": "11:30〜15:00（土・日・祝）",
+    "dinner": "18:00〜22:00"
+   },
+   "hoursSrc": {
+    "name": "リゾネッチャヴィラ・イン・嘉鉄 レストランのページ",
+    "url": "https://www.resonecchavilla.com/restaurant"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.resonecchavilla.com/",
@@ -2656,7 +3091,7 @@ window.EAT_DATA = {
     "sw"
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%83%AA%E3%82%BE%E3%83%8D%E3%83%83%E3%83%81%E3%83%A3%E3%83%B4%E3%82%A3%E3%83%A9in%E5%98%89%E9%89%84",
-   "asOf": null,
+   "asOf": "2026年12月",
    "lat": 28.141426,
    "lng": 129.343277,
    "geoLevel": "village"
@@ -2674,6 +3109,9 @@ window.EAT_DATA = {
    "tel": "090-9865-2480",
    "hours": "木・金・土 17:00〜22:00（居酒屋）",
    "holiday": null,
+   "meal": {
+    "dinner": "17:00〜22:00（木・金・土）"
+   },
    "price": null,
    "kw": "テイクアウト おばんざい",
    "url": "https://www.instagram.com/yoruno_obanzai?utm_medium=copy_link",
@@ -2700,6 +3138,9 @@ window.EAT_DATA = {
    "tel": "090-4397-0603",
    "hours": "11:45~18:00(ラストオーダー17:30)",
    "holiday": "月曜日",
+   "meal": {
+    "lunch": "11:45〜18:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://kakeromateienkafe-77.amebaownd.com/",
@@ -2726,6 +3167,9 @@ window.EAT_DATA = {
    "tel": "0997-76-0132",
    "hours": "11:00~14:00",
    "holiday": "月曜日",
+   "meal": {
+    "lunch": "11:00〜14:00"
+   },
    "price": null,
    "kw": "そば 定食 ランチ たこ焼き",
    "url": "https://www.facebook.com/kakeroma.kanamechan/",
@@ -2752,6 +3196,9 @@ window.EAT_DATA = {
    "tel": "090-3597-8440",
    "hours": "11:30〜15:00",
    "holiday": "水・木",
+   "meal": {
+    "lunch": "11:30〜15:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.setouchi-welcome.com/spotinfo/%E5%A4%AA%E9%99%BD%E3%81%AE%E5%B3%B6%E3%82%AB%E3%83%95%E3%82%A7",
@@ -2778,6 +3225,9 @@ window.EAT_DATA = {
    "tel": "090-6737-0465",
    "hours": "10:00~16:00",
    "holiday": "不定休",
+   "meal": {
+    "lunch": "10:00〜16:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.setouchi-welcome.com/spotinfo/%E3%81%86%E3%81%95%E3%81%B6%E3%82%8C%EF%BC%88%E5%BE%B3%E6%B5%9C%E4%BC%91%E6%86%A9%E6%89%80%EF%BC%89",
@@ -2804,6 +3254,9 @@ window.EAT_DATA = {
    "tel": "090-5686-1058",
    "hours": "ランチは予約制（前日までに電話で予約）",
    "holiday": null,
+   "meal": {
+    "lunch": "予約制（前日までに電話）"
+   },
    "price": null,
    "kw": "ケーキ 弁当 ランチ",
    "url": "https://www.instagram.com/tiki_cafe_mochiko",
@@ -2856,6 +3309,9 @@ window.EAT_DATA = {
    "tel": "0997-76-0676",
    "hours": "11:00~16:30(LO16:00)",
    "holiday": "年末年始・豊年祭など集落の行事の日",
+   "meal": {
+    "lunch": "11:00〜16:30"
+   },
    "price": "ベーグルサンドのセット 800円、おにぎりのセット 500円、お菓子 250円",
    "kw": "ベーグル",
    "url": "https://kakeromacafe.jimdofree.com/",
@@ -2908,6 +3364,10 @@ window.EAT_DATA = {
    "tel": "070-2829-9984",
    "hours": "昼 11:00〜／夜 18:30〜（ランチは前日までの予約が必要な時期あり）",
    "holiday": "火曜日、日曜夜",
+   "meal": {
+    "lunch": "11:00〜",
+    "dinner": "18:30〜"
+   },
    "price": null,
    "kw": "ランチ",
    "url": "https://www.setouchi-welcome.com/spotinfo/%E3%81%8A%E9%A3%9F%E4%BA%8B%E5%87%A6%E3%82%82%E3%81%A3%E3%81%8B",
@@ -2934,6 +3394,9 @@ window.EAT_DATA = {
    "tel": "090-7982-8722(中原)",
    "hours": "5月中旬~10月末 土・日・祝日11:00~14:00",
    "holiday": "平日",
+   "meal": {
+    "lunch": "11:00〜14:00（5月中旬〜10月末の土・日・祝日）"
+   },
    "price": null,
    "kw": "そば",
    "url": "https://www.facebook.com/%E3%81%9D%E3%81%B0%E5%87%A6-%E5%A5%84%E7%BE%8E%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BB%E5%B3%B6%E4%B8%80%E5%BF%83%E5%BA%B5-354774344697161/",

@@ -39,8 +39,10 @@
 
 
   // dist：距離の文言（例「約1.2km」）。なければエリア名だけ
-  function card(it, dist) {
+  // opt.meal：'lunch' / 'dinner' を渡すと、お店のカードにその時間帯の営業時間を大きく出す
+  function card(it, dist, opt) {
     var p = it.photo;
+    var sub = opt && opt.meal && it.subMeal ? it.subMeal(opt.meal) : it.sub;
     var tel = it.tel && telDigits(it.tel).length >= 9;
     var img = p ? '<img class="ph-img' + (p.fit ? ' ph-fit' : '') + '" src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async"' +
       (p.fit ? ' style="background:' + esc(p.bg) + '"' : '') + '>' : '';
@@ -49,7 +51,7 @@
       '<div class="rc-body">' +
         '<h3 class="rc-name"><a href="' + esc(it.href) + '">' + esc(it.name) + '</a></h3>' +
         '<p class="rc-meta">' + icon('pin') + (dist ? '<b>' + esc(dist) + '</b><span class="rc-dot" aria-hidden="true">・</span>' : '') + '<span>' + esc(it.place) + '</span></p>' +
-        it.sub +
+        sub +
         (it.cat === 'stay'
           ? (it.price ? '<p class="rc-price"><b>' + esc(it.price) + '</b><small>／1泊・1名</small></p>' : '<p class="rc-price is-none">料金は宿に電話で確認</p>')
           : '') +
@@ -76,7 +78,8 @@
   }, true);
 
 
-  // 食べる
+  // 食べる：ランチ／夜ご飯の言葉（ほかの言語にするときはここを訳す）
+  var MEAL_TEXT = { lunch: 'ランチ', dinner: '夜ご飯', lunchShort: '昼', dinnerShort: '夜', thru: '昼から夜まで通し', holiday: '定休：', unknown: '営業時間はお店へ' };
   var EAT_TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '加計呂麻島' };
   var GENRE_SHORT = { kyodo: '郷土料理', shokudo: '食事処', restaurant: 'レストラン', izakaya: '居酒屋', cafe: 'カフェ', bakery: 'パン', fast: '軽食' };
   function buildEat() {
@@ -94,6 +97,19 @@
           '<span class="rc-hours">' + icon('clock') + '<span>' + (f.hours ? esc(clip(f.hours, 34)) : '営業時間はお店へ') +
           (f.holiday ? '<span class="rc-hol">（定休：' + esc(clip(f.holiday, 12)) + '）</span>' : '') + '</span></span></p>',
         photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
+        meal: f.meal || null,
+        // ［ランチ］［夜ご飯］を選んでいるときのカードの文字：選んだ時間帯を太く、もう一方と定休日は下に小さく
+        subMeal: function (mode) {
+          var m = f.meal || {}, mine = m[mode], otherKey = mode === 'lunch' ? 'dinner' : 'lunch', other = m[otherKey];
+          var thru = mine && other && mine === other;
+          return '<p class="rc-sub">' + (gl(f) ? '<span class="rc-tag">' + esc(GENRE_SHORT[f.genre] || gl(f)) + '</span>' : '') +
+            '<span class="rc-meal">' + icon(mode === 'lunch' ? 'sun' : 'moon') + '<span>' +
+              (mine ? '<span class="rc-mon"><b class="rc-mb is-' + mode + '">' + esc(MEAL_TEXT[mode]) + '</b>' + esc(mine) + (thru ? '<small>（' + esc(MEAL_TEXT.thru) + '）</small>' : '') + '</span>'
+                : '<span class="rc-mon">' + esc(MEAL_TEXT.unknown) + '</span>') +
+              (other && !thru ? '<span class="rc-mo">' + esc(MEAL_TEXT[otherKey + 'Short']) + ' ' + esc(other) + '</span>' : '') +
+              (f.holiday ? '<span class="rc-mo">' + esc(MEAL_TEXT.holiday) + esc(clip(f.holiday, 14)) + '</span>' : '') +
+            '</span></span></p>';
+        },
         href: 'eat.html#/eat/' + f.id, mapSub: [gl(f), f.hours ? clip(f.hours, 30) : ''].filter(Boolean).join('・'),
         hay: norm([f.name, f.fullAddr, f.addrNote, f.tel, gl(f), f.island, EAT_TAB[f.area], SHORT[f.area], f.price, f.kw, 'お店 飲食店 食事'].join(' '))
       };
@@ -174,6 +190,7 @@
   window.AmamiCard = {
     card: card, routeUrl: routeUrl, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
     build: { eat: buildEat, kanko: buildKanko, sake: buildSake },
+    MEAL_TEXT: MEAL_TEXT,
     GENRE_SHORT: GENRE_SHORT
   };
 })();

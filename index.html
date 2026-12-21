@@ -7,7 +7,7 @@
 <title>奄美大島 宿・お店・観光・酒蔵をさがす</title>
 <meta name="description" content="奄美大島（奄美市・龍郷町・大和村・宇検村・瀬戸内町／加計呂麻島・請島・与路島）の宿泊施設253件・飲食店・観光スポット・酒蔵を、現在地から近い順やエリア・キーワードで探せます。">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<link rel="stylesheet" href="assets/style.css?v=20261222g">
+<link rel="stylesheet" href="assets/style.css?v=20261222h">
 </head>
 <body class="theme-stay app">
 
@@ -41,6 +41,8 @@
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
   <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13"/><path d="M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z"/><path d="M5 22h14"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
   <symbol id="i-parking" viewBox="0 0 24 24"><path d="M9 12h4a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V16"/><circle cx="12" cy="12" r="10"/></symbol>
   <symbol id="i-locate" viewBox="0 0 24 24"><line /><line /><line /><line /><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7"/></symbol>
@@ -82,6 +84,11 @@
         <a class="s-tab" href="#/kanko" data-cat="kanko"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><span>観光</span><small id="n-kanko"></small></a>
         <a class="s-tab" href="#/sake" data-cat="sake"><svg class="icon" aria-hidden="true"><use href="#i-sake"/></svg><span>酒蔵</span><small id="n-sake"></small></a>
       </nav>
+      <div class="s-meal" id="s-meal" role="group" aria-label="食べる時間" hidden>
+        <button type="button" class="s-mealb" data-meal="lunch" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>ランチ</button>
+        <button type="button" class="s-mealb" data-meal="dinner" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg>夜ご飯</button>
+        <button type="button" class="s-mealb" data-meal="all" aria-pressed="true">すべて</button>
+      </div>
       <div class="s-chips" id="s-chips" role="group" aria-label="並び替えと絞り込み"></div>
     </div>
 
@@ -165,12 +172,12 @@
 </dialog>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="assets/fav.js?v=20261222g"></script>
-<script src="assets/data.js?v=20261222g"></script>
-<script src="assets/photos.js?v=20261222g"></script>
-<script src="assets/amenities.js?v=20261222g"></script>
-<script src="assets/cards.js?v=20261222g"></script>
-<script src="assets/listmap.js?v=20261222g"></script>
-<script src="assets/app.js?v=20261222g"></script>
+<script src="assets/fav.js?v=20261222h"></script>
+<script src="assets/data.js?v=20261222h"></script>
+<script src="assets/photos.js?v=20261222h"></script>
+<script src="assets/amenities.js?v=20261222h"></script>
+<script src="assets/cards.js?v=20261222h"></script>
+<script src="assets/listmap.js?v=20261222h"></script>
+<script src="assets/app.js?v=20261222h"></script>
 </body>
 </html>

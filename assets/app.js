@@ -53,7 +53,7 @@
 
   var FAV = window.AmamiFav || null;
   var CARD = window.AmamiCard;
-  var card = CARD.card, routeUrl = CARD.routeUrl, GENRE_SHORT = CARD.GENRE_SHORT;
+  var card = CARD.card, routeUrl = CARD.routeUrl, GENRE_SHORT = CARD.GENRE_SHORT, MEAL_TEXT = CARD.MEAL_TEXT;
   function genres() { return (window.EAT_DATA && window.EAT_DATA.genres) || []; }
   function whereText(f) { return f.island ? f.island : SHORT[f.area] + 'エリア'; }
 
@@ -134,7 +134,7 @@
   function loadAll() { return Promise.all(['eat', 'kanko', 'sake'].map(function (c) { return loadCat(c).catch(function () {}); })); }
 
   /* ---------- state ---------- */
-  var state = { cat: 'stay', area: 'all', q: '', here: null, genre: 'all', kind: 'all', tg: { parking: false, wifi: false, breakfast: false } };
+  var state = { cat: 'stay', area: 'all', q: '', here: null, genre: 'all', kind: 'all', meal: 'all', tg: { parking: false, wifi: false, breakfast: false } };
   var wantSort = { stay: 'price', eat: 'area', kanko: 'area', sake: 'area' };
   var sortChosen = false; // 自分で並び方を選んだら、現在地が分かっても勝手に変えない
   var PAGE = 20;
@@ -171,6 +171,7 @@
     var list = baseList(cat, queryTerms(), state.area);
     if (cat === 'stay') ['parking', 'wifi', 'breakfast'].forEach(function (k) { if (state.tg[k]) list = list.filter(function (it) { return it.tg[k]; }); });
     if (cat === 'eat' && state.genre !== 'all') list = list.filter(function (it) { return it.genre === state.genre; });
+    if (cat === 'eat' && state.meal !== 'all') list = list.filter(function (it) { return it.meal && it.meal[state.meal]; });
     if (cat === 'kanko' && state.kind !== 'all') list = list.filter(function (it) { return state.kind === 'act' ? it.act : !it.act; });
     return list;
   }
@@ -246,6 +247,13 @@
     var again = sel && box.querySelector(sel);
     if (again) again.focus({ preventScroll: true });
   }
+  // 食べるの［ランチ］［夜ご飯］［すべて］：食べるのときだけ出し、押してあるボタンを変えるだけ（描き直さないのでフォーカスも残る）
+  function mealMode() { return state.cat === 'eat' && state.meal !== 'all' ? state.meal : null; }
+  function renderMeal() {
+    var box = $('s-meal');
+    box.hidden = state.cat !== 'eat';
+    [].forEach.call(box.querySelectorAll('[data-meal]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-meal') === state.meal)); });
+  }
   function renderWhere() {
     var guideBtn = '<button type="button" class="s-areamap" id="area-guide-btn" aria-haspopup="dialog" aria-controls="area-dialog">' + icon('map') + 'エリア地図</button>';
     var left;
@@ -262,6 +270,7 @@
   }
   function renderCount(n) {
     var cat = state.cat, parts = [];
+    if (mealMode()) parts.push(MEAL_TEXT[state.meal]);
     if (state.area !== 'all') parts.push(areaName(cat, state.area));
     parts.push(SORT_LONG[sortOf(cat)].replace(/（.*）/, ''));
     $('s-count').innerHTML = '<b>' + n + '</b>件<span>・' + esc(parts.join('・')) + '</span>';
@@ -273,6 +282,7 @@
   function renderList() {
     var cat = state.cat;
     renderTabs();
+    renderMeal();
     renderChips();
     renderWhere();
     if (!ITEMS[cat]) {
@@ -295,7 +305,7 @@
           return '<a class="s-other-btn" href="' + listHash(c, 'all') + '">' + icon(CATS[c].ic) + '「' + esc(state.q.trim()) + '」は' + CATS[c].label + 'に' + baseList(c, terms, 'all').length + '件</a>';
         }).join('') + '</p>' : '<p>エリアや絞り込み、キーワードを変えてお試しください。</p>') + '</div>';
     } else {
-      html = '<div class="r-list" id="r-list">' + list.slice(0, shown).map(function (it) { return card(it, distOf(it)); }).join('') + '</div>' +
+      html = '<div class="r-list" id="r-list">' + list.slice(0, shown).map(function (it) { return card(it, distOf(it), { meal: mealMode() }); }).join('') + '</div>' +
         '<div class="more-wrap" id="more-wrap"></div>';
     }
     $('results').innerHTML = html;
@@ -316,7 +326,7 @@
     shown = Math.min(lastList.length, from + PAGE);
     var grid = $('r-list');
     if (!grid) return;
-    grid.insertAdjacentHTML('beforeend', lastList.slice(from, shown).map(function (it) { return card(it, distOf(it)); }).join(''));
+    grid.insertAdjacentHTML('beforeend', lastList.slice(from, shown).map(function (it) { return card(it, distOf(it), { meal: mealMode() }); }).join(''));
     renderMore();
     var first = grid.children[from], link = first && first.querySelector('.rc-name a');
     if (link) link.focus({ preventScroll: true });
@@ -558,7 +568,7 @@
     var from = view;
     var changed = state.cat !== cat || state.area !== area;
     if (changed || from !== 'detail') resetShown();
-    if (state.cat !== cat) { state.genre = 'all'; state.kind = 'all'; }
+    if (state.cat !== cat) { state.genre = 'all'; state.kind = 'all'; state.meal = 'all'; }
     state.cat = cat;
     state.area = area;
     view = 'list';
@@ -666,6 +676,13 @@
     if (again) again.focus({ preventScroll: true });
     toListTop();
   });
+  $('s-meal').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-meal]');
+    if (!b || b.getAttribute('data-meal') === state.meal) return;
+    state.meal = b.getAttribute('data-meal');
+    resetShown(); renderList();
+    toListTop();
+  });
   $('s-where').addEventListener('click', function (e) {
     var b = e.target.closest('button');
     if (!b) return;
@@ -727,7 +744,7 @@
       };
     });
     window.AmamiListMap.open({
-      title: where + 'の' + c.noun + ' ' + items.length + '件',
+      title: where + 'の' + (mealMode() ? MEAL_TEXT[state.meal] + 'の' : '') + c.noun + ' ' + items.length + '件',
       note: '数字は同じ場所にある' + c.noun + 'の数です。ピンを押すと、その場所の' + c.noun + 'が下に出ます。ピンは住所から割り出した目安の位置です。',
       items: items, here: state.here ? [state.here.lat, state.here.lng] : null, opener: this, emptyIcon: c.ic
     });
@@ -761,7 +778,7 @@
   window.addEventListener('pagehide', function () {
     if (view !== 'list') return;
     try {
-      sessionStorage.setItem(SKEY, JSON.stringify({ hash: location.hash, q: state.q, sort: wantSort, chosen: sortChosen, tg: state.tg, genre: state.genre, kind: state.kind, shown: shown, y: window.scrollY, t: Date.now() }));
+      sessionStorage.setItem(SKEY, JSON.stringify({ hash: location.hash, q: state.q, sort: wantSort, chosen: sortChosen, tg: state.tg, genre: state.genre, kind: state.kind, meal: state.meal, shown: shown, y: window.scrollY, t: Date.now() }));
     } catch (e) { /* 保存できなくてもよい */ }
   });
   function restore() {
@@ -779,16 +796,17 @@
       ['parking', 'wifi', 'breakfast'].forEach(function (k) { state.tg[k] = !!(s.tg && s.tg[k]); });
       state.genre = typeof s.genre === 'string' ? s.genre : 'all';
       state.kind = s.kind === 'spot' || s.kind === 'act' ? s.kind : 'all';
+      state.meal = s.meal === 'lunch' || s.meal === 'dinner' ? s.meal : 'all';
       return s;
     } catch (e) { return null; }
   }
 
   window.addEventListener('hashchange', route);
   var saved = restore();
-  var keepGenre = state.genre, keepKind = state.kind;
+  var keepGenre = state.genre, keepKind = state.kind, keepMeal = state.meal;
   route();
   if (saved) {
-    state.genre = keepGenre; state.kind = keepKind;
+    state.genre = keepGenre; state.kind = keepKind; state.meal = keepMeal;
     var cat = state.cat;
     var again = function () { shown = Math.max(PAGE, saved.shown || PAGE); renderList(); window.scrollTo(0, saved.y || 0); };
     if (ITEMS[cat]) again(); else loadCat(cat).then(again, function () {});

@@ -135,7 +135,8 @@
     $('info-grid').innerHTML =
       infoRow('所在地', esc(addrText(f))) +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
-      infoRow('営業時間', f.hours ? esc(f.hours) + (f.asOf ? '<small>' + esc(f.asOf) + '時点の情報です</small>' : '') : '掲載なし') +
+      infoRow('営業時間', f.hours ? esc(f.hours) + (f.asOf ? '<small>' + esc(f.asOf) + '時点の情報です' +
+        (f.hoursSrc && safeUrl(f.hoursSrc.url) ? '（出典：<a href="' + esc(f.hoursSrc.url) + '" target="_blank" rel="noopener">' + esc(f.hoursSrc.name) + '</a>）' : '') + '</small>' : '') : '掲載なし') +
       infoRow('定休日', f.holiday ? esc(f.holiday) : '掲載なし') +
       infoRow('ジャンル', esc(g)) +
       (f.price ? infoRow('料金の目安', esc(f.price) + '<small>観光サイト掲載時点の料金です</small>') : '') +
