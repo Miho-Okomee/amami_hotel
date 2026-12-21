@@ -2000,5 +2000,12 @@ window.STAY_PHOTOS = {
   "page": "https://www.jalan.net/yad382596/",
   "credit": "じゃらんnet",
   "via": "じゃらんnet"
+ },
+ "naze-36": {
+  "src": "assets/photos/naze-36.jpg",
+  "orig": "https://static.wixstatic.com/media/d25174_b6ad0c27cfbf43428e32b54fee33fe7f.jpg",
+  "page": "https://takue2.wixsite.com/takue2/untitled-c248p",
+  "credit": "エコーアマミ 公式サイト",
+  "via": "公式サイト"
  }
 };

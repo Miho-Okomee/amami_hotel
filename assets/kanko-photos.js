@@ -456,5 +456,44 @@ window.KANKO_PHOTOS = {
   "via": "環境省",
   "license": "公共データ利用規約 第1.0版",
   "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+ },
+ "k-sumiyou-1": {
+  "src": "assets/photos/kanko-k-sumiyou-1.jpg",
+  "orig": "https://www.env.go.jp/nature/nationalparks/list/amami-gunto/images/spot/spot_modal_033.jpg",
+  "page": "https://www.env.go.jp/nature/nationalparks/list/amami-gunto/spot/",
+  "credit": "環境省「国立公園に、行ってみよう！」奄美群島国立公園",
+  "via": "環境省",
+  "license": "公共データ利用規約 第1.0版",
+  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+ },
+ "k-yamato-1": {
+  "src": "assets/photos/kanko-k-yamato-1.jpg",
+  "orig": "https://www.env.go.jp/nature/nationalparks/list/amami-gunto/images/spot/spot_modal_034.jpg",
+  "page": "https://www.env.go.jp/nature/nationalparks/list/amami-gunto/spot/",
+  "credit": "環境省「国立公園に、行ってみよう！」奄美群島国立公園",
+  "via": "環境省",
+  "license": "公共データ利用規約 第1.0版",
+  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+ },
+ "k-naze-1": {
+  "src": "assets/photos/kanko-k-naze-1.jpg",
+  "orig": "https://static.wixstatic.com/media/567710_fc5dd4c3df294633881bd500d1705653~mv2.png",
+  "page": "https://www.ohama.marutani-amami.com/ocean-exhibition-hall",
+  "credit": "奄美市大浜海浜公園 公式サイト",
+  "via": "公式サイト"
+ },
+ "k-kasari-7": {
+  "src": "assets/photos/kanko-k-kasari-7.jpg",
+  "orig": "https://static.wixstatic.com/media/5ce0f6_acaf4dc4fcf546d7ac8e0ec153eca899~mv2.jpg",
+  "page": "https://www.harahabuya.com/shop",
+  "credit": "原ハブ屋奄美 公式サイト",
+  "via": "公式サイト"
+ },
+ "onshore": {
+  "src": "assets/photos/kanko-onshore.jpg",
+  "orig": "https://static.wixstatic.com/media/4ec0fd_3de4cf6982f345b892381276bc5e2e1b~mv2.jpeg",
+  "page": "https://www.amamionshore.com/",
+  "credit": "ON SHORE 公式サイト",
+  "via": "公式サイト"
  }
 };

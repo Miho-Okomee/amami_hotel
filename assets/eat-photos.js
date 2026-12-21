@@ -450,5 +450,96 @@ window.EAT_PHOTOS = {
   "page": "https://amami-lexton.nisikawa.net/restaurant/",
   "credit": "ホテル・レクストン奄美 公式サイト",
   "via": "公式サイト"
+ },
+ "naze-3": {
+  "src": "assets/photos/eat-naze-3.jpg",
+  "orig": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/59v1ge09/81776641/g5d6.jpg",
+  "page": "https://nominchusuisan.owst.jp/",
+  "credit": "呑みんちゅ水産 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-31": {
+  "src": "assets/photos/eat-naze-31.jpg",
+  "orig": "https://amami-norizo.com/wp-content/themes/food/assets/img/amamioshima/karakara2.png",
+  "page": "https://amami-norizo.com/amamioshima/",
+  "credit": "神戸唐唐亭 奄美大島店（株式会社徳蔵）公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-37": {
+  "src": "assets/photos/eat-naze-37.jpg",
+  "orig": "https://sanshoutei.com/wp-content/uploads/2018/10/topslide01.jpg",
+  "page": "https://sanshoutei.com/",
+  "credit": "うなぎ 三昌亭 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-40": {
+  "src": "assets/photos/eat-naze-40.jpg",
+  "orig": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/stytd4b0/42826565/ow7z.jpg",
+  "page": "https://wakadaisyo.owst.jp/",
+  "credit": "居酒屋 若大将 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-1": {
+  "src": "assets/photos/eat-kasari-1.jpg",
+  "orig": "http://basyayama-mura.com/images/restaurant04.jpg",
+  "page": "http://basyayama-mura.com/restaurant",
+  "credit": "ばしゃ山村 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-9": {
+  "src": "assets/photos/eat-tatsugo-9.jpg",
+  "orig": "https://cdn.r-corona.jp/prd.jln.r-corona.jp/assets/site_files/c4jdg3yq/1187001/to39.jpg",
+  "page": "https://hpdsp.jp/villayurimun/restaurant",
+  "credit": "ヴィラゆりむん 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-50": {
+  "src": "assets/photos/eat-naze-50.jpg",
+  "orig": "https://munkame.jp/wp/wp-content/uploads/2019/08/eyecatch560.jpg",
+  "page": "https://munkame.jp/",
+  "credit": "奄美大島料理 かめ 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-56": {
+  "src": "assets/photos/eat-naze-56.jpg",
+  "orig": "https://favy-tokyo.s3.ap-northeast-1.amazonaws.com/uploads/shop/background_image/3459/retina_DSC_4507.JPG",
+  "page": "http://kitchenbartegetege.favy.jp/",
+  "credit": "キッチンバー てげてげ 公式サイト（favy）",
+  "via": "公式サイト"
+ },
+ "kasari-53": {
+  "src": "assets/photos/eat-kasari-53.jpg",
+  "orig": "https://amami-lucky-uminoie.com/wp-content/uploads/2024/02/20240209-0003.webp",
+  "page": "https://amami-lucky-uminoie.com/",
+  "credit": "奄美ラッキー海の家 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-18": {
+  "src": "assets/photos/eat-tatsugo-18.jpg",
+  "orig": "https://mirucollection.com/jp/wp-content/themes/miru_jp/asset/img/hotels/amami/restaurants/pic_04.jpg",
+  "page": "https://mirucollection.com/jp/miru/amami/restaurants/",
+  "credit": "MIRU AMAMI（Miru Collection）公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-21": {
+  "src": "assets/photos/eat-naze-21.jpg",
+  "orig": "https://image.jimcdn.com/app/cms/image/transf/dimension=origxorig:format=jpg/path/s971a2ee802641ce5/image/i6c79d29cfda287f8/version/1542267798/image.jpg",
+  "page": "https://www.bigmarine.co.jp/meal",
+  "credit": "ホテル ビッグマリン奄美 公式サイト",
+  "via": "公式サイト"
+ },
+ "uken-1": {
+  "src": "assets/photos/eat-uken-1.jpg",
+  "orig": "https://yakeuchinoyado.jp/wp/wp-content/uploads/2024/02/20210714_142727-scaled-1.jpg",
+  "page": "https://yakeuchinoyado.jp/restaurant/",
+  "credit": "開運の郷 やけうちの宿 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-12": {
+  "src": "assets/photos/eat-setouchi-12.jpg",
+  "orig": "https://www.amami-sakana.com/images/shop.jpg",
+  "page": "https://www.amami-sakana.com/shop",
+  "credit": "島魚 あま海 公式サイト",
+  "via": "公式サイト"
  }
 };
