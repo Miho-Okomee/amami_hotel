@@ -1,0 +1,184 @@
+{
+ "id": "naze-1",
+ "checked": "2026-12-21",
+ "founded": {
+  "year": 1922,
+  "era": "大正11年"
+ },
+ "intro": {
+  "ja": "1922年（大正11年）に創業した、奄美市名瀬の蔵元です。公式サイトでは奄美大島でいちばん古い蔵と紹介しています。社名にも銘柄名にも使われる「弥生」は、創業した3月にちなんだ名前です。いまは4代目が社長と杜氏を兼ね、黒糖の産地ごとに造り分けた焼酎も出しています。"
+ },
+ "craft": {
+  "ja": [
+   "米こうじの米にはタイ米を使います。国産米よりも蒸し上がりがそろいやすく、よい麹ができるためと説明しています。",
+   "一次仕込みは甕（かめ）で行い、酵母を十分に増やしてから、溶かした黒糖と合わせます。",
+   "蒸留は常圧蒸留で行い、黒糖や米の香りとコクを引き出しています。",
+   "貯蔵にはタンクのほか甕や樽も使い、樽はまだ何も入れたことのない新しい樫樽です。瓶詰めから出荷までは、ラベル貼りを除いて手作業です。"
+  ]
+ },
+ "sources": [
+  {
+   "title": "弥生焼酎醸造所 公式サイト「弥生焼酎の深み」",
+   "url": "https://www.kokuto-shouchu.co.jp/craftsmanship/"
+  },
+  {
+   "title": "弥生焼酎醸造所 公式サイト「会社概要」",
+   "url": "https://www.kokuto-shouchu.co.jp/company/"
+  },
+  {
+   "title": "弥生焼酎醸造所 公式サイト「商品紹介」",
+   "url": "https://www.kokuto-shouchu.co.jp/item/"
+  }
+ ],
+ "products": [
+  {
+   "id": "yayoi",
+   "name": {
+    "ja": "弥生"
+   },
+   "kana": "やよい",
+   "en": "Yayoi",
+   "photo": {
+    "src": "assets/photos/sake-p-naze-1-yayoi.webp",
+    "w": 152,
+    "h": 480,
+    "page": "https://shop.kokuto-shouchu.co.jp/shopdetail/001000000004/",
+    "credit": {
+     "ja": "弥生焼酎醸造所 公式オンラインショップ"
+    }
+   },
+   "desc": {
+    "ja": "蔵の名前と同じ名をもつ、弥生焼酎醸造所の定番銘柄です。白麹で仕込んで常圧で蒸留し、タンクで1〜2年貯蔵してから瓶に詰めます。のどにしっかり届く力強い味わいで、食事と一緒に飲み続けても飽きにくいと紹介しています。"
+   },
+   "abv": 30,
+   "distill": "atmospheric",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 720
+    }
+   ],
+   "url": "https://www.kokuto-shouchu.co.jp/item/",
+   "sources": [
+    {
+     "title": "弥生焼酎醸造所 公式サイト「商品紹介」",
+     "url": "https://www.kokuto-shouchu.co.jp/item/"
+    },
+    {
+     "title": "弥生焼酎醸造所 公式オンラインショップ「弥生 30度 1,800ml」",
+     "url": "https://shop.kokuto-shouchu.co.jp/shopdetail/001000000004/"
+    },
+    {
+     "title": "弥生焼酎醸造所 公式オンラインショップ「弥生 30度 720ml」",
+     "url": "https://shop.kokuto-shouchu.co.jp/shopdetail/001000000003/"
+    },
+    {
+     "title": "弥生焼酎醸造所 公式サイト「弥生焼酎の深み」",
+     "url": "https://www.kokuto-shouchu.co.jp/craftsmanship/"
+    }
+   ]
+  },
+  {
+   "id": "mankoi",
+   "name": {
+    "ja": "まんこい"
+   },
+   "kana": "まんこい",
+   "en": "Mankoi",
+   "photo": {
+    "src": "assets/photos/sake-p-naze-1-mankoi.webp",
+    "w": 151,
+    "h": 480,
+    "page": "https://shop.kokuto-shouchu.co.jp/shopdetail/002000000002/",
+    "credit": {
+     "ja": "弥生焼酎醸造所 公式オンラインショップ"
+    }
+   },
+   "desc": {
+    "ja": "創業60周年の1982年に発売した銘柄で、「弥生」を樫樽で3年ねかせた熟成酒です。名前には、手招きをして人を迎え入れるという意味があります。香りがよく、甘い口当たりの中にうまみがあると紹介しています。"
+   },
+   "abv": 30,
+   "distill": "atmospheric",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 900
+    }
+   ],
+   "since": 1982,
+   "url": "https://www.kokuto-shouchu.co.jp/item/",
+   "sources": [
+    {
+     "title": "弥生焼酎醸造所 公式サイト「商品紹介」",
+     "url": "https://www.kokuto-shouchu.co.jp/item/"
+    },
+    {
+     "title": "弥生焼酎醸造所 公式オンラインショップ「まんこい 30度 1,800ml」",
+     "url": "https://shop.kokuto-shouchu.co.jp/shopdetail/002000000002/"
+    },
+    {
+     "title": "弥生焼酎醸造所 公式オンラインショップ「まんこい 30度 900ml」",
+     "url": "https://shop.kokuto-shouchu.co.jp/shopdetail/002000000001/"
+    },
+    {
+     "title": "弥生焼酎醸造所 公式サイト「弥生焼酎の深み」",
+     "url": "https://www.kokuto-shouchu.co.jp/craftsmanship/"
+    }
+   ]
+  },
+  {
+   "id": "kurousagi",
+   "name": {
+    "ja": "太古の黒うさぎ"
+   },
+   "kana": "たいこのくろうさぎ",
+   "en": "The Ancient Black Rabbit",
+   "photo": {
+    "src": "assets/photos/sake-p-naze-1-kurousagi.webp",
+    "w": 250,
+    "h": 480,
+    "page": "https://shop.kokuto-shouchu.co.jp/shopdetail/000000000065/",
+    "credit": {
+     "ja": "弥生焼酎醸造所 公式オンラインショップ"
+    }
+   },
+   "desc": {
+    "ja": "島にすむ天然記念物アマミノクロウサギにちなんで名づけた黒糖焼酎です。樫樽で5年貯蔵しており、同じ蔵の「まんこい」より熟成期間が長い一本です。度数は25度。長くねかせたことによるやわらかさと、樽によるスモーキーな香りがあると紹介しています。"
+   },
+   "abv": 25,
+   "distill": "atmospheric",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 720
+    }
+   ],
+   "url": "https://www.kokuto-shouchu.co.jp/item/",
+   "sources": [
+    {
+     "title": "弥生焼酎醸造所 公式サイト「商品紹介」",
+     "url": "https://www.kokuto-shouchu.co.jp/item/"
+    },
+    {
+     "title": "弥生焼酎醸造所 公式オンラインショップ「太古の黒うさぎ」",
+     "url": "https://shop.kokuto-shouchu.co.jp/shopdetail/000000000065/"
+    }
+   ]
+  }
+ ]
+}

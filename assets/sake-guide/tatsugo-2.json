@@ -1,0 +1,167 @@
+{
+ "id": "tatsugo-2",
+ "checked": "2026-12-21",
+ "founded": {
+  "year": 1991,
+  "era": "平成3年"
+ },
+ "intro": {
+  "ja": "1991年創業で、龍郷町に本社工場を構える蔵元です。奄美の黒糖焼酎に減圧蒸留を最初に持ち込んだ蔵で、すっきりと軽い飲み口の焼酎を造っています。原酒は大型のステンレスタンクで長く貯蔵しています。代表銘柄は「里の曙」で、予約制の工場見学も受け付けています。"
+ },
+ "craft": {
+  "ja": [
+   "1991年、奄美の黒糖焼酎の蔵として初めて減圧蒸留の設備を導入しました。蒸留器の中の気圧を下げて低い温度で蒸留し、香りを守りながら軽やかな味に仕上げます。",
+   "原酒は大型のステンレスタンクでじっくり貯蔵します。代表銘柄の「里の曙」には、3年以上ねかせた原酒を使っています。",
+   "黒糖を多めに使い、溶かした黒糖を2回に分けて加える二次・三次仕込みで、酵母に無理をさせずに発酵させます。",
+   "仕込み水は龍郷町の伏流水で、ミネラルのバランスがよい軟水です。米こうじは麹室で約44時間かけて造ります。"
+  ]
+ },
+ "sources": [
+  {
+   "title": "町田酒造 公式サイト「会社案内」",
+   "url": "https://satoake.jp/company/"
+  },
+  {
+   "title": "町田酒造 公式サイト「当社のこだわり」",
+   "url": "https://satoake.jp/philosophy/"
+  },
+  {
+   "title": "町田酒造 公式サイト「よくあるご質問」",
+   "url": "https://satoake.jp/faq/"
+  }
+ ],
+ "products": [
+  {
+   "id": "satonoakebono",
+   "name": {
+    "ja": "長期貯蔵 里の曙"
+   },
+   "photo": {
+    "src": "assets/photos/sake-p-tatsugo-2-satonoakebono.webp",
+    "w": 138,
+    "h": 480,
+    "page": "https://satoake.jp/lineup/satoake/",
+    "credit": {
+     "ja": "町田酒造 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "蔵を代表する銘柄で、減圧蒸留で造る25度の黒糖焼酎です。3年以上ねかせた原酒に香りの立つ原酒を合わせ、果物を思わせるやわらかな香りと、黒糖のやさしい甘みに仕上げています。ラベルは大島紬の「龍郷柄」がモチーフです。"
+   },
+   "abv": 25,
+   "distill": "vacuum",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 900
+    },
+    {
+     "ml": 720
+    },
+    {
+     "ml": 300
+    },
+    {
+     "ml": 1800,
+     "pack": "carton"
+    },
+    {
+     "ml": 900,
+     "pack": "carton"
+    }
+   ],
+   "url": "https://satoake.jp/lineup/satoake/",
+   "sources": [
+    {
+     "title": "町田酒造 公式サイト「長期貯蔵 里の曙」",
+     "url": "https://satoake.jp/lineup/satoake/"
+    }
+   ]
+  },
+  {
+   "id": "satonoakebono-kuro",
+   "name": {
+    "ja": "里の曙 黒麹仕込"
+   },
+   "photo": {
+    "src": "assets/photos/sake-p-tatsugo-2-satonoakebono-kuro.webp",
+    "w": 161,
+    "h": 480,
+    "page": "https://www.satoake.shop/view/item/000000000020",
+    "credit": {
+     "ja": "町田酒造 公式オンラインショップ"
+    }
+   },
+   "desc": {
+    "ja": "泡盛によく使われる黒麹で仕込んだ「里の曙」です。減圧蒸留による軽い口当たりに、黒麹から生まれる香りとコク、うま味が重なり、後味はすっきりしています。ステンレスタンクで1年以上貯蔵してから出荷しています。"
+   },
+   "abv": 25,
+   "distill": "vacuum",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 900
+    },
+    {
+     "ml": 1800,
+     "pack": "carton"
+    },
+    {
+     "ml": 900,
+     "pack": "carton"
+    }
+   ],
+   "url": "https://satoake.jp/lineup/satoake_black/",
+   "sources": [
+    {
+     "title": "町田酒造 公式サイト「里の曙 黒麹仕込」",
+     "url": "https://satoake.jp/lineup/satoake_black/"
+    },
+    {
+     "title": "町田酒造 公式オンラインショップ「里の曙 黒麹仕込900ml」",
+     "url": "https://www.satoake.shop/view/item/000000000020"
+    }
+   ]
+  },
+  {
+   "id": "amaminomori",
+   "name": {
+    "ja": "三年貯蔵 奄美の杜"
+   },
+   "kana": "あまみのもり",
+   "desc": {
+    "ja": "3年以上ねかせた原酒だけを使った、減圧蒸留の黒糖焼酎です。「里の曙」の風味を生かしながら、熟成によって香りに深みを持たせています。ラベルには、奄美で暮らした画家・田中一村の「初夏の海に赤翡翠」を使っています。"
+   },
+   "abv": 25,
+   "distill": "vacuum",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 720
+    }
+   ],
+   "url": "https://satoake.jp/lineup/amaminomori/",
+   "sources": [
+    {
+     "title": "町田酒造 公式サイト「三年貯蔵 奄美の杜」",
+     "url": "https://satoake.jp/lineup/amaminomori/"
+    }
+   ]
+  }
+ ]
+}

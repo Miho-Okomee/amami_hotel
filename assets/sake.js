@@ -182,7 +182,7 @@
   var LANG = 'ja';
   (function () { var o = (window.AMAMI_TEXT || {}).sake; if (o) Object.keys(o).forEach(function (k) { TEXT[k] = o[k]; }); })();
   function tx(k, v) { return String(TEXT[k] == null ? k : TEXT[k]).replace(/\{(\w+)\}/g, function (m, n) { return v && v[n] != null ? v[n] : ''; }); }
-  function L(o) { return o == null ? '' : typeof o === 'string' ? o : (o[LANG] || o.ja || ''); }
+  function loc(o) { return o == null ? '' : typeof o === 'string' ? o : (o[LANG] || o.ja || ''); }
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     try { return new Intl.DateTimeFormat(LANG, { year: 'numeric', month: 'long', day: 'numeric' }).format(d); } catch (e) { return iso; }
@@ -199,7 +199,7 @@
     return guideCache[f.id];
   }
   function srcLine(list, checked) {
-    var links = (list || []).map(function (s) { var u = safeUrl(s.url); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(L(s.title)) + '</a>' : ''; }).filter(Boolean);
+    var links = (list || []).map(function (s) { var u = safeUrl(s.url); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(loc(s.title)) + '</a>' : ''; }).filter(Boolean);
     if (!links.length) return '';
     return '<p class="sg-src">' + esc(tx('sources')) + links.join(esc(tx('listSep'))) + (checked ? esc(tx('checked', { date: fmtDate(checked) })) : '') + '</p>';
   }
@@ -212,14 +212,14 @@
   }
   function subName(p) {
     var parts = [];
-    if (p.kana && p.kana !== L(p.name)) parts.push(p.kana);
+    if (p.kana && p.kana !== loc(p.name)) parts.push(p.kana);
     if (p.en) parts.push(p.en);
     return parts.join('｜');
   }
   function bottleImg(p, eager) {
     var ph = p.photo, src = ph && (safeUrl(ph.src) || /^assets\/photos\/sake-p-[a-z0-9-]+\.webp$/.test(ph.src) ? ph.src : null);
     if (!src) return '';
-    return '<img src="' + esc(src) + '" width="' + (+ph.w || '') + '" height="' + (+ph.h || '') + '" alt="' + esc(tx('bottleAlt', { name: L(p.name) })) + '"' +
+    return '<img src="' + esc(src) + '" width="' + (+ph.w || '') + '" height="' + (+ph.h || '') + '" alt="' + esc(tx('bottleAlt', { name: loc(p.name) })) + '"' +
       (eager ? '' : ' loading="lazy"') + ' decoding="async">';
   }
   function renderGuide(f, g) {
@@ -227,7 +227,7 @@
     about.hidden = prods.hidden = true; about.innerHTML = prods.innerHTML = '';
     if (!g) return;
     var h = '';
-    if (L(g.intro)) h += '<p class="sg-intro">' + esc(L(g.intro)) + '</p>';
+    if (loc(g.intro)) h += '<p class="sg-intro">' + esc(loc(g.intro)) + '</p>';
     if (g.founded && g.founded.year) h += '<dl class="sg-facts"><div><dt>' + esc(tx('founded')) + '</dt><dd>' + esc(g.founded.era ? tx('foundedVal', g.founded) : tx('sinceVal', g.founded)) + '</dd></div></dl>';
     var craft = (g.craft && (g.craft[LANG] || g.craft.ja)) || [];
     if (craft.length) h += '<h3 class="sg-h3">' + esc(tx('craft')) + '</h3><ul class="sg-craft">' + craft.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>';
@@ -242,10 +242,10 @@
         return '<a class="sg-pcard" href="' + prodHref(f, p) + '">' +
           '<span class="sg-pimg">' + bottleImg(p, false) + '</span>' +
           '<span class="sg-pbody">' +
-            '<b class="sg-pname">' + esc(L(p.name)) + '</b>' +
+            '<b class="sg-pname">' + esc(loc(p.name)) + '</b>' +
             (sub ? '<small class="sg-psub">' + esc(sub) + '</small>' : '') +
             specChips(p) +
-            (L(p.desc) ? '<span class="sg-pdesc">' + esc(L(p.desc)) + '</span>' : '') +
+            (loc(p.desc) ? '<span class="sg-pdesc">' + esc(loc(p.desc)) + '</span>' : '') +
             '<span class="sg-pmore">' + esc(tx('more')) + icon('right') + '</span>' +
           '</span></a>';
       }).join('') + '</div>';
@@ -260,14 +260,14 @@
     var img = bottleImg(p, true);
     $('sp-page').innerHTML =
       '<div class="sp-top">' +
-        (img ? '<figure class="sp-photo">' + img + (ph.credit ? '<figcaption>' + esc(tx('photo')) + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(L(ph.credit)) + '</a>' : esc(L(ph.credit))) + esc(tx('photoFrom')) + '</figcaption>' : '') + '</figure>' : '') +
+        (img ? '<figure class="sp-photo">' + img + (ph.credit ? '<figcaption>' + esc(tx('photo')) + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(loc(ph.credit)) + '</a>' : esc(loc(ph.credit))) + esc(tx('photoFrom')) + '</figcaption>' : '') + '</figure>' : '') +
         '<div class="sp-head">' +
           '<p class="d-kind">' + icon('sake') + esc(kindLabel(f)) + '<span class="d-sep" aria-hidden="true">｜</span><a href="#/sake/' + f.id + '">' + esc(f.name) + '</a></p>' +
-          '<h1 class="detail-name">' + esc(L(p.name)) + '</h1>' +
-          (p.kana && p.kana !== L(p.name) ? '<p class="detail-kana">' + esc(p.kana) + '</p>' : '') +
+          '<h1 class="detail-name">' + esc(loc(p.name)) + '</h1>' +
+          (p.kana && p.kana !== loc(p.name) ? '<p class="detail-kana">' + esc(p.kana) + '</p>' : '') +
           (p.en ? '<p class="sp-en"><small>' + esc(tx('en')) + '</small><span lang="en">' + esc(p.en) + '</span></p>' : '') +
           specChips(p) +
-          (L(p.desc) ? '<p class="sp-desc">' + esc(L(p.desc)) + '</p>' : '') +
+          (loc(p.desc) ? '<p class="sp-desc">' + esc(loc(p.desc)) + '</p>' : '') +
           '<dl class="sp-spec">' +
             specRow('abv', p.abv != null ? tx('abvVal', { n: p.abv }) : '') +
             specRow('distill', p.distill ? TEXT.distillOf[p.distill] : '') +
@@ -317,7 +317,7 @@
       $('view-product').hidden = false;
       var b = $('p-back'); b.setAttribute('href', '#/sake/' + f.id);
       $('p-back-t').textContent = tx('backTo', { name: f.name });
-      document.title = L(p.name) + '（' + f.name + '）｜奄美大島の酒蔵';
+      document.title = loc(p.name) + '（' + f.name + '）｜奄美大島の酒蔵';
       renderProduct(f, g, p);
       window.scrollTo(0, 0);
     });

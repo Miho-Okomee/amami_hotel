@@ -1,0 +1,153 @@
+{
+ "id": "naze-2",
+ "checked": "2026-12-21",
+ "founded": {
+  "year": 1925,
+  "era": "大正14年"
+ },
+ "intro": {
+  "ja": "1925年（大正14年）に喜界島で創業し、1927年に今の奄美市名瀬へ移ってきた蔵元です。1956年に株式会社になりました。創業のころに考え出された「半麹三段仕込み」をいまも受け継ぎ、蒸留には独自に工夫した常圧蒸留機を使っています。"
+ },
+ "craft": {
+  "ja": [
+   "創業当時からの「半麹三段仕込み」で造ります。しっかり発酵させた麹でもろみを造り、次に半分だけ発酵させた「半麹」を加え、最後に溶かした黒糖を合わせる3段階の仕込みです。",
+   "米のもろみは甕（かめ）で仕込み、手作業で温度を細かく見ながら発酵させます。",
+   "蒸留機は、蒸気の通り道となる管（ラインアーム）が3本あり、その高さを変えられる独自のものです。管ごとに香りや味わいの違う原酒がとれます。",
+   "黒糖は沖縄産の特等・1級のものだけを使い、米こうじの米は国産米100％です。"
+  ]
+ },
+ "sources": [
+  {
+   "title": "西平本家 公式サイト「蔵と歴史」",
+   "url": "https://kokutou-shochu.com/history"
+  },
+  {
+   "title": "西平本家 公式サイト「西平本家の焼酎づくり」",
+   "url": "https://kokutou-shochu.com/manufacture"
+  },
+  {
+   "title": "西平本家 公式サイト「企業紹介」",
+   "url": "https://kokutou-shochu.com/company"
+  }
+ ],
+ "products": [
+  {
+   "id": "ki",
+   "name": {
+    "ja": "氣"
+   },
+   "photo": {
+    "src": "assets/photos/sake-p-naze-2-ki.webp",
+    "w": 149,
+    "h": 480,
+    "page": "https://kokutou-shochu.com/products/ki",
+    "credit": {
+     "ja": "西平本家 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "2代目の急逝後に社長を継いだ妻が、奄美の黒糖焼酎をもっと知ってもらおうと手がけた銘柄です。蔵伝統の半麹三段仕込みで造り、白麹と黒麹の2種類があります。白麹のほうは甘みとコクがありつつ軽い飲み口で、食事に合わせやすいと紹介しています。"
+   },
+   "abv": 25,
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 900
+    },
+    {
+     "ml": 300
+    }
+   ],
+   "url": "https://kokutou-shochu.com/products/ki",
+   "sources": [
+    {
+     "title": "西平本家 公式サイト「氣」",
+     "url": "https://kokutou-shochu.com/products/ki"
+    }
+   ]
+  },
+  {
+   "id": "amandi",
+   "name": {
+    "ja": "天孫岳（アマンディ）"
+   },
+   "photo": {
+    "src": "assets/photos/sake-p-naze-2-amandi.webp",
+    "w": 150,
+    "h": 480,
+    "page": "https://kokutou-shochu.com/products/amandi",
+    "credit": {
+     "ja": "西平本家 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "奄美大島の天孫岳に降り立ったとされる女神と男神の神話にちなむ名前です。白麹で仕込んだ黒糖焼酎をオーク樽で熟成させるため、琥珀色で、バニラのような香りがあります。黒糖のほのかな甘さとコクがあり、ストレートやロックに向くと紹介しています。"
+   },
+   "abv": 30,
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 900
+    }
+   ],
+   "url": "https://kokutou-shochu.com/products/amandi",
+   "sources": [
+    {
+     "title": "西平本家 公式サイト「天孫岳（アマンディ）」",
+     "url": "https://kokutou-shochu.com/products/amandi"
+    }
+   ]
+  },
+  {
+   "id": "seegore",
+   "name": {
+    "ja": "せえごれ"
+   },
+   "kana": "せえごれ",
+   "photo": {
+    "src": "assets/photos/sake-p-naze-2-seegore.webp",
+    "w": 150,
+    "h": 480,
+    "page": "https://kokutou-shochu.com/products/seegore",
+    "credit": {
+     "ja": "西平本家 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "名前は奄美の方言で「酒飲みたち」という意味です。ラベルの文字と絵は、奄美大島出身で、アーティストの元ちとせさんによるものです。職人が手作業で粗めにろ過して造り、黒糖らしい甘い香りとやわらかな口当たりが残ると紹介しています。"
+   },
+   "abv": 25,
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 900
+    }
+   ],
+   "url": "https://kokutou-shochu.com/products/seegore",
+   "sources": [
+    {
+     "title": "西平本家 公式サイト「せえごれ」",
+     "url": "https://kokutou-shochu.com/products/seegore"
+    }
+   ]
+  }
+ ]
+}

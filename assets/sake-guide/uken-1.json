@@ -1,0 +1,203 @@
+{
+ "id": "uken-1",
+ "checked": "2026-12-21",
+ "founded": {
+  "year": 1996,
+  "era": "平成8年"
+ },
+ "intro": {
+  "ja": "宇検村出身の創業者が、ふるさとに産業をつくろうと1996年に設立した蔵元です。翌1997年に工場を名瀬から宇検村へ移し、湯湾岳のふもとでその伏流水を使って黒糖焼酎を造っています。代表銘柄は、音楽を聴かせて熟成させる「れんと」と、樽でねかせる「紅さんご」です。工場見学もできます。"
+ },
+ "craft": {
+  "ja": [
+   "仕込みと割り水には、湯湾岳から湧く伏流水を使います。弱アルカリ性のやわらかい水です。",
+   "米こうじは約41時間かけて造ります。酒母を約6日かけて育てたあと、溶かした黒糖を2回に分けて加え、10〜20日ほどかけて発酵させます。",
+   "「れんと」は貯蔵タンクにスピーカーを取り付け、クラシック音楽を約3か月流して熟成させる「音響熟成」で仕上げます。",
+   "主にオーク樽、ほかにバーボンやシェリーに使われた樽も含め、約500本の樽で熟成にも取り組んでいます。"
+  ]
+ },
+ "sources": [
+  {
+   "title": "奄美大島開運酒造 公式サイト「創業の原点」",
+   "url": "https://lento.co.jp/about/history/"
+  },
+  {
+   "title": "奄美大島開運酒造 公式サイト「会社情報」",
+   "url": "https://lento.co.jp/company/"
+  },
+  {
+   "title": "奄美大島開運酒造 公式サイト「宇検村について」",
+   "url": "https://lento.co.jp/about/uken/"
+  },
+  {
+   "title": "奄美大島開運酒造 公式サイト「黒糖焼酎について」",
+   "url": "https://lento.co.jp/about/kokutoshochu/"
+  },
+  {
+   "title": "奄美大島開運酒造 公式サイト「紅さんごについて」",
+   "url": "https://lento.co.jp/product/benisango/"
+  }
+ ],
+ "products": [
+  {
+   "id": "lento",
+   "name": {
+    "ja": "れんと"
+   },
+   "kana": "れんと",
+   "en": "Lento",
+   "photo": {
+    "src": "assets/photos/sake-p-uken-1-lento.webp",
+    "w": 148,
+    "h": 480,
+    "page": "https://lento.co.jp/product/lento/",
+    "credit": {
+     "ja": "奄美大島開運酒造 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "蔵の原点とされる銘柄で、減圧蒸留の黒糖焼酎です。香り高い原酒と味わいのある原酒を合わせ、タンクでクラシック音楽を約3か月聴かせて熟成させます。名前は「ゆるやかに」を意味する音楽用語から。黒糖は南米ボリビアの日系企業が造ったものです。"
+   },
+   "abv": 25,
+   "distill": "vacuum",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 900
+    },
+    {
+     "ml": 720
+    },
+    {
+     "ml": 1800,
+     "pack": "carton"
+    }
+   ],
+   "url": "https://lento.co.jp/product/lento/",
+   "sources": [
+    {
+     "title": "奄美大島開運酒造 公式サイト「れんとについて」",
+     "url": "https://lento.co.jp/product/lento/"
+    },
+    {
+     "title": "奄美大島開運酒造 公式サイト「黒糖焼酎について」",
+     "url": "https://lento.co.jp/about/kokutoshochu/"
+    },
+    {
+     "title": "奄美大島開運酒造 公式サイト「原材料：黒糖へのこだわり」",
+     "url": "https://lento.co.jp/kokuto/"
+    },
+    {
+     "title": "奄美大島開運酒造 公式オンラインショップ「奄美黒糖焼酎 れんと 瓶 (720ml) 25度」",
+     "url": "https://www.kaiun-shop.co.jp/view/item/000000000013"
+    },
+    {
+     "title": "奄美大島開運酒造 公式オンラインショップ「奄美黒糖焼酎 れんと 瓶 (1800ml) 25度」",
+     "url": "https://www.kaiun-shop.co.jp/view/item/000000000014"
+    },
+    {
+     "title": "奄美大島開運酒造 公式オンラインショップ「奄美黒糖焼酎 れんと 瓶 (900ml) 25度」",
+     "url": "https://www.kaiun-shop.co.jp/view/item/000000000017"
+    },
+    {
+     "title": "奄美大島開運酒造 公式オンラインショップ「奄美黒糖焼酎 れんと 紙パック (1800ml) 25度」",
+     "url": "https://www.kaiun-shop.co.jp/view/item/000000000016"
+    }
+   ]
+  },
+  {
+   "id": "benisango",
+   "name": {
+    "ja": "紅さんご"
+   },
+   "kana": "べにさんご",
+   "photo": {
+    "src": "assets/photos/sake-p-uken-1-benisango.webp",
+    "w": 195,
+    "h": 480,
+    "page": "https://lento.co.jp/product/benisango/",
+    "credit": {
+     "ja": "奄美大島開運酒造 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "米こうじで仕込んだ原酒をオークの樽で長くねかせた、琥珀色の黒糖焼酎です。常圧蒸留の40度で、樽から移る甘い香りと香ばしさが特徴です。湯湾岳の伏流水で割って仕上げます。東京の品評会TWSCの焼酎部門では2年続けて最高賞を受けました。"
+   },
+   "abv": 40,
+   "distill": "atmospheric",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 720
+    },
+    {
+     "ml": 300
+    }
+   ],
+   "url": "https://lento.co.jp/product/benisango/",
+   "sources": [
+    {
+     "title": "奄美大島開運酒造 公式サイト「紅さんごについて」",
+     "url": "https://lento.co.jp/product/benisango/"
+    },
+    {
+     "title": "奄美大島開運酒造 公式オンラインショップ「紅さんご 瓶(箱入) (720ml) 40度」",
+     "url": "https://www.kaiun-shop.co.jp/view/item/000000000027"
+    },
+    {
+     "title": "奄美大島開運酒造 公式オンラインショップ「紅さんご 瓶(箱入) (300ml) 40度」",
+     "url": "https://www.kaiun-shop.co.jp/view/item/000000000028"
+    }
+   ]
+  },
+  {
+   "id": "kaiundensetsu",
+   "name": {
+    "ja": "開運伝説"
+   },
+   "photo": {
+    "src": "assets/photos/sake-p-uken-1-kaiundensetsu.webp",
+    "w": 149,
+    "h": 480,
+    "page": "https://lento.co.jp/product/",
+    "credit": {
+     "ja": "奄美大島開運酒造 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "宇検村の工場で生まれた黒糖焼酎として、蔵の歩みを伝える銘柄です。毎年12月に1,000本だけ造る常圧蒸留の30度。煮詰めた黒糖を思わせるやさしい甘い香りと、丸みのある甘い味わいで、お湯割りでもロックでも楽しめる銘柄と紹介しています。"
+   },
+   "abv": 30,
+   "distill": "atmospheric",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    }
+   ],
+   "url": "https://www.kaiun-shop.co.jp/view/item/000000000030",
+   "sources": [
+    {
+     "title": "奄美大島開運酒造 公式サイト「黒糖焼酎一覧」",
+     "url": "https://lento.co.jp/product/"
+    },
+    {
+     "title": "奄美大島開運酒造 公式オンラインショップ「奄美黒糖焼酎 開運伝説 (1800ml) 30度」",
+     "url": "https://www.kaiun-shop.co.jp/view/item/000000000030"
+    }
+   ]
+  }
+ ]
+}
