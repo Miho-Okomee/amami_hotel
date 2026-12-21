@@ -650,5 +650,208 @@ window.EAT_PHOTOS = {
   "page": "https://www.hotpepper.jp/strJ003473537/",
   "credit": "ホットペッパーグルメ",
   "via": "ホットペッパーグルメ"
+ },
+ "kasari-13": {
+  "src": "assets/photos/eat-kasari-13.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/19/09/P051101909/P051101909_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ004698350/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-163": {
+  "src": "assets/photos/eat-naze-163.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/06/58/P043340658/P043340658_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ003715347/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-218": {
+  "src": "assets/photos/eat-naze-218.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/48/27/P048084827/P048084827_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ004444756/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "kasari-53": {
+  "src": "assets/photos/eat-kasari-53.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/02/11/P045500211/P045500211_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ003806197/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "naze-348": {
+  "src": "assets/photos/eat-naze-348.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/96/88/P048279688/P048279688_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ004469667/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "tatsugo-18": {
+  "src": "assets/photos/eat-tatsugo-18.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/01/50/P049360150/P049360150_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ004537006/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "kasari-17": {
+  "src": "assets/photos/eat-kasari-17.jpg",
+  "orig": "https://imgfp.hotp.jp/IMGH/02/38/P045930238/P045930238_480.jpg",
+  "page": "https://www.hotpepper.jp/strJ003958256/",
+  "credit": "ホットペッパーグルメ",
+  "via": "ホットペッパーグルメ"
+ },
+ "tatsugo-20": {
+  "src": "assets/photos/eat-tatsugo-20.jpg",
+  "orig": "https://ogachiunagi.com/wp-content/uploads/2023/12/IMG_3686.jpg",
+  "page": "https://ogachiunagi.com/",
+  "credit": "大勝うなぎ 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-22": {
+  "src": "assets/photos/eat-tatsugo-22.jpg",
+  "orig": "https://greenhill-amami.com/wp-content/gallery/cafe/IMG_1669.jpg",
+  "page": "https://greenhill-amami.com/cafe/",
+  "credit": "グリーンヒルサーフアンドカフェ 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-39": {
+  "src": "assets/photos/eat-tatsugo-39.jpg",
+  "orig": "https://static.wixstatic.com/media/8ca09f_c9b2343774074f52b7e23746e1f75d44~mv2.jpg",
+  "page": "https://www.amami-island-bbq-amarythm.com/",
+  "credit": "グリグリ 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-48": {
+  "src": "assets/photos/eat-tatsugo-48.jpg",
+  "orig": "https://images.squarespace-cdn.com/content/v1/62faf68d0669cb7394ac8e71/1717503010061-IF2LZ1FXYUN7J2KFANEC/image-asset.jpeg",
+  "page": "https://www.tebiro1732.com/about",
+  "credit": "Auberge Tebiro 1732 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-49": {
+  "src": "assets/photos/eat-tatsugo-49.jpg",
+  "orig": "https://cdn.goope.jp/181931/2605280932367z93_l.jpg",
+  "page": "https://r.goope.jp/unsourire2021/",
+  "credit": "アン スリール 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-50": {
+  "src": "assets/photos/eat-tatsugo-50.jpg",
+  "orig": "https://mare-blu.co.jp/mare-blu-wp/wp-content/themes/mare-blu/assets/images/home/restaurant_item_03.webp",
+  "page": "https://mare-blu.co.jp/",
+  "credit": "マーレ ブルー 公式サイト",
+  "via": "公式サイト"
+ },
+ "uken-9": {
+  "src": "assets/photos/eat-uken-9.jpg",
+  "orig": "https://mammasyokudo.com/wp-content/uploads/2025/06/37410441eda460ee06ed9e3f1df3840b.jpg",
+  "page": "https://mammasyokudo.com/",
+  "credit": "まんま食堂 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-18": {
+  "src": "assets/photos/eat-kasari-18.jpg",
+  "orig": "https://www.thidamoon.com/resources/images/2025_breakfast_01.jpg",
+  "page": "https://www.thidamoon.com/content/bistro",
+  "credit": "奄美リゾートホテル ティダムーン 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-284": {
+  "src": "assets/photos/eat-naze-284.jpg",
+  "orig": "https://www.newamami.com/restau_rant/01lunch.jpg",
+  "page": "https://www.newamami.com/restaurant.html",
+  "credit": "ホテルニュー奄美 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-296": {
+  "src": "assets/photos/eat-naze-296.jpg",
+  "orig": "https://yagijima.com/_astro/dish01.CMj_8k47_Zg9XAQ.webp",
+  "page": "https://yagijima.com/restaurant/",
+  "credit": "奄美山羊島ホテル 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-175": {
+  "src": "assets/photos/eat-naze-175.jpg",
+  "orig": "https://hotelsundays.com/amami/wp-content/uploads/2023/03/lunch-1.jpg",
+  "page": "https://hotelsundays.com/amami/restaurant/",
+  "credit": "ホテルサンデイズ奄美 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-15": {
+  "src": "assets/photos/eat-kasari-15.jpg",
+  "orig": "https://den-paku.com/wp-content/uploads/2024/06/06_2waters外観（昼）-1.jpg",
+  "page": "https://den-paku.com/eat_amami",
+  "credit": "伝泊（2 waters）公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-21": {
+  "src": "assets/photos/eat-kasari-21.jpg",
+  "orig": "https://kameg-amami.com/wp-content/uploads/2023/01/kame-g-okonomiyaki.webp",
+  "page": "https://kameg-amami.com/",
+  "credit": "カメG 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-49": {
+  "src": "assets/photos/eat-kasari-49.jpg",
+  "orig": "https://amamikakigori.com/_src/83686057/img20240724170849400589.jpg?v=1723516029857",
+  "page": "https://amamikakigori.com/",
+  "credit": "あまみのあまやどり 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-157": {
+  "src": "assets/photos/eat-naze-157.jpg",
+  "orig": "https://en-amami.com/cms/wp-content/themes/web_php/img/hero_03.webp",
+  "page": "https://en-amami.com/",
+  "credit": "en- amami 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-180": {
+  "src": "assets/photos/eat-naze-180.jpg",
+  "orig": "https://static.wixstatic.com/media/81adc9_68b77f5daf78412399023dd601929c59~mv2.jpg",
+  "page": "https://www.amami-cafe.com/",
+  "credit": "みしょれ～奄美Cafe 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-232": {
+  "src": "assets/photos/eat-naze-232.jpg",
+  "orig": "https://static.wixstatic.com/media/f8f73a_de5df9f54b034a95898e9cadd5fadeb3~mv2_d_2592_1936_s_2.jpg",
+  "page": "https://cafeceoljp.wixsite.com/cafeceol",
+  "credit": "CAFE CEOL 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-234": {
+  "src": "assets/photos/eat-naze-234.jpg",
+  "orig": "https://hanadanomiki.com/cdn/shop/files/IMG_4405.jpg?v=1677769247&width=1500",
+  "page": "https://hanadanomiki.com/",
+  "credit": "花田のミキ 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-301": {
+  "src": "assets/photos/eat-naze-301.jpg",
+  "orig": "http://www.amami-palm.co.jp/wp-content/uploads/2023/06/kitchenPALM01.jpg",
+  "page": "http://www.amami-palm.co.jp/",
+  "credit": "奄美ぐすく農産（キッチンパルム）公式サイト",
+  "via": "公式サイト"
+ },
+ "sumiyou-7": {
+  "src": "assets/photos/eat-sumiyou-7.jpg",
+  "orig": "https://img17.shop-pro.jp/PA01264/784/etc/shopfront02.jpg",
+  "page": "http://www.motoinouen.com/",
+  "credit": "元井農園 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-244": {
+  "src": "assets/photos/eat-naze-244.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_a0e405915d35417a9a944ef195d31dab~mv2.jpg",
+  "page": "https://ohama.marutani-amami.com/sunset-ohama",
+  "credit": "サンセット大浜 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-34": {
+  "src": "assets/photos/eat-kasari-34.jpg",
+  "orig": "https://almarumie.com/wp-content/uploads/2025/06/20250616_123634-scaled.jpg",
+  "page": "https://almarumie.com/",
+  "credit": "al mar（アルマール） 公式サイト",
+  "via": "公式サイト"
  }
 };
