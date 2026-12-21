@@ -541,5 +541,12 @@ window.EAT_PHOTOS = {
   "page": "https://www.amami-sakana.com/shop",
   "credit": "島魚 あま海 公式サイト",
   "via": "公式サイト"
+ },
+ "kasari-3": {
+  "src": "assets/photos/eat-kasari-3.jpg",
+  "orig": "https://minatoya-amami.netlify.app/Picture/keihan2.png",
+  "page": "https://minatoya-amami.netlify.app/",
+  "credit": "みなとや 公式サイト",
+  "via": "公式サイト"
  }
 };
