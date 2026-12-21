@@ -387,7 +387,7 @@
     tiles().addTo(areaMap);
     wheelOnFocus(areaMap);
     L.marker(AIRPORT, {
-      icon: L.divIcon({ className: 'pin-icon', html: '<span class="ad-airport"><span class="ad-ap-dot"></span>✈ 奄美空港</span>', iconSize: null }),
+      icon: L.divIcon({ className: 'pin-icon', html: '<span class="ad-airport"><span class="ad-ap-dot"></span>' + icon('plane') + '奄美空港</span>', iconSize: null }),
       interactive: false, keyboard: false, zIndexOffset: 500
     }).addTo(areaMap);
     AREA_GUIDE.forEach(function (g) {

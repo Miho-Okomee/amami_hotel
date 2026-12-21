@@ -8,7 +8,7 @@ window.IKIMONO_DATA = {
   {"key": "mammal", "label": "哺乳類", "en": "Mammal", "icon": "paw"},
   {"key": "bird", "label": "鳥類", "en": "Bird", "icon": "bird"},
   {"key": "amphibian", "label": "両生類", "en": "Amphibian", "icon": "frog"},
-  {"key": "reptile", "label": "爬虫類", "en": "Reptile", "icon": "snake"},
+  {"key": "reptile", "label": "爬虫類", "en": "Reptile", "icon": "turtle"},
   {"key": "fish", "label": "魚類", "en": "Fish", "icon": "fish"},
   {"key": "insect", "label": "昆虫", "en": "Insect", "icon": "bug"},
   {"key": "plant", "label": "植物", "en": "Plant", "icon": "leaf"}
