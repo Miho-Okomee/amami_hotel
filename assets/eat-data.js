@@ -257,8 +257,8 @@ window.EAT_DATA = {
    "name": "めしや脇田丸 伊津部店",
    "genre": "shokudo",
    "island": null,
-   "addr": "名瀬平松町458",
-   "fullAddr": "鹿児島県奄美市名瀬平松町458",
+   "addr": "名瀬伊津部町7-15",
+   "fullAddr": "鹿児島県奄美市名瀬伊津部町7-15",
    "addrNote": null,
    "tel": "0997-54-2608",
    "hours": "11:00~21:00",
@@ -276,8 +276,8 @@ window.EAT_DATA = {
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46012656/",
    "asOf": null,
-   "lat": 28.398199,
-   "lng": 129.468658,
+   "lat": 28.378824,
+   "lng": 129.498184,
    "geoLevel": "block"
   },
   {
@@ -1520,8 +1520,8 @@ window.EAT_DATA = {
    "name": "奄美薬膳 つむぎ庵",
    "genre": "kyodo",
    "island": null,
-   "addr": "住用町大字摺勝555−11(三太郎の里内)",
-   "fullAddr": "鹿児島県奄美市住用町大字摺勝555−11(三太郎の里内)",
+   "addr": "住用町大字摺勝555-13（三太郎の里内）",
+   "fullAddr": "鹿児島県奄美市住用町大字摺勝555-13",
    "addrNote": null,
    "tel": "0997-69-5077",
    "hours": "11:00-14:00(お食事) 14:00-17:00(喫茶)",
@@ -1531,8 +1531,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "そば 島料理 薬膳",
-   "url": "http://tsumugian.amamisp.net/",
-   "linkType": "official",
+   "url": null,
+   "linkType": null,
    "src": [
     "tabelog"
    ],
@@ -9932,32 +9932,6 @@ window.EAT_DATA = {
    "geoLevel": "block"
   },
   {
-   "id": "naze-227",
-   "area": "naze",
-   "num": 227,
-   "name": "ニライカナイ大浜",
-   "genre": "restaurant",
-   "island": null,
-   "addr": "名瀬大字小宿701-1",
-   "fullAddr": "鹿児島県奄美市名瀬大字小宿701-1",
-   "addrNote": null,
-   "tel": "0997-54-8315",
-   "hours": null,
-   "holiday": null,
-   "price": null,
-   "kw": null,
-   "url": null,
-   "linkType": null,
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004596/",
-   "asOf": "2026年12月",
-   "lat": 28.38316,
-   "lng": 129.467789,
-   "geoLevel": "village"
-  },
-  {
    "id": "naze-228",
    "area": "naze",
    "num": 228,
@@ -13282,36 +13256,6 @@ window.EAT_DATA = {
    "lat": 28.399658,
    "lng": 129.518204,
    "geoLevel": "block"
-  },
-  {
-   "id": "naze-310",
-   "area": "naze",
-   "num": 310,
-   "name": "レストラン 結風",
-   "genre": "restaurant",
-   "island": null,
-   "addr": "名瀬矢之脇町2221-1 Hotel Yui-ness-Amami マリンタウン 1F",
-   "fullAddr": "鹿児島県奄美市名瀬矢之脇町2221-1 Hotel Yui-ness-Amami マリンタウン 1F",
-   "addrNote": null,
-   "tel": null,
-   "hours": "6:30〜9:30(夜はL.O.21:00)",
-   "holiday": null,
-   "price": null,
-   "kw": null,
-   "url": null,
-   "linkType": null,
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018701/",
-   "asOf": "2026年12月",
-   "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46018701/"
-   },
-   "lat": 28.383995,
-   "lng": 129.491669,
-   "geoLevel": "village"
   },
   {
    "id": "naze-311",
