@@ -2015,13 +2015,6 @@ window.STAY_PHOTOS = {
   "credit": "あらとんとんの館 公式サイト",
   "via": "公式サイト"
  },
- "kasari-100": {
-  "src": "assets/photos/kasari-100.jpg",
-  "orig": "https://amami-slowlife.com/wp-content/uploads/2026/06/5-1024x683.jpg",
-  "page": "https://amami-slowlife.com/facility/kasari/",
-  "credit": "Amami Slow Life 公式サイト",
-  "via": "公式サイト"
- },
  "kasari-58": {
   "src": "assets/photos/kasari-58.jpg",
   "orig": "https://static.wixstatic.com/media/d5accd_3f24e0f88b114ffea4ce848e707f0f24~mv2_d_6476_4313_s_4_2.jpg",
