@@ -126,7 +126,7 @@
         (FAV ? FAV.big('eat', f.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + '<a class="rc-btn rc-route d-route" href="' + esc(CARD.routeUrl(itemOf(f))) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>WEBサイト：掲載なし</span></li>') +
@@ -134,7 +134,7 @@
       '<p class="detail-lead">' + esc(a.label) + 'の' + esc(g) + 'のお店です。営業時間・定休日は変わることがあります。お出かけ前に、お店へ直接ご確認ください。</p>';
 
     $('info-grid').innerHTML =
-      infoRow('所在地', '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + '<a class="rc-btn rc-route d-route" href="' + esc(CARD.routeUrl(itemOf(f))) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' + '</div>') +
+      infoRow('所在地', '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
       infoRow('営業時間', f.hours ? esc(f.hours) + (f.asOf ? '<small>' + esc(f.asOf) + '時点の情報です' +
         (f.hoursSrc && safeUrl(f.hoursSrc.url) ? '（出典：<a href="' + esc(f.hoursSrc.url) + '" target="_blank" rel="noopener">' + esc(f.hoursSrc.name) + '</a>）' : '') + '</small>' : '') : '掲載なし') +

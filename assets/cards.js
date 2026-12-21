@@ -36,6 +36,20 @@
     var dest = it.block ? it.lat + ',' + it.lng : it.addrQ;
     return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(dest);
   }
+  // ［Googleマップ］：施設名＋住所で Google マップの検索を開く。Google に載っている施設なら、その施設のページ
+  // （口コミ・営業時間・予約サイトへのリンク）が出る。名前の（ ）書きは検索の邪魔になるので外す
+  function placeUrl(it) {
+    var q = String(it.addrQ || it.name || '').replace(/[（(][^）)]*[）)]/g, ' ').replace(/\s+/g, ' ').trim();
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+  }
+  var ADDR_TEXT = { gmap: 'Googleマップ', gmapAria: '{name}をGoogleマップで開く（口コミ・営業時間・予約）', route: 'ルート', routeAria: '{name}までのルート（Googleマップ）' };
+  // 住所のすぐ横に置くボタン2つ：［Googleマップ］［ルート］
+  function addrBtns(it, routeHref) {
+    return '<span class="addr-btns">' +
+      '<a class="rc-btn d-gmap" href="' + esc(placeUrl(it)) + '" target="_blank" rel="noopener" aria-label="' + esc(ADDR_TEXT.gmapAria.replace('{name}', it.name)) + '">' + icon('map') + '<span>' + esc(ADDR_TEXT.gmap).replace(/^Google/, 'Google<wbr>') + '</span></a>' +
+      '<a class="rc-btn rc-route d-route" href="' + esc(routeHref || routeUrl(it)) + '" target="_blank" rel="noopener" aria-label="' + esc(ADDR_TEXT.routeAria.replace('{name}', it.name)) + '">' + icon('nav') + esc(ADDR_TEXT.route) + '</a>' +
+      '</span>';
+  }
 
 
   // dist：距離の文言（例「約1.2km」）。なければエリア名だけ
@@ -258,7 +272,7 @@
   }
 
   window.AmamiCard = {
-    card: card, routeUrl: routeUrl, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
+    card: card, routeUrl: routeUrl, placeUrl: placeUrl, addrBtns: addrBtns, ADDR_TEXT: ADDR_TEXT, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
     build: { eat: buildEat, kanko: buildKanko, sake: buildSake, car: buildCar },
     CAR_TEXT: CAR_TEXT, CAR_TAB: CAR_TAB, carKind: carKind,
     MEAL_TEXT: MEAL_TEXT,

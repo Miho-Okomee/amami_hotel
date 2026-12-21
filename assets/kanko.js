@@ -563,7 +563,7 @@
         (FAV ? FAV.big('kanko', s.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(s.addr || s.place) + '</span>' + '<a class="rc-btn rc-route d-route" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: s.name, addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(webLabel) + '</a></li>' : '') +
         (s.guide ? '<li>' + icon('alert') + '<span>' + esc(s.guide) + '</span></li>' : '') +
         (s.caution ? '<li class="caution">' + icon('alert') + '<span>' + esc(s.caution) + '</span></li>' : '') +
@@ -574,7 +574,7 @@
     var rows =
       infoRow('種類', esc(typeLabel(s) + '（' + c.label + '）')) +
       infoRow('エリア', '<a href="#/area/' + esc(s.area) + '">' + esc(a.label + '（' + a.town + '）') + '</a>') +
-      infoRow('所在地', '<div class="addr-route"><span>' + esc(s.addr || s.place) + '</span>' + '<a class="rc-btn rc-route d-route" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' + '</div>' + (s.addrNote ? '<small>' + esc(s.addrNote) + '</small>' : ''));
+      infoRow('所在地', '<div class="addr-route"><span>' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: s.name, addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</div>' + (s.addrNote ? '<small>' + esc(s.addrNote) + '</small>' : ''));
     if (isAct(s)) {
       rows += (menusHtml(s) || !s.fee ? infoRow('体験メニュー', menusHtml(s) || '掲載なし') : '') +
         (s.fee ? infoRow('料金', esc(s.fee)) : '') +

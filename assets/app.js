@@ -426,8 +426,8 @@
     var linkLabel = url ? (LINK_LABEL[f.linkType] || 'WEBサイト') : null;
     var priceKnown = f.priceValue != null;
     var it = ITEMS.stay[INDEX.get(f.id)];
-    // ［ルート］は住所のすぐ横に置く（上の住所の行と、くわしい情報の「所在地」）
-    var routeBtn = '<a class="rc-btn rc-route d-route" href="' + esc(routeUrl(it)) + '" target="_blank" rel="noopener" aria-label="' + esc(f.name) + 'までのルート（Googleマップ）">' + icon('nav') + 'ルート</a>';
+    // ［Googleマップ］［ルート］は住所のすぐ横に置く（上の住所の行と、くわしい情報の「所在地」）
+    var routeBtn = CARD.addrBtns(it);
 
     $('detail-head').innerHTML =
       '<p class="d-kind">' + icon('bed') + '宿<span class="d-sep" aria-hidden="true">｜</span><a href="#/area/' + esc(f.area) + '">' + esc(place(f)) + '</a></p>' +

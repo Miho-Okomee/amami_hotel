@@ -1534,6 +1534,20 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .detail-facts a.d-route:hover { text-decoration: none; }
 .addr-route { display: flex; align-items: center; gap: 10px; }
 .addr-route > span { flex: 1 1 auto; min-width: 0; }
+.detail-facts li.d-addr, .addr-route { flex-wrap: wrap; }
+.addr-btns { display: flex; gap: 8px; flex: 0 0 auto; }
+.d-gmap { flex: 0 0 auto; min-height: 44px; padding: 0 14px; } .d-gmap .icon { margin-top: 0; }
+.detail-facts a.d-gmap, .info-row dd a.d-gmap { color: var(--c-sea-d); text-decoration: none; text-align: center; word-break: keep-all; overflow-wrap: normal; }
+.detail-facts a.d-gmap:hover { text-decoration: none; }
+/* スマホ：住所を1行使い、その下に［Googleマップ］［ルート］を半分ずつ */
+@media (max-width: 560px) {
+  .d-addr-t { flex: 1 1 calc(100% - 30px); }
+  .addr-route > span { flex: 1 1 100%; }
+  .addr-btns { flex: 1 1 100%; }
+  .detail-facts .d-addr .addr-btns { padding-left: 26px; }
+  .addr-btns > .rc-btn { flex: 1 1 0; min-width: 0; padding: 0 8px; }
+}
+@media (max-width: 360px) { .detail-facts .d-addr .addr-btns { padding-left: 0; } }
 .d-acts > .rc-btn { flex: 1 1 0; min-width: 0; }
 .d-telno { margin-left: 4px; font-size: 13px; font-weight: 600; }
 @media (max-width: 560px) {
