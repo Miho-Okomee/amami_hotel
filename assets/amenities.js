@@ -89,7 +89,7 @@ window.STAY_AMENITIES = {
   "yamato-1": {"net": "wifi", "parking": true, "breakfast": true},
   "yamato-8": {"parking": true, "net": "wifi"},
   "uken-1": {"net": "net", "parking": true, "breakfast": true},
-  "setouchi-1": {"net": "wifi"},
+  "setouchi-1": {"parking": true, "parkingNote": "宿の目の前に専用駐車場・有料（車は1泊500円）", "net": "wifi"},
   "setouchi-5": {"parking": true, "net": "net"},
   "setouchi-6": {"parking": true, "parkingNote": "有料", "net": "net", "breakfast": true},
   "setouchi-7": {"parking": false},
