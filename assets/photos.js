@@ -112,13 +112,6 @@ window.STAY_PHOTOS = {
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
  },
- "naze-22": {
-  "src": "assets/photos/naze-22.jpg",
-  "orig": "https://img.ritou.com/yado/amami/amamiazuma-0.jpg",
-  "page": "https://www.ritou.com/yado/view-amami-amamiazuma.html",
-  "credit": "沖縄離島ドットコム",
-  "via": "沖縄離島ドットコム"
- },
  "naze-23": {
   "src": "assets/photos/naze-23.jpg",
   "orig": "https://amamitabi.com/wp-content/uploads/2024/12/business-inn-hatayama.png",
@@ -1326,13 +1319,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.kakeroma-welcome.com/stay/269.html",
   "credit": "加計呂麻島の観光情報サイト",
   "via": "加計呂麻島の観光情報サイト"
- },
- "rito-33": {
-  "src": "assets/photos/rito-33.jpg",
-  "orig": "https://static.stayjapan.com/room/0ee/a32/8a5/74917_cover.JPG?1582842389",
-  "page": "https://stayjapan.com/area/kagoshima/oshima-k/pr/2856",
-  "credit": "STAY JAPAN",
-  "via": "STAY JAPAN"
  },
  "rito-34": {
   "src": "assets/photos/rito-34.jpg",

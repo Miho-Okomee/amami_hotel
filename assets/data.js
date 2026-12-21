@@ -453,24 +453,6 @@ window.STAY_DATA = {
    "geoLevel": "block"
   },
   {
-   "id": "naze-22",
-   "area": "naze",
-   "num": 22,
-   "name": "素泊まり旅館 あづま家",
-   "url": null,
-   "linkType": null,
-   "island": null,
-   "addr": "名瀬金久町16-1",
-   "fullAddr": "鹿児島県奄美市名瀬金久町16-1",
-   "addrNote": null,
-   "price": "¥4,000〜",
-   "priceValue": 4000,
-   "tel": "0997-52-0621",
-   "lat": 28.379616,
-   "lng": 129.491608,
-   "geoLevel": "block"
-  },
-  {
    "id": "naze-23",
    "area": "naze",
    "num": 23,
@@ -4320,24 +4302,6 @@ window.STAY_DATA = {
    "tel": "0997-76-0811",
    "lat": 28.146521,
    "lng": 129.314651,
-   "geoLevel": "village"
-  },
-  {
-   "id": "rito-33",
-   "area": "rito",
-   "num": 33,
-   "name": "貸別荘芳天",
-   "url": null,
-   "linkType": null,
-   "island": "加計呂麻島",
-   "addr": "西阿室22",
-   "fullAddr": "鹿児島県大島郡瀬戸内町西阿室22",
-   "addrNote": null,
-   "price": "¥18,000〜",
-   "priceValue": 18000,
-   "tel": "090-4752-1069",
-   "lat": 28.117949,
-   "lng": 129.226395,
    "geoLevel": "village"
   },
   {
