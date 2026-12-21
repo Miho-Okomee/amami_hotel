@@ -1,7 +1,7 @@
 /* 宿の設備（駐車場・Wi-Fi／インターネット・朝食）
  * 宿の公式サイトと予約サイト（楽天トラベル・じゃらんnet）の施設情報を2026年12月に1軒ずつ読み直し、書かれている事実だけをまとめたもの。
  * 書かれていなかった項目は入れていない（カードには何も出ない）。
- * parking: true/false, parkingNote: 台数など, net: "wifi"（Wi-Fiあり）/"net"（インターネット環境あり）/false,
+ * parking: true/false/"mixed"（サイトによって書きが違う。宿へ確認を促す）, parkingNote: 台数など, net: "wifi"（Wi-Fiあり）/"net"（インターネット環境あり）/false,
  * breakfast: true（朝食を出している・朝食付きプランあり）/false（出していない）
  * src: 根拠にしたページの種類（official＝宿の公式サイト、rakuten＝楽天トラベル、jalan＝じゃらんnet、pub＝観光協会・町村のページ）
  */
@@ -128,7 +128,7 @@ window.STAY_AMENITIES = {
   "setouchi-49": {"parking": true, "parkingNote": "場内の指定場所", "net": "wifi", "breakfast": false, "src": ["official"]},
   "setouchi-50": {"parking": true, "parkingNote": "施設前に2台・無料", "net": "wifi", "breakfast": false, "src": ["official"]},
   "setouchi-52": {"parking": true, "parkingNote": "25台・無料", "net": "wifi", "breakfast": true, "src": ["official", "rakuten", "jalan"]},
-  "setouchi-53": {"net": "wifi", "breakfast": true, "src": ["official", "rakuten"]},
+  "setouchi-53": {"parking": "mixed", "net": "wifi", "breakfast": true, "src": ["official", "rakuten", "jalan"]},
   "setouchi-54": {"parking": true, "parkingNote": "宿のすぐ横に専用スペース・無料（1室につき最大2台）", "net": "wifi", "breakfast": false, "src": ["official"]},
   "rito-2": {"net": "wifi", "src": ["official"]},
   "rito-7": {"parking": true, "parkingNote": "宿の看板のそばに駐車場", "src": ["official"]},
@@ -155,7 +155,7 @@ window.STAY_AMENITIES = {
   "naze-54": {"parking": true, "parkingNote": "122台", "net": "wifi", "breakfast": true, "src": ["official"]},
   "naze-55": {"parking": true, "parkingNote": "12台・無料", "net": "wifi", "breakfast": true, "src": ["rakuten", "jalan"]},
   "naze-56": {"parking": true, "parkingNote": "施設内外に7台・無料", "net": "wifi", "breakfast": true, "src": ["official"]},
-  "naze-57": {"net": "wifi", "src": ["jalan"]},
+  "naze-57": {"parking": "mixed", "net": "wifi", "src": ["jalan", "rakuten"]},
   "naze-59": {"parking": true, "parkingNote": "敷地内1台・無料", "net": "wifi", "src": ["rakuten"]},
   "naze-60": {"parking": true, "src": ["rakuten"]},
   "naze-61": {"parking": true, "parkingNote": "宿泊者専用3台・1泊500円（要予約）", "net": "wifi", "src": ["rakuten", "jalan"]},
@@ -189,6 +189,7 @@ window.STAY_AMENITIES = {
   "kasari-68": {"parking": true, "parkingNote": "3台・無料", "net": "wifi", "src": ["rakuten", "jalan"]},
   "kasari-69": {"parking": true, "net": "wifi", "src": ["rakuten"]},
   "kasari-70": {"parking": true, "parkingNote": "3台・無料", "net": "wifi", "src": ["rakuten"]},
+  "kasari-71": {"parking": "mixed", "src": ["rakuten", "jalan"]},
   "kasari-72": {"parking": true, "parkingNote": "4台・無料", "net": "wifi", "src": ["rakuten"]},
   "kasari-73": {"parking": true, "parkingNote": "5台・無料", "src": ["rakuten"]},
   "kasari-74": {"parking": true, "net": "wifi", "src": ["rakuten"]},
@@ -261,6 +262,7 @@ window.STAY_AMENITIES = {
   "setouchi-64": {"parking": true, "parkingNote": "敷地内3台・無料", "net": "wifi", "breakfast": false, "src": ["official", "jalan"]},
   "setouchi-65": {"parking": true, "parkingNote": "1台・無料", "net": "wifi", "src": ["jalan"]},
   "setouchi-66": {"parking": true, "parkingNote": "宿から歩いて1分・5台・無料", "net": "wifi", "src": ["official", "jalan"]},
+  "setouchi-67": {"parking": true, "net": "wifi", "src": ["pub"]},
   "setouchi-69": {"parking": true, "breakfast": true, "src": ["pub"]},
   "rito-38": {"parking": true, "parkingNote": "宿の裏手に駐車可（進入口が狭い）", "net": "wifi", "breakfast": false, "src": ["official"]},
   "rito-39": {"parking": true, "src": ["pub"]}
