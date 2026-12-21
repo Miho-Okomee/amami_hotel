@@ -1807,7 +1807,7 @@ window.STAY_DATA = {
    "area": "kasari",
    "num": 58,
    "name": "SHINMINKA Villa UTTABARU",
-   "url": "https://www.shinminka-villa.com/",
+   "url": "https://www.shinminka-villa.com/uttabaru",
    "linkType": "official",
    "island": null,
    "addr": "喜瀬3533-6",
