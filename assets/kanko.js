@@ -366,58 +366,87 @@
     return s && { name: s.name, sub: typeLabel(s) + '・' + AREA[s.area].label, img: p ? p.src : '', href: 'kanko.html#/spot/' + s.id };
   });
 
-  /* ---------- list view ---------- */
-  function renderChips(countByArea, total, cType, cSt) {
-    var html = '<button type="button" class="chip" data-area="all" aria-pressed="' + (state.area === 'all') + '">全エリア ' + total + '</button>';
-    AREAS.forEach(function (a) {
-      html += '<button type="button" class="chip" data-area="' + a.key + '" aria-pressed="' + (state.area === a.key) + '">' + esc(a.label) + ' ' + (countByArea[a.key] || 0) + '</button>';
-    });
-    $('chips').innerHTML = html;
-    var k = [['all', 'すべて'], ['spot', '観光スポット ' + cType.spot], ['act', '体験 ' + cType.act]].map(function (x) {
-      return '<button type="button" class="chip genre" data-type="' + x[0] + '" aria-pressed="' + (state.type === x[0]) + '">' + x[1] + '</button>';
-    }).join('');
-    k += '<span class="chip-sep" aria-hidden="true"></span>';
-    k += [['all', 'スタンプ：すべて'], ['todo', 'まだのところ ' + cSt.todo], ['done', 'スタンプ済み ' + cSt.done]].map(function (x) {
-      return '<button type="button" class="chip genre st" data-st="' + x[0] + '" aria-pressed="' + (state.st === x[0]) + '">' + x[1] + '</button>';
-    }).join('');
-    $('kchips').innerHTML = k;
+  /* ---------- list view（さがす画面と同じ形：［並び替え▼］［エリア▼］［観光スポット］［体験］［スタンプ▼］と横長のカード） ---------- */
+  // 言葉（ほかの言語にするときはここを訳す。window.AMAMI_TEXT.kanko で上書きできる）
+  var TEXT = Object.assign({
+    sort: '並び替え', sortArea: 'エリア順', sortDist: '近い順', sortAreaLong: 'エリア順（北から）', sortDistLong: '近い順（現在地から）',
+    area: 'エリア', allAreas: 'すべてのエリア', spot: '観光スポット', act: '体験',
+    stamp: 'スタンプ', stAll: 'すべて', stTodo: 'まだのところ', stDone: 'スタンプ済み',
+    done: function (d) { return 'スタンプ済み（' + d + '）'; }, todo: function (p) { return 'スタンプ：まだ（+' + p + 'pt）'; },
+    count: '件', more: function (n) { return 'もっと見る（あと' + n + '件）'; },
+    shownSome: function (t, n) { return t + '件中 ' + n + '件を表示しています'; }, shownAll: function (t) { return t + '件すべてを表示しています'; },
+    empty: '条件に合うスポットが見つかりませんでした。エリア・種類・キーワードを変えてお試しください。',
+    locating: '現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）', fallback: '（エリア順で表示しています）'
+  }, (window.AMAMI_TEXT || {}).kanko || {});
+  var SH = window.AmamiSheet;
+  var ITEM = new Map(ITEMS.map(function (it) { return [it.id, it]; }));
+  var PAGE = 20, shown = PAGE, lastList = [];
+  function areaShort(k) { var it = ITEMS.filter(function (x) { return x.area === k; })[0]; return it ? it.ph : (AREA[k] ? AREA[k].label : ''); }
+  function stampLine(s) {
+    var st = stampOf(s);
+    return '<p class="rc-sub"><span class="rc-stamp' + (st ? ' is-done' : '') + '">' + icon(st ? 'check' : 'stamp') +
+      '<span>' + esc(st ? TEXT.done(fmtDate(st.at, true)) : TEXT.todo(pts(s))) + '</span></span></p>';
   }
-  function block(title, n, cards) {
-    return '<section class="area-block">' +
-      '<div class="area-head"><h2>' + esc(title) + '</h2><span class="n">' + n + '件</span></div>' +
-      '<div class="grid">' + cards + '</div></section>';
+  function listCard(s) {
+    var it = ITEM.get(s.id);
+    if (!it) return favCard(s, distLine(s));
+    return CARD.card(it, byDistance() ? fmtKm(km(state.here, s)) : '', { extra: stampLine(s) });
+  }
+  function renderChips() {
+    var d = byDistance();
+    var html = SH.chip('k-sort-btn', 'sort', d ? TEXT.sortDist : TEXT.sortArea, d, TEXT.sort + '：' + (d ? TEXT.sortDistLong : TEXT.sortAreaLong)) +
+      SH.chip('k-area-btn', 'pin', state.area === 'all' ? TEXT.area : areaShort(state.area), state.area !== 'all', TEXT.area + '：' + (state.area === 'all' ? TEXT.allAreas : AREA[state.area].label)) +
+      SH.toggle('data-kind', 'spot', 'flag', TEXT.spot, state.type === 'spot') +
+      SH.toggle('data-kind', 'act', 'drop', TEXT.act, state.type === 'act') +
+      SH.chip('k-st-btn', 'stamp', state.st === 'all' ? TEXT.stamp : state.st === 'todo' ? TEXT.stTodo : TEXT.stDone, state.st !== 'all', TEXT.stamp + '：' + (state.st === 'all' ? TEXT.stAll : state.st === 'todo' ? TEXT.stTodo : TEXT.stDone));
+    var box = $('s-chips'), ae = document.activeElement, sel = null;
+    if (ae && box.contains(ae)) sel = ae.id ? '#' + ae.id : ae.hasAttribute('data-kind') ? '[data-kind="' + ae.getAttribute('data-kind') + '"]' : null;
+    box.innerHTML = html;
+    var again = sel && box.querySelector(sel);
+    if (again) again.focus({ preventScroll: true });
+  }
+  function baseHit() {
+    var terms = queryTerms();
+    return SP.filter(function (s) { return matchesQuery(s, terms); });
+  }
+  function renderCount(n) {
+    var parts = [];
+    if (state.area !== 'all') parts.push(AREA[state.area].label);
+    if (state.type !== 'all') parts.push(state.type === 'act' ? TEXT.act : TEXT.spot);
+    if (state.st !== 'all') parts.push(state.st === 'todo' ? TEXT.stTodo : TEXT.stDone);
+    parts.push(byDistance() ? TEXT.sortDist : TEXT.sortArea);
+    $('s-count').innerHTML = '<b>' + n + '</b>' + esc(TEXT.count) + '<span>・' + esc(parts.join('・')) + '</span>';
+  }
+  function renderMore() {
+    var box = $('more-wrap');
+    if (!box) return;
+    var total = lastList.length, n = Math.min(shown, total), rest = total - n;
+    box.innerHTML = (rest > 0 ? '<button type="button" class="more-btn" id="more-btn">' + icon('down') + esc(TEXT.more(rest)) + '</button>' : '') +
+      '<p class="more-note">' + esc(rest > 0 ? TEXT.shownSome(total, n) : TEXT.shownAll(total)) + '</p>';
   }
   function renderList() {
-    var terms = queryTerms();
-    var hit = SP.filter(function (s) { return matchesQuery(s, terms); });
-    var base = hit.filter(function (s) { return matchesType(s) && matchesSt(s); });
-    var countByArea = {};
-    base.forEach(function (s) { countByArea[s.area] = (countByArea[s.area] || 0) + 1; });
-    var inArea = hit.filter(function (s) { return state.area === 'all' || s.area === state.area; });
-    var cType = { spot: 0, act: 0 }, cSt = { todo: 0, done: 0 };
-    inArea.filter(matchesSt).forEach(function (s) { cType[isAct(s) ? 'act' : 'spot']++; });
-    inArea.filter(matchesType).forEach(function (s) { cSt[stampOf(s) ? 'done' : 'todo']++; });
-    renderChips(countByArea, base.length, cType, cSt);
-
-    var list = sorted(base.filter(function (s) { return state.area === 'all' || s.area === state.area; }));
-    $('count').textContent = list.length;
-    var html = '';
-    if (!list.length) {
-      html = '<p class="empty">条件に合うスポットが見つかりませんでした。エリア・種類・キーワードを変えてお試しください。</p>';
-    } else if (AREA[state.area]) {
-      html = block(AREA[state.area].label + '（' + AREA[state.area].town + '）', list.length, list.map(function (s) { return favCard(s, distLine(s)); }).join(''));
-    } else if (byDistance()) {
-      html = block('現在地から近い順', list.length, list.map(function (s) { return favCard(s, distLine(s)); }).join(''));
-    } else {
-      AREAS.forEach(function (a) {
-        var rows = list.filter(function (s) { return s.area === a.key; });
-        if (!rows.length) return;
-        html += block(a.label + '（' + a.town + '）', rows.length, rows.map(function (s) { return favCard(s); }).join(''));
-      });
-    }
-    $('results').innerHTML = html;
+    var list = sorted(baseHit().filter(function (s) {
+      return matchesType(s) && matchesSt(s) && (state.area === 'all' || s.area === state.area);
+    }));
+    lastList = list;
+    shown = Math.max(PAGE, Math.min(shown, list.length));
+    renderChips();
+    renderCount(list.length);
+    $('results').innerHTML = list.length
+      ? '<div class="r-list" id="r-list">' + list.slice(0, shown).map(listCard).join('') + '</div><div class="more-wrap" id="more-wrap"></div>'
+      : '<p class="empty">' + esc(TEXT.empty) + '</p>';
+    renderMore();
     updateAllMap(list);
   }
+  function showMore() {
+    var from = Math.min(shown, lastList.length);
+    shown = Math.min(lastList.length, from + PAGE);
+    var grid = $('r-list');
+    if (!grid) return;
+    grid.insertAdjacentHTML('beforeend', lastList.slice(from, shown).map(listCard).join(''));
+    renderMore();
+  }
+  function resetShown() { shown = PAGE; }
 
   /* ---------- maps ---------- */
   var hasLeaflet = typeof window.L !== 'undefined';
@@ -588,7 +617,9 @@
     $('view-detail').hidden = which !== 'detail';
   }
   function scrollToFilters() {
-    var top = $('filters').getBoundingClientRect().top + window.scrollY;
+    // 上の帯は画面上に貼りつくので、帯のすぐ上の箱の下端を一覧の始まりとみなす
+    var bar = $('cond-bar'), prev = bar.previousElementSibling;
+    var top = (prev ? prev.getBoundingClientRect().bottom : bar.getBoundingClientRect().top) + window.scrollY;
     if (window.scrollY > top) window.scrollTo(0, Math.max(0, top));
   }
   function refresh() {
@@ -599,6 +630,7 @@
   function goList(area) {
     var from = view, changed = state.area !== area;
     state.area = area;
+    if (changed) shown = PAGE;
     view = 'list';
     current = null;
     show('list');
@@ -642,42 +674,64 @@
     var s = BY_ID.get(b.getAttribute('data-stamp'));
     if (s) tryStamp(s);
   });
-  $('chips').addEventListener('click', function (e) {
-    var b = e.target.closest('.chip');
-    if (!b) return;
-    var area = b.getAttribute('data-area');
-    var target = area === 'all' ? '#/' : '#/area/' + area;
+  // 並び替え・エリア・スタンプの選ぶ画面
+  var sortSheet = SH.make('k-sort-sheet', 'sort', TEXT.sort, 'data-sort', function (v) {
+    if (v !== 'distance') { state.sort = 'area'; sortStatus(''); resetShown(); renderList(); scrollToFilters(); return; }
+    if (state.here) { state.sort = 'distance'; resetShown(); renderList(); scrollToFilters(); return; }
+    sortStatus(TEXT.locating);
+    locate(function () {
+      state.sort = 'distance';
+      sortStatus('');
+      resetShown(); renderList();
+      updateMapHere();
+      if (guide.status === 'idle') { guide = { status: 'ok', msg: '' }; renderGuide(); }
+    }, function (msg) { state.sort = 'area'; sortStatus(msg + TEXT.fallback); renderList(); }, false);
+  });
+  var areaSheet = SH.make('k-area-sheet', 'pin', TEXT.area, 'data-area', function (k) {
+    var target = k === 'all' ? '#/' : '#/area/' + k;
     if (location.hash === target || (!location.hash && target === '#/')) return;
+    resetShown();
     location.hash = target;
   });
-  $('kchips').addEventListener('click', function (e) {
-    var b = e.target.closest('.chip');
-    if (!b) return;
-    if (b.hasAttribute('data-type')) state.type = b.getAttribute('data-type');
-    if (b.hasAttribute('data-st')) state.st = b.getAttribute('data-st');
-    renderList();
+  var stSheet = SH.make('k-st-sheet', 'stamp', TEXT.stamp, 'data-st', function (k) {
+    state.st = k; resetShown(); renderList(); scrollToFilters();
   });
+  function countWhere(fn) { var hit = baseHit(); return hit.filter(fn).length; }
+  $('s-chips').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    if (b.id === 'k-sort-btn') {
+      return sortSheet.open(SH.opt('data-sort', 'area', TEXT.sortAreaLong, '', null, !byDistance(), 'sort') +
+        SH.opt('data-sort', 'distance', TEXT.sortDistLong, '', null, byDistance(), 'locate'), b);
+    }
+    if (b.id === 'k-area-btn') {
+      var inType = function (s) { return matchesType(s) && matchesSt(s); };
+      return areaSheet.open(SH.opt('data-area', 'all', TEXT.allAreas, '', countWhere(inType), state.area === 'all') +
+        AREAS.map(function (a) {
+          return SH.opt('data-area', a.key, a.label, a.town, countWhere(function (s) { return s.area === a.key && inType(s); }), state.area === a.key);
+        }).join(''), b);
+    }
+    if (b.id === 'k-st-btn') {
+      var inAT = function (s) { return matchesType(s) && (state.area === 'all' || s.area === state.area); };
+      return stSheet.open(SH.opt('data-st', 'all', TEXT.stAll, '', countWhere(inAT), state.st === 'all') +
+        SH.opt('data-st', 'todo', TEXT.stTodo, '', countWhere(function (s) { return inAT(s) && !stampOf(s); }), state.st === 'todo') +
+        SH.opt('data-st', 'done', TEXT.stDone, '', countWhere(function (s) { return inAT(s) && !!stampOf(s); }), state.st === 'done'), b);
+    }
+    var kd = b.getAttribute('data-kind');
+    if (!kd) return;
+    state.type = state.type === kd ? 'all' : kd;
+    resetShown(); renderList();
+    var again = $('s-chips').querySelector('[data-kind="' + kd + '"]');
+    if (again) again.focus({ preventScroll: true });
+  });
+  $('results').addEventListener('click', function (e) { if (e.target.closest('#more-btn')) showMore(); });
   var timer = null;
   $('q').addEventListener('input', function (e) {
     clearTimeout(timer);
     var v = e.target.value;
-    timer = setTimeout(function () { state.q = v; renderList(); }, 120);
+    timer = setTimeout(function () { state.q = v; resetShown(); renderList(); }, 120);
   });
   function sortStatus(msg) { var el = $('sort-status'); el.textContent = msg; el.hidden = !msg; }
-  function backToArea(msg) { state.sort = 'area'; $('sort').value = 'area'; sortStatus(msg); renderList(); }
-  $('sort').value = 'area';
-  $('sort').addEventListener('change', function (e) {
-    if (e.target.value !== 'distance') { state.sort = 'area'; sortStatus(''); renderList(); return; }
-    sortStatus('現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）');
-    locate(function () {
-      if ($('sort').value !== 'distance') return;
-      state.sort = 'distance';
-      sortStatus('');
-      renderList();
-      updateMapHere();
-      if (guide.status === 'idle') { guide = { status: 'ok', msg: '' }; renderGuide(); }
-    }, function (msg) { if ($('sort').value === 'distance') backToArea(msg + '（エリア順で表示しています）'); }, false);
-  });
   $('guide-act').addEventListener('change', function () { if (state.here) renderGuide(); });
 
   window.addEventListener('hashchange', route);

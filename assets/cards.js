@@ -40,6 +40,7 @@
 
   // dist：距離の文言（例「約1.2km」）。なければエリア名だけ
   // opt.meal：'lunch' / 'dinner' を渡すと、お店のカードにその時間帯の営業時間を大きく出す
+  // opt.extra：名前の下に足す1行（スタンプの状態など、ページごとの情報）
   function card(it, dist, opt) {
     var p = it.photo;
     var sub = opt && opt.meal && it.subMeal ? it.subMeal(opt.meal) : it.sub;
@@ -52,6 +53,7 @@
         '<h3 class="rc-name"><a href="' + esc(it.href) + '">' + esc(it.name) + '</a></h3>' +
         '<p class="rc-meta">' + icon('pin') + (dist ? '<b>' + esc(dist) + '</b><span class="rc-dot" aria-hidden="true">・</span>' : '') + '<span>' + esc(it.place) + '</span></p>' +
         sub +
+        (opt && opt.extra ? opt.extra : '') +
         (it.cat === 'stay'
           ? (it.price ? '<p class="rc-price"><b>' + esc(it.price) + '</b><small>／1泊・1名</small></p>' : '<p class="rc-price is-none">料金は宿に電話で確認</p>')
           : '') +

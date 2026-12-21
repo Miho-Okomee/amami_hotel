@@ -1556,3 +1556,16 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .app .detail-name, .d-hours, .detail-facts { overflow-wrap: anywhere; }
 /* 明朝体・英字の飾りの文字は使わない（古い見出しの指定も本文と同じ文字にする） */
 body.app { --mincho: var(--sans); --en: var(--sans); }
+
+/* スタンプ（観光マップ）・生き物図鑑：さがす画面と同じ絞り込みの帯 */
+.s-find { padding-top: 10px; }
+.s-find .s-box { height: 46px; border: 1px solid #cfc8b8; }
+.k-res { padding-bottom: 24px; }
+.rc-stamp { display: inline-flex; align-items: center; gap: 4px; font-size: 12.5px; font-weight: 700; color: var(--muted); }
+.rc-stamp .icon { width: 15px; height: 15px; stroke-width: 2; }
+.rc-stamp.is-done { color: var(--hibiscus-d); }
+/* 生き物図鑑の一覧（さがす画面と同じ帯の下に、分類ごとの見出しと写真カード） */
+.i-res .area-block + .area-block { margin-top: 28px; }
+.i-res .area-head h2 { font-size: 20px; }
+.i-res .grid { margin-top: 12px; gap: 16px; }
+.i-res .block-note.lead { margin: 0 0 12px; }
