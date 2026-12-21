@@ -561,11 +561,10 @@
       (s.catch ? '<p class="d-catch">' + esc(s.catch) + '</p>' : '') +
       '<div class="d-acts">' +
         (s.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(s.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(s.tel) + '</span></a>' : '') +
-        '<a class="rc-btn rc-route" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' +
         (FAV ? FAV.big('kanko', s.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li>' + icon('pin') + '<span>' + esc(s.addr || s.place) + '</span></li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(s.addr || s.place) + '</span>' + '<a class="rc-btn rc-route d-route" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' + '</li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(webLabel) + '</a></li>' : '') +
         (s.guide ? '<li>' + icon('alert') + '<span>' + esc(s.guide) + '</span></li>' : '') +
         (s.caution ? '<li class="caution">' + icon('alert') + '<span>' + esc(s.caution) + '</span></li>' : '') +
@@ -576,7 +575,7 @@
     var rows =
       infoRow('種類', esc(typeLabel(s) + '（' + c.label + '）')) +
       infoRow('エリア', '<a href="#/area/' + esc(s.area) + '">' + esc(a.label + '（' + a.town + '）') + '</a>') +
-      infoRow('所在地', esc(s.addr || s.place) + (s.addrNote ? '<small>' + esc(s.addrNote) + '</small>' : ''));
+      infoRow('所在地', '<div class="addr-route"><span>' + esc(s.addr || s.place) + '</span>' + '<a class="rc-btn rc-route d-route" href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + icon('nav') + 'ルート</a>' + '</div>' + (s.addrNote ? '<small>' + esc(s.addrNote) + '</small>' : ''));
     if (isAct(s)) {
       rows += (menusHtml(s) || !s.fee ? infoRow('体験メニュー', menusHtml(s) || '掲載なし') : '') +
         (s.fee ? infoRow('料金', esc(s.fee)) : '') +

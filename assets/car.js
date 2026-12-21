@@ -111,17 +111,16 @@
       (f.pickup === true ? '<p class="d-hours">' + icon('plane') + '<span>' + esc(TEXT.rows.pickup + '：' + TEXT.pickupYes) + (f.pickupNote ? '（' + esc(f.pickupNote) + '）' : '') + '</span></p>' : '') +
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(CARD.telHref(f.tel)) + '">' + icon('tel') + esc(TEXT.tel) + '<span class="d-telno">' + esc(f.tel) + '</span></a>' : '') +
-        '<a class="rc-btn rc-route" href="' + esc(CARD.routeUrl(itemOf(f))) + '" target="_blank" rel="noopener">' + icon('nav') + esc(TEXT.route) + '</a>' +
         (FAV ? FAV.big('car', f.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li>' + icon('pin') + '<span>' + esc(addrText(f)) + '</span></li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + '<a class="rc-btn rc-route d-route" href="' + esc(CARD.routeUrl(itemOf(f))) + '" target="_blank" rel="noopener">' + icon('nav') + esc(TEXT.route) + '</a>' + '</li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(TEXT.web) + '</a></li>' : '') +
       '</ul>' +
       '<p class="detail-lead">' + esc(TEXT.lead(f, TAB[f.area])) + '</p>';
 
     $('info-grid').innerHTML =
-      infoRow(TEXT.rows.addr, esc(addrText(f))) +
+      infoRow(TEXT.rows.addr, '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + '<a class="rc-btn rc-route d-route" href="' + esc(CARD.routeUrl(itemOf(f))) + '" target="_blank" rel="noopener">' + icon('nav') + esc(TEXT.route) + '</a>' + '</div>') +
       infoRow(TEXT.rows.tel, f.tel ? '<a href="' + esc(CARD.telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : esc(TEXT.none)) +
       infoRow(TEXT.rows.hours, esc(f.hours || TEXT.hoursNone)) +
       infoRow(TEXT.rows.holiday, esc(f.holiday || TEXT.none)) +
