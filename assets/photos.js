@@ -1,5 +1,5 @@
-/* 施設の写真。各施設の公式サイト、または じゃらんnet・楽天トラベル・Booking.com・STAY JAPAN・Airbnb などの予約サイト、食べログ・トリップアドバイザーなどの口コミサイト、
-   沖縄離島ドットコム・奄美旅 などの旅行情報サイト、県や町村・観光協会の観光サイト（かごしまの旅・奄美せとうち観光協会・まるごと大和村 など）の施設ページに掲載されている写真。掲載許可は運営者が確認。
+/* 施設の写真。各施設の公式サイト、または じゃらんnet・楽天トラベル・Booking.com・STAY JAPAN などの予約サイト、
+   沖縄離島ドットコム・奄美旅 などの旅行情報サイト、県や町村・観光協会の観光サイト（かごしまの旅・奄美せとうち観光協会・まるごと大和村 など）の施設ページに掲載されている写真。お客さんが投稿した口コミ写真・個人ブログ・民泊サイトの写真は使わない。掲載許可は運営者が確認。
    src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス／page: 写真のあるページ／credit: 出典の表記／via: 一覧カードに出す出典名（無いときは「公式サイト」）*/
 window.STAY_PHOTOS = {
  "naze-1": {
@@ -154,13 +154,6 @@ window.STAY_PHOTOS = {
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
  },
- "naze-30": {
-  "src": "assets/photos/naze-30.jpg",
-  "orig": "https://a0.muscache.com/im/pictures/538182ca-56af-48b9-8d5d-f6fd12cd93c3.jpg?im_w=720",
-  "page": "https://www.airbnb.com.au/rooms/31414468",
-  "credit": "Airbnb",
-  "via": "Airbnb"
- },
  "naze-31": {
   "src": "assets/photos/naze-31.jpg",
   "orig": "https://millionpointz.com/wp-content/uploads/2024/03/3B1165E8-7C33-438A-A249-07DD03F85812-e1711374643960.jpg",
@@ -212,13 +205,6 @@ window.STAY_PHOTOS = {
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
  },
- "naze-39": {
-  "src": "assets/photos/naze-39.jpg",
-  "orig": "https://a0.muscache.com/im/pictures/3fedc8ff-0827-4655-ac9c-c678e313418c.jpg?im_w=720",
-  "page": "https://www.airbnb.jp/rooms/40882602",
-  "credit": "Airbnb（goodstay の掲載ページ）",
-  "via": "Airbnb"
- },
  "naze-40": {
   "src": "assets/photos/naze-40.jpg",
   "orig": "https://www.pref.kagoshima.jp/kikan/amami/images/5249_20211228124644-1.png",
@@ -231,13 +217,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.jalan.net/yad310750/",
   "credit": "じゃらんnet",
   "via": "じゃらんnet"
- },
- "naze-43": {
-  "src": "assets/photos/naze-43.jpg",
-  "orig": "https://stat.ameba.jp/user_images/20191216/07/ystk4162000/2f/fe/j/o2816211214679572652.jpg",
-  "page": "https://ameblo.jp/ystk4162000/entry-12560038846.html",
-  "credit": "アメーバブログ「やまだ流 奄美」（やまだ荘の紹介記事）",
-  "via": "アメーバブログ"
  },
  "naze-44": {
   "src": "assets/photos/naze-44.jpg",
@@ -388,13 +367,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.losfee.net/losfee-resort",
   "credit": "ロスフィーリゾート 公式サイト"
  },
- "kasari-11": {
-  "src": "assets/photos/kasari-11.jpg",
-  "orig": "https://tblg.k-img.com/restaurant/images/Rvw/10446/10446791.jpg",
-  "page": "https://tabelog.com/kagoshima/A4605/A460502/46007393/",
-  "credit": "食べログ",
-  "via": "食べログ"
- },
  "kasari-12": {
   "src": "assets/photos/kasari-12.jpg",
   "orig": "https://img01.amamin.jp/usr/cottageamami/cattage01.jpg",
@@ -471,13 +443,6 @@ window.STAY_PHOTOS = {
   "orig": "https://den-paku.com/wp-content/uploads/2023/11/room_01-1-1030x687.jpg",
   "page": "https://den-paku.com/portfolio-item/the-beachfront-mijora",
   "credit": "伝泊 The Beachfront MIJORA（亀崎） 公式サイト"
- },
- "kasari-27": {
-  "src": "assets/photos/kasari-27.jpg",
-  "orig": "https://traveldog.jp/blog/amami_denpaku/denpaku_gaikan_1.jpg",
-  "page": "https://traveldog.jp/blog/yado.php?d=167771",
-  "credit": "TRAVEL DOG",
-  "via": "TRAVEL DOG"
  },
  "kasari-28": {
   "src": "assets/photos/kasari-28.jpg",
@@ -734,13 +699,6 @@ window.STAY_PHOTOS = {
   "page": "https://amamimahalo.qwc.jp/",
   "credit": "奄美 Mahalo 公式サイト"
  },
- "tatsugo-13": {
-  "src": "assets/photos/tatsugo-13.jpg",
-  "orig": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/e8/7b/2a/caption.jpg?w=1100&h=1100&s=1",
-  "page": "https://www.tripadvisor.com/Hotel_Review-g1121604-d15584784-Reviews-Guest_Room_Halemakana-Tatsugo_cho_Oshima_gun_Kagoshima_Prefecture_Kyushu.html",
-  "credit": "トリップアドバイザー",
-  "via": "トリップアドバイザー"
- },
  "tatsugo-14": {
   "src": "assets/photos/tatsugo-14.jpg",
   "orig": "https://yado.e-akina.com/wp/wp-content/uploads/2020/08/ay-gry-015.jpg",
@@ -926,7 +884,7 @@ window.STAY_PHOTOS = {
   "src": "assets/photos/yamato-10.jpg",
   "orig": "https://www.kamimichi-naon.com/img/top04.jpg",
   "page": "https://www.kamimichi-naon.com/",
-  "credit": "KAMIMICHI NAON 公式サイト（同じ住所で営業中のゲストハウス）"
+  "credit": "KAMIMICHI NAON 公式サイト"
  },
  "yamato-11": {
   "src": "assets/photos/yamato-11.jpg",
@@ -980,13 +938,6 @@ window.STAY_PHOTOS = {
   "orig": "https://shouwasou.com/wp-content/uploads/2021/04/ataraseaser.jpg",
   "page": "https://shouwasou.com/",
   "credit": "昭和荘 公式サイト"
- },
- "setouchi-4": {
-  "src": "assets/photos/setouchi-4.jpg",
-  "orig": "https://pds.exblog.jp/pds/1/202003/08/58/b0347858_19565615.jpg",
-  "page": "https://coucouatbl.exblog.jp/29953173/",
-  "credit": "エキサイトブログの宿泊記事",
-  "via": "エキサイトブログ"
  },
  "setouchi-5": {
   "src": "assets/photos/setouchi-5.jpg",

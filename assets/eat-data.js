@@ -1391,8 +1391,8 @@ window.EAT_DATA = {
    "name": "Sunny side",
    "genre": "cafe",
    "island": null,
-   "addr": "笠利町3122-1",
-   "fullAddr": "鹿児島県奄美市笠利町3122-1",
+   "addr": "笠利町手花部3122-1",
+   "fullAddr": "鹿児島県奄美市笠利町手花部3122-1",
    "addrNote": null,
    "tel": "070-6659-7172",
    "hours": "10:30~17:30",
@@ -1406,9 +1406,9 @@ window.EAT_DATA = {
    ],
    "srcPage": "https://www.amami-tourism.org/gourmet/20640/",
    "asOf": null,
-   "lat": 28.455927,
-   "lng": 129.709244,
-   "geoLevel": "town"
+   "lat": 28.444433,
+   "lng": 129.673874,
+   "geoLevel": "village"
   },
   {
    "id": "kasari-3",
@@ -2490,12 +2490,12 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋春日12−3",
    "addrNote": null,
    "tel": "070-4321-9556",
-   "hours": null,
-   "holiday": null,
+   "hours": "18:00〜（テイクアウトもあり）",
+   "holiday": "日曜日",
    "price": null,
    "kw": null,
-   "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%81%E3%81%97%E5%B1%8B-%E3%81%9F%E3%81%A5%E3%81%8D",
-   "linkType": "sw",
+   "url": "https://www.instagram.com/tazuki031/",
+   "linkType": "instagram",
    "src": [
     "sw"
    ],
@@ -2688,32 +2688,6 @@ window.EAT_DATA = {
    "geoLevel": "village"
   },
   {
-   "id": "rito-1",
-   "area": "rito",
-   "num": 1,
-   "name": "たづき",
-   "genre": "shokudo",
-   "island": "加計呂麻島",
-   "addr": "瀬相",
-   "fullAddr": "鹿児島県大島郡瀬戸内町瀬相",
-   "addrNote": null,
-   "tel": "090-7984-0929",
-   "hours": "昼11:30~14:00 夜18:00~23:00",
-   "holiday": "日・月",
-   "price": null,
-   "kw": null,
-   "url": "https://www.setouchi-welcome.com/spotinfo/%E3%81%9F%E3%81%A5%E3%81%8D",
-   "linkType": "sw",
-   "src": [
-    "sw"
-   ],
-   "srcPage": "https://www.setouchi-welcome.com/spotinfo/%E3%81%9F%E3%81%A5%E3%81%8D",
-   "asOf": null,
-   "lat": 28.124254,
-   "lng": 129.240494,
-   "geoLevel": "village"
-  },
-  {
    "id": "rito-2",
    "area": "rito",
    "num": 2,
@@ -2737,32 +2711,6 @@ window.EAT_DATA = {
    "asOf": null,
    "lat": 28.117949,
    "lng": 129.226395,
-   "geoLevel": "village"
-  },
-  {
-   "id": "rito-3",
-   "area": "rito",
-   "num": 3,
-   "name": "tiki Coffee Kakeroma",
-   "genre": "cafe",
-   "island": "加計呂麻島",
-   "addr": "大字須子茂121",
-   "fullAddr": "鹿児島県大島郡瀬戸内町大字須子茂121",
-   "addrNote": null,
-   "tel": "070-4321-4595",
-   "hours": "10:00~16:00*要予約",
-   "holiday": "不定休",
-   "price": null,
-   "kw": "コーヒー",
-   "url": "https://www.facebook.com/tikicoffeeKakeroma/",
-   "linkType": "facebook",
-   "src": [
-    "sw"
-   ],
-   "srcPage": "https://www.setouchi-welcome.com/spotinfo/tiki-coffee-kakeroma",
-   "asOf": null,
-   "lat": 28.148466,
-   "lng": 129.21286,
    "geoLevel": "village"
   },
   {
@@ -2854,7 +2802,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町須子茂121",
    "addrNote": null,
    "tel": "090-5686-1058",
-   "hours": null,
+   "hours": "ランチは予約制（前日までに電話で予約）",
    "holiday": null,
    "price": null,
    "kw": "ケーキ 弁当 ランチ",
