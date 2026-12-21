@@ -3837,8 +3837,12 @@ window.KANKO_DATA = {
       "url": "https://amami-oneloop.com/",
       "tel": "080-5024-4658",
       "hours": "受付8:00〜17:00",
-      "fee": null,
+      "fee": "ファンダイビング 1ダイブ14,000円・2ダイブ19,000円、体験ダイビング25,000円（税込）（体験ダイビングは公式サイトの料金一覧に27,000円の表記もあり）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://amami-oneloop.com/service/sample-service4/"
+        },
         {
           "name": "奄美せとうち観光協会",
           "url": "https://www.setouchi-welcome.com/spotinfo/one%E3%80%80loop"
@@ -3866,9 +3870,13 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "http://libertyocean.ocnk.me/",
       "tel": "0997-72-4786",
-      "hours": "9:00〜19:00（火曜休）",
-      "fee": null,
+      "hours": "平日7:30〜19:00、土曜6:30〜19:00、日祝6:30〜18:00（火曜定休）",
+      "fee": "レンタル竿（1日）小物釣り竿2,000円、ルアー・エギ竿2,000円、船竿・ジギング竿3,500円",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://libertyocean.ocnk.me/data/ocnk.me/libertyocean/image/rental1.pdf"
+        },
         {
           "name": "奄美せとうち観光協会",
           "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%AA%E3%83%90%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3"
@@ -3956,9 +3964,13 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://www.amamibluebridge.com/",
       "tel": "080-3906-8614",
-      "hours": null,
-      "fee": null,
+      "hours": "ツアーは午前9:30〜12:00・午後13:00〜15:30の2便（15分前集合）",
+      "fee": "半日シュノーケルツアー（約2時間30分）中学生以上12,000円・小学生6,000円、ボート体験ダイビング（1本）18,000円、ファンダイビング（2本）17,000円",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://www.amamibluebridge.com/半日ツアー"
+        },
         {
           "name": "奄美せとうち観光協会",
           "url": "https://www.setouchi-welcome.com/spotinfo/bluebridge"
@@ -3986,9 +3998,13 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://seagoblins.com/",
       "tel": "090-9895-9447（観光協会）／0997-76-3703（公式サイト）",
-      "hours": "受付8:00〜22:00",
-      "fee": null,
+      "hours": "8:00〜19:00（定休日なし）",
+      "fee": "ファンダイビング（2ダイブ）18,000円、体験ダイビング（1ダイブ）19,000円、ナイトツアー（2.5時間）大人11,000円・小学生10,000円（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://docs.google.com/spreadsheets/u/1/d/e/2PACX-1vTnTO0jTWDZB3tJl8taVLheb3XIm8lKmOiCTSIfY_dXI_NIUwdnwe4tRPkbT5T061KoR8ShIoKdsru5/pubhtml?gid=0&single=true"
+        },
         {
           "name": "奄美せとうち観光協会",
           "url": "https://www.setouchi-welcome.com/spotinfo/sea%E3%80%80goblin%E2%80%99%EF%BD%93"
@@ -4017,8 +4033,12 @@ window.KANKO_DATA = {
       "url": "https://stagione-amami.com/",
       "tel": "0997-72-4546",
       "hours": null,
-      "fee": null,
+      "fee": "ファンダイビング（2ボート）16,500円、体験ダイビング（1ダイブ）19,800円、ボートシュノーケリング（半日）7,700円（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://stagione-amami.com/free/ryoukin"
+        },
         {
           "name": "奄美せとうち観光協会",
           "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%80%E3%82%A4%E3%83%93%E3%83%B3%E3%82%B0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%83%BC%E3%83%8D"
@@ -4072,9 +4092,13 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://enpeak-marine-amami.com/",
       "tel": "090-7152-9553",
-      "hours": null,
-      "fee": null,
+      "hours": "半日ツアーは午前9:30〜12:30・午後13:00〜16:00の2回",
+      "fee": "シュノーケリング・スキンダイビング 半日ツアー 大人11,000円・小学生10,000円、1日ツアー（9:30〜15:30）大人17,000円・小学生15,000円（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://enpeak-marine-amami.com/menu"
+        },
         {
           "name": "奄美せとうち観光協会",
           "url": "https://www.setouchi-welcome.com/spotinfo/enpeak"
@@ -4102,9 +4126,13 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://kohollo.jp/",
       "tel": "0997-72-4969",
-      "hours": null,
-      "fee": null,
+      "hours": "ファンダイビングは7:45集合",
+      "fee": "ファンダイビング（2ボート）17,000円、体験ダイビング20,000円、ザトウクジラツアー（1〜3月・約6時間）26,000円（船上ウォッチングのみ15,000円）（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://kohollo.jp/#price"
+        },
         {
           "name": "奄美せとうち観光協会",
           "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%A2%E3%82%AF%E3%82%A2%E3%83%80%E3%82%A4%E3%83%96%E3%82%B3%E3%83%9B%E3%83%AD"
@@ -4192,8 +4220,8 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://yamakyu.main.jp/rabbit.html",
       "tel": "070-4344-3559",
-      "hours": null,
-      "fee": null,
+      "hours": "出発は20:00（3〜10月）・19:00（11〜2月）。中部エリアは通年20:00",
+      "fee": "アマミノクロウサギ・ナイトツアー（約2時間）大人7,000円（送迎込み。サイトからの申込みで南部エリア6,500円）、中部エリア（名瀬発）コース7,500円",
       "src": [
         {
           "name": "奄美せとうち観光協会",
@@ -4252,9 +4280,13 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://rikikakeroma.net/",
       "tel": "0997-76-0069",
-      "hours": null,
-      "fee": null,
+      "hours": "8:00〜13:00・15:00〜20:00（電話受付）",
+      "fee": "ファンダイビング（2ボート）16,000円、体験ダイビング17,600円、ホエールウォッチング1日（6時間）15,000円（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://rikikakeroma.net/price/"
+        },
         {
           "name": "奄美せとうち観光協会",
           "url": "https://www.setouchi-welcome.com/spotinfo/%E3%83%80%E3%82%A4%E3%83%93%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97riki"
@@ -4283,8 +4315,12 @@ window.KANKO_DATA = {
       "url": "http://www.kakeroma.com/",
       "tel": "080-5247-4425 / 0997-76-0419",
       "hours": "8:00〜21:00（諸鈍集落の豊年祭の日は休み）",
-      "fee": null,
+      "fee": "加計呂麻島ガイド 安脚場・諸鈍・徳浜コース（約3時間）1人4,000円（2人以上は3,500円）、寅さんコース（約6時間）1人8,000円（2人以上は7,000円）（保険料・消費税込、昼食代別）（公式サイトの「目安」の料金で、更新が古いため今の料金はお店にご確認ください）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "http://www.kakeroma.com/kakeroma/guide.htm"
+        },
         {
           "name": "奄美せとうち観光協会",
           "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%AB%E3%82%B1%E3%83%AD%E3%83%9E%E3%83%89%E3%83%83%E3%83%88%E3%82%B3%E3%83%A0"
@@ -4371,9 +4407,13 @@ window.KANKO_DATA = {
       "geoLevel": "block",
       "url": "https://www.amami-occ.com/",
       "tel": "0997-58-7879 / 080-8391-3122",
-      "hours": null,
-      "fee": null,
+      "hours": "9:00〜17:00（電話受付・土日含む）",
+      "fee": "サンセットマングローブカヌー（2時間）大人8,500円・子供5,950円、マングローブSUP（2時間〜）大人8,800円・子供6,160円、夜の森ツアー（2時間〜）大人7,700円・子供5,390円（通常期・税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://www.amami-occ.com/guide/tour.php?id=12"
+        },
         {
           "name": "公式サイト",
           "url": "https://www.amami-occ.com/"
@@ -4397,9 +4437,13 @@ window.KANKO_DATA = {
       "geoLevel": "block",
       "url": "https://www.amami.com/",
       "tel": "0997-54-4991",
-      "hours": null,
-      "fee": null,
+      "hours": "8:30〜17:30（電話受付）。金作原探検は午前8:30〜12:00・午後13:30〜17:00",
+      "fee": "夜の野生生物観察コース（約3時間）大人9,000円・小人7,200円、金作原＋マングローブカヌーコース（約7時間）大人13,000円・小人10,000円、金作原探検コース（約3.5時間）大人6,000円・小人4,500円（税込・保険料込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://www.amami.com/tour/yoruno/"
+        },
         {
           "name": "公式サイト",
           "url": "https://www.amami.com/about/"
@@ -4424,8 +4468,12 @@ window.KANKO_DATA = {
       "url": "https://mangroveamami.com/",
       "tel": "0997-69-2189",
       "hours": null,
-      "fee": null,
+      "fee": "カヌーツーリング のんびりコース（約60〜90分・ガイド付き）大人2,000円・4〜12歳1,500円、観光遊覧船（60分）大人2,500円・4〜12歳1,500円、アマミノクロウサギ自然観察ナイトツアー（約2〜3時間）大人7,560円・4〜12歳4,000円（公式サイトの料金案内は2016年ごろのもの。今の料金はお店にご確認ください）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://mangroveamami.com/menu/archives/6"
+        },
         {
           "name": "公式サイト",
           "url": "https://mangroveamami.com/about"
@@ -4449,8 +4497,8 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://www.amami-guide.com/",
       "tel": "090-7288-5980",
-      "hours": null,
-      "fee": null,
+      "hours": "ツアー開始は9:00・14:00など（ナイトは19:30）",
+      "fee": "マングローブカヌーツアー（約1.5時間）1人4,400円〜、マングローブカヌーと森と滝のツアー（約3時間）1人7,150円、あまみdeナイト（夜の生き物観察・2〜3時間）1人8,250円（税込）",
       "src": [
         {
           "name": "奄美せとうち観光協会",
@@ -4479,9 +4527,13 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://www.oceanz-jp.com/",
       "tel": "050-1726-8206 / 0997-57-1987",
-      "hours": null,
-      "fee": null,
+      "hours": "8:30〜17:30（電話受付8:00〜18:00、不定休）",
+      "fee": "ウミガメシュノーケリング（約2時間）大人7,980円〜・子供6,980円〜、マングローブカヌー＆ジャックと豆の木＆滝めぐり（約3時間）大人7,700円〜・子供6,600円〜、ナイトシュノーケリング（約2時間30分）大人10,480円（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://www.oceanz-jp.com/snorkeling"
+        },
         {
           "name": "公式サイト",
           "url": "https://www.oceanz-jp.com/"
@@ -4505,9 +4557,13 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://kaizokujuku.in/",
       "tel": "070-5539-0248",
-      "hours": null,
-      "fee": null,
+      "hours": "9:00から営業。スクールは10:00・13:00・15:00開始",
+      "fee": "体験ダイビング12,000円、スノーケリング スクール&ツアー5,000円、SUPスクール&ツアー5,000円（税別）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://kaizokujuku.in/index.php?%E6%B5%B7%E6%97%8F%E5%A1%BE%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC"
+        },
         {
           "name": "公式サイト",
           "url": "https://kaizokujuku.in/"
@@ -4532,8 +4588,12 @@ window.KANKO_DATA = {
       "url": "https://asubiya.com/",
       "tel": "0997-63-1651 / 090-7988-9116",
       "hours": "9:30〜16:00（年中無休）",
-      "fee": null,
+      "fee": "SUPレンタル（インフレータブル・6時間まで）4,950円、カヤックレンタル（2人乗り・6時間まで）4,950円、シュノーケリングセットレンタル（1日・2名分）6,600円",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://asubiya.urkt.in/ja/direct/offices/2621/courses"
+        },
         {
           "name": "公式サイト",
           "url": "https://asubiya.com/"
@@ -4558,8 +4618,12 @@ window.KANKO_DATA = {
       "url": "https://www.ds-teeda.net/",
       "tel": "0997-62-5311",
       "hours": "8:00〜21:00（休業日なし）",
-      "fee": null,
+      "fee": "ファンダイビング（2ボート）16,000円、体験ダイビング16,500円（事前ネット割引14,300円）、ボートシュノーケリング9,000円（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://www.ds-teeda.net/prices/"
+        },
         {
           "name": "龍郷町",
           "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/asobu/07.html"
@@ -4588,8 +4652,12 @@ window.KANKO_DATA = {
       "url": "https://www.amami-diving.jp/",
       "tel": "0997-62-5880",
       "hours": "7:00〜20:00（不定休）",
-      "fee": null,
+      "fee": "ファンダイビング（2ダイブ）17,600円、体験ダイビング（ボート）15,500円・（ビーチ）14,500円、シュノーケリングツアー（120分）ボート9,800円・ビーチ7,700円（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://www.amami-diving.jp/diving-charge"
+        },
         {
           "name": "龍郷町",
           "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/asobu/08.html"
@@ -4618,8 +4686,12 @@ window.KANKO_DATA = {
       "url": "http://www.ds-bluegate.jp/",
       "tel": "090-9408-5609",
       "hours": "8:00〜18:00（不定休）",
-      "fee": null,
+      "fee": "ファンダイブ（2ボート）14,300円、体験ダイブ13,200円、ナイトダイブ9,000円",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "http://www.ds-bluegate.jp/menu.html"
+        },
         {
           "name": "龍郷町",
           "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/asobu/09.html"
@@ -4648,8 +4720,12 @@ window.KANKO_DATA = {
       "url": "https://amami-diving.com/",
       "tel": "0997-55-4600",
       "hours": "8:00〜20:00（休業日なし）",
-      "fee": null,
+      "fee": "ファンダイビング（2ボート）17,600円、ビーチ体験ダイビング13,200円、ウミガメビーチシュノーケル6,600円（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://amami-diving.com/shop/fee.html"
+        },
         {
           "name": "龍郷町",
           "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/asobu/16.html"
@@ -4678,8 +4754,12 @@ window.KANKO_DATA = {
       "url": "https://www.amami-sealand.com/",
       "tel": "080-1227-1173",
       "hours": null,
-      "fee": null,
+      "fee": "SUP 60分 大人6,000円・12歳以下4,500円、90分 大人8,500円、SUP＋マングローブカヌー（2時間）12,000円〜、SUP＋ナイトツアー（2時間）13,000円〜（税込）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://www.amami-sealand.com/sup"
+        },
         {
           "name": "公式サイト",
           "url": "https://www.amami-sealand.com/"
@@ -4703,8 +4783,8 @@ window.KANKO_DATA = {
       "geoLevel": "village",
       "url": "https://www.tmr-amami.com/",
       "tel": "080-1118-7000",
-      "hours": null,
-      "fee": null,
+      "hours": "SUP／カヤックは10:00・13:00・15:00開始。ナイトツアーは20:00・23:00出発",
+      "fee": "SUP／カヤック（約60分）大人5,000円・子供4,000円、うみがめシュノーケル（約60分）大人7,000円・子供5,000円、ジャングルナイトツアー（約3時間）大人8,000円〜・子供5,000円（税込）",
       "src": [
         {
           "name": "公式サイト",
@@ -4730,8 +4810,12 @@ window.KANKO_DATA = {
       "url": "https://www.amami.org/",
       "tel": "0997-57-2828",
       "hours": null,
-      "fee": null,
+      "fee": "ボートシュノーケルツアー（2時間）8,800円、宮古崎SUPツアー8,800円、マリン用品レンタル（SUP・カヤック・シュノーケルセット）2,500円〜",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://amami.org/activity-sea"
+        },
         {
           "name": "大和村",
           "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/032.html"
@@ -4760,8 +4844,12 @@ window.KANKO_DATA = {
       "url": "https://active-amami.com/",
       "tel": "080-6173-7931",
       "hours": "ツアーによる",
-      "fee": null,
+      "fee": "ナイトツアー（約3時間）大人8,000円・子供（4歳〜小学生）4,000円（3歳以下1名無料。ガイド料・送迎・保険込み）",
       "src": [
+        {
+          "name": "公式サイト（料金）",
+          "url": "https://active-amami.com/night-tour"
+        },
         {
           "name": "大和村",
           "url": "https://www.vill.yamato.lg.jp/kikaku/shisetsu/kanko-spot/40.html"

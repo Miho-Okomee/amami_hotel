@@ -17,7 +17,7 @@
   var TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '瀬戸内町（離島）' };
   var LINK_LABEL = { official: '公式サイト', dmo: 'あまみの（DMO）紹介ページ', yamato: 'まるごと大和村 紹介ページ', booking: 'booking.com',
     jalan: 'じゃらんnet 掲載ページ', rakuten: '楽天トラベル 掲載ページ', setouchi: '奄美せとうち観光協会 紹介ページ', insta: 'Instagram',
-    fb: 'Facebook', ikyu: '一休.com 掲載ページ', yahoo: 'Yahoo!トラベル 掲載ページ', rurubu: 'るるぶトラベル 掲載ページ', relux: 'Relux 掲載ページ',
+    fb: 'Facebook', blog: '公式ブログ', ikyu: '一休.com 掲載ページ', yahoo: 'Yahoo!トラベル 掲載ページ', rurubu: 'るるぶトラベル 掲載ページ', relux: 'Relux 掲載ページ',
     city: '奄美市 紹介ページ', tatsugo: '龍郷町 紹介ページ', uken: '宇検村 紹介ページ', kk: 'かごしまの旅 紹介ページ',
     'setouchi-town': '瀬戸内町 宿泊施設の一覧', asat: 'ASATレンタカー 宿泊パックのページ' };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';

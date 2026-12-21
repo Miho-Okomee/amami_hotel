@@ -16,6 +16,7 @@
   var LINK_LABEL = { official: '公式サイト', instagram: 'Instagram', facebook: 'Facebook', sw: '奄美せとうち観光協会 紹介ページ', ym: 'まるごと大和村 紹介ページ',
     kk: 'かごしまの旅 紹介ページ', michi: '九州の道の駅 紹介ページ',
     tabelog: '食べログ 掲載ページ', hotpepper: 'ホットペッパーグルメ 掲載ページ', retty: 'Retty 掲載ページ', gnavi: 'ぐるなび 掲載ページ',
+    wagyu: '鹿児島県 和牛日本一鹿児島応援店 紹介ページ', nazemachi: '奄美なぜまち商店街 店舗ページ', blog: '公式ブログ',
     city: '奄美市 紹介ページ', tatsugo: '龍郷町 紹介ページ', uken: '宇検村 紹介ページ', hotel: 'ホテルの紹介ページ' };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';

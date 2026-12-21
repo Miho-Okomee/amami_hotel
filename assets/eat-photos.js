@@ -712,5 +712,103 @@ window.EAT_PHOTOS = {
   "page": "http://www.office-tora.com/tonta.html",
   "credit": "Office TORA（運営会社公式サイト）",
   "via": "公式サイト"
+ },
+ "naze-133": {
+  "src": "assets/photos/eat-naze-133.jpg",
+  "orig": "http://www.office-tora.com/images/koko.jpg",
+  "page": "http://www.office-tora.com/",
+  "credit": "Office TORA（運営会社）公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-82": {
+  "src": "assets/photos/eat-naze-82.jpg",
+  "orig": "http://www.office-tora.com/images/kounoshin.jpg",
+  "page": "http://www.office-tora.com/",
+  "credit": "Office TORA（運営会社）公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-281": {
+  "src": "assets/photos/eat-naze-281.jpg",
+  "orig": "https://static.wixstatic.com/media/5eaf4d_d63c800e894f4aeab2272b6454897fdd~mv2.jpg",
+  "page": "https://www.bythetreecoffee.com/about-1",
+  "credit": "BY THE TREE COFFEE 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-48": {
+  "src": "assets/photos/eat-naze-48.jpg",
+  "orig": "https://nomidokoro-kanbe.com/wp-content/uploads/2024/06/2.jpg",
+  "page": "https://nomidokoro-kanbe.com/",
+  "credit": "呑み処 官兵衛 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-266": {
+  "src": "assets/photos/eat-naze-266.jpg",
+  "orig": "https://yakitori-toriho.jp/assets/images/yakitori.jpg",
+  "page": "https://yakitori-toriho.jp/",
+  "credit": "やきとり鳥舗 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-169": {
+  "src": "assets/photos/eat-naze-169.jpg",
+  "orig": "https://static.wixstatic.com/media/eed51e_d4dff6f85ff54ff8911543e728b95133~mv2.jpg",
+  "page": "https://www.andagiya.com/",
+  "credit": "あんだぎや 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-65": {
+  "src": "assets/photos/eat-naze-65.jpg",
+  "orig": "https://static.wixstatic.com/media/df4c30_2353c0c6701a45bf9beeda84a10985b3~mv2.jpg",
+  "page": "https://www.shinkiitten-amami.com/",
+  "credit": "屋仁川 心機一転 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-163": {
+  "src": "assets/photos/eat-naze-163.jpg",
+  "orig": "https://sushidokoro-nagomi.com/wp-content/uploads/2023/09/IMG_6780.jpg",
+  "page": "https://sushidokoro-nagomi.com/",
+  "credit": "すし処 和味 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-22": {
+  "src": "assets/photos/eat-naze-22.jpg",
+  "orig": "https://amami-serina.com/images/photo1.jpg",
+  "page": "https://amami-serina.com/",
+  "credit": "レストラン 瀬里奈 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-221": {
+  "src": "assets/photos/eat-naze-221.jpg",
+  "orig": "https://image.raku-uru.jp/01/28227/1/IMG_9987+%281280x853%29_1749685159231.jpg",
+  "page": "http://yutakashokuhin.com/",
+  "credit": "豊食品工業所 公式オンラインショップ",
+  "via": "公式サイト"
+ },
+ "naze-57": {
+  "src": "assets/photos/eat-naze-57.jpg",
+  "orig": "https://maekawasuisan.com/assets/fish-sashimi-hero.webp",
+  "page": "https://maekawasuisan.com/fish",
+  "credit": "株式会社前川水産（運営会社）公式サイト 居酒屋FISHのページ",
+  "via": "公式サイト"
+ },
+ "naze-261": {
+  "src": "assets/photos/eat-naze-261.jpg",
+  "orig": "https://abc.o-mangetsu.com/wp-content/uploads/2019/12/nz001.jpg",
+  "page": "https://o-mangetsu.com/shop/naze/",
+  "credit": "満月のお好み焼 公式サイト（名瀬店）",
+  "via": "公式サイト"
+ },
+ "tatsugo-31": {
+  "src": "assets/photos/eat-tatsugo-31.jpg",
+  "orig": "http://soleilsmile.com/sp/images/cafe/cafe_terrace.jpg",
+  "page": "http://soleilsmile.com/sp/cafe.html",
+  "credit": "それいゆふぁ～む 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-17": {
+  "src": "assets/photos/eat-tatsugo-17.jpg",
+  "orig": "https://reefedge.co.jp/wp-content/uploads/2024/09/amamin_HA_1764.jpg",
+  "page": "https://reefedge.co.jp/gelateria/",
+  "credit": "株式会社リーフエッヂ 公式サイト（Tropica Amami ＆ あまみん）",
+  "via": "公式サイト"
  }
 };

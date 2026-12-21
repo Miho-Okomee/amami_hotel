@@ -758,8 +758,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "黒豚 定食 島野菜 ハンバーグ オムライス",
-   "url": null,
-   "linkType": null,
+   "url": "https://amami-serina.com/",
+   "linkType": "official",
    "src": [
     "ouen"
    ],
@@ -1026,8 +1026,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.pref.kagoshima.jp/ag07/ouen/548.html",
+   "linkType": "wagyu",
    "src": [
     "wagyu"
    ],
@@ -1128,8 +1128,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "ステーキ",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.pref.kagoshima.jp/ag07/ouen/576.html",
+   "linkType": "wagyu",
    "src": [
     "wagyu"
    ],
@@ -1149,7 +1149,7 @@ window.EAT_DATA = {
    "addr": "名瀬金久町11-1",
    "fullAddr": "鹿児島県奄美市名瀬金久町11-1",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-54-5577",
    "hours": "17:30〜23:00",
    "holiday": "不定休",
    "meal": {
@@ -1161,8 +1161,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.pref.kagoshima.jp/ag07/ouen/585.html",
+   "linkType": "wagyu",
    "src": [
     "wagyu"
    ],
@@ -1182,7 +1182,7 @@ window.EAT_DATA = {
    "addr": "名瀬金久町11-1",
    "fullAddr": "鹿児島県奄美市名瀬金久町11-1",
    "addrNote": "2F",
-   "tel": null,
+   "tel": "0997-54-4502",
    "hours": "17:30〜23:00",
    "holiday": "不定休",
    "meal": {
@@ -1194,8 +1194,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "島料理",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.pref.kagoshima.jp/ag07/ouen/588.html",
+   "linkType": "wagyu",
    "src": [
     "wagyu"
    ],
@@ -1215,7 +1215,7 @@ window.EAT_DATA = {
    "addr": "名瀬入舟町16-3",
    "fullAddr": "鹿児島県奄美市名瀬入舟町16-3",
    "addrNote": "久礼ビル201",
-   "tel": null,
+   "tel": "0997-58-5300",
    "hours": "18:00〜24:00",
    "holiday": "不定休",
    "meal": {
@@ -1227,8 +1227,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.pref.kagoshima.jp/ag07/ouen/600.html",
+   "linkType": "wagyu",
    "src": [
     "wagyu"
    ],
@@ -1531,8 +1531,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "そば 島料理 薬膳",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018313/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -3312,7 +3312,7 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "090-5686-1058",
    "hours": "ランチは予約制（前日までに電話で予約）",
-   "holiday": null,
+   "holiday": "月曜〜金曜（土・日のみ営業）",
    "meal": {
     "lunch": "予約制（前日までに電話）"
    },
@@ -3491,8 +3491,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "ろばた焼き ふぐ料理 海鮮 島料理",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004549/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -3557,8 +3557,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "島豚料理 郷土料理",
-   "url": null,
-   "linkType": null,
+   "url": "https://nomidokoro-kanbe.com/",
+   "linkType": "official",
    "src": [
     "ninsho"
    ],
@@ -3591,8 +3591,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "創作料理 島野菜 海鮮 地酒",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.hotpepper.jp/strJ003473153/",
+   "linkType": "hotpepper",
    "src": [
     "ninsho"
    ],
@@ -3690,8 +3690,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "焼き鳥",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016070/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -3723,8 +3723,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004684/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -3756,8 +3756,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "黒糖焼酎 刺身 創作料理",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016554/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -3789,8 +3789,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "刺身 焼き鳥 唐揚げ",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012315/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -3885,8 +3885,8 @@ window.EAT_DATA = {
    "holiday": "無休",
    "price": null,
    "kw": "郷土料理 島料理 豚の角煮 油そうめん",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004536/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -3956,8 +3956,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "島料理 油そうめん 海鮮",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013822/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -3989,8 +3989,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "創作料理 和食 日本酒 島食材",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.hotpepper.jp/strJ000792589/",
+   "linkType": "hotpepper",
    "src": [
     "ninsho"
    ],
@@ -4022,8 +4022,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "島唄 島料理 黒糖焼酎 飲み放題コース",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014943/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -4055,8 +4055,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "奄美料理 黒糖焼酎 刺身 海鮮",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014747/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -4114,12 +4114,12 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町16-7",
    "addrNote": null,
    "tel": "070-4423-1446",
-   "hours": null,
-   "holiday": null,
+   "hours": "18:00〜翌0:00（L.O. 23:00）",
+   "holiday": "水曜",
    "price": null,
    "kw": "焼き鳥 刺身 日本酒",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.shinkiitten-amami.com/",
+   "linkType": "official",
    "src": [
     "ninsho"
    ],
@@ -4127,7 +4127,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.379616,
    "lng": 129.491608,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "屋仁川 心機一転 公式サイト",
+    "url": "https://www.shinkiitten-amami.com/"
+   },
+   "meal": {
+    "dinner": "18:00〜0:00"
+   }
   },
   {
    "id": "naze-66",
@@ -4181,8 +4188,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "魚介 奄美家庭料理 焼酎",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006348/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -4214,8 +4221,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "刺身 揚げ物",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004893/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -4280,8 +4287,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "創作料理 島料理 黒糖焼酎 カクテル",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014952/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -4313,8 +4320,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "焼き鳥 炭火焼 焼酎",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012633/",
+   "linkType": "tabelog",
    "src": [
     "ninsho"
    ],
@@ -4346,8 +4353,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "郷土料理 島豚しゃぶしゃぶ 炉端 黒糖焼酎",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016987/",
+   "linkType": "tabelog",
    "src": [
     "web"
    ],
@@ -4379,8 +4386,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "串焼き もつ煮",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012282/",
+   "linkType": "tabelog",
    "src": [
     "web"
    ],
@@ -4513,8 +4520,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018479/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4546,8 +4553,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017931/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4576,8 +4583,8 @@ window.EAT_DATA = {
    "holiday": "不定休",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004565/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4602,8 +4609,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004564/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4631,8 +4638,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002381/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4656,24 +4663,24 @@ window.EAT_DATA = {
    "addr": "名瀬金久町14-7 益島第2金久ビル 1F",
    "fullAddr": "鹿児島県奄美市名瀬金久町14-7 益島第2金久ビル 1F",
    "addrNote": null,
-   "tel": null,
-   "hours": "18:00〜24:00",
+   "tel": "080-1744-7950",
+   "hours": "17:00〜翌0:00",
    "holiday": "不定休",
    "meal": {
-    "dinner": "18:00〜24:00"
+    "dinner": "17:00〜翌0:00"
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "http://www.office-tora.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46013539/",
    "asOf": "2026年12月",
    "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46013539/"
+    "name": "Office TORA（運営会社）公式サイト",
+    "url": "http://www.office-tora.com/"
    },
    "lat": 28.380548,
    "lng": 129.490997,
@@ -4698,8 +4705,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017816/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4731,8 +4738,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017302/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4764,8 +4771,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014465/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4797,8 +4804,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011531/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4830,8 +4837,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013224/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4863,8 +4870,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012164/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4897,8 +4904,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014957/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4927,8 +4934,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004566/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4953,8 +4960,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011824/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -4979,8 +4986,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017471/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5008,8 +5015,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004489/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5038,8 +5045,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004889/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5064,8 +5071,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017579/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5090,8 +5097,8 @@ window.EAT_DATA = {
    "holiday": "火曜日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004717/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5116,8 +5123,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018302/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5145,8 +5152,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012070/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5178,8 +5185,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000822/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5211,8 +5218,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017356/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5241,8 +5248,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018644/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5267,8 +5274,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006247/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5296,8 +5303,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004661/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5329,8 +5336,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018645/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5395,8 +5402,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016053/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5428,8 +5435,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018535/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5461,8 +5468,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004480/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5495,8 +5502,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004708/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5528,8 +5535,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013941/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5558,8 +5565,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013613/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5587,8 +5594,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018512/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5617,8 +5624,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016114/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5646,8 +5653,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016097/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5679,8 +5686,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016851/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5712,8 +5719,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000916/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5742,8 +5749,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016461/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5768,8 +5775,8 @@ window.EAT_DATA = {
    "holiday": "不定休",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004602/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5794,8 +5801,8 @@ window.EAT_DATA = {
    "holiday": "不定休",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004520/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5823,8 +5830,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016040/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5889,8 +5896,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016052/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5922,8 +5929,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46019323/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5955,8 +5962,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016365/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -5985,8 +5992,8 @@ window.EAT_DATA = {
    "holiday": "月曜日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016057/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6011,8 +6018,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013157/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6037,8 +6044,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004521/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6066,8 +6073,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46008083/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6096,8 +6103,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004644/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6125,8 +6132,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016077/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6158,8 +6165,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016050/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6191,8 +6198,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015739/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6217,8 +6224,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬大熊町1387",
    "addrNote": null,
    "tel": "080-6926-7267",
-   "hours": null,
-   "holiday": null,
+   "hours": "17:00〜23:00",
+   "holiday": "不定休",
    "price": null,
    "kw": null,
    "url": "http://www.office-tora.com/",
@@ -6230,7 +6237,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.400412,
    "lng": 129.523224,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "hoursSrc": {
+    "name": "Office TORA（運営会社）公式サイト",
+    "url": "http://www.office-tora.com/"
+   },
+   "meal": {
+    "dinner": "17:00〜23:00"
+   }
   },
   {
    "id": "naze-134",
@@ -6247,8 +6261,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015895/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6276,8 +6290,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016090/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6306,8 +6320,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016665/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6335,8 +6349,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013165/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6368,8 +6382,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006281/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6401,8 +6415,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017116/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6431,8 +6445,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016039/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6457,8 +6471,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018527/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6486,8 +6500,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014734/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6516,8 +6530,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016528/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6529,7 +6543,10 @@ window.EAT_DATA = {
    },
    "lat": 28.380344,
    "lng": 129.490295,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "18:00〜"
+   }
   },
   {
    "id": "naze-144",
@@ -6549,8 +6566,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004650/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6579,8 +6596,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018106/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6608,8 +6625,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018318/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6638,8 +6655,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016604/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6664,8 +6681,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004610/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6693,8 +6710,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016371/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6726,8 +6743,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016047/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6759,8 +6776,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46001359/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6792,8 +6809,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011887/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6822,8 +6839,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018107/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6848,8 +6865,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004902/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6877,8 +6894,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017692/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6910,8 +6927,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016457/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6944,8 +6961,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015480/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -6977,8 +6994,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46019035/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7010,8 +7027,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018635/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7044,8 +7061,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46001261/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7077,8 +7094,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017327/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7177,8 +7194,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017260/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7211,8 +7228,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://sushidokoro-nagomi.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -7244,8 +7261,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014846/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7278,8 +7295,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004502/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7311,8 +7328,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004484/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7345,8 +7362,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018121/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7446,8 +7463,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46005680/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7476,8 +7493,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004541/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7505,8 +7522,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007908/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7538,8 +7555,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012146/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7563,7 +7580,7 @@ window.EAT_DATA = {
    "addr": "名瀬長浜町24-17",
    "fullAddr": "鹿児島県奄美市名瀬長浜町24-17",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-69-3300",
    "hours": "月〜土 9:00〜18:30",
    "holiday": "日曜日",
    "meal": {
@@ -7571,8 +7588,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.andagiya.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -7604,8 +7621,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018199/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7637,8 +7654,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004552/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7670,8 +7687,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002440/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7703,8 +7720,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016761/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7736,8 +7753,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015293/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7769,8 +7786,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004473/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7802,8 +7819,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017345/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7836,8 +7853,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007764/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7870,8 +7887,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016806/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7903,8 +7920,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016315/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7936,8 +7953,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004570/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7966,8 +7983,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017325/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -7995,8 +8012,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018642/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8029,8 +8046,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017206/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8062,8 +8079,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004531/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8096,8 +8113,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014989/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8129,8 +8146,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016069/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8162,8 +8179,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46005352/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8196,8 +8213,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016167/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8229,8 +8246,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016025/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8259,8 +8276,8 @@ window.EAT_DATA = {
    "holiday": "水曜日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004579/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8353,8 +8370,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012619/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8382,8 +8399,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016439/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8412,8 +8429,8 @@ window.EAT_DATA = {
    "holiday": "月〜金",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006657/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8445,8 +8462,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015357/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8478,8 +8495,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013925/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8508,8 +8525,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016086/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8537,8 +8554,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018413/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8570,8 +8587,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018630/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8600,8 +8617,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016428/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8613,7 +8630,10 @@ window.EAT_DATA = {
    },
    "lat": 28.395878,
    "lng": 129.485168,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "17:00〜"
+   }
   },
   {
    "id": "naze-193",
@@ -8633,8 +8653,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018634/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8666,8 +8686,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016437/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8699,8 +8719,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017753/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8729,8 +8749,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016115/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8758,8 +8778,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004553/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8791,8 +8811,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004673/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8824,8 +8844,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012337/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8858,8 +8878,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018167/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8891,8 +8911,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013690/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8925,8 +8945,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004592/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8958,8 +8978,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012828/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -8988,8 +9008,8 @@ window.EAT_DATA = {
    "holiday": "日曜日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016005/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9022,8 +9042,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46008996/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9055,8 +9075,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012009/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9088,8 +9108,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013566/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9122,8 +9142,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016366/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9156,8 +9176,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018683/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9190,8 +9210,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46010400/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9224,8 +9244,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004814/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9254,8 +9274,8 @@ window.EAT_DATA = {
    "holiday": "日曜日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004653/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9283,8 +9303,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004616/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9317,8 +9337,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006559/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9350,8 +9370,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016440/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9383,8 +9403,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017689/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9416,8 +9436,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018627/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9449,8 +9469,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018983/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9482,8 +9502,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46019353/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9515,8 +9535,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015393/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9545,8 +9565,8 @@ window.EAT_DATA = {
    "holiday": "土曜日・日曜日・祝日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016041/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9578,8 +9598,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016042/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9611,8 +9631,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016759/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9644,8 +9664,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014748/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9677,8 +9697,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018636/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9711,8 +9731,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017319/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9744,8 +9764,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004891/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9777,8 +9797,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "http://yutakashokuhin.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -9810,8 +9830,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004693/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9840,8 +9860,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46009093/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9870,8 +9890,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017137/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9903,8 +9923,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46008088/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9936,8 +9956,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016043/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -9969,8 +9989,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016059/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10002,8 +10022,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016760/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10036,8 +10056,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011920/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10069,8 +10089,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018094/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10102,8 +10122,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016653/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10135,8 +10155,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013524/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10168,8 +10188,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016119/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10198,8 +10218,8 @@ window.EAT_DATA = {
    "holiday": "日曜日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016138/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10211,7 +10231,10 @@ window.EAT_DATA = {
    },
    "lat": 28.27828,
    "lng": 129.440857,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "6:30〜13:00（月〜土）"
+   }
   },
   {
    "id": "naze-234",
@@ -10231,8 +10254,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002388/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10265,8 +10288,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004487/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10295,8 +10318,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017362/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10321,8 +10344,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016681/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10351,8 +10374,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004646/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10384,8 +10407,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018899/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10418,8 +10441,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004546/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10451,8 +10474,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018620/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10481,8 +10504,8 @@ window.EAT_DATA = {
    "holiday": "月〜金",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016374/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10511,8 +10534,8 @@ window.EAT_DATA = {
    "holiday": "土曜日・日曜日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016376/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10524,7 +10547,10 @@ window.EAT_DATA = {
    },
    "lat": 28.386848,
    "lng": 129.543976,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "7:00〜13:00（月〜金）"
+   }
   },
   {
    "id": "naze-242",
@@ -10578,8 +10604,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018541/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10611,8 +10637,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016079/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10644,8 +10670,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002390/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10677,8 +10703,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46010788/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10711,8 +10737,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004648/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10745,8 +10771,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013582/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10778,8 +10804,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004630/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10811,8 +10837,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017680/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10841,8 +10867,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018528/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10867,8 +10893,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014956/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10893,8 +10919,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018182/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10923,8 +10949,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014835/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10956,8 +10982,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016386/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -10990,8 +11016,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002443/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11023,8 +11049,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004701/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11056,8 +11082,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004495/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11089,8 +11115,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016385/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11115,23 +11141,23 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬港町22-18",
    "addrNote": null,
    "tel": "0997-69-4363",
-   "hours": "水 11:00〜17:00",
-   "holiday": "月火木金土日",
+   "hours": "水〜土 11:00〜17:00／日 13:00〜18:00",
+   "holiday": "月曜・火曜・祝日",
    "meal": {
-    "lunch": "11:00〜17:00"
+    "lunch": "11:00〜17:00（水〜土）、13:00〜18:00（日）"
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.coffee-konnichiwa.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46015319/",
    "asOf": "2026年12月",
    "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46015319/"
+    "name": "珈琲こん日和 公式サイト",
+    "url": "https://www.coffee-konnichiwa.com/minatomachi"
    },
    "lat": 28.379654,
    "lng": 129.497299,
@@ -11152,8 +11178,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004539/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11182,8 +11208,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013580/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11216,8 +11242,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004654/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11249,8 +11275,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004614/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11283,8 +11309,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://o-mangetsu.com/shop/naze/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -11350,8 +11376,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004518/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11384,8 +11410,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017482/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11418,8 +11444,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012660/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11451,8 +11477,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://yakitori-toriho.jp/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -11485,8 +11511,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012219/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11515,8 +11541,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004812/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11545,8 +11571,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004543/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11579,8 +11605,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46008580/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11612,8 +11638,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006558/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11645,8 +11671,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002377/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11679,8 +11705,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016390/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11712,8 +11738,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015136/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11746,8 +11772,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012033/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11779,8 +11805,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014888/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11813,8 +11839,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004713/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11856,7 +11882,11 @@ window.EAT_DATA = {
    },
    "lat": 28.39477,
    "lng": 129.532211,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "lunch": "9:00（または11:00）〜20:00",
+    "dinner": "〜20:00"
+   }
   },
   {
    "id": "naze-277",
@@ -11877,8 +11907,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017221/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11907,8 +11937,8 @@ window.EAT_DATA = {
    "holiday": "不定休（火曜が多い）",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014081/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -11920,7 +11950,10 @@ window.EAT_DATA = {
    },
    "lat": 28.380344,
    "lng": 129.490295,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "18:00〜"
+   }
   },
   {
    "id": "kasari-40",
@@ -11973,8 +12006,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46010789/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12074,8 +12107,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018099/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12108,8 +12141,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002446/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12141,8 +12174,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.bythetreecoffee.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -12171,8 +12204,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017103/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12233,8 +12266,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46009180/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12266,8 +12299,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004631/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12299,8 +12332,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017208/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12332,8 +12365,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004686/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12365,8 +12398,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014911/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12395,8 +12428,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014754/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12424,8 +12457,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016049/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12454,8 +12487,8 @@ window.EAT_DATA = {
    "holiday": "不定休",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017984/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12488,8 +12521,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018195/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12518,8 +12551,8 @@ window.EAT_DATA = {
    "holiday": "月曜、火曜、水曜、日曜",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016100/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12548,8 +12581,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015109/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12577,8 +12610,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018648/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12610,8 +12643,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015886/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12644,8 +12677,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011496/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12711,8 +12744,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016066/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12744,8 +12777,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016074/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12777,8 +12810,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011654/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12811,8 +12844,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018626/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12844,8 +12877,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46010795/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12874,8 +12907,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017476/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12903,8 +12936,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46008092/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12933,8 +12966,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017660/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12962,8 +12995,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016067/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -12995,8 +13028,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004699/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13025,8 +13058,8 @@ window.EAT_DATA = {
    "holiday": "日曜",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016442/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13055,8 +13088,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016072/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13081,8 +13114,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004510/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13107,8 +13140,8 @@ window.EAT_DATA = {
    "holiday": "月・火曜",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018214/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13143,8 +13176,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018310/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13173,8 +13206,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46010549/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13202,8 +13235,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016424/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13235,8 +13268,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002445/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13269,8 +13302,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018539/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13302,8 +13335,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007148/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13332,8 +13365,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004496/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13362,8 +13395,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004675/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13395,8 +13428,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016076/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13428,8 +13461,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017318/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13461,8 +13494,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018555/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13494,8 +13527,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46008085/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13527,8 +13560,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004507/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13560,8 +13593,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016051/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13593,8 +13626,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007763/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13623,8 +13656,8 @@ window.EAT_DATA = {
    "holiday": "日曜、祝日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016078/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13649,8 +13682,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012629/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13682,8 +13715,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004712/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13716,8 +13749,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46019030/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13746,8 +13779,8 @@ window.EAT_DATA = {
    "holiday": "土曜、日曜",
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46008084/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13780,8 +13813,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016770/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13813,8 +13846,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004670/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13847,8 +13880,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013214/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13880,8 +13913,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018672/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13914,8 +13947,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004497/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13948,8 +13981,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016393/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -13982,8 +14015,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004707/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14015,8 +14048,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007767/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14045,8 +14078,8 @@ window.EAT_DATA = {
    "holiday": "土曜",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016092/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14074,8 +14107,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017392/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14107,8 +14140,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014977/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14140,8 +14173,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018680/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14173,8 +14206,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006981/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14206,8 +14239,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018640/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14240,8 +14273,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006534/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14270,8 +14303,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017252/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14299,8 +14332,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004671/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14332,8 +14365,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004656/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14366,8 +14399,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011623/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14400,8 +14433,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004608/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14433,8 +14466,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016110/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14466,8 +14499,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017626/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14499,8 +14532,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018619/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14532,8 +14565,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016395/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14565,8 +14598,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013905/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14598,8 +14631,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46010807/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14631,8 +14664,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017930/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14664,8 +14697,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004706/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14698,8 +14731,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012034/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14732,8 +14765,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007758/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14762,8 +14795,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004533/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14791,8 +14824,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018639/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14824,8 +14857,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004720/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14857,8 +14890,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000849/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14887,8 +14920,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004626/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14917,8 +14950,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018108/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14950,8 +14983,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016063/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -14980,8 +15013,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016011/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15006,8 +15039,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011326/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15035,8 +15068,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016762/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15069,8 +15102,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017545/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15135,8 +15168,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46005056/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15169,8 +15202,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016932/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15196,14 +15229,14 @@ window.EAT_DATA = {
    "addrNote": null,
    "tel": "0997-62-5260",
    "hours": "火〜土 11:00〜16:00",
-   "holiday": "月曜日、日曜日",
+   "holiday": "月曜日、日曜日。12月〜3月は冬季休業（公式サイトのお知らせ）",
    "meal": {
     "lunch": "11:00〜16:00"
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://reefedge.co.jp/gelateria/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -15269,8 +15302,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016030/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15335,8 +15368,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007363/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15401,8 +15434,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013592/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15435,8 +15468,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016028/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15501,8 +15534,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012450/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15534,8 +15567,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46005051/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15567,8 +15600,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016032/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15633,8 +15666,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016778/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15666,8 +15699,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "http://soleilsmile.com/sp/cafe.html",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -15696,8 +15729,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012277/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15725,8 +15758,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46005049/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15789,8 +15822,8 @@ window.EAT_DATA = {
    "holiday": "不定休",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016098/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15822,8 +15855,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018368/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15856,8 +15889,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46005053/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15890,8 +15923,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016029/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15956,8 +15989,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016361/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15989,8 +16022,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017519/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16019,8 +16052,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017570/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16049,8 +16082,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018628/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16079,8 +16112,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018616/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16113,8 +16146,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015554/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16147,8 +16180,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46005045/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16180,8 +16213,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002444/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16223,7 +16256,11 @@ window.EAT_DATA = {
    },
    "lat": 28.412792,
    "lng": 129.629883,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "12:00〜（予約制）",
+    "dinner": "18:00・19:00の2部制（予約制）"
+   }
   },
   {
    "id": "tatsugo-49",
@@ -16311,8 +16348,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016780/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16377,8 +16414,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014990/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16410,8 +16447,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014742/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16444,8 +16481,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018629/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16510,8 +16547,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014752/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16543,8 +16580,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016007/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16577,8 +16614,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018676/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16610,8 +16647,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016006/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16643,8 +16680,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018754/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16677,8 +16714,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014749/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16710,8 +16747,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016136/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16773,8 +16810,8 @@ window.EAT_DATA = {
    "holiday": "日曜日",
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011039/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16786,7 +16823,10 @@ window.EAT_DATA = {
    },
    "lat": 28.265137,
    "lng": 129.338379,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "5:30〜13:00（月〜土）"
+   }
   },
   {
    "id": "setouchi-18",
@@ -16806,8 +16846,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017003/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16836,8 +16876,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015340/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16865,8 +16905,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002438/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16898,8 +16938,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017814/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16931,8 +16971,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014834/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16965,8 +17005,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004841/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -16998,8 +17038,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011729/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17031,8 +17071,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017035/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17064,8 +17104,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46019011/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17097,8 +17137,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004866/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17130,8 +17170,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011688/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17163,8 +17203,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018659/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17230,8 +17270,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000783/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17263,8 +17303,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014942/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17293,8 +17333,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017358/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17319,8 +17359,8 @@ window.EAT_DATA = {
    "holiday": "火曜日、金曜日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013653/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17349,8 +17389,8 @@ window.EAT_DATA = {
    "holiday": "火曜日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015134/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17375,8 +17415,8 @@ window.EAT_DATA = {
    "holiday": "火〜日曜日（Tabelog表記のまま）",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004825/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17435,8 +17475,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016019/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17465,8 +17505,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015156/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17495,8 +17535,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013559/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17524,8 +17564,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004867/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17557,8 +17597,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011730/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17590,8 +17630,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018655/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17623,8 +17663,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017822/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17653,8 +17693,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016129/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17682,8 +17722,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016128/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17712,8 +17752,8 @@ window.EAT_DATA = {
    "holiday": "不定休",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011681/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17746,8 +17786,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017682/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17779,8 +17819,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011680/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17809,8 +17849,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004848/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17839,8 +17879,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011544/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17869,8 +17909,8 @@ window.EAT_DATA = {
    "holiday": "土曜日、日曜日、祝日",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011679/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17903,8 +17943,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018652/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17936,8 +17976,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014887/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17966,8 +18006,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014833/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -17995,8 +18035,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000870/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18029,8 +18069,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018651/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18059,8 +18099,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016132/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18072,7 +18112,10 @@ window.EAT_DATA = {
    },
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "6:30〜12:30"
+   }
   },
   {
    "id": "setouchi-57",
@@ -18092,8 +18135,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016023/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18125,8 +18168,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016131/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18158,8 +18201,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014840/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18191,8 +18234,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016133/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18221,8 +18264,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004873/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18247,8 +18290,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017209/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18276,8 +18319,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016667/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18343,8 +18386,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016021/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -18373,8 +18416,8 @@ window.EAT_DATA = {
    "holiday": "無休",
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011725/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
