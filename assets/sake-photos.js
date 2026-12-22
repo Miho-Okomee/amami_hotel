@@ -44,15 +44,6 @@ window.SAKE_PHOTOS = {
   "fit": "contain",
   "bg": "#73624f"
  },
- "naze-6": {
-  "src": "assets/photos/sake-naze-6.jpg",
-  "orig": "https://tshop.r10s.jp/amamitokusanhin/cabinet/syouhin01/kokutousyoutyuu/habusyu/amami-habu-600.jpg",
-  "page": "https://item.rakuten.co.jp/amamitokusanhin/habusyusugata720ml/",
-  "credit": "楽天市場（奄美ハブ酒の商品ページ）",
-  "via": "楽天市場",
-  "brand": "奄美ハブ酒",
-  "fit": "contain"
- },
  "tatsugo-1": {
   "src": "assets/photos/sake-tatsugo-1.jpg",
   "page": "http://www.jougo.co.jp/jougo.html",

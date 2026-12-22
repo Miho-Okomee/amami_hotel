@@ -185,29 +185,6 @@ window.SAKE_DATA = {
    "geoLevel": "block"
   },
   {
-   "id": "naze-6",
-   "area": "naze",
-   "num": 6,
-   "kind": "ハブ酒",
-   "name": "奄美ハブ酒本舗",
-   "kana": null,
-   "brands": [
-    "奄美ハブ酒"
-   ],
-   "addr": "名瀬金久字手保2276-5",
-   "fullAddr": "鹿児島県奄美市名瀬金久字手保2276-5",
-   "addrNote": null,
-   "tel": "0997-53-8027",
-   "url": null,
-   "linkType": null,
-   "tour": null,
-   "shop": null,
-   "kw": "はぶ酒 ハブ",
-   "lat": 28.380522,
-   "lng": 129.485229,
-   "geoLevel": "village"
-  },
-  {
    "id": "tatsugo-1",
    "guide": true,
    "area": "tatsugo",

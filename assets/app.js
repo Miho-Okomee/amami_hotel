@@ -448,6 +448,7 @@
         (FAV ? FAV.big('stay', f.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
+        (f.notice ? '<li class="caution">' + icon('alert') + '<span>' + esc(f.notice) + '</span></li>' : '') +
         '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + routeBtn + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'

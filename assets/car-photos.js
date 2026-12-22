@@ -84,5 +84,19 @@ window.CAR_PHOTOS = {
   "page": "https://genanpengyan.wixsite.com/my-site",
   "credit": "サウスシーサービス（South Sea Service）公式サイト",
   "via": "公式サイト"
+ },
+ "kasari-20": {
+  "src": "assets/photos/car-kasari-20.jpg",
+  "orig": "https://cdn.goope.jp/11078/190218123332-5c6a278c08d4c_l.jpg",
+  "page": "https://amamisaigo.com/free/stationwagon",
+  "credit": "奄美 西郷レンタカー 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-1": {
+  "src": "assets/photos/car-tatsugo-1.jpg",
+  "orig": "https://asatrc.com/wp-content/uploads/2020/09/rentacar.jpg",
+  "page": "https://asatrc.com/%e3%83%ac%e3%83%b3%e3%82%bf%e3%82%ab%e3%83%bc/",
+  "credit": "ASATレンタカー（合同会社サウスランド奄美）公式サイト",
+  "via": "公式サイト"
  }
 };

@@ -97,13 +97,6 @@ window.KANKO_PHOTOS = {
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/deed.ja"
  },
- "birou": {
-  "src": "assets/photos/kanko-birou.jpg",
-  "orig": "https://cdn.iichi.com/r/w/340/h/277/gallery/22490/gl-5a2019f9eccc8-340x277.jpg",
-  "page": "https://www.iichi.com/shop/U9377577/profile",
-  "credit": "iichi（工房BIROUのページ）",
-  "via": "iichi"
- },
  "materiya": {
   "src": "assets/photos/kanko-materiya.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Materiya_waterfall_Kagoshima_JAPAN.jpg",
@@ -502,22 +495,83 @@ window.KANKO_PHOTOS = {
   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
   "via": "iNaturalist"
  },
- "taenhama": {
-  "src": "assets/photos/kanko-taenhama.jpg",
-  "orig": "https://inaturalist-open-data.s3.amazonaws.com/photos/695739364/large.jpg",
-  "page": "https://www.inaturalist.org/observations/380310009",
-  "credit": "iNaturalist",
-  "artist": "林正文",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "via": "iNaturalist",
-  "note": "浜の前の海の中のサンゴ"
- },
  "k-kasari-6": {
   "src": "assets/photos/kanko-k-kasari-6.jpg",
   "orig": "https://ushuku-kaizuka.amamiisan.com/wp-content/themes/ushuku/asset/img/common/topSlide-imgCenter01.webp",
   "page": "https://ushuku-kaizuka.amamiisan.com/",
   "credit": "宇宿貝塚史跡公園 公式サイト",
   "via": "公式サイト"
+ },
+ "k-tatsugo-9": {
+  "src": "assets/photos/kanko-k-tatsugo-9.jpg",
+  "orig": "https://www.kaiho.mlit.go.jp/10kanku/amami/drone/imaisakilh.jpg",
+  "page": "https://www.kaiho.mlit.go.jp/10kanku/amami/90_drone.html",
+  "credit": "海上保安庁ホームページ（奄美海上保安部）",
+  "via": "海上保安庁",
+  "license": "公共データ利用規約 第1.0版",
+  "licenseUrl": "https://www.kaiho.mlit.go.jp/questions/post-1.html"
+ },
+ "k-rito-10": {
+  "src": "assets/photos/kanko-k-rito-10.jpg",
+  "orig": "https://www.kagojinjacho.or.jp/cms2/wp-content/uploads/2023/09/17d022ae56dbf31db6ddb7c7b56c730a.jpg",
+  "page": "https://www.kagojinjacho.or.jp/tanbou/3746/",
+  "credit": "鹿児島県神社庁",
+  "via": "鹿児島県神社庁"
+ },
+ "k-rito-14": {
+  "src": "assets/photos/kanko-k-rito-14.jpg",
+  "orig": "http://www.kagojinjacho.or.jp/search/photo/12007.jpg",
+  "page": "https://www.kagojinjacho.or.jp/shrine-search/area-ooshima/%E7%80%AC%E6%88%B8%E5%86%85%E7%94%BA/861/",
+  "credit": "鹿児島県神社庁",
+  "via": "鹿児島県神社庁"
+ },
+ "k-yamato-4": {
+  "src": "assets/photos/kanko-k-yamato-4.jpg",
+  "orig": "https://www.kagojinjacho.or.jp/cms2/wp-content/uploads/2025/05/d79be60b336e4e95b9f135c1e1889a9c.jpg",
+  "page": "https://www.kagojinjacho.or.jp/tanbou/4171/",
+  "credit": "鹿児島県神社庁",
+  "via": "鹿児島県神社庁"
+ },
+ "k-rito-8": {
+  "src": "assets/photos/kanko-k-rito-8.jpg",
+  "orig": "https://amamitabi.com/wp-content/uploads/2024/10/yuhinooka2.png",
+  "page": "https://amamitabi.com/yuhinooka/",
+  "credit": "奄美旅 AMAMI TABI",
+  "via": "奄美旅"
+ },
+ "k-rito-15": {
+  "src": "assets/photos/kanko-k-rito-15.jpg",
+  "orig": "https://amamitabi.com/wp-content/uploads/2024/10/takaterupointo.png",
+  "page": "https://amamitabi.com/takaterupointo/",
+  "credit": "奄美旅 AMAMI TABI",
+  "via": "奄美旅"
+ },
+ "k-rito-4": {
+  "src": "assets/photos/kanko-k-rito-4.jpg",
+  "orig": "https://amamitabi.com/wp-content/uploads/2024/10/sukomo-beach.png",
+  "page": "https://amamitabi.com/sukomo-beach/",
+  "credit": "奄美旅 AMAMI TABI",
+  "via": "奄美旅"
+ },
+ "k-setouchi-1": {
+  "src": "assets/photos/kanko-k-setouchi-1.jpg",
+  "orig": "https://amamitabi.com/wp-content/uploads/2024/12/katoku-beach.png",
+  "page": "https://amamitabi.com/katoku-beach/",
+  "credit": "奄美旅 AMAMI TABI",
+  "via": "奄美旅"
+ },
+ "teruboz": {
+  "src": "assets/photos/kanko-teruboz.jpg",
+  "orig": "https://amamitabi.com/wp-content/uploads/2024/11/Te-u-bo-%CC%84zu.png",
+  "page": "https://amamitabi.com/terubozu/",
+  "credit": "奄美旅 AMAMI TABI",
+  "via": "奄美旅"
+ },
+ "k-rito-18": {
+  "src": "assets/photos/kanko-k-rito-18.jpg",
+  "orig": "https://amamitabi.com/wp-content/uploads/2024/10/kakeromajima-tenji2.png",
+  "page": "https://amamitabi.com/kakeromajima-tenji/",
+  "credit": "奄美旅 AMAMI TABI",
+  "via": "奄美旅"
  }
 };

@@ -26,13 +26,6 @@ window.EAT_PHOTOS = {
   "page": "https://www.muchakana.com/",
   "credit": "居酒屋むちゃかな 公式サイト"
  },
- "naze-18": {
-  "src": "assets/photos/eat-naze-18.jpg",
-  "orig": "https://svcstrg.cld.navitime.jp/imgfile/02301_t5739_01.jpg",
-  "page": "https://travel.yahoo.co.jp/kanko/spot-00032731/",
-  "credit": "Yahoo!トラベル",
-  "via": "Yahoo!トラベル"
- },
  "naze-25": {
   "src": "assets/photos/eat-naze-25.jpg",
   "orig": "https://satoake.jp/data2026/wp-content/uploads/2019/11/102d1cd3f20c92580f719fe175056c6c-1000x750.jpg",
@@ -511,10 +504,10 @@ window.EAT_PHOTOS = {
  },
  "kasari-53": {
   "src": "assets/photos/eat-kasari-53.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/191938/origin/a4745b195e4ace494be642cae6fb62ede151a425.47.9.26.3.jpeg",
-  "page": "https://travel.rakuten.co.jp/HOTEL/191938/gallery.html",
-  "credit": "奄美ラッキー海の家（楽天トラベル 施設写真）",
-  "via": "楽天トラベル"
+  "orig": "https://amami-lucky-uminoie.com/wp-content/uploads/2024/02/20240209-0003.webp",
+  "page": "https://amami-lucky-uminoie.com/",
+  "credit": "奄美ラッキー海の家 公式サイト",
+  "via": "公式サイト"
  },
  "tatsugo-18": {
   "src": "assets/photos/eat-tatsugo-18.jpg",
