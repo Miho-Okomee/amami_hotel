@@ -292,11 +292,125 @@
     if (fromSearch) b.setAttribute('data-search', 'back'); else b.removeAttribute('data-search');
   }
 
+  /* ---------- ほかの島（喜界島・徳之島・沖永良部島・与論島）の蔵と代表銘柄 ---------- */
+  // 言葉（ほかの言語にするときは window.AMAMI_TEXT.sakeIslands で差し替える）
+  var XT = Object.assign({
+    title: 'ほかの島の蔵と代表銘柄', lead: '喜界島・徳之島・沖永良部島・与論島',
+    loading: '読み込んでいます…', failed: '読み込めませんでした。通信状況をご確認のうえ、ページを再読み込みしてください。',
+    kuraN: '{n}蔵', total: '4つの島で{n}蔵', jump: '島をえらぶ',
+    brands: '代表銘柄', since: '創業', town: '所在地', web: '公式サイト',
+    bottler: 'びん詰めの会社（蔵の数には入れていません）',
+    sharedHead: '原酒を{name}に出している蔵', sharedNote: '自分の名前の銘柄は持たず、合わせた酒が{brands}などの名前で出ています。',
+    sources: '出典：', checked: '（{date}時点）', listSep: '、',
+    oshima: '奄美大島の蔵は、さがす画面の［酒蔵］で探せます。', oshimaBtn: '奄美大島の酒蔵をさがす',
+    back: '酒蔵の一覧にもどる'
+  }, (window.AMAMI_TEXT || {}).sakeIslands || {});
+  function xt(k, v) { return String(XT[k] == null ? k : XT[k]).replace(/\{(\w+)\}/g, function (m, n) { return v && v[n] != null ? v[n] : ''; }); }
+  var islandsData = null;
+  function loadIslands() {
+    if (!islandsData) {
+      islandsData = fetch('assets/sake-islands.json' + (VER ? '?v=' + VER : ''))
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+      islandsData.catch(function () { islandsData = null; });
+    }
+    return islandsData;
+  }
+  function xSrc(list) {
+    var links = (list || []).map(function (s) { var u = safeUrl(s.url); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : ''; }).filter(Boolean);
+    return links.length ? '<p class="sg-src">' + esc(xt('sources')) + links.join(esc(xt('listSep'))) + '</p>' : '';
+  }
+  function xBrands(list) {
+    return list && list.length ? '<div class="sx-brands"><span class="sx-lbl">' + esc(xt('brands')) + '</span><span class="sg-chips">' +
+      list.map(function (b) { return '<span>' + esc(b) + '</span>'; }).join('') + '</span></div>' : '';
+  }
+  function xMeta(k) {
+    var a = [];
+    if (k.town) a.push(icon('pin') + '<span>' + esc(k.town) + '</span>');
+    if (k.since) a.push(icon('clock') + '<span>' + esc(xt('since') + ' ' + k.since) + '</span>');
+    return a.length ? '<p class="sx-meta">' + a.map(function (h) { return '<span class="sx-mi">' + h + '</span>'; }).join('') + '</p>' : '';
+  }
+  function xWeb(k) {
+    var u = safeUrl(k.url);
+    return u ? '<a class="sx-web" href="' + esc(u) + '" target="_blank" rel="noopener">' + icon('web') + '<span>' + esc(k.urlLabel || xt('web')) + '</span>' + icon('ext', 'icon sx-ext') + '</a>' : '';
+  }
+  function xCard(k, badge) {
+    return '<div class="sx-card">' +
+      (badge ? '<p class="sx-badge">' + esc(badge) + '</p>' : '') +
+      '<h3 class="sx-name">' + esc(k.name) + '</h3>' + xMeta(k) + xBrands(k.brands) +
+      (k.fact ? '<p class="sx-fact">' + esc(k.fact) + '</p>' : '') + xWeb(k) + xSrc(k.src) + '</div>';
+  }
+  // 自分の銘柄を持たず、原酒を共同のびん詰め会社に出している蔵は、まとめて短く並べる（同じ銘柄を何度も出さない）
+  function sharedExtra(k) {
+    var rest = String(k.fact || '').replace(/^原酒を[^。]*。/, '');
+    return rest ? '<span class="sx-sf">' + esc(rest) + '</span>' : '';
+  }
+  function xShared(name, brands, list) {
+    if (!list.length) return '';
+    return '<div class="sx-shared"><h4 class="sx-sh">' + esc(xt('sharedHead', { name: name })) + '</h4>' +
+      '<p class="sx-shn">' + esc(xt('sharedNote', { brands: brands.slice(0, 2).map(function (b) { return '「' + b + '」'; }).join('') })) + '</p>' +
+      '<ul class="sx-slist">' + list.map(function (k) {
+        return '<li><b>' + esc(k.name) + '</b>' + xMeta(k) + sharedExtra(k) + xSrc(k.src) + '</li>';
+      }).join('') + '</ul></div>';
+  }
+  function renderIslands(d) {
+    var page = $('sx-page');
+    var count = function (is) { return is.kura.length; };
+    var total = d.islands.reduce(function (n, is) { return n + count(is); }, 0);
+    var h = '<header class="sx-head"><h1 class="detail-name">' + esc(xt('title')) + '</h1>' +
+      '<p class="sx-sub">' + esc(xt('lead')) + '｜' + esc(xt('total', { n: total })) + '</p>' +
+      '<p class="sg-intro">' + esc(d.intro) + '</p>' +
+      '<nav class="sx-jump" aria-label="' + esc(xt('jump')) + '">' + d.islands.map(function (is) {
+        return '<a class="sx-jbtn" href="#/islands/' + esc(is.id) + '" data-jump="' + esc(is.id) + '">' + icon('pin') + '<span>' + esc(is.name) + '</span><small>' + esc(xt('kuraN', { n: count(is) })) + '</small></a>';
+      }).join('') + '</nav></header>';
+    h += d.islands.map(function (is) {
+      var own = is.kura.filter(function (k) { return !k.shared; });
+      var sharedTo = function (name) { return is.kura.filter(function (k) { return k.shared === name; }); };
+      var body = own.map(function (k) {
+        var sh = sharedTo(k.name);
+        return xCard(k) + xShared(k.name, k.brands || [], sh);
+      }).join('');
+      if (is.bottler) {
+        body += xCard(is.bottler, xt('bottler')) + xShared(is.bottler.name, is.bottler.brands || [], sharedTo(is.bottler.name));
+      }
+      return '<section class="info sx-isle" id="isle-' + esc(is.id) + '" aria-labelledby="isle-' + esc(is.id) + '-t">' +
+        '<h2 class="d-h2" id="isle-' + esc(is.id) + '-t">' + esc(is.name) + '<small class="sx-kana">' + esc(is.kana) + '</small><span class="sx-n">' + esc(xt('kuraN', { n: count(is) })) + '</span></h2>' +
+        '<p class="sx-lead">' + esc(is.lead) + '</p><div class="sx-list">' + body + '</div></section>';
+    }).join('');
+    h += '<section class="info sx-foot">' + (d.note ? '<p class="sx-note">' + icon('alert') + '<span>' + esc(d.note) + '</span></p>' : '') +
+      '<p class="sx-oshima">' + esc(xt('oshima')) + '</p><p><a class="sx-go-btn" href="./#/sake">' + icon('search') + '<span>' + esc(xt('oshimaBtn')) + '</span>' + icon('right', 'icon sx-go-r') + '</a></p>' +
+      '<p class="sg-src">' + esc(xt('checked', { date: fmtDate(d.checked) })) + '</p>' +
+      '<p class="sx-age">' + esc(tx('age')) + '</p></section>';
+    page.innerHTML = h;
+  }
+  function goIslands(isle) {
+    current = 'islands';
+    $('view-detail').hidden = true;
+    $('view-product').hidden = true;
+    $('view-islands').hidden = false;
+    var b = $('x-back'), fromSearch = NAV && NAV.fromSearch();
+    b.setAttribute('href', fromSearch ? NAV.searchHref('#/sake') : './#/sake');
+    if (fromSearch) b.setAttribute('data-search', 'back'); else b.removeAttribute('data-search');
+    $('x-back-t').textContent = xt('back');
+    document.title = xt('title') + '｜奄美群島の黒糖焼酎';
+    var page = $('sx-page');
+    var scroll = function () {
+      var el = isle && document.getElementById('isle-' + isle);
+      if (el) el.scrollIntoView({ block: 'start' }); else window.scrollTo(0, 0);
+    };
+    if (!page.firstChild) page.innerHTML = '<p class="s-loading" role="status">' + esc(xt('loading')) + '</p>';
+    loadIslands().then(function (d) {
+      if (current !== 'islands') return;
+      if (!page.querySelector('.sx-head')) renderIslands(d);
+      scroll();
+    }, function () { if (current === 'islands') page.innerHTML = '<p class="empty">' + esc(xt('failed')) + '</p>'; });
+  }
+
   /* ---------- router ---------- */
   var current = null;
   function goDetail(f) {
     current = f.id;
     $('view-product').hidden = true;
+    $('view-islands').hidden = true;
     $('view-detail').hidden = false;
     renderGuide(f, null);
     loadGuide(f).then(function (g) { if (current === f.id && !$('view-detail').hidden) renderGuide(f, g); });
@@ -314,6 +428,7 @@
       var p = g && (g.products || []).filter(function (x) { return x.id === pid; })[0];
       if (!p) { location.replace('#/sake/' + f.id); return; }
       $('view-detail').hidden = true;
+      $('view-islands').hidden = true;
       $('view-product').hidden = false;
       var b = $('p-back'); b.setAttribute('href', '#/sake/' + f.id);
       $('p-back-t').textContent = tx('backTo', { name: f.name });
@@ -329,6 +444,8 @@
     if (m && BY_ID.has(m[1])) return goDetail(BY_ID.get(m[1]));
     m = h.match(/^\/sake\/([a-z]+-\d+)\/([a-z0-9-]+)\/?$/);
     if (m && BY_ID.has(m[1])) return goProduct(BY_ID.get(m[1]), m[2]);
+    m = h.match(/^\/islands(?:\/([a-z]+))?\/?$/);
+    if (m) return goIslands(m[1]);
     m = h.match(/^\/area\/([a-z]+)\/?$/);
     location.replace('./#/sake' + (m && AREA[m[1]] ? '/area/' + m[1] : ''));
   }

@@ -1,0 +1,223 @@
+{
+ "checked": "2026-12-22",
+ "intro": "黒糖焼酎は、奄美群島でだけ造ることが認められているお酒です。蔵は奄美大島のほかに、喜界島・徳之島・沖永良部島・与論島にもあります。ここでは、その4つの島の蔵と、それぞれの代表的な銘柄をまとめました。",
+ "note": "見学や直売のあるなしは蔵ごとに違い、変わることもあります。島へ渡って訪ねるときは、前もって蔵に確かめてください。",
+ "islands": [
+  {
+   "id": "kikai",
+   "name": "喜界島",
+   "kana": "きかいじま",
+   "town": "喜界町",
+   "lead": "奄美大島の東にある、平らな島です。蔵は2つあります。",
+   "kura": [
+    {
+     "name": "喜界島酒造",
+     "town": "喜界町",
+     "since": "1916年（大正5年）",
+     "brands": ["喜界島", "しまっちゅ伝蔵", "三年寝太蔵", "キャプテンキッド"],
+     "fact": "常圧で蒸留した原酒を、1年以上ねかせてから出すのが基本。樫の樽で熟成させた銘柄もあります。",
+     "url": "https://www.kurochu.jp/",
+     "src": [
+      { "title": "喜界島酒造 公式サイト（商品紹介）", "url": "https://www.kurochu.jp/syouhin.html" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kk_kikai.html" }
+     ]
+    },
+    {
+     "name": "朝日酒造",
+     "town": "喜界町",
+     "since": "1916年（大正5年）",
+     "brands": ["朝日", "壱乃醸朝日", "飛乃流朝日", "陽出る國の銘酒"],
+     "fact": "原料のサトウキビを自分たちの畑でも育てていて（有機栽培）、一部の銘柄はその黒糖で仕込みます。",
+     "url": "https://www.kokuto-asahi.co.jp/",
+     "src": [
+      { "title": "朝日酒造 公式サイト（朝日酒造について）", "url": "https://www.kokuto-asahi.co.jp/pages/about" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kk_asahi.html" }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tokunoshima",
+   "name": "徳之島",
+   "kana": "とくのしま",
+   "town": "徳之島町・天城町・伊仙町",
+   "lead": "奄美大島の南西にある島です。蔵は6つ。そのうち4つの蔵は自分の銘柄を持たず、原酒を島の奄美酒類に出して、合わせた酒が「奄美」の名でびん詰めされます。",
+   "kura": [
+    {
+     "name": "奄美大島にしかわ酒造",
+     "town": "徳之島町",
+     "brands": ["島のナポレオン", "あじゃ黒", "ざわわ", "あまんゆ"],
+     "fact": "名前に「奄美大島」と入りますが、蔵は徳之島にあります。減圧で蒸留した「島のナポレオン」と、常圧で蒸留した「あじゃ黒」などを造ります。仕込みの水は地下190mからくみ上げています。",
+     "url": "https://syuzouonline.shop-pro.jp/",
+     "urlLabel": "公式オンラインショップ",
+     "src": [
+      { "title": "奄美大島にしかわ酒造 公式オンラインショップ", "url": "https://syuzouonline.shop-pro.jp/" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_nisikawa.html" }
+     ]
+    },
+    {
+     "name": "松永酒造場",
+     "town": "伊仙町",
+     "since": "1952年（昭和27年）",
+     "brands": ["マルシカ"],
+     "fact": "代々、女性が杜氏をつとめる蔵です。2020年に、自分たちの銘柄「マルシカ」を復活させました。",
+     "src": [
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_matunaga.html" }
+     ]
+    },
+    {
+     "name": "亀澤酒造場",
+     "town": "徳之島町",
+     "since": "1921年（大正10年）",
+     "shared": "奄美酒類",
+     "fact": "原酒を奄美酒類に出す蔵のひとつです。",
+     "src": [
+      { "title": "奄美酒類 公式サイト（四つの蔵元）", "url": "https://amamishurui.co.jp/kuramoto.php" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_kamezawa.html" }
+     ]
+    },
+    {
+     "name": "高岡醸造",
+     "town": "徳之島町",
+     "since": "1949年（昭和24年）",
+     "shared": "奄美酒類",
+     "fact": "原酒を奄美酒類に出す蔵のひとつです。黒糖を使ったラム酒も造っています。",
+     "src": [
+      { "title": "奄美酒類 公式サイト（四つの蔵元）", "url": "https://amamishurui.co.jp/kuramoto.php" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_takaoka.html" }
+     ]
+    },
+    {
+     "name": "天川酒造",
+     "town": "徳之島町",
+     "since": "1947年（昭和22年）",
+     "shared": "奄美酒類",
+     "fact": "原酒を奄美酒類に出す蔵のひとつです。",
+     "src": [
+      { "title": "奄美酒類 公式サイト（四つの蔵元）", "url": "https://amamishurui.co.jp/kuramoto.php" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_amanokawa.html" }
+     ]
+    },
+    {
+     "name": "中村酒造",
+     "town": "天城町",
+     "since": "1947年（昭和22年）",
+     "shared": "奄美酒類",
+     "fact": "原酒を奄美酒類に出す蔵のひとつです。",
+     "src": [
+      { "title": "奄美酒類 公式サイト（四つの蔵元）", "url": "https://amamishurui.co.jp/kuramoto.php" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_nakamura.html" }
+     ]
+    }
+   ],
+   "bottler": {
+    "name": "奄美酒類",
+    "town": "徳之島町",
+    "since": "1965年（昭和40年）",
+    "brands": ["奄美", "黒奄美", "奄美エイジング"],
+    "fact": "蔵ではなく、島の4つの蔵の原酒を合わせてびん詰めする会社です。島の共同の銘柄「奄美」はここから出ています。",
+    "url": "https://amamishurui.co.jp/",
+    "src": [
+     { "title": "奄美酒類 公式サイト（会社案内）", "url": "https://amamishurui.co.jp/company.php" },
+     { "title": "奄美酒類 公式サイト（商品紹介）", "url": "https://amamishurui.co.jp/item.php" }
+    ]
+   }
+  },
+  {
+   "id": "okinoerabu",
+   "name": "沖永良部島",
+   "kana": "おきのえらぶじま",
+   "town": "和泊町・知名町",
+   "lead": "徳之島のさらに南西にある島です。蔵は6つ。そのうち3つの蔵は原酒を沖永良部酒造に出し、合わせた酒が「えらぶ」「白ゆり」になります。",
+   "kura": [
+    {
+     "name": "沖永良部酒造",
+     "town": "和泊町",
+     "brands": ["稲乃露", "はなとり", "えらぶ", "白ゆり"],
+     "fact": "島の蔵の原酒をびん詰めする会社で、自前の蔵（内東蔵）でも仕込みます。「稲乃露」は常圧、「はなとり」は減圧で蒸留します。",
+     "url": "https://www.inenotsuyu.com/",
+     "src": [
+      { "title": "沖永良部酒造 公式サイト（会社概要）", "url": "https://www.inenotsuyu.com/okinoerabu-shuzo" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ke_erabu.html" }
+     ]
+    },
+    {
+     "name": "竿田酒造",
+     "town": "和泊町",
+     "since": "1951年（昭和26年）",
+     "shared": "沖永良部酒造",
+     "fact": "原酒を沖永良部酒造に出す蔵のひとつです。",
+     "src": [
+      { "title": "沖永良部酒造 公式サイト（会社概要）", "url": "https://www.inenotsuyu.com/okinoerabu-shuzo" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ke_saota.html" }
+     ]
+    },
+    {
+     "name": "沖酒造",
+     "town": "和泊町",
+     "since": "1917年（大正6年）",
+     "shared": "沖永良部酒造",
+     "fact": "原酒を沖永良部酒造に出す蔵のひとつです。",
+     "src": [
+      { "title": "沖永良部酒造 公式サイト（会社概要）", "url": "https://www.inenotsuyu.com/okinoerabu-shuzo" }
+     ]
+    },
+    {
+     "name": "神崎産業",
+     "town": "知名町",
+     "since": "1950年（昭和25年）",
+     "shared": "沖永良部酒造",
+     "fact": "原酒を沖永良部酒造に出す蔵のひとつです。",
+     "src": [
+      { "title": "沖永良部酒造 公式サイト（会社概要）", "url": "https://www.inenotsuyu.com/okinoerabu-shuzo" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ke_kanzaki.html" }
+     ]
+    },
+    {
+     "name": "新納酒造",
+     "town": "知名町",
+     "since": "1920年（大正9年）",
+     "brands": ["天下一", "天下無双", "水連洞"],
+     "fact": "長く貯蔵した古酒を造る蔵です。",
+     "src": [
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ke_niiro.html" },
+      { "title": "熊本国税局「鹿児島県の酒蔵マップ」（2021年12月）", "url": "https://www.nta.go.jp/about/organization/kumamoto/sake/sakagura/pdf/kagoshima/jp.pdf" }
+     ]
+    },
+    {
+     "name": "原田酒造",
+     "town": "知名町",
+     "since": "1947年（昭和22年）",
+     "brands": ["昇龍", "満月"],
+     "fact": "5年ねかせた古酒が看板です。樫の樽で熟成させた酒もあります。",
+     "url": "https://www.haradasyuzo.com/",
+     "src": [
+      { "title": "原田酒造 公式サイト（商品一覧）", "url": "https://www.haradasyuzo.com/products/" },
+      { "title": "原田酒造 公式サイト（会社案内）", "url": "https://www.haradasyuzo.com/company/" }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yoron",
+   "name": "与論島",
+   "kana": "よろんじま",
+   "town": "与論町",
+   "lead": "奄美群島でいちばん南、沖縄本島のすぐ北にある島です。蔵は1つです。",
+   "kura": [
+    {
+     "name": "有村酒造",
+     "town": "与論町",
+     "since": "1947年（昭和22年）",
+     "brands": ["島有泉"],
+     "fact": "島でただ一つの蔵です。甕で仕込み、度数20度の酒が中心。島の人が客をもてなす飲み方「与論献奉（よろんけんぽう）」でも飲まれます。",
+     "url": "https://shimayusen.jp/",
+     "src": [
+      { "title": "有村酒造 公式サイト（有村酒造について）", "url": "https://shimayusen.jp/about.html" },
+      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ky_arimura.html" }
+     ]
+    }
+   ]
+  }
+ ]
+}
