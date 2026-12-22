@@ -145,10 +145,10 @@ window.KANKO_PHOTOS = {
  },
  "yamato-kusaki": {
   "src": "assets/photos/kanko-yamato-kusaki.jpg",
-  "orig": "https://amami.org/wp-content/uploads/2024/05/kanmura03.jpg",
+  "orig": "https://amami.org/wp-content/uploads/2024/05/kanmura05.jpg",
   "page": "https://amami.org/activity/%E3%83%86%E3%83%BC%E3%83%81%E3%83%BB%E8%97%8D%E3%83%BB%E7%A6%8F%E6%9C%A8%E3%81%AE%E8%8D%89%E6%9C%A8%E6%9F%93%E3%82%81%E4%BD%93%E9%A8%93",
   "credit": "まるごと大和村（体験の申し込みページ）",
-  "via": "まるごと大和村"
+  "via": "公式サイト"
  },
  "mangrove": {
   "src": "assets/photos/kanko-mangrove.jpg",
@@ -224,8 +224,8 @@ window.KANKO_PHOTOS = {
  },
  "k-setouchi-14": {
   "src": "assets/photos/kanko-k-setouchi-14.jpg",
-  "orig": "https://libertyocean.ocnk.me/data/ocnk.me/libertyocean/image/high.quality/20220714_d79b51.jpg",
-  "page": "https://libertyocean.ocnk.me/",
+  "orig": "https://libertyocean.ocnk.me/data/ocnk.me/libertyocean/image/20140924_0146e3.JPG",
+  "page": "https://libertyocean.ocnk.me/photo?page=4",
   "credit": "リバティーオーシャン 公式サイト",
   "via": "公式サイト"
  },
@@ -315,8 +315,8 @@ window.KANKO_PHOTOS = {
  },
  "k-naze-4": {
   "src": "assets/photos/kanko-k-naze-4.jpg",
-  "orig": "https://kizunaguideservice.vercel.app/images/hero/main.jpg",
-  "page": "https://kizunaguideservice.vercel.app/",
+  "orig": "https://kizunaguideservice.vercel.app/images/sup/main.jpg",
+  "page": "https://kizunaguideservice.vercel.app/tours",
   "credit": "絆ガイドサービス 公式サイト",
   "via": "公式サイト"
  },

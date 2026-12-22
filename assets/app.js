@@ -85,7 +85,7 @@
     eat: { label: '食べる', noun: 'お店', ic: 'food', sorts: ['area', 'distance'], def: 'area', files: ['eat-data.js', 'eat-photos.js'] },
     kanko: { label: '観光', noun: '観光スポット・体験', ic: 'flag', sorts: ['area', 'distance'], def: 'area', files: ['kanko-data.js', 'kanko-photos.js'] },
     sake: { label: '酒蔵', noun: '酒蔵', ic: 'sake', sorts: ['area', 'distance'], def: 'area', files: ['sake-data.js', 'sake-photos.js'] },
-    car: { label: 'レンタカー', noun: 'レンタカーのお店', ic: 'car', sorts: ['airport', 'area', 'distance'], def: 'airport', files: ['car-data.js'] }
+    car: { label: 'レンタカー', noun: 'レンタカーのお店', ic: 'car', sorts: ['airport', 'area', 'distance'], def: 'airport', files: ['car-data.js', 'car-photos.js'] }
   };
   var CAT_KEYS = ['stay', 'eat', 'kanko', 'sake', 'car'];
   var SORT_SHORT = { price: '安い順', area: 'エリア順', distance: '近い順', airport: '空港に近い順' };

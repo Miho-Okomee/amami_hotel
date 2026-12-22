@@ -73,13 +73,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.bigmarine.co.jp/",
   "credit": "ホテルビッグマリン奄美 公式サイト"
  },
- "naze-17": {
-  "src": "assets/photos/naze-17.jpg",
-  "orig": "https://www.clipit.jp/imgrep/17091/j1.jpg",
-  "page": "https://www.clipit.jp/kagoshima/15055/",
-  "credit": "旅行情報サイト clipit",
-  "via": "clipit"
- },
  "naze-19": {
   "src": "assets/photos/naze-19.jpg",
   "orig": "https://static.wixstatic.com/media/935076_dc70346cea6c4bffa3a7c25649cfa678~mv2_d_4608_3456_s_4_2.jpg/v1/fill/w_960,h_720,al_c,q_85/935076_dc70346cea6c4bffa3a7c25649cfa678~mv2_d_4608_3456_s_4_2.jpg",
@@ -88,9 +81,10 @@ window.STAY_PHOTOS = {
  },
  "naze-20": {
   "src": "assets/photos/naze-20.jpg",
-  "orig": "https://amami-lucky-life.com/wp-content/uploads/tcd-w/top103.jpg",
-  "page": "https://amami-lucky-life.com/",
-  "credit": "奄美ラッキーライフ 公式サイト"
+  "orig": "https://amami-lucky-life.com/wp-content/uploads/2019/02/002-1.jpg",
+  "page": "https://amami-lucky-life.com/%e6%96%bd%e8%a8%ad%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/",
+  "credit": "奄美ラッキーライフ 公式サイト",
+  "via": "公式サイト"
  },
  "naze-21": {
   "src": "assets/photos/naze-21.jpg",
@@ -136,9 +130,10 @@ window.STAY_PHOTOS = {
  },
  "naze-31": {
   "src": "assets/photos/naze-31.jpg",
-  "orig": "https://millionpointz.com/wp-content/uploads/2024/03/3B1165E8-7C33-438A-A249-07DD03F85812-e1711374643960.jpg",
-  "page": "https://millionpointz.com/",
-  "credit": "million pointz 公式サイト"
+  "orig": "https://millionpointz.com/wp-content/uploads/2019/05/photo.jpg",
+  "page": "https://millionpointz.com/%e5%ae%a2%e5%ae%a4%e5%95%86%e4%bc%9a/",
+  "credit": "million pointz 公式サイト",
+  "via": "公式サイト"
  },
  "naze-32": {
   "src": "assets/photos/naze-32.jpg",
@@ -259,9 +254,10 @@ window.STAY_PHOTOS = {
  },
  "kasari-4": {
   "src": "assets/photos/kasari-4.jpg",
-  "orig": "https://amamibird.com/wp-content/themes/tpwp_home3_skyblue/images/1.jpg",
-  "page": "https://amamibird.com/",
-  "credit": "あーりーばーど 公式サイト"
+  "orig": "https://amamibird.com/wp-content/uploads/2019/09/00.jpg",
+  "page": "https://amamibird.com/%e3%81%82%e3%83%bc%e3%82%8a%e3%83%bc%e3%81%b0%e3%83%bc%e3%81%a9/",
+  "credit": "あーりーばーど 公式サイト",
+  "via": "公式サイト"
  },
  "kasari-5": {
   "src": "assets/photos/kasari-5.jpg",
@@ -379,15 +375,17 @@ window.STAY_PHOTOS = {
  },
  "kasari-33": {
   "src": "assets/photos/kasari-33.jpg",
-  "orig": "https://static.wixstatic.com/media/b14abb_09124bad160443739a065b395d44d8c3~mv2_d_3840_2160_s_2.jpg/v1/fill/w_1366,h_900,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b14abb_09124bad160443739a065b395d44d8c3~mv2_d_3840_2160_s_2.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_45f406800bd04bac9de63f6cc39f70e0~mv2.jpg",
   "page": "https://www.salasa-amami.com/",
-  "credit": "ダイブステーション・サラサ 公式サイト"
+  "credit": "ダイブステーション・サラサ 公式サイト",
+  "via": "公式サイト"
  },
  "kasari-35": {
   "src": "assets/photos/kasari-35.jpg",
-  "orig": "https://www.hikarudivers.com/_src/201077/b14_007_service3.webp?v=1796208847068",
-  "page": "http://www.hikarudivers.com/",
-  "credit": "ひかるダイバーズ 公式サイト"
+  "orig": "https://www.hikarudivers.com/_src/201067/223a6880.jpg",
+  "page": "https://www.hikarudivers.com/guesthouse.html",
+  "credit": "ひかるダイバーズ 公式サイト",
+  "via": "公式サイト"
  },
  "kasari-37": {
   "src": "assets/photos/kasari-37.jpg",
@@ -411,9 +409,10 @@ window.STAY_PHOTOS = {
  },
  "kasari-40": {
   "src": "assets/photos/kasari-40.jpg",
-  "orig": "https://sora.minamijidousya.com/site/wp-content/uploads/2018/01/main.jpg",
-  "page": "https://sora.minamijidousya.com/",
-  "credit": "貸別荘蒼空（そら） 公式サイト"
+  "orig": "https://sora.minamijidousya.com/site/wp-content/uploads/2017/12/about_03.jpg",
+  "page": "https://sora.minamijidousya.com/about/",
+  "credit": "貸別荘蒼空（そら） 公式サイト",
+  "via": "公式サイト"
  },
  "kasari-41": {
   "src": "assets/photos/kasari-41.jpg",
@@ -454,9 +453,10 @@ window.STAY_PHOTOS = {
  },
  "kasari-47": {
   "src": "assets/photos/kasari-47.jpg",
-  "orig": "https://static.wixstatic.com/media/8c5106_fff354ec30e444c6825091d33dbd2b0b.jpg/v1/fit/w_2500,h_1330,al_c/8c5106_fff354ec30e444c6825091d33dbd2b0b.jpg",
+  "orig": "https://static.wixstatic.com/media/8c5106_d9937b80a8944b2a9f368b0c576b8a10.jpg",
   "page": "https://jitsushiozaki2357.wixsite.com/shiozaki-so",
-  "credit": "民宿 塩崎荘 公式サイト"
+  "credit": "民宿 塩崎荘 公式サイト",
+  "via": "公式サイト"
  },
  "kasari-48": {
   "src": "assets/photos/kasari-48.jpg",
@@ -466,9 +466,10 @@ window.STAY_PHOTOS = {
  },
  "kasari-51": {
   "src": "assets/photos/kasari-51.jpg",
-  "orig": "https://amami-fc.com/wp-content/uploads/2022/02/img-2085.webp",
+  "orig": "https://amami-fc.com/wp-content/uploads/2023/02/amamifc-5.webp",
   "page": "https://amami-fc.com/",
-  "credit": "奄美つり倶楽部 公式サイト"
+  "credit": "奄美つり倶楽部 公式サイト",
+  "via": "公式サイト"
  },
  "kasari-52": {
   "src": "assets/photos/kasari-52.jpg",
@@ -571,9 +572,10 @@ window.STAY_PHOTOS = {
  },
  "tatsugo-11": {
   "src": "assets/photos/tatsugo-11.jpg",
-  "orig": "https://thebeachamami.jp/wp-content/themes/the_beach_amami/assets/images/accomodation/gallery_01/05.webp",
+  "orig": "https://thebeachamami.jp/wp-content/themes/the_beach_amami/assets/images/accomodation/gallery_01/02.webp",
   "page": "https://thebeachamami.jp/accomodation/",
-  "credit": "The Beach AMAMI 公式サイト"
+  "credit": "The Beach AMAMI（株式会社アマプラヤ） 公式サイト",
+  "via": "公式サイト"
  },
  "tatsugo-12": {
   "src": "assets/photos/tatsugo-12.jpg",
@@ -639,9 +641,10 @@ window.STAY_PHOTOS = {
  },
  "tatsugo-23": {
   "src": "assets/photos/tatsugo-23.jpg",
-  "orig": "https://static.wixstatic.com/media/051dbd_99582da9d42d40c6bf4b3a4ea9381613~mv2.jpg/v1/fill/w_588,h_355,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_7760.jpg",
+  "orig": "https://static.wixstatic.com/media/051dbd_ac4426e90f7148c28b87f1d243f605ff~mv2.jpg",
   "page": "https://www.yuinoie.com/",
-  "credit": "癒しの宿 ティダ 結の家 公式サイト"
+  "credit": "民宿 結の家 公式サイト",
+  "via": "公式サイト"
  },
  "tatsugo-26": {
   "src": "assets/photos/tatsugo-26.jpg",
@@ -797,9 +800,10 @@ window.STAY_PHOTOS = {
  },
  "setouchi-1": {
   "src": "assets/photos/setouchi-1.jpg",
-  "orig": "https://shouwasou.com/wp-content/uploads/2021/04/ataraseaser.jpg",
-  "page": "https://shouwasou.com/",
-  "credit": "昭和荘 公式サイト"
+  "orig": "https://shouwasou.com/wp-content/uploads/2024/10/20240423_1331342-scaled.jpg",
+  "page": "https://shouwasou.com/syukuhakuannaiokunai/",
+  "credit": "昭和荘 公式サイト",
+  "via": "公式サイト"
  },
  "setouchi-7": {
   "src": "assets/photos/setouchi-7.jpg",
@@ -809,15 +813,17 @@ window.STAY_PHOTOS = {
  },
  "setouchi-10": {
   "src": "assets/photos/setouchi-10.jpg",
-  "orig": "https://withdio-amami.com/wp-content/uploads/2025/06/image-5-768x1024.png",
-  "page": "https://withdio-amami.com/",
-  "credit": "素泊まり＆海遊びwithDiO 公式サイト"
+  "orig": "https://withdio-amami.com/wp-content/uploads/2025/06/7-3-scaled-1.jpg",
+  "page": "https://withdio-amami.com/accommodation/",
+  "credit": "素泊まり＆海遊び with DiO 公式サイト",
+  "via": "公式サイト"
  },
  "setouchi-11": {
   "src": "assets/photos/setouchi-11.jpg",
-  "orig": "https://amami-setouti.com/tominotuyu/wp-content/uploads/tcd-w/%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%EF%BC%91.jpg",
-  "page": "https://www.xn--u9j231h6v1c.com/",
-  "credit": "ゲストハウス 冨の露 公式サイト"
+  "orig": "https://www.xn--u9j231h6v1c.com/wp-content/uploads/2019/05/DSCN2123.jpg",
+  "page": "https://www.xn--u9j231h6v1c.com/%e3%83%88%e3%83%83%e3%83%97%e3%83%9a%e3%83%bc%e3%82%b8/%e5%ae%bf%e6%b3%8a/",
+  "credit": "ゲストハウス 冨の露 公式サイト",
+  "via": "公式サイト"
  },
  "setouchi-17": {
   "src": "assets/photos/setouchi-17.jpg",
@@ -860,9 +866,10 @@ window.STAY_PHOTOS = {
  },
  "setouchi-28": {
   "src": "assets/photos/setouchi-28.jpg",
-  "orig": "https://zerogravity.jp/img/snokeling.jpg",
+  "orig": "https://zerogravity.jp/img/top2.jpg",
   "page": "https://zerogravity.jp/",
-  "credit": "ゼログラヴィティ清水ヴィラ（車いす専用） 公式サイト"
+  "credit": "ゼログラヴィティ（一般社団法人Zerogravity） 公式サイト",
+  "via": "公式サイト"
  },
  "setouchi-30": {
   "src": "assets/photos/setouchi-30.jpg",
@@ -966,15 +973,17 @@ window.STAY_PHOTOS = {
  },
  "setouchi-48": {
   "src": "assets/photos/setouchi-48.jpg",
-  "orig": "https://static.wixstatic.com/media/c72a17_645cbb6867c14e3eb48555be03ada8d0~mv2.jpg/v1/fill/w_2500,h_1694,al_c/c72a17_645cbb6867c14e3eb48555be03ada8d0~mv2.jpg",
-  "page": "https://minpakushione.wixsite.com/shione",
-  "credit": "民泊 汐音 公式サイト"
+  "orig": "https://static.wixstatic.com/media/c72a17_f027cd52495949bbb2403e7ac0121382~mv2.jpg",
+  "page": "https://minpakushione.wixsite.com/shione/rooms-rates-1",
+  "credit": "民泊 汐音 公式サイト",
+  "via": "公式サイト"
  },
  "setouchi-49": {
   "src": "assets/photos/setouchi-49.jpg",
-  "orig": "https://nishikomigate.com/assets/images/kv02.jpg",
+  "orig": "https://nishikomigate.com/assets/images/about02.jpg",
   "page": "https://nishikomigate.com/",
-  "credit": "西古見GATE 公式サイト"
+  "credit": "西古見GATE 公式サイト",
+  "via": "公式サイト"
  },
  "setouchi-50": {
   "src": "assets/photos/setouchi-50.jpg",
@@ -997,9 +1006,10 @@ window.STAY_PHOTOS = {
  },
  "setouchi-54": {
   "src": "assets/photos/setouchi-54.jpg",
-  "orig": "https://koniyado.com/wp-content/uploads/2023/04/22151864_m.jpg",
-  "page": "https://koniyado.com/",
-  "credit": "古仁宿 KONIYADO 公式サイト"
+  "orig": "https://koniyado.com/wp-content/uploads/2023/08/S__1155347.jpg",
+  "page": "https://koniyado.com/rooms/",
+  "credit": "古仁宿 KONIYADO 公式サイト",
+  "via": "公式サイト"
  },
  "rito-2": {
   "src": "assets/photos/rito-2.jpg",
@@ -1009,9 +1019,10 @@ window.STAY_PHOTOS = {
  },
  "rito-7": {
   "src": "assets/photos/rito-7.jpg",
-  "orig": "https://kakeroma-hirara.chips.jp/2026/wp-content/uploads/2017/05/kanban1.jpg",
-  "page": "https://kakeromanoyadohirara.com/",
-  "credit": "加計呂麻の宿ひらら 公式サイト"
+  "orig": "https://kakeromanoyadohirara.com/wp-content/uploads/2017/03/hirara1.jpg",
+  "page": "https://kakeromanoyadohirara.com/accommodation-information",
+  "credit": "加計呂麻の宿ひらら 公式サイト",
+  "via": "公式サイト"
  },
  "rito-8": {
   "src": "assets/photos/rito-8.jpg",
@@ -1034,9 +1045,10 @@ window.STAY_PHOTOS = {
  },
  "rito-14": {
   "src": "assets/photos/rito-14.jpg",
-  "orig": "https://www.marine-village.com/fb.jpg",
-  "page": "http://www.marine-village.com/",
-  "credit": "レンタルハウスマリンビレッジ 公式サイト"
+  "orig": "https://www.marine-village.com/images/house.jpg?date=201805",
+  "page": "https://www.marine-village.com/",
+  "credit": "レンタルハウスマリンビレッジ 公式サイト",
+  "via": "公式サイト"
  },
  "rito-15": {
   "src": "assets/photos/rito-15.jpg",
@@ -1059,21 +1071,24 @@ window.STAY_PHOTOS = {
  },
  "rito-20": {
   "src": "assets/photos/rito-20.jpg",
-  "orig": "https://wvhkakeroma.com/cms/wp-content/uploads/2021/12/guestroom-slide5-scaled.jpg",
-  "page": "https://wvhkakeroma.com/",
-  "credit": "ウッドヴィルハウス加計呂麻島 公式サイト"
+  "orig": "https://wvhkakeroma.com/cms/wp-content/uploads/2021/12/guestroom-pic01-scaled.jpg",
+  "page": "https://wvhkakeroma.com/guestroom/",
+  "credit": "ウッドヴィルハウス加計呂麻島 公式サイト",
+  "via": "公式サイト"
  },
  "rito-21": {
   "src": "assets/photos/rito-21.jpg",
-  "orig": "https://nannryu-tatigami.com/images/top4.jpg",
-  "page": "https://nannryu-tatigami.com/",
-  "credit": "民宿「南龍」 公式サイト"
+  "orig": "https://nannryu-tatigami.com/images/r2.jpg",
+  "page": "https://nannryu-tatigami.com/stay",
+  "credit": "民宿「南龍」 公式サイト",
+  "via": "公式サイト"
  },
  "rito-23": {
   "src": "assets/photos/rito-23.jpg",
-  "orig": "https://den-paku.com/wp-content/uploads/2023/11/004-scaled.jpg",
+  "orig": "https://den-paku.com/wp-content/uploads/2023/11/★G86A7037.jpg",
   "page": "https://den-paku.com/portfolio-item/kominka_shodon",
-  "credit": "伝泊・リリーの家 公式サイト"
+  "credit": "伝泊 公式サイト（【公式】伝泊ブランドサイト）",
+  "via": "公式サイト"
  },
  "rito-24": {
   "src": "assets/photos/rito-24.jpg",
@@ -1095,9 +1110,10 @@ window.STAY_PHOTOS = {
  },
  "rito-27": {
   "src": "assets/photos/rito-27.jpg",
-  "orig": "https://rikikakeroma.net/wp-content/uploads/2026/05/top-mv-202605-01-1536x720.webp",
-  "page": "https://rikikakeroma.net/",
-  "credit": "ペンションRIKI 公式サイト"
+  "orig": "https://rikikakeroma.net/wp-content/uploads/2023/03/stay-mv02.jpg",
+  "page": "https://rikikakeroma.net/pension/",
+  "credit": "加計呂麻島ダイビング＆ペンションRIKI 公式サイト",
+  "via": "公式サイト"
  },
  "rito-28": {
   "src": "assets/photos/rito-28.jpg",
