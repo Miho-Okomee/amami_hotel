@@ -113,7 +113,7 @@
         sub: '<p class="rc-sub">' + (gl(f) ? '<span class="rc-tag">' + esc(GENRE_SHORT[f.genre] || gl(f)) + '</span>' : '') +
           '<span class="rc-hours">' + icon('clock') + '<span>' + (f.hours ? esc(clip(f.hours, 34)) : '営業時間はお店へ') +
           (f.holiday ? '<span class="rc-hol">（定休：' + esc(clip(f.holiday, 12)) + '）</span>' : '') + '</span></span></p>',
-        photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
+        photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より', fit: p.fit === 'contain', bg: /^#[0-9a-f]{6}$/i.test(p.bg || '') ? p.bg : '#fff' } : null,
         meal: f.meal || null,
         // ［ランチ］［夜ご飯］を選んでいるときのカードの文字：選んだ時間帯を太く、もう一方と定休日は下に小さく
         subMeal: function (mode) {
@@ -133,7 +133,7 @@
     });
     if (FAV) FAV.register('eat', function (id) {
       var f = E.facilities.filter(function (x) { return x.id === id; })[0], p = f && okPhoto(P[f.id]);
-      return f && { name: f.name, sub: [gl(f), EAT_TAB[f.area]].filter(Boolean).join('・'), img: p ? p.src : '', href: 'eat.html#/eat/' + f.id };
+      return f && { name: f.name, sub: [gl(f), EAT_TAB[f.area]].filter(Boolean).join('・'), img: p ? p.src : '', fit: !!(p && p.fit === 'contain'), href: 'eat.html#/eat/' + f.id };
     });
     return items;
   }

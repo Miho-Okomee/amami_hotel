@@ -825,5 +825,30 @@ window.EAT_PHOTOS = {
   "page": "https://www.shubell.net/",
   "credit": "洋菓子の店 シューベル 公式サイト",
   "via": "公式サイト"
+ },
+ "tatsugo-34": {
+  "src": "assets/photos/eat-tatsugo-34.jpg",
+  "orig": "https://cdn.goope.jp/203070/230710152327x5ry_l.jpg",
+  "page": "https://r.goope.jp/amamipada/",
+  "credit": "キッチンハウス PADA 公式サイト（グーペ）",
+  "via": "公式サイト",
+  "fit": "contain",
+  "note": "お店のロゴ"
+ },
+ "tatsugo-40": {
+  "src": "assets/photos/eat-tatsugo-40.jpg",
+  "orig": "https://cdn.goope.jp/192290/220808164515-62f0bf0b27dce_l.jpg",
+  "page": "https://r.goope.jp/kesarannpasarann/menu",
+  "credit": "おにぎりかふぇ けさらんぱさらん 公式サイト（グーペ）",
+  "via": "公式サイト"
+ },
+ "yamato-6": {
+  "src": "assets/photos/eat-yamato-6.jpg",
+  "orig": "http://www.amamiforest.com/img/top01.png",
+  "page": "http://www.amamiforest.com/",
+  "credit": "奄美フォレストポリス 公式サイト",
+  "via": "公式サイト",
+  "fit": "contain",
+  "note": "茶屋のある公園「奄美フォレストポリス」の案内画像（茶屋そのものの写真ではありません）"
  }
 };
