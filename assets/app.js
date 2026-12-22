@@ -150,6 +150,8 @@
   var PAGE = 30;
   var PAGER_TEXT = { nav: 'ページ', prev: '前へ', next: '次へ', pageOf: '{n}ページ目', range: '{total}件中 {from}〜{to}件目を表示しています', all: '{total}件すべてを表示しています' };
   function ptx(k, v) { return PAGER_TEXT[k].replace(/\{(\w+)\}/g, function (m, n) { return v[n]; }); }
+  // ［酒蔵］タブの一覧の下：ほかの島の蔵の案内へ
+  var SAKE_ISLES_TEXT = 'ほかの島の蔵と代表銘柄（喜界島・徳之島・沖永良部島・与論島）';
   var page = 1, lastList = [];
   function resetShown() { page = 1; }
   var view = null;
@@ -328,7 +330,8 @@
         }).join('') + '</p>' : '<p>エリアや絞り込み、キーワードを変えてお試しください。</p>') + '</div>';
     } else {
       html = '<div class="r-list" id="r-list">' + list.slice((page - 1) * PAGE, page * PAGE).map(function (it) { return card(it, distOf(it), { meal: mealMode() }); }).join('') + '</div>' +
-        '<nav class="pager" id="pager" aria-label="' + PAGER_TEXT.nav + '"></nav>';
+        '<nav class="pager" id="pager" aria-label="' + PAGER_TEXT.nav + '"></nav>' +
+        (cat === 'sake' ? '<p class="sx-go"><a class="sx-go-btn" href="sake.html#/islands">' + icon('sake') + '<span>' + SAKE_ISLES_TEXT + '</span>' + icon('right', 'icon sx-go-r') + '</a></p>' : '');
     }
     $('results').innerHTML = html;
     renderPager();
