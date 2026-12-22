@@ -13,7 +13,7 @@
   var BY_ID = new Map(FAC.map(function (f) { return [f.id, f]; }));
 
   var TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '加計呂麻島' };
-  var LINK_LABEL = { official: '公式サイト', instagram: 'Instagram', facebook: 'Facebook', sw: '奄美せとうち観光協会 紹介ページ', ym: 'まるごと大和村 紹介ページ',
+  var LINK_LABEL = { official: '公式サイト', instagram: 'Instagram', facebook: 'Facebook', x: 'X（旧Twitter）', sw: '奄美せとうち観光協会 紹介ページ', ym: 'まるごと大和村 紹介ページ',
     kk: 'かごしまの旅 紹介ページ', michi: '九州の道の駅 紹介ページ',
     tabelog: '食べログ 掲載ページ', hotpepper: 'ホットペッパーグルメ 掲載ページ', retty: 'Retty 掲載ページ', gnavi: 'ぐるなび 掲載ページ',
     wagyu: '鹿児島県 和牛日本一鹿児島応援店 紹介ページ', nazemachi: '奄美なぜまち商店街 店舗ページ', blog: '公式ブログ',

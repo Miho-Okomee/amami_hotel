@@ -1117,10 +1117,10 @@ window.STAY_PHOTOS = {
  },
  "rito-28": {
   "src": "assets/photos/rito-28.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/44861/origin/f568f98708280e88bd14547d6250094bde86ddc9.47.1.26.2.jpg?fit=inside%7C800:600",
-  "page": "https://travel.rakuten.co.jp/HOTEL/44861/44861.html",
-  "credit": "楽天トラベル",
-  "via": "楽天トラベル"
+  "orig": "https://marinebluekakeroma.com/images/store.jpg",
+  "page": "https://marinebluekakeroma.com/about.html",
+  "credit": "マリンブルーカケロマ 公式サイト",
+  "via": "公式サイト"
  },
  "rito-31": {
   "src": "assets/photos/rito-31.jpg",
@@ -1137,10 +1137,10 @@ window.STAY_PHOTOS = {
  },
  "naze-58": {
   "src": "assets/photos/naze-58.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/165605/origin/0d1ceda0f73db1030b9fe0fe2fe6f97a68d8d951.47.9.26.3.jpg",
-  "page": "https://travel.rakuten.co.jp/HOTEL/165605/165605.html",
-  "credit": "楽天トラベル",
-  "via": "楽天トラベル"
+  "orig": "https://static.wixstatic.com/media/b67d00_50cb3d057d084d76a4661e9ef008bae5~mv2_d_4032_3024_s_4_2.jpg",
+  "page": "https://www.goldenmilehostel.com/facilities",
+  "credit": "GOLDEN MILE HOSTEL 公式サイト（撮影：zum_photograph）",
+  "via": "公式サイト"
  },
  "naze-59": {
   "src": "assets/photos/naze-59.jpg",
