@@ -1854,7 +1854,8 @@ window.EAT_DATA = {
    "asOf": "2026年3月",
    "lat": 28.430063,
    "lng": 129.70314,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "noEmbed": true
   },
   {
    "id": "kasari-9",

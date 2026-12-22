@@ -55,6 +55,7 @@
   };
   function snsOf(f) {
     var u = f.url || '', m;
+    if (f.noEmbed) return null; // 運営会社が転載を断っているお店などは埋め込まない（Mihoさん確認済み）
     if ((m = /^https:\/\/(?:www\.)?instagram\.com\/([A-Za-z0-9._]{1,30})\/?$/.exec(u))) return { kind: 'ig', handle: m[1], url: 'https://www.instagram.com/' + m[1] + '/' };
     if ((m = /^https:\/\/(?:www\.)?facebook\.com\/([A-Za-z0-9.\-]{1,80})\/?$/.exec(u))) return { kind: 'fb', url: 'https://www.facebook.com/' + m[1] + '/' };
     return null;
