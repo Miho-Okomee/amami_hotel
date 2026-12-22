@@ -336,7 +336,8 @@ window.EAT_DATA = {
    "asOf": null,
    "lat": 28.378939,
    "lng": 129.494629,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "sns": "https://www.instagram.com/cheesecake_nico/"
   },
   {
    "id": "naze-8",
@@ -1102,12 +1103,12 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "ステーキ",
-   "url": "https://www.pref.kagoshima.jp/ag07/ouen/576.html",
-   "linkType": "wagyu",
+   "url": "https://www.instagram.com/nikumarutei/",
+   "linkType": "instagram",
    "src": [
     "wagyu"
    ],
-   "srcPage": null,
+   "srcPage": "https://www.pref.kagoshima.jp/ag07/ouen/576.html",
    "asOf": "2026年12月",
    "lat": 28.379795,
    "lng": 129.493973,
@@ -1825,7 +1826,8 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.463863,
    "lng": 129.677979,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.instagram.com/gyosyou_amami/"
   },
   {
    "id": "kasari-8",
@@ -2313,7 +2315,8 @@ window.EAT_DATA = {
    "asOf": null,
    "lat": 28.412792,
    "lng": 129.629883,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.instagram.com/lafonteamami/"
   },
   {
    "id": "tatsugo-12",
@@ -2617,7 +2620,8 @@ window.EAT_DATA = {
    "asOf": null,
    "lat": 28.331684,
    "lng": 129.394623,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.instagram.com/amamirabbitmuseum_quruguru/"
   },
   {
    "id": "uken-1",
@@ -2885,7 +2889,8 @@ window.EAT_DATA = {
    "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.instagram.com/setouchigyokyo__kairiki/"
   },
   {
    "id": "setouchi-9",
@@ -3566,8 +3571,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "創作料理 島野菜 海鮮 地酒",
-   "url": "https://www.hotpepper.jp/strJ003473153/",
-   "linkType": "hotpepper",
+   "url": "https://issagore.jp/",
+   "linkType": "official",
    "src": [
     "ninsho"
    ],
@@ -3579,7 +3584,8 @@ window.EAT_DATA = {
    },
    "lat": 28.379795,
    "lng": 129.493973,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "sns": "https://www.instagram.com/issagore_amami/"
   },
   {
    "id": "naze-50",
@@ -3910,7 +3916,8 @@ window.EAT_DATA = {
    },
    "lat": 28.380226,
    "lng": 129.492889,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "sns": "https://www.instagram.com/tida_paraiso/"
   },
   {
    "id": "naze-60",
@@ -4328,8 +4335,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "郷土料理 島豚しゃぶしゃぶ 炉端 黒糖焼酎",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016987/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/kyoudorobata_mizuki/",
+   "linkType": "instagram",
    "src": [
     "web"
    ],
@@ -4895,8 +4902,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": "あさの",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017579/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/yakitori_asano_/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -5101,8 +5108,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018645/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/tokonathukurabu_amami/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -5632,8 +5639,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": "アリソン",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013157/",
-   "linkType": "tabelog",
+   "url": "https://www.facebook.com/100057141624390/",
+   "linkType": "facebook",
    "src": [
     "tabelog"
    ],
@@ -6246,8 +6253,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46001359/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/manekiya2000/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -6538,8 +6545,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "スマイルフィッシュ",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017327/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/smile_fish_amami/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -8162,8 +8169,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012828/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/29hidezou/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -8262,8 +8269,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013566/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/yumetemaricafe/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -8556,8 +8563,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018627/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/sumiyaki9434amami/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -8688,8 +8695,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016042/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/harutokei_amami/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -8754,8 +8761,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "想作キッチン 檸檬",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018636/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/sousakukitchen_lemon/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -9965,7 +9972,8 @@ window.EAT_DATA = {
    },
    "lat": 28.379654,
    "lng": 129.497299,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "sns": "https://www.instagram.com/coffeekonnichiwa/"
   },
   {
    "id": "kasari-37",
@@ -10416,8 +10424,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006558/",
-   "linkType": "tabelog",
+   "url": "http://www.westcourt.co.jp/",
+   "linkType": "hotel",
    "src": [
     "tabelog"
    ],
@@ -10583,8 +10591,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014888/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/kouwan_syokudou/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -11057,7 +11065,8 @@ window.EAT_DATA = {
    },
    "lat": 28.421741,
    "lng": 129.693466,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.instagram.com/isson_amamipark/"
   },
   {
    "id": "naze-286",
@@ -11110,8 +11119,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014911/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/hokuto_pan/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -11329,8 +11338,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015886/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/257coffee/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -11526,8 +11535,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017476/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/1616pico_amami/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -11585,8 +11594,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": "８カフェ",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017660/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/iris.and.8/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -11766,8 +11775,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46010549/",
-   "linkType": "tabelog",
+   "url": "http://blog.livedoor.jp/mucyo200641/",
+   "linkType": "blog",
    "src": [
     "tabelog"
    ],
@@ -11922,8 +11931,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "antyna AMAMI",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017318/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/antynaamami/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -11955,8 +11964,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018555/",
-   "linkType": "tabelog",
+   "url": "https://sankansya.com/office/mukumuku/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -11968,7 +11977,8 @@ window.EAT_DATA = {
    },
    "lat": 28.39736,
    "lng": 129.472855,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "sns": "https://www.instagram.com/mukumuku.sankansya/"
   },
   {
    "id": "naze-316",
@@ -12117,8 +12127,8 @@ window.EAT_DATA = {
    "holiday": "日曜、祝日",
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016078/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/ldc_ananas/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -12737,8 +12747,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013905/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/terumanicoffee/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -13056,8 +13066,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018108/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/durgadining/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -13161,7 +13171,8 @@ window.EAT_DATA = {
    },
    "lat": 28.404531,
    "lng": 129.612625,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "sns": "https://www.instagram.com/nesari_chocolate/"
   },
   {
    "id": "tatsugo-15",
@@ -13381,8 +13392,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007363/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/muginomi__amami/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -13527,7 +13538,8 @@ window.EAT_DATA = {
    },
    "lat": 28.384666,
    "lng": 129.573242,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.instagram.com/mizumakokutou/"
   },
   {
    "id": "tatsugo-26",
@@ -13659,7 +13671,8 @@ window.EAT_DATA = {
    },
    "lat": 28.384666,
    "lng": 129.573242,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.facebook.com/kokkoyaminamikun/"
   },
   {
    "id": "tatsugo-30",
@@ -14339,7 +14352,8 @@ window.EAT_DATA = {
    },
    "lat": 28.408747,
    "lng": 129.586792,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.facebook.com/donebakeryamami/"
   },
   {
    "id": "tatsugo-53",
@@ -14392,8 +14406,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014742/",
-   "linkType": "tabelog",
+   "url": "https://www.facebook.com/100070087077023/",
+   "linkType": "facebook",
    "src": [
     "tabelog"
    ],
@@ -14472,7 +14486,8 @@ window.EAT_DATA = {
    },
    "lat": 28.338531,
    "lng": 129.355026,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.instagram.com/amami_mahorobakan/"
   },
   {
    "id": "uken-2",

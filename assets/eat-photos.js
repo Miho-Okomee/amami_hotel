@@ -901,5 +901,54 @@ window.EAT_PHOTOS = {
   "page": "https://souzai-aikawa.com/packed-lunch/",
   "credit": "惣菜あいかわ 公式サイト",
   "via": "公式サイト"
+ },
+ "naze-18": {
+  "src": "assets/photos/eat-naze-18.jpg",
+  "orig": "http://www.torishin.co.jp/item/enkai3.jpg",
+  "page": "http://www.torishin.co.jp/menu.htm",
+  "credit": "奄美鶏飯と島料理の鳥しん 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-23": {
+  "src": "assets/photos/eat-naze-23.jpg",
+  "orig": "https://www.joyfull.co.jp/menu/250/image",
+  "page": "https://www.joyfull.co.jp/menu?category=17",
+  "credit": "ジョイフル 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-24": {
+  "src": "assets/photos/eat-naze-24.jpg",
+  "orig": "https://www.joyfull.co.jp/menu/340/image",
+  "page": "https://www.joyfull.co.jp/menu?category=17",
+  "credit": "ジョイフル 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-11": {
+  "src": "assets/photos/eat-tatsugo-11.jpg",
+  "orig": "https://lafonte-amami.com/wp-content/uploads/2019/06/passion_and_tomato.jpg",
+  "page": "https://lafonte-amami.com/",
+  "credit": "La Fonte 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-49": {
+  "src": "assets/photos/eat-naze-49.jpg",
+  "orig": "https://issagore.jp/images/upload-1794285452691-1.webp",
+  "page": "https://issagore.jp/",
+  "credit": "島の伊酒屋 いっさごれ 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-307": {
+  "src": "assets/photos/eat-naze-307.jpg",
+  "orig": "https://livedoor.blogimg.jp/mucyo200641/imgs/4/f/4f90b521.jpg",
+  "page": "http://blog.livedoor.jp/mucyo200641/",
+  "credit": "MISHOLAN BAR susuMUCHO 公式ブログ",
+  "via": "公式ブログ"
+ },
+ "naze-315": {
+  "src": "assets/photos/eat-naze-315.jpg",
+  "orig": "https://sankansya.com/wp-content/uploads/2021/04/lunchbox2021.jpg",
+  "page": "https://sankansya.com/office/mukumuku/",
+  "credit": "社会福祉法人 三環舎（夢来夢来）公式サイト",
+  "via": "公式サイト"
  }
 };

@@ -663,10 +663,21 @@ window.STAY_DATA = {
    "addrNote": null,
    "price": "¥4,000〜",
    "priceValue": 4000,
-   "tel": "0997-53-2417",
+   "tel": "080-2721-5332",
    "lat": 28.397011,
    "lng": 129.482712,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://amami-guest-house.com/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad310750/"
+    }
+   ],
+   "asOf": "2026年12月"
   },
   {
    "id": "naze-43",
@@ -2125,10 +2136,21 @@ window.STAY_DATA = {
    "addrNote": null,
    "price": "¥7,000〜",
    "priceValue": 7000,
-   "tel": "0997-62-5422",
+   "tel": "080-8080-2290",
    "lat": 28.413851,
    "lng": 129.632736,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://satonoya-amami.com/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad366098/"
+    }
+   ],
+   "asOf": "2026年12月"
   },
   {
    "id": "tatsugo-28",
@@ -5632,7 +5654,7 @@ window.STAY_DATA = {
    "addrNote": null,
    "price": "¥11,900〜",
    "priceValue": 11900,
-   "tel": "090-1191-5948",
+   "tel": "070-9068-6824",
    "lat": 28.512499,
    "lng": 129.674576,
    "geoLevel": "village",
@@ -5640,6 +5662,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://sunnyshore-amami.com/"
+    },
     {
      "name": "じゃらんnet",
      "url": "https://www.jalan.net/yad377962/"
@@ -5664,7 +5690,7 @@ window.STAY_DATA = {
    "addrNote": null,
    "price": null,
    "priceValue": null,
-   "tel": "090-9566-6580",
+   "tel": "080-9838-1691",
    "lat": 28.439337,
    "lng": 129.656418,
    "geoLevel": "village",
@@ -5672,6 +5698,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://amaharashi-amami.com/"
+    },
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
      "url": "https://amamicity-shukuhakuwari.jp/stay/"
@@ -5732,7 +5762,7 @@ window.STAY_DATA = {
    "addrNote": null,
    "price": null,
    "priceValue": null,
-   "tel": "090-1108-2028",
+   "tel": "050-5444-6620",
    "lat": 28.444433,
    "lng": 129.673874,
    "geoLevel": "village",
@@ -5740,6 +5770,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://www.piano-amami.com/"
+    },
     {
      "name": "楽天トラベル",
      "url": "https://travel.rakuten.co.jp/HOTEL/185123/185123.html"
@@ -6772,8 +6806,8 @@ window.STAY_DATA = {
    "url": "https://www.jalan.net/yad315940/",
    "linkType": "jalan",
    "island": null,
-   "addr": "龍郷碇濱1926",
-   "fullAddr": "鹿児島県大島郡龍郷町龍郷碇濱1926",
+   "addr": "龍郷碇濱1949-1",
+   "fullAddr": "鹿児島県大島郡龍郷町龍郷碇濱1949-1",
    "addrNote": null,
    "price": "¥37,800〜",
    "priceValue": 37800,
@@ -6785,6 +6819,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://mare-blu.co.jp/"
+    },
     {
      "name": "じゃらんnet",
      "url": "https://www.jalan.net/yad315940/"
@@ -7347,7 +7385,7 @@ window.STAY_DATA = {
    "addrNote": null,
    "price": null,
    "priceValue": null,
-   "tel": "080-2425-0701",
+   "tel": "090-9570-4436",
    "lat": 28.149094,
    "lng": 129.322876,
    "geoLevel": "block",
@@ -7355,6 +7393,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://villa-mirai.com/"
+    },
     {
      "name": "じゃらんnet",
      "url": "https://www.jalan.net/yad377063/"
