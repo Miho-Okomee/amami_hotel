@@ -1736,3 +1736,11 @@ body.app { --mincho: var(--sans); --en: var(--sans); }
 .sx-note .icon { flex: none; width: 20px; height: 20px; margin-top: 3px; color: var(--c-gold-d); }
 .sx-oshima { margin: 14px 0 8px; font-size: 14px; }
 .sx-age { margin-top: 10px; font-size: 12.5px; color: #6b675e; }
+/* ほかの島の蔵：代表銘柄3選（本島の蔵と同じ銘柄カード） */
+.sx-card { scroll-margin-top: 72px; }
+.sx-wide { grid-column: 1 / -1; }
+.sx-ph { margin-top: 14px; font-size: 15px; font-weight: 800; color: var(--c-gold-d); }
+.sx-plist { margin-top: 8px; }
+.sg-noimg { width: 40px; height: 40px; color: #cdbd8c; }
+.sp-top.sp-noimg { grid-template-columns: minmax(0, 1fr); }
+.sx-brew { max-width: 640px; }

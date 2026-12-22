@@ -11,27 +11,305 @@
    "lead": "奄美大島の東にある、平らな島です。蔵は2つあります。",
    "kura": [
     {
+     "id": "kikaijima",
      "name": "喜界島酒造",
      "town": "喜界町",
      "since": "1916年（大正5年）",
-     "brands": ["喜界島", "しまっちゅ伝蔵", "三年寝太蔵", "キャプテンキッド"],
+     "brands": [
+      "喜界島",
+      "しまっちゅ伝蔵",
+      "三年寝太蔵",
+      "キャプテンキッド"
+     ],
      "fact": "常圧で蒸留した原酒を、1年以上ねかせてから出すのが基本。樫の樽で熟成させた銘柄もあります。",
      "url": "https://www.kurochu.jp/",
      "src": [
-      { "title": "喜界島酒造 公式サイト（商品紹介）", "url": "https://www.kurochu.jp/syouhin.html" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kk_kikai.html" }
+      {
+       "title": "喜界島酒造 公式サイト（商品紹介）",
+       "url": "https://www.kurochu.jp/syouhin.html"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/kk_kikai.html"
+      }
+     ],
+     "products": [
+      {
+       "id": "kikaijima",
+       "name": {
+        "ja": "喜界島"
+       },
+       "kana": "きかいじま",
+       "desc": {
+        "ja": "蔵の名前と同じ、いちばんの定番です。蔵はどの商品も1年以上ねかせてから出していて、まろやかな口あたりのあとに黒糖のやさしい甘みが残ります。仕込みには島の硬い水を使います。"
+       },
+       "abv": 25,
+       "distill": null,
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        },
+        {
+         "ml": 720
+        }
+       ],
+       "url": "https://www.kurochu.jp/syouhin.html",
+       "sources": [
+        {
+         "title": "喜界島酒造 公式サイト「商品紹介」",
+         "url": "https://www.kurochu.jp/syouhin.html"
+        },
+        {
+         "title": "奄美大島酒造協同組合「喜界島酒造」",
+         "url": "https://www.kokuchu.com/kk_kikai.html"
+        }
+       ]
+      },
+      {
+       "id": "denzo",
+       "name": {
+        "ja": "しまっちゅ伝蔵"
+       },
+       "desc": {
+        "ja": "昔ながらの手造りを守って造る銘柄です。黒糖の風味を前に出した造りで、しっかりしたコクと香りがあります。"
+       },
+       "abv": 30,
+       "distill": null,
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        },
+        {
+         "ml": 720
+        }
+       ],
+       "url": "https://www.kurochu.jp/syouhin.html",
+       "sources": [
+        {
+         "title": "喜界島酒造 公式サイト「商品紹介」",
+         "url": "https://www.kurochu.jp/syouhin.html"
+        },
+        {
+         "title": "奄美大島酒造協同組合「喜界島酒造」",
+         "url": "https://www.kokuchu.com/kk_kikai.html"
+        }
+       ]
+      },
+      {
+       "id": "captain-kidd",
+       "name": {
+        "ja": "キャプテンキッド"
+       },
+       "desc": {
+        "ja": "樫の樽で7年以上ねかせた、琥珀色の長期熟成酒です。度数は43度。重みのあるコクとまろやかさがあり、ロックで飲むのに向いています。"
+       },
+       "abv": 43,
+       "distill": null,
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 700
+        },
+        {
+         "ml": 50
+        }
+       ],
+       "url": "https://www.kurochu.jp/syouhin.html",
+       "sources": [
+        {
+         "title": "喜界島酒造 公式サイト「商品紹介」",
+         "url": "https://www.kurochu.jp/syouhin.html"
+        },
+        {
+         "title": "奄美大島酒造協同組合「喜界島酒造」",
+         "url": "https://www.kokuchu.com/kk_kikai.html"
+        }
+       ]
+      }
      ]
     },
     {
+     "id": "asahi",
      "name": "朝日酒造",
      "town": "喜界町",
      "since": "1916年（大正5年）",
-     "brands": ["朝日", "壱乃醸朝日", "飛乃流朝日", "陽出る國の銘酒"],
+     "brands": [
+      "朝日",
+      "壱乃醸朝日",
+      "飛乃流朝日",
+      "陽出る國の銘酒"
+     ],
      "fact": "原料のサトウキビを自分たちの畑でも育てていて（有機栽培）、一部の銘柄はその黒糖で仕込みます。",
      "url": "https://www.kokuto-asahi.co.jp/",
      "src": [
-      { "title": "朝日酒造 公式サイト（朝日酒造について）", "url": "https://www.kokuto-asahi.co.jp/pages/about" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kk_asahi.html" }
+      {
+       "title": "朝日酒造 公式サイト（朝日酒造について）",
+       "url": "https://www.kokuto-asahi.co.jp/pages/about"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/kk_asahi.html"
+      }
+     ],
+     "products": [
+      {
+       "id": "asahi",
+       "name": {
+        "ja": "朝日"
+       },
+       "kana": "あさひ",
+       "en": "Kokutoshochu Asahi",
+       "photo": {
+        "src": "assets/photos/sake-p-asahi-asahi.webp",
+        "w": 137,
+        "h": 480,
+        "page": "https://www.kokuto-asahi.co.jp/products/%E6%9C%9D%E6%97%A530%E5%BA%A6-1800ml",
+        "credit": {
+         "ja": "朝日酒造 公式オンラインショップ"
+        }
+       },
+       "desc": {
+        "ja": "蔵の名前をそのまま付けた代表の銘柄です。白麹で仕込み、沖縄産の黒糖と、蔵が自分で作る喜界島産の黒糖を使います。ゆたかなコクのあと、後味はすっと切れます。"
+       },
+       "abv": 30,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        },
+        {
+         "ml": 720
+        }
+       ],
+       "url": "https://www.kokuto-asahi.co.jp/products/%E6%9C%9D%E6%97%A530%E5%BA%A6-1800ml",
+       "sources": [
+        {
+         "title": "朝日酒造 公式オンラインショップ「朝日30度 1800ml」",
+         "url": "https://www.kokuto-asahi.co.jp/products/%E6%9C%9D%E6%97%A530%E5%BA%A6-1800ml"
+        },
+        {
+         "title": "奄美大島酒造協同組合「朝日酒造」",
+         "url": "https://www.kokuchu.com/kk_asahi.html"
+        }
+       ]
+      },
+      {
+       "id": "ichinojo",
+       "name": {
+        "ja": "壱乃醸朝日"
+       },
+       "kana": "いちのじょうあさひ",
+       "en": "Ichinojo Asahi",
+       "photo": {
+        "src": "assets/photos/sake-p-asahi-ichinojo.webp",
+        "w": 157,
+        "h": 480,
+        "page": "https://www.kokuto-asahi.co.jp/products/%E5%A3%B1%E4%B9%83%E9%86%B8%E6%9C%9D%E6%97%A5-720ml",
+        "credit": {
+         "ja": "朝日酒造 公式オンラインショップ"
+        }
+       },
+       "desc": {
+        "ja": "蔵の銘柄の中で、黒糖をいちばん多く仕込んだ一本です。黒麹で仕込み、黒糖の香りがはっきりしていて、飲み口はきりっとしています。"
+       },
+       "abv": 25,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 720
+        }
+       ],
+       "url": "https://www.kokuto-asahi.co.jp/products/%E5%A3%B1%E4%B9%83%E9%86%B8%E6%9C%9D%E6%97%A5-720ml",
+       "sources": [
+        {
+         "title": "朝日酒造 公式オンラインショップ「壱乃醸朝日 720ml」",
+         "url": "https://www.kokuto-asahi.co.jp/products/%E5%A3%B1%E4%B9%83%E9%86%B8%E6%9C%9D%E6%97%A5-720ml"
+        },
+        {
+         "title": "奄美大島酒造協同組合「朝日酒造」",
+         "url": "https://www.kokuchu.com/kk_asahi.html"
+        }
+       ]
+      },
+      {
+       "id": "takataro",
+       "name": {
+        "ja": "たかたろう"
+       },
+       "en": "TakaTaro",
+       "photo": {
+        "src": "assets/photos/sake-p-asahi-takataro.webp",
+        "w": 156,
+        "h": 480,
+        "page": "https://www.kokuto-asahi.co.jp/products/%E3%81%9F%E3%81%8B%E3%81%9F%E3%82%8D%E3%81%86-1800ml",
+        "credit": {
+         "ja": "朝日酒造 公式オンラインショップ"
+        }
+       },
+       "desc": {
+        "ja": "蔵でただ一つ、減圧で蒸留した銘柄です。軽くてさわやかな味わいで、ロック・水割り・炭酸割りのどれにも合います。"
+       },
+       "abv": 25,
+       "distill": "vacuum",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        }
+       ],
+       "url": "https://www.kokuto-asahi.co.jp/products/%E3%81%9F%E3%81%8B%E3%81%9F%E3%82%8D%E3%81%86-1800ml",
+       "sources": [
+        {
+         "title": "朝日酒造 公式オンラインショップ「たかたろう 1800ml」",
+         "url": "https://www.kokuto-asahi.co.jp/products/%E3%81%9F%E3%81%8B%E3%81%9F%E3%82%8D%E3%81%86-1800ml"
+        },
+        {
+         "title": "朝日酒造 公式オンラインショップ「たかたろう 900ml」",
+         "url": "https://www.kokuto-asahi.co.jp/products/%E3%81%9F%E3%81%8B%E3%81%9F%E3%82%8D%E3%81%86-900ml"
+        },
+        {
+         "title": "奄美大島酒造協同組合「朝日酒造」",
+         "url": "https://www.kokuchu.com/kk_asahi.html"
+        }
+       ]
+      }
      ]
     }
    ]
@@ -44,82 +322,413 @@
    "lead": "奄美大島の南西にある島です。蔵は6つ。そのうち4つの蔵は自分の銘柄を持たず、原酒を島の奄美酒類に出して、合わせた酒が「奄美」の名でびん詰めされます。",
    "kura": [
     {
+     "id": "nishikawa",
      "name": "奄美大島にしかわ酒造",
      "town": "徳之島町",
-     "brands": ["島のナポレオン", "あじゃ黒", "ざわわ", "あまんゆ"],
+     "brands": [
+      "島のナポレオン",
+      "あじゃ黒",
+      "ざわわ",
+      "あまんゆ"
+     ],
      "fact": "名前に「奄美大島」と入りますが、蔵は徳之島にあります。減圧で蒸留した「島のナポレオン」と、常圧で蒸留した「あじゃ黒」などを造ります。仕込みの水は地下190mからくみ上げています。",
      "url": "https://syuzouonline.shop-pro.jp/",
      "urlLabel": "公式オンラインショップ",
      "src": [
-      { "title": "奄美大島にしかわ酒造 公式オンラインショップ", "url": "https://syuzouonline.shop-pro.jp/" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_nisikawa.html" }
+      {
+       "title": "奄美大島にしかわ酒造 公式オンラインショップ",
+       "url": "https://syuzouonline.shop-pro.jp/"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/kt_nisikawa.html"
+      }
+     ],
+     "products": [
+      {
+       "id": "napoleon",
+       "name": {
+        "ja": "島のナポレオン"
+       },
+       "en": "Shima no Napoleon",
+       "photo": {
+        "src": "assets/photos/sake-p-nishikawa-napoleon.webp",
+        "w": 117,
+        "h": 401,
+        "page": "https://syuzouonline.shop-pro.jp/?pid=79452431",
+        "credit": {
+         "ja": "奄美大島にしかわ酒造 公式オンラインショップ"
+        }
+       },
+       "desc": {
+        "ja": "蔵の定番の銘柄です。白麹で仕込んで減圧で蒸留し、徳之島の天然水で仕上げます。すっきりと飲めます。"
+       },
+       "abv": 25,
+       "distill": "vacuum",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        },
+        {
+         "ml": 1800,
+         "pack": "carton"
+        },
+        {
+         "ml": 900,
+         "pack": "carton"
+        }
+       ],
+       "url": "https://syuzouonline.shop-pro.jp/?pid=79452431",
+       "sources": [
+        {
+         "title": "奄美大島にしかわ酒造 公式オンラインショップ「島のナポレオン 900ml」",
+         "url": "https://syuzouonline.shop-pro.jp/?pid=79452431"
+        },
+        {
+         "title": "奄美大島にしかわ酒造 公式オンラインショップ「25度」",
+         "url": "https://syuzouonline.shop-pro.jp/?mode=grp&gid=1676223"
+        },
+        {
+         "title": "奄美大島酒造協同組合「奄美大島にしかわ酒造」",
+         "url": "https://www.kokuchu.com/kt_nisikawa.html"
+        }
+       ]
+      },
+      {
+       "id": "ajakuro",
+       "name": {
+        "ja": "あじゃ黒"
+       },
+       "en": "AJA",
+       "photo": {
+        "src": "assets/photos/sake-p-nishikawa-ajakuro.webp",
+        "w": 116,
+        "h": 403,
+        "page": "https://syuzouonline.shop-pro.jp/?pid=79524997",
+        "credit": {
+         "ja": "奄美大島にしかわ酒造 公式オンラインショップ"
+        }
+       },
+       "desc": {
+        "ja": "黒麹で仕込み、常圧で蒸留した銘柄です。甕壺でねかせて、濃いめでまろやかな味わいに仕上げています。"
+       },
+       "abv": 25,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        },
+        {
+         "ml": 1800,
+         "pack": "carton"
+        }
+       ],
+       "url": "https://syuzouonline.shop-pro.jp/?pid=79524997",
+       "sources": [
+        {
+         "title": "奄美大島にしかわ酒造 公式オンラインショップ「あじゃ黒 900ml」",
+         "url": "https://syuzouonline.shop-pro.jp/?pid=79524997"
+        },
+        {
+         "title": "奄美大島にしかわ酒造 公式オンラインショップ「25度」",
+         "url": "https://syuzouonline.shop-pro.jp/?mode=grp&gid=1676223"
+        },
+        {
+         "title": "奄美大島酒造協同組合「奄美大島にしかわ酒造」",
+         "url": "https://www.kokuchu.com/kt_nisikawa.html"
+        }
+       ]
+      },
+      {
+       "id": "zawawa",
+       "name": {
+        "ja": "ざわわ"
+       },
+       "en": "Zawawa",
+       "photo": {
+        "src": "assets/photos/sake-p-nishikawa-zawawa.webp",
+        "w": 121,
+        "h": 411,
+        "page": "https://syuzouonline.shop-pro.jp/?pid=82366102",
+        "credit": {
+         "ja": "奄美大島にしかわ酒造 公式オンラインショップ"
+        }
+       },
+       "desc": {
+        "ja": "白麹を使って甕壺で仕込み、減圧で蒸留した銘柄です。のどごしがすっきりしています。"
+       },
+       "abv": 25,
+       "distill": "vacuum",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        }
+       ],
+       "url": "https://syuzouonline.shop-pro.jp/?pid=82366102",
+       "sources": [
+        {
+         "title": "奄美大島にしかわ酒造 公式オンラインショップ「ざわわ 900ml」",
+         "url": "https://syuzouonline.shop-pro.jp/?pid=82366102"
+        },
+        {
+         "title": "奄美大島にしかわ酒造 公式オンラインショップ「25度」",
+         "url": "https://syuzouonline.shop-pro.jp/?mode=grp&gid=1676223"
+        },
+        {
+         "title": "奄美大島酒造協同組合「奄美大島にしかわ酒造」",
+         "url": "https://www.kokuchu.com/kt_nisikawa.html"
+        }
+       ]
+      }
      ]
     },
     {
+     "id": "matsunaga",
      "name": "松永酒造場",
      "town": "伊仙町",
      "since": "1952年（昭和27年）",
-     "brands": ["マルシカ"],
+     "brands": [
+      "マルシカ"
+     ],
      "fact": "代々、女性が杜氏をつとめる蔵です。2020年に、自分たちの銘柄「マルシカ」を復活させました。",
      "src": [
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_matunaga.html" }
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/kt_matunaga.html"
+      }
      ]
     },
     {
+     "id": "kamezawa",
      "name": "亀澤酒造場",
      "town": "徳之島町",
      "since": "1921年（大正10年）",
      "shared": "奄美酒類",
      "fact": "原酒を奄美酒類に出す蔵のひとつです。",
      "src": [
-      { "title": "奄美酒類 公式サイト（四つの蔵元）", "url": "https://amamishurui.co.jp/kuramoto.php" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_kamezawa.html" }
+      {
+       "title": "奄美酒類 公式サイト（四つの蔵元）",
+       "url": "https://amamishurui.co.jp/kuramoto.php"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/kt_kamezawa.html"
+      }
      ]
     },
     {
+     "id": "takaoka",
      "name": "高岡醸造",
      "town": "徳之島町",
      "since": "1949年（昭和24年）",
      "shared": "奄美酒類",
      "fact": "原酒を奄美酒類に出す蔵のひとつです。黒糖を使ったラム酒も造っています。",
      "src": [
-      { "title": "奄美酒類 公式サイト（四つの蔵元）", "url": "https://amamishurui.co.jp/kuramoto.php" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_takaoka.html" }
+      {
+       "title": "奄美酒類 公式サイト（四つの蔵元）",
+       "url": "https://amamishurui.co.jp/kuramoto.php"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/kt_takaoka.html"
+      }
      ]
     },
     {
+     "id": "amakawa",
      "name": "天川酒造",
      "town": "徳之島町",
      "since": "1947年（昭和22年）",
      "shared": "奄美酒類",
      "fact": "原酒を奄美酒類に出す蔵のひとつです。",
      "src": [
-      { "title": "奄美酒類 公式サイト（四つの蔵元）", "url": "https://amamishurui.co.jp/kuramoto.php" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_amanokawa.html" }
+      {
+       "title": "奄美酒類 公式サイト（四つの蔵元）",
+       "url": "https://amamishurui.co.jp/kuramoto.php"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/kt_amanokawa.html"
+      }
      ]
     },
     {
+     "id": "nakamura",
      "name": "中村酒造",
      "town": "天城町",
      "since": "1947年（昭和22年）",
      "shared": "奄美酒類",
      "fact": "原酒を奄美酒類に出す蔵のひとつです。",
      "src": [
-      { "title": "奄美酒類 公式サイト（四つの蔵元）", "url": "https://amamishurui.co.jp/kuramoto.php" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/kt_nakamura.html" }
+      {
+       "title": "奄美酒類 公式サイト（四つの蔵元）",
+       "url": "https://amamishurui.co.jp/kuramoto.php"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/kt_nakamura.html"
+      }
      ]
     }
    ],
    "bottler": {
+    "id": "amami-shurui",
     "name": "奄美酒類",
     "town": "徳之島町",
     "since": "1965年（昭和40年）",
-    "brands": ["奄美", "黒奄美", "奄美エイジング"],
+    "brands": [
+     "奄美",
+     "黒奄美",
+     "奄美エイジング"
+    ],
     "fact": "蔵ではなく、島の4つの蔵の原酒を合わせてびん詰めする会社です。島の共同の銘柄「奄美」はここから出ています。",
     "url": "https://amamishurui.co.jp/",
     "src": [
-     { "title": "奄美酒類 公式サイト（会社案内）", "url": "https://amamishurui.co.jp/company.php" },
-     { "title": "奄美酒類 公式サイト（商品紹介）", "url": "https://amamishurui.co.jp/item.php" }
+     {
+      "title": "奄美酒類 公式サイト（会社案内）",
+      "url": "https://amamishurui.co.jp/company.php"
+     },
+     {
+      "title": "奄美酒類 公式サイト（商品紹介）",
+      "url": "https://amamishurui.co.jp/item.php"
+     }
+    ],
+    "products": [
+     {
+      "id": "amami",
+      "name": {
+       "ja": "奄美"
+      },
+      "kana": "あまみ",
+      "desc": {
+       "ja": "徳之島の4つの蔵の原酒をまとめて詰める、奄美酒類の看板の銘柄です。常圧で蒸留して1年以上ねかせ、甘い香りとコクがありながら、口あたりはすっきりしています。"
+      },
+      "abv": 30,
+      "distill": "atmospheric",
+      "ingredients": [
+       "kokuto",
+       "ricekoji"
+      ],
+      "sizes": [
+       {
+        "ml": 1800
+       },
+       {
+        "ml": 900
+       }
+      ],
+      "url": "https://amamishurui.co.jp/item.php",
+      "sources": [
+       {
+        "title": "奄美酒類 公式サイト「商品紹介」",
+        "url": "https://amamishurui.co.jp/item.php"
+       },
+       {
+        "title": "奄美酒類 公式サイト「会社案内」",
+        "url": "https://amamishurui.co.jp/company.php"
+       }
+      ]
+     },
+     {
+      "id": "kuroamami",
+      "name": {
+       "ja": "黒奄美"
+      },
+      "kana": "くろあまみ",
+      "photo": {
+       "src": "assets/photos/sake-p-amami-shurui-kuroamami.webp",
+       "w": 138,
+       "h": 466,
+       "page": "https://amamishurui.co.jp/shop.php",
+       "credit": {
+        "ja": "奄美酒類 公式サイト"
+       }
+      },
+      "desc": {
+       "ja": "黒麹で仕込み、3年以上ねかせた銘柄です。甘みのあるまろやかな味で、後味はきりっと切れます。お湯割りでもロックでも楽しめます。"
+      },
+      "abv": 25,
+      "distill": "atmospheric",
+      "ingredients": [
+       "kokuto",
+       "ricekoji"
+      ],
+      "sizes": [
+       {
+        "ml": 1800
+       },
+       {
+        "ml": 720
+       }
+      ],
+      "url": "https://amamishurui.co.jp/item.php",
+      "sources": [
+       {
+        "title": "奄美酒類 公式サイト「商品紹介」",
+        "url": "https://amamishurui.co.jp/item.php"
+       },
+       {
+        "title": "奄美酒類 公式サイト「会社案内」",
+        "url": "https://amamishurui.co.jp/company.php"
+       },
+       {
+        "title": "奄美酒類 公式サイト「オンラインショップ」",
+        "url": "https://amamishurui.co.jp/shop.php"
+       }
+      ]
+     },
+     {
+      "id": "aging",
+      "name": {
+       "ja": "奄美エイジング"
+      },
+      "desc": {
+       "ja": "樫の樽で3年以上ねかせた長期貯蔵の酒です。樽の香りがほのかに移り、まろやかに仕上がっています。"
+      },
+      "abv": 25,
+      "distill": "atmospheric",
+      "ingredients": [
+       "kokuto",
+       "ricekoji"
+      ],
+      "sizes": [
+       {
+        "ml": 720
+       }
+      ],
+      "url": "https://amamishurui.co.jp/item.php",
+      "sources": [
+       {
+        "title": "奄美酒類 公式サイト「商品紹介」",
+        "url": "https://amamishurui.co.jp/item.php"
+       },
+       {
+        "title": "奄美酒類 公式サイト「会社案内」",
+        "url": "https://amamishurui.co.jp/company.php"
+       }
+      ]
+     }
     ]
    }
   },
@@ -131,69 +740,447 @@
    "lead": "徳之島のさらに南西にある島です。蔵は6つ。そのうち3つの蔵は原酒を沖永良部酒造に出し、合わせた酒が「えらぶ」「白ゆり」になります。",
    "kura": [
     {
+     "id": "okinoerabu",
      "name": "沖永良部酒造",
      "town": "和泊町",
-     "brands": ["稲乃露", "はなとり", "えらぶ", "白ゆり"],
+     "brands": [
+      "稲乃露",
+      "はなとり",
+      "えらぶ",
+      "白ゆり"
+     ],
      "fact": "島の蔵の原酒をびん詰めする会社で、自前の蔵（内東蔵）でも仕込みます。「稲乃露」は常圧、「はなとり」は減圧で蒸留します。",
      "url": "https://www.inenotsuyu.com/",
      "src": [
-      { "title": "沖永良部酒造 公式サイト（会社概要）", "url": "https://www.inenotsuyu.com/okinoerabu-shuzo" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ke_erabu.html" }
+      {
+       "title": "沖永良部酒造 公式サイト（会社概要）",
+       "url": "https://www.inenotsuyu.com/okinoerabu-shuzo"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/ke_erabu.html"
+      }
+     ],
+     "products": [
+      {
+       "id": "inenotsuyu",
+       "name": {
+        "ja": "稲乃露"
+       },
+       "kana": "いねのつゆ",
+       "en": "INENOTSUYU",
+       "desc": {
+        "ja": "沖永良部酒造の看板の銘柄です。白麹で仕込んで常圧で蒸留し、1年ほどねかせてから詰めます。ふくらみのある香りと、とろりとした口あたり、長く残る後味が持ち味で、蔵はお湯割りもすすめています。"
+       },
+       "abv": 30,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        },
+        {
+         "ml": 100
+        }
+       ],
+       "url": "https://www.inenotsuyu.com/inenotuyu",
+       "sources": [
+        {
+         "title": "沖永良部酒造 公式サイト「稲乃露」",
+         "url": "https://www.inenotsuyu.com/inenotuyu"
+        },
+        {
+         "title": "奄美大島酒造協同組合（沖永良部酒造）",
+         "url": "https://www.kokuchu.com/ke_erabu.html"
+        }
+       ]
+      },
+      {
+       "id": "hanatori",
+       "name": {
+        "ja": "はなとり"
+       },
+       "kana": "はなとり",
+       "en": "HANATORI",
+       "desc": {
+        "ja": "減圧で蒸留した、くせの少ない銘柄です。白麹で仕込み、さらりとした軽い飲み口のあとに、黒糖のほのかな甘みが残ります。"
+       },
+       "abv": 25,
+       "distill": "vacuum",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        },
+        {
+         "ml": 720
+        }
+       ],
+       "url": "https://www.inenotsuyu.com/hanatori",
+       "sources": [
+        {
+         "title": "沖永良部酒造 公式サイト「はなとり」",
+         "url": "https://www.inenotsuyu.com/hanatori"
+        },
+        {
+         "title": "奄美大島酒造協同組合（沖永良部酒造）",
+         "url": "https://www.kokuchu.com/ke_erabu.html"
+        }
+       ]
+      },
+      {
+       "id": "erabu",
+       "name": {
+        "ja": "えらぶ"
+       },
+       "kana": "えらぶ",
+       "en": "ERABU",
+       "desc": {
+        "ja": "島の3つの蔵（竿田酒造・沖酒造・神崎産業）の原酒を合わせて詰めた、沖永良部島の共同の銘柄です。常圧で蒸留した原酒らしいふくよかな香りと、ねかせたまろやかさがあります。"
+       },
+       "abv": 30,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        }
+       ],
+       "url": "https://www.inenotsuyu.com/erabu",
+       "sources": [
+        {
+         "title": "沖永良部酒造 公式サイト「えらぶ」",
+         "url": "https://www.inenotsuyu.com/erabu"
+        },
+        {
+         "title": "奄美大島酒造協同組合（沖永良部酒造）",
+         "url": "https://www.kokuchu.com/ke_erabu.html"
+        }
+       ]
+      }
      ]
     },
     {
+     "id": "saota",
      "name": "竿田酒造",
      "town": "和泊町",
      "since": "1951年（昭和26年）",
      "shared": "沖永良部酒造",
      "fact": "原酒を沖永良部酒造に出す蔵のひとつです。",
      "src": [
-      { "title": "沖永良部酒造 公式サイト（会社概要）", "url": "https://www.inenotsuyu.com/okinoerabu-shuzo" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ke_saota.html" }
+      {
+       "title": "沖永良部酒造 公式サイト（会社概要）",
+       "url": "https://www.inenotsuyu.com/okinoerabu-shuzo"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/ke_saota.html"
+      }
      ]
     },
     {
+     "id": "oki",
      "name": "沖酒造",
      "town": "和泊町",
      "since": "1917年（大正6年）",
      "shared": "沖永良部酒造",
      "fact": "原酒を沖永良部酒造に出す蔵のひとつです。",
      "src": [
-      { "title": "沖永良部酒造 公式サイト（会社概要）", "url": "https://www.inenotsuyu.com/okinoerabu-shuzo" }
+      {
+       "title": "沖永良部酒造 公式サイト（会社概要）",
+       "url": "https://www.inenotsuyu.com/okinoerabu-shuzo"
+      }
      ]
     },
     {
+     "id": "kanzaki",
      "name": "神崎産業",
      "town": "知名町",
      "since": "1950年（昭和25年）",
      "shared": "沖永良部酒造",
      "fact": "原酒を沖永良部酒造に出す蔵のひとつです。",
      "src": [
-      { "title": "沖永良部酒造 公式サイト（会社概要）", "url": "https://www.inenotsuyu.com/okinoerabu-shuzo" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ke_kanzaki.html" }
+      {
+       "title": "沖永良部酒造 公式サイト（会社概要）",
+       "url": "https://www.inenotsuyu.com/okinoerabu-shuzo"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/ke_kanzaki.html"
+      }
      ]
     },
     {
+     "id": "niiro",
      "name": "新納酒造",
      "town": "知名町",
      "since": "1920年（大正9年）",
-     "brands": ["天下一", "天下無双", "水連洞"],
+     "brands": [
+      "天下一",
+      "天下無双",
+      "水連洞"
+     ],
      "fact": "長く貯蔵した古酒を造る蔵です。",
      "src": [
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ke_niiro.html" },
-      { "title": "熊本国税局「鹿児島県の酒蔵マップ」（2021年12月）", "url": "https://www.nta.go.jp/about/organization/kumamoto/sake/sakagura/pdf/kagoshima/jp.pdf" }
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/ke_niiro.html"
+      },
+      {
+       "title": "熊本国税局「鹿児島県の酒蔵マップ」（2021年12月）",
+       "url": "https://www.nta.go.jp/about/organization/kumamoto/sake/sakagura/pdf/kagoshima/jp.pdf"
+      }
+     ],
+     "products": [
+      {
+       "id": "tenkaichi",
+       "name": {
+        "ja": "天下一"
+       },
+       "desc": {
+        "ja": "新納酒造の定番の銘柄です。黒糖を多めに使って仕込み、1年ねかせてから出します。"
+       },
+       "abv": 30,
+       "distill": null,
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [],
+       "sources": [
+        {
+         "title": "奄美大島酒造協同組合（新納酒造）",
+         "url": "https://www.kokuchu.com/ke_niiro.html"
+        },
+        {
+         "title": "おきのえらぶ島観光協会「新納酒造販売所」",
+         "url": "https://okinoerabujima.info/restaurant-shop/1044"
+        }
+       ]
+      },
+      {
+       "id": "suirendo",
+       "name": {
+        "ja": "水連洞"
+       },
+       "desc": {
+        "ja": "仕次ぎ（ねかせた古い酒に、新しい酒を少しずつ足して育てる方法）で5年熟成させた、度数40度の古酒です。"
+       },
+       "abv": 40,
+       "distill": null,
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [],
+       "sources": [
+        {
+         "title": "奄美大島酒造協同組合（新納酒造）",
+         "url": "https://www.kokuchu.com/ke_niiro.html"
+        },
+        {
+         "title": "おきのえらぶ島観光協会「新納酒造販売所」",
+         "url": "https://okinoerabujima.info/restaurant-shop/1044"
+        }
+       ]
+      },
+      {
+       "id": "tenkamuso",
+       "name": {
+        "ja": "天下無双"
+       },
+       "desc": {
+        "ja": "2009年に出た銘柄です。黒糖を温めずにそのままもろみに加える、蔵の新しい造り方で仕込みます。黒糖の甘い香りがよく立ちます。"
+       },
+       "abv": 35,
+       "distill": null,
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [],
+       "since": 2009,
+       "sources": [
+        {
+         "title": "奄美大島酒造協同組合（新納酒造）",
+         "url": "https://www.kokuchu.com/ke_niiro.html"
+        },
+        {
+         "title": "おきのえらぶ島観光協会「新納酒造販売所」",
+         "url": "https://okinoerabujima.info/restaurant-shop/1044"
+        }
+       ]
+      }
      ]
     },
     {
+     "id": "harada",
      "name": "原田酒造",
      "town": "知名町",
      "since": "1947年（昭和22年）",
-     "brands": ["昇龍", "満月"],
+     "brands": [
+      "昇龍",
+      "満月"
+     ],
      "fact": "5年ねかせた古酒が看板です。樫の樽で熟成させた酒もあります。",
      "url": "https://www.haradasyuzo.com/",
      "src": [
-      { "title": "原田酒造 公式サイト（商品一覧）", "url": "https://www.haradasyuzo.com/products/" },
-      { "title": "原田酒造 公式サイト（会社案内）", "url": "https://www.haradasyuzo.com/company/" }
+      {
+       "title": "原田酒造 公式サイト（商品一覧）",
+       "url": "https://www.haradasyuzo.com/products/"
+      },
+      {
+       "title": "原田酒造 公式サイト（会社案内）",
+       "url": "https://www.haradasyuzo.com/company/"
+      }
+     ],
+     "products": [
+      {
+       "id": "shoryu-white",
+       "name": {
+        "ja": "昇龍 白ラベル"
+       },
+       "photo": {
+        "src": "assets/photos/sake-p-harada-shoryu-white.webp",
+        "w": 132,
+        "h": 480,
+        "page": "https://www.haradasyuzo.com/products/",
+        "credit": {
+         "ja": "原田酒造 公式サイト"
+        }
+       },
+       "desc": {
+        "ja": "原田酒造の看板「昇龍」の25度です。常圧で蒸留し、樫の樽で香りをつけてから5年ねかせた古酒。黒糖の甘い香りと、すっきりしたのどごしが持ち味です。"
+       },
+       "abv": 25,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        }
+       ],
+       "url": "https://www.haradasyuzo.com/products/",
+       "sources": [
+        {
+         "title": "原田酒造 公式サイト「商品一覧」",
+         "url": "https://www.haradasyuzo.com/products/"
+        },
+        {
+         "title": "奄美大島酒造協同組合（原田酒造）",
+         "url": "https://www.kokuchu.com/ke_harada.html"
+        }
+       ]
+      },
+      {
+       "id": "shoryu-red",
+       "name": {
+        "ja": "昇龍 赤ラベル"
+       },
+       "photo": {
+        "src": "assets/photos/sake-p-harada-shoryu-red.webp",
+        "w": 134,
+        "h": 480,
+        "page": "https://www.haradasyuzo.com/products/",
+        "credit": {
+         "ja": "原田酒造 公式サイト"
+        }
+       },
+       "desc": {
+        "ja": "同じ「昇龍」の30度です。樫の樽で香りをつけて5年ねかせた古酒で、深みのあるまろやかな味と、しっかりしたコクがあります。"
+       },
+       "abv": 30,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        }
+       ],
+       "url": "https://www.haradasyuzo.com/products/",
+       "sources": [
+        {
+         "title": "原田酒造 公式サイト「商品一覧」",
+         "url": "https://www.haradasyuzo.com/products/"
+        },
+        {
+         "title": "奄美大島酒造協同組合（原田酒造）",
+         "url": "https://www.kokuchu.com/ke_harada.html"
+        }
+       ]
+      },
+      {
+       "id": "mangetsu",
+       "name": {
+        "ja": "満月"
+       },
+       "kana": "まんげつ",
+       "en": "MANGETSU",
+       "photo": {
+        "src": "assets/photos/sake-p-harada-mangetsu.webp",
+        "w": 136,
+        "h": 480,
+        "page": "https://www.haradasyuzo.com/products/",
+        "credit": {
+         "ja": "原田酒造 公式サイト"
+        }
+       },
+       "desc": {
+        "ja": "常圧で蒸留して3年ねかせた、原田酒造の定番です。甘さはひかえめで、さわやかに飲めます。"
+       },
+       "abv": 30,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        }
+       ],
+       "url": "https://www.haradasyuzo.com/products/",
+       "sources": [
+        {
+         "title": "原田酒造 公式サイト「商品一覧」",
+         "url": "https://www.haradasyuzo.com/products/"
+        },
+        {
+         "title": "奄美大島酒造協同組合（原田酒造）",
+         "url": "https://www.kokuchu.com/ke_harada.html"
+        }
+       ]
+      }
      ]
     }
    ]
@@ -206,15 +1193,178 @@
    "lead": "奄美群島でいちばん南、沖縄本島のすぐ北にある島です。蔵は1つです。",
    "kura": [
     {
+     "id": "arimura",
      "name": "有村酒造",
      "town": "与論町",
      "since": "1947年（昭和22年）",
-     "brands": ["島有泉"],
+     "brands": [
+      "島有泉"
+     ],
      "fact": "島でただ一つの蔵です。甕で仕込み、度数20度の酒が中心。島の人が客をもてなす飲み方「与論献奉（よろんけんぽう）」でも飲まれます。",
      "url": "https://shimayusen.jp/",
      "src": [
-      { "title": "有村酒造 公式サイト（有村酒造について）", "url": "https://shimayusen.jp/about.html" },
-      { "title": "奄美大島酒造協同組合（蔵めぐり）", "url": "https://www.kokuchu.com/ky_arimura.html" }
+      {
+       "title": "有村酒造 公式サイト（有村酒造について）",
+       "url": "https://shimayusen.jp/about.html"
+      },
+      {
+       "title": "奄美大島酒造協同組合（蔵めぐり）",
+       "url": "https://www.kokuchu.com/ky_arimura.html"
+      }
+     ],
+     "products": [
+      {
+       "id": "yusen-20",
+       "name": {
+        "ja": "島有泉 20度"
+       },
+       "kana": "しまゆうせん",
+       "photo": {
+        "src": "assets/photos/sake-p-arimura-yusen-20.webp",
+        "w": 131,
+        "h": 480,
+        "page": "https://shimayusen.jp/products/1417.html",
+        "credit": {
+         "ja": "有村酒造 公式サイト"
+        }
+       },
+       "desc": {
+        "ja": "与論島でただ一つの蔵が造る「島有泉」の、中心になっている20度です。甕で仕込み、白麹・常圧蒸留で造ります。ほのかに甘い香りと、すっきり爽やかな飲み口。島で客をもてなす「与論献奉（よろんけんぽう）」でも飲まれます。"
+       },
+       "abv": 20,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        },
+        {
+         "ml": 720
+        },
+        {
+         "ml": 360
+        },
+        {
+         "ml": 300
+        }
+       ],
+       "url": "https://shimayusen.jp/products/1417.html",
+       "sources": [
+        {
+         "title": "有村酒造 公式サイト「島有泉 20度 1800ml」",
+         "url": "https://shimayusen.jp/products/1417.html"
+        },
+        {
+         "title": "有村酒造 公式サイト「有村酒造について」",
+         "url": "https://shimayusen.jp/about.html"
+        },
+        {
+         "title": "奄美大島酒造協同組合（有村酒造）",
+         "url": "https://www.kokuchu.com/ky_arimura.html"
+        }
+       ]
+      },
+      {
+       "id": "yusen-kuro",
+       "name": {
+        "ja": "島有泉 黒麹仕込み"
+       },
+       "kana": "しまゆうせん くろこうじじこみ",
+       "photo": {
+        "src": "assets/photos/sake-p-arimura-yusen-kuro.webp",
+        "w": 131,
+        "h": 480,
+        "page": "https://shimayusen.jp/products/2425.html",
+        "credit": {
+         "ja": "有村酒造 公式サイト"
+        }
+       },
+       "desc": {
+        "ja": "黒麹で仕込んだ島有泉です。度数は同じ20度で、まろやかで飲みやすい味に仕上げています。"
+       },
+       "abv": 20,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        }
+       ],
+       "url": "https://shimayusen.jp/products/2425.html",
+       "sources": [
+        {
+         "title": "有村酒造 公式サイト「島有泉 黒麹仕込み 20度 1800ml」",
+         "url": "https://shimayusen.jp/products/2425.html"
+        },
+        {
+         "title": "有村酒造 公式サイト「有村酒造について」",
+         "url": "https://shimayusen.jp/about.html"
+        },
+        {
+         "title": "奄美大島酒造協同組合（有村酒造）",
+         "url": "https://www.kokuchu.com/ky_arimura.html"
+        }
+       ]
+      },
+      {
+       "id": "yusen-25",
+       "name": {
+        "ja": "島有泉 25度"
+       },
+       "kana": "しまゆうせん",
+       "photo": {
+        "src": "assets/photos/sake-p-arimura-yusen-25.webp",
+        "w": 123,
+        "h": 435,
+        "page": "https://shimayusen.jp/about.html",
+        "credit": {
+         "ja": "有村酒造 公式サイト"
+        }
+       },
+       "desc": {
+        "ja": "20度より少し度数の高い島有泉です。甕で仕込んで常圧で蒸留し、ほのかに甘い香りと爽やかな飲み口が持ち味です。"
+       },
+       "abv": 25,
+       "distill": "atmospheric",
+       "ingredients": [
+        "kokuto",
+        "ricekoji"
+       ],
+       "sizes": [
+        {
+         "ml": 1800
+        },
+        {
+         "ml": 900
+        },
+        {
+         "ml": 100
+        }
+       ],
+       "url": "https://shimayusen.jp/about.html",
+       "sources": [
+        {
+         "title": "有村酒造 公式サイト「有村酒造について」",
+         "url": "https://shimayusen.jp/about.html"
+        },
+        {
+         "title": "奄美大島酒造協同組合（有村酒造）",
+         "url": "https://www.kokuchu.com/ky_arimura.html"
+        }
+       ]
+      }
      ]
     }
    ]

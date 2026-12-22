@@ -198,10 +198,11 @@
     }
     return guideCache[f.id];
   }
-  function srcLine(list, checked) {
+  // chk：確認した日の書き方を変えるとき（ほかの島の蔵は「（○年○月○日時点）」）
+  function srcLine(list, checked, chk) {
     var links = (list || []).map(function (s) { var u = safeUrl(s.url); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(loc(s.title)) + '</a>' : ''; }).filter(Boolean);
     if (!links.length) return '';
-    return '<p class="sg-src">' + esc(tx('sources')) + links.join(esc(tx('listSep'))) + (checked ? esc(tx('checked', { date: fmtDate(checked) })) : '') + '</p>';
+    return '<p class="sg-src">' + esc(tx('sources')) + links.join(esc(tx('listSep'))) + (checked ? esc(chk ? chk(fmtDate(checked)) : tx('checked', { date: fmtDate(checked) })) : '') + '</p>';
   }
   function prodHref(f, p) { return '#/sake/' + f.id + '/' + p.id; }
   function specChips(p) {
@@ -222,6 +223,19 @@
     return '<img src="' + esc(src) + '" width="' + (+ph.w || '') + '" height="' + (+ph.h || '') + '" alt="' + esc(tx('bottleAlt', { name: loc(p.name) })) + '"' +
       (eager ? '' : ' loading="lazy"') + ' decoding="async">';
   }
+  // 銘柄のカード（ボトルの写真・名前・度数と蒸留・ひとこと）。本島の蔵とほかの島の蔵で同じ形
+  function pcard(href, p) {
+    var sub = subName(p);
+    return '<a class="sg-pcard" href="' + href + '">' +
+      '<span class="sg-pimg">' + (bottleImg(p, false) || icon('sake', 'icon sg-noimg')) + '</span>' +
+      '<span class="sg-pbody">' +
+        '<b class="sg-pname">' + esc(loc(p.name)) + '</b>' +
+        (sub ? '<small class="sg-psub">' + esc(sub) + '</small>' : '') +
+        specChips(p) +
+        (loc(p.desc) ? '<span class="sg-pdesc">' + esc(loc(p.desc)) + '</span>' : '') +
+        '<span class="sg-pmore">' + esc(tx('more')) + icon('right') + '</span>' +
+      '</span></a>';
+  }
   function renderGuide(f, g) {
     var about = $('sg-about'), prods = $('sg-products');
     about.hidden = prods.hidden = true; about.innerHTML = prods.innerHTML = '';
@@ -238,31 +252,28 @@
     var ps = g.products || [];
     if (ps.length) {
       prods.innerHTML = '<h2 class="d-h2" id="sg-products-t">' + esc(tx('products')) + '</h2><div class="sg-plist">' + ps.map(function (p) {
-        var sub = subName(p);
-        return '<a class="sg-pcard" href="' + prodHref(f, p) + '">' +
-          '<span class="sg-pimg">' + bottleImg(p, false) + '</span>' +
-          '<span class="sg-pbody">' +
-            '<b class="sg-pname">' + esc(loc(p.name)) + '</b>' +
-            (sub ? '<small class="sg-psub">' + esc(sub) + '</small>' : '') +
-            specChips(p) +
-            (loc(p.desc) ? '<span class="sg-pdesc">' + esc(loc(p.desc)) + '</span>' : '') +
-            '<span class="sg-pmore">' + esc(tx('more')) + icon('right') + '</span>' +
-          '</span></a>';
+        return pcard(prodHref(f, p), p);
       }).join('') + '</div>';
       prods.hidden = false;
     }
   }
   function specRow(k, v) { return v ? '<div><dt>' + esc(tx(k)) + '</dt><dd>' + esc(v) + '</dd></div>' : ''; }
   function renderProduct(f, g, p) {
+    productPage(p, g.checked,
+      icon('sake') + esc(kindLabel(f)) + '<span class="d-sep" aria-hidden="true">｜</span><a href="#/sake/' + f.id + '">' + esc(f.name) + '</a>',
+      '<div class="r-list near-list">' + CARD.card(itemOf(f), null) + '</div>');
+  }
+  // kindHtml：名前の上の行（蔵へのリンク）／brewHtml：「この銘柄の酒蔵」の中身
+  function productPage(p, checked, kindHtml, brewHtml, chk) {
     var ph = p.photo, page = ph && safeUrl(ph.page), url = safeUrl(p.url);
     var sizes = (p.sizes || []).map(function (z) { return z.ml + 'ml' + (z.pack && TEXT.packOf[z.pack] ? '（' + TEXT.packOf[z.pack] + '）' : ''); }).join(tx('sizeSep'));
     var ingr = (p.ingredients || []).map(function (k) { return TEXT.ingredientOf[k] || k; }).join(tx('listSep'));
     var img = bottleImg(p, true);
     $('sp-page').innerHTML =
-      '<div class="sp-top">' +
+      '<div class="sp-top' + (img ? '' : ' sp-noimg') + '">' +
         (img ? '<figure class="sp-photo">' + img + (ph.credit ? '<figcaption>' + esc(tx('photo')) + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(loc(ph.credit)) + '</a>' : esc(loc(ph.credit))) + esc(tx('photoFrom')) + '</figcaption>' : '') + '</figure>' : '') +
         '<div class="sp-head">' +
-          '<p class="d-kind">' + icon('sake') + esc(kindLabel(f)) + '<span class="d-sep" aria-hidden="true">｜</span><a href="#/sake/' + f.id + '">' + esc(f.name) + '</a></p>' +
+          '<p class="d-kind">' + kindHtml + '</p>' +
           '<h1 class="detail-name">' + esc(loc(p.name)) + '</h1>' +
           (p.kana && p.kana !== loc(p.name) ? '<p class="detail-kana">' + esc(p.kana) + '</p>' : '') +
           (p.en ? '<p class="sp-en"><small>' + esc(tx('en')) + '</small><span lang="en">' + esc(p.en) + '</span></p>' : '') +
@@ -276,12 +287,12 @@
             specRow('since', p.since ? tx('sinceVal', { year: p.since }) : '') +
           '</dl>' +
           (url ? '<a class="rc-btn sp-official" href="' + esc(url) + '" target="_blank" rel="noopener">' + icon('ext') + esc(tx('official')) + '</a>' : '') +
-          srcLine(p.sources, g.checked) +
+          srcLine(p.sources, checked, chk) +
           '<p class="sp-age">' + esc(tx('age')) + '</p>' +
         '</div>' +
       '</div>' +
       '<section class="info" aria-labelledby="sp-brew-t"><h2 class="d-h2" id="sp-brew-t">' + esc(tx('brewery')) + '</h2>' +
-        '<div class="r-list near-list">' + CARD.card(itemOf(f), null) + '</div></section>';
+        brewHtml + '</section>';
   }
 
   /* ---------- 一覧にもどる ---------- */
@@ -298,7 +309,7 @@
     title: 'ほかの島の蔵と代表銘柄', lead: '喜界島・徳之島・沖永良部島・与論島',
     loading: '読み込んでいます…', failed: '読み込めませんでした。通信状況をご確認のうえ、ページを再読み込みしてください。',
     kuraN: '{n}蔵', total: '4つの島で{n}蔵', jump: '島をえらぶ',
-    brands: '代表銘柄', since: '創業', town: '所在地', web: '公式サイト',
+    brands: '代表銘柄', picks: '代表銘柄{n}選', backIsle: '{name}の蔵にもどる', kind: '黒糖焼酎', since: '創業', town: '所在地', web: '公式サイト',
     bottler: 'びん詰めの会社（蔵の数には入れていません）',
     sharedHead: '原酒を{name}に出している蔵', sharedNote: '自分の名前の銘柄は持たず、合わせた酒が{brands}などの名前で出ています。',
     sources: '出典：', checked: '（{date}時点）', listSep: '、',
@@ -333,11 +344,17 @@
     var u = safeUrl(k.url);
     return u ? '<a class="sx-web" href="' + esc(u) + '" target="_blank" rel="noopener">' + icon('web') + '<span>' + esc(k.urlLabel || xt('web')) + '</span>' + icon('ext', 'icon sx-ext') + '</a>' : '';
   }
-  function xCard(k, badge) {
-    return '<div class="sx-card">' +
+  function xProdHref(is, k, p) { return '#/islands/' + is.id + '/' + k.id + '/' + p.id; }
+  // 銘柄3選があれば本島の蔵と同じ銘柄カードで、無ければ銘柄の名前だけ並べる（bare：銘柄ページの「この銘柄の酒蔵」用。3選の名前を並べる）
+  function xCard(k, badge, is, bare) {
+    var ps = !bare && is && k.products && k.products.length ? k.products : null;
+    return '<div class="sx-card' + (ps ? ' sx-wide' : '') + '"' + (k.id && !bare ? ' id="kura-' + esc(k.id) + '"' : '') + '>' +
       (badge ? '<p class="sx-badge">' + esc(badge) + '</p>' : '') +
-      '<h3 class="sx-name">' + esc(k.name) + '</h3>' + xMeta(k) + xBrands(k.brands) +
-      (k.fact ? '<p class="sx-fact">' + esc(k.fact) + '</p>' : '') + xWeb(k) + xSrc(k.src) + '</div>';
+      (bare ? '<p class="sx-name">' : '<h3 class="sx-name">') + esc(k.name) + (bare ? '</p>' : '</h3>') + xMeta(k) +
+      (k.fact ? '<p class="sx-fact">' + esc(k.fact) + '</p>' : '') +
+      (ps ? '<h4 class="sx-ph">' + esc(xt('picks', { n: ps.length })) + '</h4><div class="sg-plist sx-plist">' + ps.map(function (p) { return pcard(xProdHref(is, k, p), p); }).join('') + '</div>' :
+        xBrands(bare && k.products && k.products.length ? k.products.map(function (p) { return loc(p.name); }) : k.brands)) +
+      xWeb(k) + xSrc(k.src) + '</div>';
   }
   // 自分の銘柄を持たず、原酒を共同のびん詰め会社に出している蔵は、まとめて短く並べる（同じ銘柄を何度も出さない）
   function sharedExtra(k) {
@@ -367,10 +384,10 @@
       var sharedTo = function (name) { return is.kura.filter(function (k) { return k.shared === name; }); };
       var body = own.map(function (k) {
         var sh = sharedTo(k.name);
-        return xCard(k) + xShared(k.name, k.brands || [], sh);
+        return xCard(k, null, is) + xShared(k.name, k.brands || [], sh);
       }).join('');
       if (is.bottler) {
-        body += xCard(is.bottler, xt('bottler')) + xShared(is.bottler.name, is.bottler.brands || [], sharedTo(is.bottler.name));
+        body += xCard(is.bottler, xt('bottler'), is) + xShared(is.bottler.name, is.bottler.brands || [], sharedTo(is.bottler.name));
       }
       return '<section class="info sx-isle" id="isle-' + esc(is.id) + '" aria-labelledby="isle-' + esc(is.id) + '-t">' +
         '<h2 class="d-h2" id="isle-' + esc(is.id) + '-t">' + esc(is.name) + '<small class="sx-kana">' + esc(is.kana) + '</small><span class="sx-n">' + esc(xt('kuraN', { n: count(is) })) + '</span></h2>' +
@@ -382,7 +399,34 @@
       '<p class="sx-age">' + esc(tx('age')) + '</p></section>';
     page.innerHTML = h;
   }
-  function goIslands(isle) {
+  function findKura(d, isle, kid) {
+    var is = d.islands.filter(function (x) { return x.id === isle; })[0];
+    if (!is) return null;
+    var k = is.kura.concat(is.bottler ? [is.bottler] : []).filter(function (x) { return x.id === kid; })[0];
+    return k ? { is: is, k: k } : null;
+  }
+  function goIslandProduct(isle, kid, pid) {
+    current = 'islands/' + isle + '/' + kid + '/' + pid;
+    var key = current;
+    loadIslands().then(function (d) {
+      if (current !== key) return;
+      var hit = findKura(d, isle, kid), p = hit && (hit.k.products || []).filter(function (x) { return x.id === pid; })[0];
+      if (!p) { location.replace('#/islands/' + isle); return; }
+      $('view-detail').hidden = true;
+      $('view-islands').hidden = true;
+      $('view-product').hidden = false;
+      $('p-back').setAttribute('href', '#/islands/' + isle + '/' + kid);
+      $('p-back').removeAttribute('data-search');
+      $('p-back-t').textContent = xt('backIsle', { name: hit.is.name });
+      document.title = loc(p.name) + '（' + hit.k.name + '）｜' + xt('title');
+      productPage(p, d.checked,
+        icon('sake') + esc(xt('kind')) + '<span class="d-sep" aria-hidden="true">｜</span><a href="#/islands/' + esc(isle) + '/' + esc(kid) + '">' + esc(hit.is.name + '・' + hit.k.name) + '</a>',
+        '<div class="sx-brew">' + xCard(hit.k, null, hit.is, true) + '</div>',
+        function (date) { return xt('checked', { date: date }); });
+      window.scrollTo(0, 0);
+    }, function () { location.replace('#/islands'); });
+  }
+  function goIslands(isle, kid) {
     current = 'islands';
     $('view-detail').hidden = true;
     $('view-product').hidden = true;
@@ -394,7 +438,7 @@
     document.title = xt('title') + '｜奄美群島の黒糖焼酎';
     var page = $('sx-page');
     var scroll = function () {
-      var el = isle && document.getElementById('isle-' + isle);
+      var el = (kid && document.getElementById('kura-' + kid)) || (isle && document.getElementById('isle-' + isle));
       if (el) el.scrollIntoView({ block: 'start' }); else window.scrollTo(0, 0);
     };
     if (!page.firstChild) page.innerHTML = '<p class="s-loading" role="status">' + esc(xt('loading')) + '</p>';
@@ -444,8 +488,10 @@
     if (m && BY_ID.has(m[1])) return goDetail(BY_ID.get(m[1]));
     m = h.match(/^\/sake\/([a-z]+-\d+)\/([a-z0-9-]+)\/?$/);
     if (m && BY_ID.has(m[1])) return goProduct(BY_ID.get(m[1]), m[2]);
-    m = h.match(/^\/islands(?:\/([a-z]+))?\/?$/);
-    if (m) return goIslands(m[1]);
+    m = h.match(/^\/islands\/([a-z]+)\/([a-z0-9-]+)\/([a-z0-9-]+)\/?$/);
+    if (m) return goIslandProduct(m[1], m[2], m[3]);
+    m = h.match(/^\/islands(?:\/([a-z]+)(?:\/([a-z0-9-]+))?)?\/?$/);
+    if (m) return goIslands(m[1], m[2]);
     m = h.match(/^\/area\/([a-z]+)\/?$/);
     location.replace('./#/sake' + (m && AREA[m[1]] ? '/area/' + m[1] : ''));
   }
