@@ -4528,8 +4528,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017931/",
-   "linkType": "tabelog",
+   "url": "https://ebisu-amami.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -4584,8 +4584,8 @@ window.EAT_DATA = {
    "holiday": null,
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004564/",
-   "linkType": "tabelog",
+   "url": "http://www.chuuka-shisen.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -8417,8 +8417,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "花海house",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013925/",
-   "linkType": "tabelog",
+   "url": "https://kamihouse2019.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -8964,8 +8964,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46008996/",
-   "linkType": "tabelog",
+   "url": "https://store.hottomotto.com/b/hottomotto/info/64272/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -9225,8 +9225,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "菓子工房FRANDOR",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004616/",
-   "linkType": "tabelog",
+   "url": "https://kyoraumi.com/pages/frandor-about",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -9812,8 +9812,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017137/",
-   "linkType": "tabelog",
+   "url": "https://store.hottomotto.com/b/hottomotto/info/62278/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -10110,8 +10110,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016119/",
-   "linkType": "tabelog",
+   "url": "https://souzai-aikawa.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -10841,8 +10841,8 @@ window.EAT_DATA = {
    "holiday": "不定休",
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018182/",
-   "linkType": "tabelog",
+   "url": "https://nogera.jp/company/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -11935,8 +11935,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト 持ち帰り",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46010789/",
-   "linkType": "tabelog",
+   "url": "https://amami-airport.co.jp/facilities/shops",
+   "linkType": "facility",
    "src": [
     "tabelog"
    ],
@@ -12070,8 +12070,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002446/",
-   "linkType": "tabelog",
+   "url": "https://syou.synapse.kagoshima.jp/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -12261,8 +12261,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017208/",
-   "linkType": "tabelog",
+   "url": "https://amamipark.com/%E5%A5%84%E7%BE%8E%E3%83%91%E3%83%BC%E3%82%AF%E5%86%85%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%83%BB%E5%A3%B2%E5%BA%97%E3%81%AE%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93%E3%81%AB%E3%81%A4%E3%81%84-3/",
+   "linkType": "facility",
    "src": [
     "tabelog"
    ],
@@ -12416,8 +12416,8 @@ window.EAT_DATA = {
    "holiday": "不定休",
    "price": null,
    "kw": "GATAGATA Coffee",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46017984/",
-   "linkType": "tabelog",
+   "url": "https://guesthouse-amamin.com/gatagata-coffee",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -14135,8 +14135,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46006981/",
-   "linkType": "tabelog",
+   "url": "https://md.mapion.co.jp/b/misterdonut/info/1520/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -16609,8 +16609,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "ふぅばてぇ",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018754/",
-   "linkType": "tabelog",
+   "url": "https://fubate.iyasaka-web.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -17288,8 +17288,8 @@ window.EAT_DATA = {
    "holiday": "火曜日、金曜日",
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013653/",
-   "linkType": "tabelog",
+   "url": "https://www.amami-luana-crepe.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],

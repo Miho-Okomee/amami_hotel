@@ -851,5 +851,69 @@ window.EAT_PHOTOS = {
   "via": "公式サイト",
   "fit": "contain",
   "note": "茶屋のある公園「奄美フォレストポリス」の案内画像（茶屋そのものの写真ではありません）"
+ },
+ "naze-252": {
+  "src": "assets/photos/eat-naze-252.jpg",
+  "orig": "https://nogera.jp/wp-content/uploads/2020/08/IMG_4348-1024x768.jpg",
+  "page": "https://nogera.jp/menu/",
+  "credit": "九州とんこつ のげら～ 公式サイト",
+  "via": "公式サイト",
+  "note": "チェーンのお品書きの写真（奄美大島店のメニューにもあるとんこつラーメン）"
+ },
+ "naze-190": {
+  "src": "assets/photos/eat-naze-190.jpg",
+  "orig": "https://kamihouse2019.com/wp-content/uploads/2025/01/2025-10.jpg",
+  "page": "https://kamihouse2019.com/",
+  "credit": "花海house（カミハウス） 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-43": {
+  "src": "assets/photos/eat-kasari-43.jpg",
+  "orig": "https://syou.synapse.kagoshima.jp/img/cuisine/cuisine_menu-1.jpg",
+  "page": "https://syou.synapse.kagoshima.jp/cuisine.html",
+  "credit": "レスト＆ロッジ翔 公式サイト",
+  "via": "公式サイト"
+ },
+ "uken-6": {
+  "src": "assets/photos/eat-uken-6.jpg",
+  "orig": "https://static.readdy.ai/image/0d90661f7366e964b8673ef2f8427127/7da2ec86d39daf22d34ddfc2282863bb.webp",
+  "page": "https://fubate.iyasaka-web.com/",
+  "credit": "ふぅばてぇ(FUBATE) 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-33": {
+  "src": "assets/photos/eat-setouchi-33.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_36a992ccfd4f4a869ddbbe03c8dd5092~mv2.jpg",
+  "page": "https://www.amami-luana-crepe.com/",
+  "credit": "LUANA crepe（ルアナクレープ） 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-289": {
+  "src": "assets/photos/eat-naze-289.jpg",
+  "orig": "https://storage.googleapis.com/studio-design-asset-files/projects/d7WlmV3mOV/s-1120x720_v-fs_webp_59c31cda-5157-46d7-96c1-d5e7137b41f5.jpg",
+  "page": "https://guesthouse-amamin.com/gatagata-coffee",
+  "credit": "ゲストハウスAMAMIN 公式サイト（GATAGATA COFFEEのページ）",
+  "via": "公式サイト"
+ },
+ "naze-80": {
+  "src": "assets/photos/eat-naze-80.jpg",
+  "orig": "http://www.chuuka-shisen.com/img/food01.jpg",
+  "page": "http://www.chuuka-shisen.com/single.php",
+  "credit": "中華四川 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-78": {
+  "src": "assets/photos/eat-naze-78.jpg",
+  "orig": "https://ebisu-amami.com/wp-content/uploads/2025/05/2.jpg",
+  "page": "https://ebisu-amami.com/",
+  "credit": "恵び寿 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-233": {
+  "src": "assets/photos/eat-naze-233.jpg",
+  "orig": "https://souzai-aikawa.com/wp-content/uploads/bento-02.jpg",
+  "page": "https://souzai-aikawa.com/packed-lunch/",
+  "credit": "惣菜あいかわ 公式サイト",
+  "via": "公式サイト"
  }
 };
