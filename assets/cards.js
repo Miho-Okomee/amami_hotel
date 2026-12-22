@@ -284,7 +284,7 @@
         sub: '<p class="rc-sub"><span class="rc-tag">' + esc(k.label) + '</span>' + (f.items ? '<span class="rc-items">' + esc(clip(f.items, 22)) + '</span>' : '') + '</p>' +
           '<p class="rc-sub"><span class="rc-hours">' + icon('clock') + '<span>' + (f.hours ? esc(clip(f.hours, 30)) : esc(SHOP_TEXT.hoursUnknown)) +
           (f.holiday ? '<span class="rc-hol">（' + esc(SHOP_TEXT.holiday + clip(f.holiday, 12)) + '）</span>' : '') + '</span></span></p>',
-        photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
+        photo: p ? { src: p.src, credit: p.artist ? p.artist + '／' + (p.license || '') : (p.via || '公式サイト') + 'より' } : null,
         href: 'shop.html#/shop/' + f.id, mapSub: [k.label, f.hours ? clip(f.hours, 24) : ''].filter(Boolean).join('・'),
         hay: norm([f.name, f.company, f.kana, f.fullAddr, f.addrNote, f.tel, k.label, k.kw, f.items, SHOP_TAB[f.area], SHORT[f.area], f.kw, '買い物 お店 ショッピング'].join(' '))
       };

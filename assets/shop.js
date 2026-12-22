@@ -50,13 +50,15 @@
   function infoRow(label, html) { return '<div class="info-row"><dt>' + esc(label) + '</dt><dd>' + html + '</dd></div>'; }
 
   /* ---------- photos ---------- */
-  function photoOf(f) { var p = PHOTOS[f.id]; return p && (safeUrl(p.src) || /^assets\/photos\/shop-[a-z0-9-]+\.(jpg|png)$/.test(p.src)) ? p : null; }
+  // 観光のページと同じ建物は観光の写真（assets/photos/kanko-…）をそのまま使う
+  function photoOf(f) { var p = PHOTOS[f.id]; return p && (safeUrl(p.src) || /^assets\/photos\/(shop|kanko)-[a-z0-9-]+\.(jpg|png)$/.test(p.src)) ? p : null; }
   function renderDetailPhoto(f) {
     var fig = $('detail-photo'), p = photoOf(f);
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
     fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(f.name + 'の写真') + '" decoding="async">' +
-      '<figcaption>写真：' + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name) + '</a>' : esc(p.credit || '')) + 'より</figcaption>';
+      '<figcaption>写真：' + (p.artist ? esc(p.artist) + '／' : '') + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name) + '</a>' : esc(p.credit || '')) +
+      (p.license ? '（' + (safeUrl(p.licenseUrl) ? '<a href="' + esc(p.licenseUrl) + '" target="_blank" rel="noopener">' + esc(p.license) + '</a>' : esc(p.license)) + '）' : '') + 'より</figcaption>';
     fig.hidden = false;
   }
   document.addEventListener('error', function (e) {
