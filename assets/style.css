@@ -332,6 +332,12 @@ a { color: inherit; }
 .detail-photo .aerial-pin { position: absolute; left: 50%; top: 50%; margin: -38px 0 0 -16px; z-index: 1; }
 .detail-photo figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .detail-photo figcaption a { color: var(--deep); }
+.detail-photo .sns-embed { display: flex; justify-content: center; padding: 8px 0; background: #fff; border-radius: inherit; }
+.detail-photo .sns-embed .instagram-media { box-sizing: border-box; width: 100%; max-width: 540px; min-width: 0; margin: 0; padding: 16px; background: #fff; border: 1px solid #dbdbdb; border-radius: 8px; text-align: center; }
+.detail-photo .sns-embed iframe.sns-fb { display: block; max-width: 100%; border: 0; overflow: hidden; }
+.detail-photo .sns-foot { display: flex; justify-content: center; margin-top: 6px; }
+.detail-photo .sns-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; color: var(--deep); font-weight: 700; text-decoration: none; }
+.detail-photo .sns-link .icon { width: 18px; height: 18px; flex: none; }
 .detail-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .tag-cat.lg { font-size: 19px; color: var(--deep-d); gap: 9px; }
 .tag-cat.lg .bubble {
