@@ -73,13 +73,6 @@ window.KANKO_PHOTOS = {
   "page": "https://midoriya-amami.com/",
   "credit": "碧屋 MIDORIYA 公式サイト"
  },
- "hanaroman": {
-  "src": "assets/photos/kanko-hanaroman.jpg",
-  "orig": "http://okinawa.ave2.jp/okinawa/masat/amami/10hanaroman/s-02hanaroman002.jpg",
-  "page": "http://okinawa.ave2.jp/okinawa/masat/amami/10hanaroman/hanaroman.html",
-  "credit": "okinawa.ave2.jp",
-  "via": "okinawa.ave2.jp"
- },
  "higo": {
   "src": "assets/photos/kanko-higo.jpg",
   "orig": "https://dorozome.com/wp-content/uploads/cover003.jpg",
@@ -103,13 +96,6 @@ window.KANKO_PHOTOS = {
   "via": "Wikimedia Commons",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/deed.ja"
- },
- "amamie": {
-  "src": "assets/photos/kanko-amamie.jpg",
-  "orig": "https://img.activityjapan.com/10/60045/10000006004501_WcnGuNHf_4.png",
-  "page": "https://activityjapan.com/publish/plan/60045",
-  "credit": "アクティビティジャパン（奄美恵工房のプランページ）",
-  "via": "アクティビティジャパン"
  },
  "birou": {
   "src": "assets/photos/kanko-birou.jpg",
@@ -203,10 +189,10 @@ window.KANKO_PHOTOS = {
  },
  "harehare": {
   "src": "assets/photos/kanko-harehare.jpg",
-  "orig": "https://cdn2.veltra.com/ptr/20230424081016_422233423_16300_0.jpg?imwidth=550&impolicy=custom",
-  "page": "https://www.veltra.com/jp/japan/amamioshima/kakeromajima/p/16300/",
-  "credit": "VELTRA（ハレハレの体験ページ）",
-  "via": "VELTRA"
+  "orig": "https://halehare.namaste.jp/wp-content/uploads/2024/05/GOPR9281-1536x864.jpeg",
+  "page": "https://halehare.namaste.jp/sup/",
+  "credit": "カケロマアイランドリトリート ハレハレ（公式サイト）",
+  "via": "公式サイト"
  },
  "k-setouchi-12": {
   "src": "assets/photos/kanko-k-setouchi-12.jpg",

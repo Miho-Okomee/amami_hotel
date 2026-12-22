@@ -490,10 +490,10 @@ window.EAT_PHOTOS = {
  },
  "kasari-1": {
   "src": "assets/photos/eat-kasari-1.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/31046/LARGE/qS2G2a.jpeg",
-  "page": "https://travel.rakuten.co.jp/HOTEL/31046/gallery.html",
-  "credit": "奄美リゾート ばしゃ山村（楽天トラベル 施設写真）",
-  "via": "楽天トラベル"
+  "orig": "http://basyayama-mura.com/images/dish.jpg",
+  "page": "http://basyayama-mura.com/",
+  "credit": "奄美リゾート ばしゃ山村 公式サイト",
+  "via": "公式サイト"
  },
  "tatsugo-9": {
   "src": "assets/photos/eat-tatsugo-9.jpg",
@@ -532,10 +532,10 @@ window.EAT_PHOTOS = {
  },
  "naze-21": {
   "src": "assets/photos/eat-naze-21.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/13740/origin/98fbb6ffb3bb48f941c14dfb0fe54a02fedc9021.47.9.26.3.jpeg",
-  "page": "https://travel.rakuten.co.jp/HOTEL/13740/gallery.html",
-  "credit": "ホテルビッグマリン奄美（楽天トラベル 施設写真）",
-  "via": "楽天トラベル"
+  "orig": "https://image.jimcdn.com/app/cms/image/transf/none/path/s971a2ee802641ce5/image/i75397d977728569b/version/1784169990/image.jpg",
+  "page": "https://www.bigmarine.co.jp/meal/breakfast/",
+  "credit": "ホテルビッグマリン奄美 公式サイト",
+  "via": "公式サイト"
  },
  "uken-1": {
   "src": "assets/photos/eat-uken-1.jpg",
