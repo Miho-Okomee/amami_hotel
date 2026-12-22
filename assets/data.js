@@ -1206,7 +1206,8 @@ window.STAY_DATA = {
    "tel": "098-917-4450",
    "lat": 28.405819,
    "lng": 129.649109,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "kw": "Amamian Paradise"
   },
   {
    "id": "kasari-16",
@@ -1215,6 +1216,7 @@ window.STAY_DATA = {
    "name": "奄美カメハウス",
    "url": "https://travel.rakuten.co.jp/HOTEL/169282/169282.html",
    "linkType": "rakuten",
+   "sns": "https://www.instagram.com/amami.kamehouse/",
    "island": null,
    "addr": "用安1264-1",
    "fullAddr": "鹿児島県奄美市笠利町用安1264-1",
@@ -2088,7 +2090,8 @@ window.STAY_DATA = {
    "tel": "0997-69-3390",
    "lat": 28.412792,
    "lng": 129.629883,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "kw": "ハレマカナ"
   },
   {
    "id": "tatsugo-14",
@@ -2241,6 +2244,7 @@ window.STAY_DATA = {
    "name": "hanon～波音～",
    "url": "https://travel.rakuten.co.jp/HOTEL/177024/177024.html",
    "linkType": "rakuten",
+   "sns": "https://www.instagram.com/hanon_amami/",
    "island": null,
    "addr": "芦徳629",
    "fullAddr": "鹿児島県大島郡龍郷町芦徳629",
@@ -2646,7 +2650,8 @@ window.STAY_DATA = {
    "tel": "090-4243-3298",
    "lat": 28.26041,
    "lng": 129.182877,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "kw": "Yadon Cottage"
   },
   {
    "id": "uken-3",
@@ -2754,7 +2759,8 @@ window.STAY_DATA = {
    "tel": "0997-72-1516",
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "kw": "みさき民宿"
   },
   {
    "id": "setouchi-4",
@@ -2826,7 +2832,8 @@ window.STAY_DATA = {
    "tel": "0997-72-3552",
    "lat": 28.144403,
    "lng": 129.319504,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "kw": "ダイバー民宿ふじ"
   },
   {
    "id": "setouchi-9",
@@ -2988,7 +2995,8 @@ window.STAY_DATA = {
    "tel": "0997-72-3117",
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "kw": "ゲストハウスかんもーれ"
   },
   {
    "id": "setouchi-19",
@@ -3087,6 +3095,7 @@ window.STAY_DATA = {
    "name": "くつろぎの宿「おかげさま」",
    "url": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
    "linkType": "setouchi-town",
+   "sns": "https://www.instagram.com/okagesama_/",
    "island": null,
    "addr": "清水911-1",
    "fullAddr": "鹿児島県大島郡瀬戸内町清水911-1",
@@ -3789,6 +3798,7 @@ window.STAY_DATA = {
    "name": "宿 しおかぜ",
    "url": null,
    "linkType": null,
+   "sns": "https://www.instagram.com/siokaze_house/",
    "island": "加計呂麻島",
    "addr": "須子茂117",
    "fullAddr": "鹿児島県大島郡瀬戸内町須子茂117",
@@ -3825,6 +3835,7 @@ window.STAY_DATA = {
    "name": "民宿INAハウス",
    "url": "https://www.setouchi-welcome.com/spotinfo/ina-house",
    "linkType": "setouchi",
+   "sns": "https://www.instagram.com/inahouse_kakeroma/",
    "island": "加計呂麻島",
    "addr": "諸数587-1",
    "fullAddr": "鹿児島県大島郡瀬戸内町諸数587-1",
@@ -3996,7 +4007,8 @@ window.STAY_DATA = {
    "tel": "0997-76-0077",
    "lat": 28.106859,
    "lng": 129.341522,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "kw": "ココナツハウス"
   },
   {
    "id": "rito-23",
@@ -4832,7 +4844,7 @@ window.STAY_DATA = {
    "lng": 129.490417,
    "geoLevel": "block",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘 禅 奄美の古民家",
    "priceNote": null,
    "src": [
     {
@@ -5525,6 +5537,7 @@ window.STAY_DATA = {
    "name": "ama-oto",
    "url": "https://travel.rakuten.co.jp/HOTEL/197896/197896.html",
    "linkType": "rakuten",
+   "sns": "https://www.instagram.com/amaoto_stay_amami/",
    "island": null,
    "addr": "用132-1",
    "fullAddr": "鹿児島県奄美市笠利町用132-1",
@@ -5557,6 +5570,7 @@ window.STAY_DATA = {
    "name": "Lidth's jay（リッツジェイ）",
    "url": "https://www.jalan.net/yad373661/",
    "linkType": "jalan",
+   "sns": "https://www.instagram.com/lidthsjay.amami/",
    "island": null,
    "addr": "須野里83-10",
    "fullAddr": "鹿児島県奄美市笠利町須野里83-10",
@@ -5836,7 +5850,7 @@ window.STAY_DATA = {
    "lng": 129.704346,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘 AZホテル Inn 奄美万屋 よろずや",
    "priceNote": null,
    "src": [
     {
@@ -5864,7 +5878,7 @@ window.STAY_DATA = {
    "lng": 129.703079,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘 AYAMARUSOU",
    "priceNote": null,
    "src": [
     {
@@ -6301,6 +6315,7 @@ window.STAY_DATA = {
    "name": "奄美ゲストハウス宇宿サンライズビーチ",
    "url": null,
    "linkType": null,
+   "sns": "https://www.instagram.com/sunrise_beach_amami/",
    "island": null,
    "addr": "宇宿2573-6",
    "fullAddr": "鹿児島県奄美市笠利町宇宿2573-6",
@@ -6884,7 +6899,7 @@ window.STAY_DATA = {
    "lng": 129.629883,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 コテージ 貸別荘 omoya",
    "priceNote": null,
    "src": [
     {
@@ -7201,6 +7216,7 @@ window.STAY_DATA = {
    "name": "Hale Amaloha",
    "url": "https://travel.rakuten.co.jp/HOTEL/191915/191915.html",
    "linkType": "rakuten",
+   "sns": "https://www.instagram.com/hale_amaloha/",
    "island": null,
    "addr": "赤尾木1574-2",
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1574-2",
@@ -7561,6 +7577,7 @@ window.STAY_DATA = {
    "name": "まーじん家（Majin-ya Inn）",
    "url": "https://travel.rakuten.co.jp/HOTEL/200138/200138.html",
    "linkType": "rakuten",
+   "sns": "https://www.instagram.com/majinya.inn/",
    "island": null,
    "addr": "芦検523",
    "fullAddr": "鹿児島県大島郡宇検村芦検523",
@@ -8073,6 +8090,7 @@ window.STAY_DATA = {
    "name": "加計呂麻島 星のふる里",
    "url": "https://www.setouchi-welcome.com/spotinfo/%E5%8A%A0%E8%A8%88%E5%91%82%E9%BA%BB%E5%B3%B6%E3%80%80%E6%98%9F%E3%81%AE%E3%81%B5%E3%82%8B%E9%87%8C",
    "linkType": "setouchi",
+   "sns": "https://www.instagram.com/kazukazu0751/",
    "island": "加計呂麻島",
    "addr": "諸鈍903",
    "fullAddr": "鹿児島県大島郡瀬戸内町諸鈍903",

@@ -44,53 +44,15 @@
   function genreLabel(f) { return GENRE[f.genre] ? GENRE[f.genre].label : ''; }
 
   /* ---------- photos ---------- */
-  // 写真がなく、WEB欄がお店のInstagram・Facebookのページのお店は、Instagram・Facebook公式の「埋め込み」でお店のページを出す。
-  // 写真はInstagram・Facebookに置いたままで、このサイトには写さない。読み込むのはこの詳細ページを開いたときだけ
-  var SNS_TEXT = {
-    igCap: '写真がまだ無いため、お店のInstagramを表示しています（Instagramの埋め込み機能）',
-    fbCap: '写真がまだ無いため、お店のFacebookページを表示しています（Facebookの埋め込み機能）',
-    igLink: function (h) { return 'お店のInstagram（@' + h + '）を見る'; },
-    fbLink: 'お店のFacebookを見る',
-    fbTitle: function (n) { return n + 'のFacebookページ'; }
-  };
+  // 写真がなく、WEB欄（または sns 欄）がお店のInstagram・Facebookのページのお店は、公式の埋め込みでお店のページを出す（cards.js）
   function snsOf(f) {
-    var u = f.url || '', m;
     if (f.noEmbed) return null; // 運営会社が転載を断っているお店などは埋め込まない（Mihoさん確認済み）
-    if ((m = /^https:\/\/(?:www\.)?instagram\.com\/([A-Za-z0-9._]{1,30})\/?$/.exec(u))) return { kind: 'ig', handle: m[1], url: 'https://www.instagram.com/' + m[1] + '/' };
-    if ((m = /^https:\/\/(?:www\.)?facebook\.com\/([A-Za-z0-9.\-]{1,80})\/?$/.exec(u))) return { kind: 'fb', url: 'https://www.facebook.com/' + m[1] + '/' };
-    return null;
-  }
-  function snsLink(url, label) {
-    return '<a class="sns-link" href="' + esc(url) + '" target="_blank" rel="noopener">' + icon('ext') + '<span>' + esc(label) + '</span></a>';
-  }
-  var igScript = null;
-  function processIg() {
-    if (window.instgrm && window.instgrm.Embeds) { window.instgrm.Embeds.process(); return; }
-    if (igScript) return;
-    igScript = document.createElement('script'); igScript.async = true; igScript.src = 'https://www.instagram.com/embed.js';
-    igScript.onload = function () { if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process(); };
-    document.body.appendChild(igScript);
-  }
-  function showSns(fig, f, sns) {
-    fig.hidden = false;
-    if (sns.kind === 'ig') {
-      fig.innerHTML = '<div class="sns-embed"><blockquote class="instagram-media" data-instgrm-permalink="' + esc(sns.url) + '?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">' +
-        snsLink(sns.url, SNS_TEXT.igLink(sns.handle)) + '</blockquote></div>' +
-        '<figcaption>' + esc(SNS_TEXT.igCap) + '</figcaption>';
-      processIg();
-      return;
-    }
-    var w = Math.max(180, Math.min(500, Math.round(fig.getBoundingClientRect().width) || 340));
-    var src = 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent(sns.url) +
-      '&tabs=timeline&width=' + w + '&height=500&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false';
-    fig.innerHTML = '<div class="sns-embed"><iframe class="sns-fb" src="' + esc(src) + '" width="' + w + '" height="500" scrolling="no" frameborder="0" allow="encrypted-media" loading="lazy" title="' + esc(SNS_TEXT.fbTitle(f.name)) + '"></iframe></div>' +
-      '<div class="sns-foot">' + snsLink(sns.url, SNS_TEXT.fbLink) + '</div>' +
-      '<figcaption>' + esc(SNS_TEXT.fbCap) + '</figcaption>';
+    return CARD.snsOf(f.sns) || CARD.snsOf(f.url);
   }
   function photoOf(f) { var p = PHOTOS[f.id]; return p && (safeUrl(p.src) || /^assets\/photos\/eat-[a-z]+-\d+\.jpg$/.test(p.src)) ? p : null; }
   function renderDetailPhoto(f) {
     var fig = $('detail-photo'), p = photoOf(f), sns = !p && snsOf(f);
-    if (sns) { showSns(fig, f, sns); return; }
+    if (sns) { CARD.showSns(fig, f.name, sns, 'eat'); return; }
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
     fig.innerHTML = '<img class="ph-img' + (p.fit === 'contain' ? ' ph-fit' : '') + '" src="' + esc(p.src) + '" alt="' + esc(f.name) + 'の写真" decoding="async">' +
@@ -176,6 +138,7 @@
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>WEBサイト：掲載なし</span></li>') +
+        CARD.snsFact(CARD.snsExtra(f)) +
       '</ul>' +
       '<p class="detail-lead">' + esc(a.label) + 'の' + esc(g) + 'のお店です。営業時間・定休日は変わることがあります。お出かけ前に、お店へ直接ご確認ください。</p>';
 
@@ -188,6 +151,7 @@
       infoRow('ジャンル', esc(g)) +
       (f.price ? infoRow('料金の目安', esc(f.price) + '<small>観光サイト掲載時点の料金です</small>') : '') +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : '掲載なし') +
+      CARD.snsInfo(CARD.snsExtra(f), infoRow) +
       infoRow('エリア', '<a href="' + areaHref(f) + '">' + esc(a.label) + '</a><small>このエリアのお店をさがす画面で見る</small>') +
       infoRow('地図', '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' + esc(pinNote(f)) + '</small>');
 

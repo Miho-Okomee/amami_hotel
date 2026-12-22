@@ -66,7 +66,7 @@ window.CAR_DATA = {
    "pickup": true,
    "pickupNote": "空港から店まで送迎（約3分）",
    "note": null,
-   "url": null,
+   "url": "https://rental.timescar.jp/kagoshima/shop/4604/",
    "srcPage": "https://www.tour.ne.jp/j_rentacar/1960/",
    "srcName": "トラベルコ（tour.ne.jp）店舗ページ（公式サイトはアクセス拒否のため未確認）",
    "asOf": "2026年12月",
@@ -319,14 +319,14 @@ window.CAR_DATA = {
    "pickup": true,
    "pickupNote": "空港から無料送迎（約2分）",
    "note": "三菱レンタカー奄美営業所と同じ場所・同じ電話番号",
-   "url": null,
+   "url": "https://glion-rentacar.com/shop/6/",
    "srcPage": "https://www.tour.ne.jp/j_rentacar/8600/",
    "srcName": "トラベルコ（tour.ne.jp）店舗ページ／電話は奄美空港公式サイトでも確認",
    "asOf": "2026年12月",
    "lat": 28.44241,
    "lng": 129.704346,
    "geoLevel": "village",
-   "kw": null
+   "kw": "Gライオンレンタカー奄美空港前営業所"
   },
   {
    "id": "kasari-15",
@@ -388,14 +388,14 @@ window.CAR_DATA = {
    "pickup": true,
    "pickupNote": "空港から無料送迎（約3分）",
    "note": null,
-   "url": null,
+   "url": "https://r.goope.jp/onoya-rent-a-car/",
    "srcPage": "https://www.tour.ne.jp/j_rentacar/8674/",
    "srcName": "トラベルコ（tour.ne.jp）店舗ページ",
    "asOf": "2026年12月",
    "lat": 28.44241,
    "lng": 129.704346,
    "geoLevel": "village",
-   "kw": null
+   "kw": "ONOYA BUDGET CAR RENTAL"
   },
   {
    "id": "kasari-18",
@@ -411,7 +411,7 @@ window.CAR_DATA = {
    "pickup": true,
    "pickupNote": "空港から送迎（車で2〜3分）",
    "note": null,
-   "url": null,
+   "url": "https://tuktuk-amami.com/",
    "srcPage": "https://www.tour.ne.jp/j_rentacar/7327/",
    "srcName": "トラベルコ（tour.ne.jp）店舗ページ／住所・時間はベルトラでも確認",
    "asOf": "2026年12月",
@@ -441,7 +441,7 @@ window.CAR_DATA = {
    "lat": 28.44241,
    "lng": 129.704346,
    "geoLevel": "village",
-   "kw": null
+   "kw": "島レンタカー空港営業所"
   },
   {
    "id": "kasari-20",
@@ -694,7 +694,7 @@ window.CAR_DATA = {
    "lat": 28.1052,
    "lng": 129.327026,
    "geoLevel": "village",
-   "kw": null
+   "kw": "カケロマンサービス"
   },
   {
    "id": "rito-3",

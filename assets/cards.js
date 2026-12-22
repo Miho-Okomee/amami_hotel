@@ -272,11 +272,72 @@
     return nearest(items, f, n).map(function (x) { return card(x.it, 'ここから' + fmtKmShort(x.d)); }).join('');
   }
 
+  /* ---------- お店・宿・施設のInstagram・Facebook（公式の埋め込み） ---------- */
+  // 写真がなく、Instagram・Facebookのページがわかっているところは、Instagram・Facebook公式の「埋め込み」でそのページを出す。
+  // 写真はInstagram・Facebookに置いたままで、このサイトには写さない。読み込むのは詳細ページを開いたときだけ
+  var SNS_TEXT = {
+    who: { eat: 'お店', stay: '宿', kanko: '施設' },
+    igCap: function (w) { return '写真がまだ無いため、' + w + 'のInstagramを表示しています（Instagramの埋め込み機能）'; },
+    fbCap: function (w) { return '写真がまだ無いため、' + w + 'のFacebookページを表示しています（Facebookの埋め込み機能）'; },
+    igLink: function (w, h) { return w + 'のInstagram（@' + h + '）を見る'; },
+    fbLink: function (w) { return w + 'のFacebookを見る'; },
+    fbTitle: function (n) { return n + 'のFacebookページ'; },
+    label: { ig: 'Instagram', fb: 'Facebook' }
+  };
+  function snsOf(u) {
+    var m;
+    u = u || '';
+    if ((m = /^https:\/\/(?:www\.)?instagram\.com\/([A-Za-z0-9._]{1,30})\/?$/.exec(u))) return { kind: 'ig', handle: m[1], url: 'https://www.instagram.com/' + m[1] + '/' };
+    if ((m = /^https:\/\/(?:www\.)?facebook\.com\/([A-Za-z0-9.\-]{1,80})\/?$/.exec(u))) return { kind: 'fb', url: 'https://www.facebook.com/' + m[1] + '/' };
+    return null;
+  }
+  function snsLink(url, label) {
+    return '<a class="sns-link" href="' + esc(url) + '" target="_blank" rel="noopener">' + icon('ext') + '<span>' + esc(label) + '</span></a>';
+  }
+  var igScript = null;
+  function processIg() {
+    if (window.instgrm && window.instgrm.Embeds) { window.instgrm.Embeds.process(); return; }
+    if (igScript) return;
+    igScript = document.createElement('script'); igScript.async = true; igScript.src = 'https://www.instagram.com/embed.js';
+    igScript.onload = function () { if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process(); };
+    document.body.appendChild(igScript);
+  }
+  // WEB欄とは別に sns 欄を持つところ：［Instagram］［Facebook］のリンク（WEB欄と同じなら出さない）
+  function snsExtra(f) {
+    var x = snsOf(f.sns), u = snsOf(f.url);
+    return x && !(u && u.url === x.url) ? x : null;
+  }
+  function snsFact(x) {
+    return x ? '<li>' + icon('ext') + '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(SNS_TEXT.label[x.kind]) + '</a></li>' : '';
+  }
+  function snsInfo(x, infoRow) {
+    return x ? infoRow(SNS_TEXT.label[x.kind], '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.kind === 'ig' ? '@' + x.handle : SNS_TEXT.label.fb) + '</a>') : '';
+  }
+  // kind: eat / stay / kanko（説明の「お店・宿・施設」を変える）
+  function showSns(fig, name, sns, kind) {
+    var w = SNS_TEXT.who[kind] || SNS_TEXT.who.eat;
+    fig.hidden = false;
+    if (sns.kind === 'ig') {
+      fig.innerHTML = '<div class="sns-embed"><blockquote class="instagram-media" data-instgrm-permalink="' + esc(sns.url) + '?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">' +
+        snsLink(sns.url, SNS_TEXT.igLink(w, sns.handle)) + '</blockquote></div>' +
+        '<figcaption>' + esc(SNS_TEXT.igCap(w)) + '</figcaption>';
+      processIg();
+      return;
+    }
+    var px = Math.max(180, Math.min(500, Math.round(fig.getBoundingClientRect().width) || 340));
+    var src = 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent(sns.url) +
+      '&tabs=timeline&width=' + px + '&height=500&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false';
+    fig.innerHTML = '<div class="sns-embed"><iframe class="sns-fb" src="' + esc(src) + '" width="' + px + '" height="500" scrolling="no" frameborder="0" allow="encrypted-media" loading="lazy" title="' + esc(SNS_TEXT.fbTitle(name)) + '"></iframe></div>' +
+      '<div class="sns-foot">' + snsLink(sns.url, SNS_TEXT.fbLink(w)) + '</div>' +
+      '<figcaption>' + esc(SNS_TEXT.fbCap(w)) + '</figcaption>';
+  }
+
   window.AmamiCard = {
     card: card, routeUrl: routeUrl, placeUrl: placeUrl, addrBtns: addrBtns, ADDR_TEXT: ADDR_TEXT, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
     build: { eat: buildEat, kanko: buildKanko, sake: buildSake, car: buildCar },
     CAR_TEXT: CAR_TEXT, CAR_TAB: CAR_TAB, carKind: carKind,
     MEAL_TEXT: MEAL_TEXT,
+    SNS_TEXT: SNS_TEXT, snsOf: snsOf, showSns: showSns, snsExtra: snsExtra, snsFact: snsFact, snsInfo: snsInfo,
     GENRE_SHORT: GENRE_SHORT,
     KANKO_KINDS: KANKO_KINDS, KANKO_KIND_TEXT: KANKO_KIND_TEXT, kankoKinds: kankoKinds, kankoKindMatch: kankoKindMatch, kankoKindLabel: kankoKindLabel
   };

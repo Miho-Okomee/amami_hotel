@@ -707,6 +707,7 @@ window.KANKO_DATA = {
       "lat": 28.39827,
       "lng": 129.49452,
       "url": "https://www.city.amami.lg.jp/bunka/kyoiku/bunka/hakubutsukan/shokai.html",
+      "sns": "https://www.instagram.com/amamimuseum/",
       "tel": "0997-54-1210",
       "hours": "9:00〜17:00（入館は16:30まで）。第3月曜（祝休日なら翌平日）と12/28〜1/1は休み",
       "fee": "一般400円、高校・大学生200円、小中学生150円（2026年9月から）",
@@ -824,6 +825,7 @@ window.KANKO_DATA = {
       "lat": 28.3814271,
       "lng": 129.491656,
       "url": "https://activityjapan.com/publish/plan/60045",
+      "sns": "https://www.instagram.com/kyorasa/",
       "hours": "要確認",
       "closed": "要確認",
       "reserve": true,
@@ -1062,6 +1064,7 @@ window.KANKO_DATA = {
     {
       "id": "teruboz",
       "name": "てるぼーず（喫茶・草木染め・民宿）",
+      "kw": "民宿・喫茶工房てるぼーず",
       "kana": "てるぼーず",
       "area": "yamato",
       "cat": "dye",
@@ -1420,7 +1423,7 @@ window.KANKO_DATA = {
       ],
       "creatures": [],
       "stampSpot": "浜の入口",
-      "kw": "実久 実久ブルー 加計呂麻島 透明 シュノーケル 星空 ビーチ",
+      "kw": "実久 実久ブルー 加計呂麻島 透明 シュノーケル 星空 ビーチ 実久ビーチ さねくビーチ",
       "asOf": "2026年12月"
     },
     {
@@ -1569,6 +1572,7 @@ window.KANKO_DATA = {
     {
       "id": "k-kasari-2",
       "name": "アマンデー",
+      "kw": "アマンディ",
       "yomi": "あまんでー",
       "area": "kasari",
       "cat": "park",
@@ -1619,6 +1623,7 @@ window.KANKO_DATA = {
     {
       "id": "k-kasari-4",
       "name": "用展望所",
+      "kw": "用海岸展望所",
       "yomi": "ようてんぼうしょ",
       "area": "kasari",
       "cat": "viewpoint",
@@ -1748,6 +1753,7 @@ window.KANKO_DATA = {
     {
       "id": "k-sumiyou-2",
       "name": "モダマ群生地",
+      "kw": "モダマ自生地",
       "yomi": "もだまぐんせいち",
       "area": "sumiyou",
       "cat": "forest",
@@ -1797,6 +1803,7 @@ window.KANKO_DATA = {
     {
       "id": "k-sumiyou-4",
       "name": "やちゃ坊岩屋",
+      "kw": "やちゃ坊の岩屋",
       "yomi": "やちゃぼういわや",
       "area": "sumiyou",
       "cat": "history",
@@ -1935,6 +1942,7 @@ window.KANKO_DATA = {
     {
       "id": "k-tatsugo-4",
       "name": "西郷松跡",
+      "kw": "西郷翁上陸の地 西郷松跡地",
       "yomi": "さいごうまつあと",
       "area": "tatsugo",
       "cat": "history",
@@ -2072,6 +2080,7 @@ window.KANKO_DATA = {
     {
       "id": "k-tatsugo-9",
       "name": "今井崎灯台",
+      "kw": "今井埼灯台",
       "yomi": "いまいざきとうだい",
       "area": "tatsugo",
       "cat": "cape",
@@ -2192,6 +2201,7 @@ window.KANKO_DATA = {
     {
       "id": "k-tatsugo-14",
       "name": "瀬留カトリック教会聖堂・司祭館",
+      "kw": "カトリック瀬留教会",
       "yomi": "せどめかとりっくきょうかい",
       "area": "tatsugo",
       "cat": "history",
@@ -2288,6 +2298,7 @@ window.KANKO_DATA = {
     {
       "id": "k-tatsugo-18",
       "name": "島のブルース歌碑",
+      "kw": "渡久地政信先生顕彰碑",
       "yomi": "しまのぶるーすかひ",
       "area": "tatsugo",
       "cat": "history",
@@ -2372,6 +2383,7 @@ window.KANKO_DATA = {
     {
       "id": "k-yamato-2",
       "name": "徳浜の断崖",
+      "kw": "徳浜の断崖展望所",
       "yomi": "とくはまのだんがい",
       "area": "yamato",
       "cat": "viewpoint",
@@ -2561,6 +2573,7 @@ window.KANKO_DATA = {
     {
       "id": "k-yamato-9",
       "name": "今里立神",
+      "kw": "今里の立神",
       "yomi": "いまざとたちがみ",
       "area": "yamato",
       "cat": "viewpoint",
@@ -2637,6 +2650,7 @@ window.KANKO_DATA = {
     {
       "id": "k-yamato-12",
       "name": "大和浜のオキナワウラジロガシ林",
+      "kw": "オキナワウラシロガシ林",
       "yomi": "やまとはまのおきなわうらじろがしりん",
       "area": "yamato",
       "cat": "forest",
@@ -2758,6 +2772,7 @@ window.KANKO_DATA = {
     {
       "id": "k-yamato-17",
       "name": "蛸ごもり",
+      "kw": "蛸ごもりの由来駐車帯",
       "yomi": "とほごもり",
       "area": "yamato",
       "cat": "history",
@@ -3038,6 +3053,7 @@ window.KANKO_DATA = {
     {
       "id": "k-setouchi-6",
       "name": "旧陸軍弾薬庫跡",
+      "kw": "手安弾薬本庫跡",
       "yomi": "きゅうりくぐんだんやくこあと",
       "area": "setouchi",
       "cat": "history",
@@ -3138,6 +3154,7 @@ window.KANKO_DATA = {
     {
       "id": "k-setouchi-10",
       "name": "マネン崎展望台",
+      "kw": "マネン崎展望広場",
       "yomi": "まねんざきてんぼうだい",
       "area": "setouchi",
       "cat": "viewpoint",
@@ -3162,6 +3179,7 @@ window.KANKO_DATA = {
     {
       "id": "k-setouchi-11",
       "name": "嘉鉄のハート湾",
+      "kw": "ハートが見える風景",
       "yomi": "かてつのはーとわん",
       "area": "setouchi",
       "cat": "viewpoint",
@@ -3186,6 +3204,7 @@ window.KANKO_DATA = {
     {
       "id": "k-rito-1",
       "name": "スリ浜",
+      "kw": "スリ浜海岸",
       "yomi": "すりはま",
       "area": "rito",
       "cat": "beach",
@@ -3298,6 +3317,7 @@ window.KANKO_DATA = {
     {
       "id": "k-rito-5",
       "name": "島尾敏雄文学碑（呑之浦）",
+      "kw": "島尾敏雄文学碑公園",
       "yomi": "しまおとしおぶんがくひ（のみのうら）",
       "area": "rito",
       "cat": "history",
@@ -3474,6 +3494,7 @@ window.KANKO_DATA = {
     {
       "id": "k-rito-12",
       "name": "ムチャカナ神社",
+      "kw": "むちゃ加那神社",
       "yomi": "むちゃかなじんじゃ",
       "area": "rito",
       "cat": "history",
@@ -3498,6 +3519,7 @@ window.KANKO_DATA = {
     {
       "id": "k-rito-13",
       "name": "西阿室カトリック教会",
+      "kw": "カトリック西阿室教会",
       "yomi": "にしあむろかとりっくきょうかい",
       "area": "rito",
       "cat": "history",
@@ -3546,6 +3568,7 @@ window.KANKO_DATA = {
     {
       "id": "k-rito-15",
       "name": "花富峠",
+      "kw": "タカテルポイント",
       "yomi": "けどみとうげ",
       "area": "rito",
       "cat": "viewpoint",
@@ -3570,6 +3593,7 @@ window.KANKO_DATA = {
     {
       "id": "k-rito-16",
       "name": "芝の石垣",
+      "kw": "芝集落 サンゴの石垣",
       "yomi": "しばのいしがき",
       "area": "rito",
       "cat": "village",
@@ -3666,6 +3690,7 @@ window.KANKO_DATA = {
     {
       "id": "k-rito-20",
       "name": "請島 ミヨチョン岳",
+      "kw": "大山",
       "yomi": "うけじま みよちょんだけ",
       "area": "rito",
       "cat": "forest",
@@ -3743,6 +3768,7 @@ window.KANKO_DATA = {
     {
       "id": "k-rito-23",
       "name": "与路島のサンゴの石垣",
+      "kw": "涼を呼ぶサンゴの石垣",
       "yomi": "よろじまのさんごのいしがき",
       "area": "rito",
       "cat": "village",

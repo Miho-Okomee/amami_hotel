@@ -411,7 +411,8 @@
       '<small>変わることがあるため、予約の前に施設へご確認ください</small>') : infoRow('設備', esc(AMEN_TEXT.unknown));
   }
   function renderDetailPhoto(f) {
-    var fig = $('detail-photo'), p = photoOf(f);
+    var fig = $('detail-photo'), p = photoOf(f), sns = !p && (CARD.snsOf(f.sns) || CARD.snsOf(f.url));
+    if (sns) { CARD.showSns(fig, f.name, sns, 'stay'); return; }
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
     fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(f.name) + 'の写真" decoding="async">' +
@@ -451,6 +452,7 @@
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>WEBサイト：掲載なし</span></li>') +
+        CARD.snsFact(CARD.snsExtra(f)) +
       '</ul>' +
       '<p class="detail-lead">' + esc(a.label) + 'の宿泊施設です。料金は1泊1名あたりの目安（税込）で、時期や部屋タイプによって変わります。予約・最新情報は施設へ直接ご確認ください。</p>';
 
@@ -462,6 +464,7 @@
         : esc(f.price || '掲載なし') + '<small>宿に電話でご確認ください</small>') +
       amenRow(f) +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : '掲載なし') +
+      CARD.snsInfo(CARD.snsExtra(f), infoRow) +
       infoRow('エリア', '<a href="#/area/' + esc(f.area) + '">' + esc(a.label) + '</a>' + (f.island ? '<small>' + esc(f.island) + '</small>' : '') + (GUIDE[f.area] ? '<small>' + esc(GUIDE[f.area].time) + '</small>' : '')) +
       infoRow('地図', '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' +
         (f.geoLevel === 'block' ? 'ピン位置：住所の番地付近（目安）' : 'ピン位置：集落の中心あたり（目安）') + '</small>') +

@@ -3148,7 +3148,7 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "テイクアウト おばんざい",
-   "url": "https://www.instagram.com/yoruno_obanzai?utm_medium=copy_link",
+   "url": "https://www.instagram.com/yoruno_obanzai/",
    "linkType": "instagram",
    "src": [
     "sw"

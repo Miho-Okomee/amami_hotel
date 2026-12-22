@@ -302,13 +302,6 @@ window.STAY_PHOTOS = {
   "page": "https://thevillakazbo.com/booking-com-site/",
   "credit": "The Villa Kazbo 公式サイト"
  },
- "kasari-16": {
-  "src": "assets/photos/kasari-16.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/169282/origin/a50ae8a731158d212dd5e4ecd9ddcbf95326393e.47.9.26.3.jpg?fit=inside%7C800:600",
-  "page": "https://travel.rakuten.co.jp/HOTEL/169282/169282.html",
-  "credit": "楽天トラベル",
-  "via": "楽天トラベル"
- },
  "kasari-17": {
   "src": "assets/photos/kasari-17.jpg",
   "orig": "https://asatrc.com/wp-content/uploads/2020/10/mermaid.jpg",
@@ -631,13 +624,6 @@ window.STAY_PHOTOS = {
   "orig": "https://yurimunya.chu.jp/images/1.jpg",
   "page": "http://yurimunya.chu.jp/",
   "credit": "亜熱帯オーベルジュ ヴィラゆりむん 公式サイト"
- },
- "tatsugo-22": {
-  "src": "assets/photos/tatsugo-22.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/177024/origin/c300581104223a226043b76b499d159014340cc7.47.1.26.2.jpg?fit=inside%7C800:600",
-  "page": "https://travel.rakuten.co.jp/HOTEL/177024/177024.html",
-  "credit": "楽天トラベル",
-  "via": "楽天トラベル"
  },
  "tatsugo-23": {
   "src": "assets/photos/tatsugo-23.jpg",
@@ -1212,13 +1198,6 @@ window.STAY_PHOTOS = {
   "credit": "Tomaru ananas 公式サイト",
   "via": "公式サイト"
  },
- "naze-64": {
-  "src": "assets/photos/naze-64.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/192615/origin/585526a53a9d5dda33240ec89b7f07aeb8723dd8.47.9.26.3.jpg",
-  "page": "https://travel.rakuten.co.jp/HOTEL/192615/192615.html",
-  "credit": "楽天トラベル",
-  "via": "楽天トラベル"
- },
  "naze-66": {
   "src": "assets/photos/naze-66.jpg",
   "orig": "https://static.wixstatic.com/media/5eaf4d_dca475980ccc49ce89f466d03112022f~mv2.jpg",
@@ -1428,20 +1407,6 @@ window.STAY_PHOTOS = {
   "page": "https://travel.rakuten.co.jp/HOTEL/195312/195312.html",
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
- },
- "kasari-70": {
-  "src": "assets/photos/kasari-70.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/197896/origin/9ca6b7bbb8ad051ba975a2725185c23b252a4acb.47.9.26.3.jpeg",
-  "page": "https://travel.rakuten.co.jp/HOTEL/197896/197896.html",
-  "credit": "楽天トラベル",
-  "via": "楽天トラベル"
- },
- "kasari-71": {
-  "src": "assets/photos/kasari-71.jpg",
-  "orig": "https://cdn.jalan.jp/jalan/images/pict3L/Y1/Y373661/Y373661026.jpg",
-  "page": "https://www.jalan.net/yad373661/",
-  "credit": "じゃらんnet",
-  "via": "じゃらんnet"
  },
  "kasari-72": {
   "src": "assets/photos/kasari-72.jpg",
@@ -1786,13 +1751,6 @@ window.STAY_PHOTOS = {
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
  },
- "tatsugo-55": {
-  "src": "assets/photos/tatsugo-55.jpg",
-  "orig": "https://trvimg.r10s.jp/share/HOTEL/191915/191915.jpg",
-  "page": "https://travel.rakuten.co.jp/HOTEL/191915/191915.html",
-  "credit": "楽天トラベル",
-  "via": "楽天トラベル"
- },
  "tatsugo-56": {
   "src": "assets/photos/tatsugo-56.jpg",
   "orig": "https://trvimg.r10s.jp/share/HOTEL/194135/194135.jpg",
@@ -1867,13 +1825,6 @@ window.STAY_PHOTOS = {
   "src": "assets/photos/uken-7.jpg",
   "orig": "https://trvimg.r10s.jp/share/HOTEL/194955/194955.jpg",
   "page": "https://travel.rakuten.co.jp/HOTEL/194955/194955.html",
-  "credit": "楽天トラベル",
-  "via": "楽天トラベル"
- },
- "uken-8": {
-  "src": "assets/photos/uken-8.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/200138/origin/b02a8b1339682c1e345b0a161b87aec87fe3240c.47.9.26.3.jpg",
-  "page": "https://travel.rakuten.co.jp/HOTEL/200138/200138.html",
   "credit": "楽天トラベル",
   "via": "楽天トラベル"
  },

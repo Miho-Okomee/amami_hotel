@@ -327,7 +327,8 @@
       '<span class="cv-credit">写真：' + (p.artist ? esc(p.artist) + '／' + esc(p.license || '') : esc(p.via || '公式サイト') + 'より') + '</span>' : '';
   }
   function renderDetailPhoto(s) {
-    var fig = $('detail-photo'), p = photoOf(s);
+    var fig = $('detail-photo'), p = photoOf(s), sns = !p && (CARD.snsOf(s.sns) || CARD.snsOf(s.url));
+    if (sns) { aerialSpot = null; CARD.showSns(fig, s.name, sns, 'kanko'); return; }
     if (!p && AERIAL_CATS.indexOf(s.cat) >= 0) { showAerial(fig, s); return; }
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
@@ -597,6 +598,7 @@
       '<ul class="detail-facts">' +
         '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: s.name, addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(webLabel) + '</a></li>' : '') +
+        CARD.snsFact(CARD.snsExtra(s)) +
         (s.guide ? '<li>' + icon('alert') + '<span>' + esc(s.guide) + '</span></li>' : '') +
         (s.caution ? '<li class="caution">' + icon('alert') + '<span>' + esc(s.caution) + '</span></li>' : '') +
       '</ul>' +
@@ -622,6 +624,7 @@
       (s.rules && s.rules.length ? infoRow('気をつけたいこと', '<ul class="rule-list">' + s.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>') : '') +
       (s.tel ? infoRow('電話番号', '<a href="' + esc(telHref(s.tel)) + '">' + esc(s.tel) + '</a>') : '') +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(shortUrl(url)) + '</a>' : '掲載なし') +
+      CARD.snsInfo(CARD.snsExtra(s), infoRow) +
       infoRow('スタンプ', s.nostamp ? '対象外<small>場所が住所から割り出した目安のため</small>' : esc(s.stampSpot || 'スポット') + 'から、およそ' + radius(s) + 'm以内で押せます（' + pts(s) + 'pt）') +
       infoRow('地図', '<a href="' + esc(gmaps(s)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' +
         (s.nostamp ? (s.geoLevel === 'block' ? 'ピンは住所の番地付近です（目安）' : 'ピンは集落の中心あたりです（目安）') : 'ピンは' + esc(s.stampSpot || 'スポット') + 'の位置です（目安）') + '</small>') +

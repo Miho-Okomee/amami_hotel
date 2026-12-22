@@ -446,13 +446,6 @@ window.EAT_PHOTOS = {
   "credit": "al mar（アルマール） 公式サイト",
   "via": "公式サイト"
  },
- "setouchi-17": {
-  "src": "assets/photos/eat-setouchi-17.jpg",
-  "orig": "https://trvimg.r10s.jp/share/image_up/177493/origin/f7e50a22142f0a39e67ed02993524eb6638e985b.47.9.26.3.jpg",
-  "page": "https://travel.rakuten.co.jp/HOTEL/177493/gallery.html",
-  "credit": "楽天トラベル（奄美の民宿 ゲストハウス HUB a nice inn! の施設写真）",
-  "via": "楽天トラベル"
- },
  "naze-32": {
   "src": "assets/photos/eat-naze-32.jpg",
   "orig": "https://amami-lexton.nisikawa.net/restaurant/img/img_trattoria_food_01.webp",
