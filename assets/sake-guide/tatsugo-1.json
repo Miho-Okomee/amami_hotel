@@ -1,8 +1,13 @@
 {
  "id": "tatsugo-1",
  "checked": "2026-12-21",
- "founded": { "year": 1970, "era": "昭和45年" },
- "intro": { "ja": "1970年に創業し、1982年に龍郷町へ移った蔵元です。移った理由は、島でいちばんおいしいといわれる「じょうごの川」の水。地下120mからくみ上げたその水と奄美大島産の黒糖だけで仕込み、2年以上ねかせてから出荷しています。" },
+ "founded": {
+  "year": 1970,
+  "era": "昭和45年"
+ },
+ "intro": {
+  "ja": "1970年に創業し、1982年に龍郷町へ移った蔵元です。移った理由は、島でいちばんおいしいといわれる「じょうごの川」の水。地下120mからくみ上げたその水と奄美大島産の黒糖だけで仕込み、2年以上ねかせてから出荷しています。"
+ },
  "craft": {
   "ja": [
    "黒糖は奄美大島産だけ。島の製糖工場と同じグループの会社で、毎年の黒糖を確保しやすい強みがあります。",
@@ -12,27 +17,151 @@
   ]
  },
  "sources": [
-  { "title": "奄美大島酒造 公式サイト「黒糖焼酎の歴史・会社沿革」", "url": "http://www.jougo.co.jp/rekishi.html" },
-  { "title": "奄美大島酒造 公式サイト「こだわり」", "url": "http://www.jougo.co.jp/kodawari.html" },
-  { "title": "奄美大島酒造 公式サイト「製法」", "url": "http://www.jougo.co.jp/seihou.html" }
+  {
+   "title": "奄美大島酒造 公式サイト「黒糖焼酎の歴史・会社沿革」",
+   "url": "http://www.jougo.co.jp/rekishi.html"
+  },
+  {
+   "title": "奄美大島酒造 公式サイト「こだわり」",
+   "url": "http://www.jougo.co.jp/kodawari.html"
+  },
+  {
+   "title": "奄美大島酒造 公式サイト「製法」",
+   "url": "http://www.jougo.co.jp/seihou.html"
+  }
  ],
  "products": [
   {
    "id": "jougo",
-   "name": { "ja": "じょうご" },
+   "name": {
+    "ja": "じょうご"
+   },
    "kana": "じょうご",
    "en": "JOUGO",
-   "photo": { "src": "assets/photos/sake-p-tatsugo-1-jougo.webp", "w": 160, "h": 480, "page": "http://www.jougo.co.jp/jougo.html", "credit": { "ja": "奄美大島酒造 公式サイト" } },
-   "desc": { "ja": "仕込み水「じょうごの川」の名前をつけた、減圧蒸留の黒糖焼酎です。1998年に発売。南国の果物を思わせる香りに、黒糖のほのかな甘い香りが重なります。口に含むとやわらかく、すっきりとした飲み心地です。" },
+   "photo": {
+    "src": "assets/photos/sake-p-tatsugo-1-jougo.webp",
+    "w": 160,
+    "h": 480,
+    "page": "http://www.jougo.co.jp/jougo.html",
+    "credit": {
+     "ja": "奄美大島酒造 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "仕込み水「じょうごの川」の名前をつけた、減圧蒸留の黒糖焼酎です。1998年に発売。南国の果物を思わせる香りに、黒糖のほのかな甘い香りが重なります。口に含むとやわらかく、すっきりとした飲み心地です。"
+   },
    "abv": 25,
    "distill": "vacuum",
-   "ingredients": ["kokuto", "ricekoji"],
-   "sizes": [ { "ml": 1800 }, { "ml": 900 }, { "ml": 720 }, { "ml": 1800, "pack": "carton" } ],
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 900
+    },
+    {
+     "ml": 720
+    },
+    {
+     "ml": 1800,
+     "pack": "carton"
+    }
+   ],
    "since": 1998,
    "url": "http://www.jougo.co.jp/jougo.html",
    "sources": [
-    { "title": "奄美大島酒造 公式サイト「じょうご」", "url": "http://www.jougo.co.jp/jougo.html" },
-    { "title": "奄美大島酒造 公式サイト「黒糖焼酎の歴史・会社沿革」", "url": "http://www.jougo.co.jp/rekishi.html" }
+    {
+     "title": "奄美大島酒造 公式サイト「じょうご」",
+     "url": "http://www.jougo.co.jp/jougo.html"
+    },
+    {
+     "title": "奄美大島酒造 公式サイト「黒糖焼酎の歴史・会社沿革」",
+     "url": "http://www.jougo.co.jp/rekishi.html"
+    }
+   ]
+  },
+  {
+   "id": "hamachidori-genshu",
+   "name": {
+    "ja": "浜千鳥乃詩 原酒"
+   },
+   "kana": "はまちどりのうた げんしゅ",
+   "photo": {
+    "src": "assets/photos/sake-p-tatsugo-1-hamachidori-genshu.webp",
+    "w": 154,
+    "h": 480,
+    "page": "http://www.jougo.co.jp/hamachidori-genshu.html",
+    "credit": {
+     "ja": "奄美大島酒造 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "7年以上ねかせた古酒を、水で割らずにそのまま瓶に詰めた度数38度の黒糖焼酎です。常圧蒸留で造られ、長い熟成で角が取れた丸い口当たりと、黒糖を思わせる濃いうま味が持ち味。蔵が看板として送り出している1本です。"
+   },
+   "abv": 38,
+   "distill": "atmospheric",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 720
+    }
+   ],
+   "url": "http://www.jougo.co.jp/hamachidori-genshu.html",
+   "sources": [
+    {
+     "title": "奄美大島酒造 公式サイト「浜千鳥乃詩 原酒」",
+     "url": "http://www.jougo.co.jp/hamachidori-genshu.html"
+    }
+   ]
+  },
+  {
+   "id": "takakura",
+   "name": {
+    "ja": "高倉"
+   },
+   "kana": "たかくら",
+   "photo": {
+    "src": "assets/photos/sake-p-tatsugo-1-takakura.webp",
+    "w": 162,
+    "h": 480,
+    "page": "http://www.jougo.co.jp/takakura.html",
+    "credit": {
+     "ja": "奄美大島酒造 公式サイト"
+    }
+   },
+   "desc": {
+    "ja": "3年以上ねかせた原酒を、樫の樽に移してもう一度熟成させた黒糖焼酎です。樽の中で琥珀色に色づき、黒糖のおだやかなコクに、熟した果物を思わせる甘い香りが重なります。常圧蒸留。ロックや水割りで飲むのが蔵のおすすめです。"
+   },
+   "abv": 30,
+   "distill": "atmospheric",
+   "ingredients": [
+    "kokuto",
+    "ricekoji"
+   ],
+   "sizes": [
+    {
+     "ml": 1800
+    },
+    {
+     "ml": 720
+    }
+   ],
+   "url": "http://www.jougo.co.jp/takakura.html",
+   "sources": [
+    {
+     "title": "奄美大島酒造 公式サイト「高倉」",
+     "url": "http://www.jougo.co.jp/takakura.html"
+    }
    ]
   }
  ]
