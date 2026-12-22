@@ -1139,7 +1139,26 @@ html.sheet-open { overflow: hidden; }
   .sh-head { padding-top: 12px; }
 }
 
-/* ---------- 宿の一覧：20件ずつ出す「もっと見る」 ---------- */
+/* ---------- さがす画面の一覧：30件ずつのページ切り替え ---------- */
+.pager { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "nums nums" "prev next" "note note"; gap: 10px; max-width: 520px; margin: 28px auto 8px; }
+.pg-nums { grid-area: nums; list-style: none; display: flex; justify-content: center; align-items: center; gap: 4px; margin: 0; padding: 0; }
+.pg-n { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--ink); font: inherit; font-size: 16px; font-weight: 800; cursor: pointer; }
+.pg-n:hover { border-color: var(--theme); background: var(--theme-ll); }
+.pg-n[aria-current="page"] { background: var(--theme); border-color: var(--theme); color: var(--theme-on); cursor: default; }
+.pg-gap { width: 18px; text-align: center; color: var(--muted); font-weight: 700; }
+.pg-step { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--theme); background: #fff; color: var(--theme-text); font: inherit; font-size: 15px; font-weight: 800; cursor: pointer; }
+.pg-step:hover { background: var(--theme-ll); }
+.pg-step:disabled { border-color: var(--line); color: #b5afa3; background: #f6f4ef; cursor: default; }
+.pg-step .icon { width: 18px; height: 18px; stroke-width: 2.4; }
+.pg-prev { grid-area: prev; }
+.pg-next { grid-area: next; }
+.pg-n:focus-visible, .pg-step:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 2px; }
+.pager .more-note { grid-area: note; margin-top: 0; text-align: center; }
+@media (min-width: 600px) {
+  .pager { grid-template-columns: auto 1fr auto; grid-template-areas: "prev nums next" "note note note"; max-width: 720px; }
+}
+
+/* ---------- （観光ページなどの）「もっと見る」 ---------- */
 .more-wrap { margin: 28px 0 8px; text-align: center; }
 .more-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -1372,7 +1391,7 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 
 /* 種類のタブと絞り込み（スクロールしても上に残る） */
 .s-bar { position: sticky; top: 0; z-index: 600; background: #fff; border-bottom: 1px solid #e3ddd0; box-shadow: 0 2px 8px rgba(0, 0, 0, .05); }
-.s-tabs { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); }
+.s-tabs { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(6, 1fr); }
 .s-tab {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 58px; padding: 6px 0 4px;
   border-bottom: 3px solid transparent; color: #5b6560; text-decoration: none; font-size: 13.5px; font-weight: 800; line-height: 1.25;
@@ -1480,6 +1499,7 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .rc-hours { display: inline-flex; align-items: flex-start; gap: 3px; min-width: 0; }
 .rc-hours .icon { flex: none; width: 14px; height: 14px; margin-top: 2px; }
 .rc-hol { color: #5f5b52; }
+.rc-items { color: #5f5b52; font-size: 12px; }
 /* ［ランチ］［夜ご飯］を選んでいるときのお店のカード */
 .rc-meal { display: inline-flex; align-items: flex-start; gap: 3px; min-width: 0; }
 .rc-meal > .icon { flex: none; width: 14px; height: 14px; margin-top: 3px; }
@@ -1659,7 +1679,9 @@ body.app { --mincho: var(--sans); --en: var(--sans); }
 .i-res .grid { margin-top: 12px; gap: 16px; }
 .i-res .block-note.lead { margin: 0 0 12px; }
 /* 5つ目のタブ（レンタカー）が入っても、幅の狭いスマホで1行に収める */
-@media (max-width: 374px) { .s-tab { font-size: 12px; letter-spacing: -.02em; } }
+/* タブは6つ。スマホでは「レンタカー」が1行に収まる大きさにする */
+@media (max-width: 599px) { .s-tab { font-size: 12.5px; letter-spacing: -.03em; } }
+@media (max-width: 374px) { .s-tab { font-size: 11.5px; letter-spacing: -.05em; } .s-tab .icon { width: 20px; height: 20px; } }
 /* レンタカー：空港送迎の印 */
 .rc-note.is-pick { display: inline-flex; align-items: center; gap: 3px; color: var(--c-sea-d); }
 .rc-note.is-pick .icon { width: 14px; height: 14px; }

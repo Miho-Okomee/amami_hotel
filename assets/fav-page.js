@@ -10,7 +10,8 @@
     { t: 'eat', label: '食べる', icon: 'i-food', page: './#/eat', go: 'お店をさがす' },
     { t: 'kanko', label: '観光', icon: 'i-flag', page: './#/kanko', go: '観光スポットをさがす' },
     { t: 'sake', label: '酒蔵', icon: 'i-sake', page: './#/sake', go: '酒蔵をさがす' },
-    { t: 'car', label: 'レンタカー', icon: 'i-car', page: './#/car', go: 'レンタカーをさがす' }
+    { t: 'car', label: 'レンタカー', icon: 'i-car', page: './#/car', go: 'レンタカーをさがす' },
+    { t: 'shop', label: '買い物', icon: 'i-bag', page: './#/shop', go: '買い物のお店をさがす' }
   ];
   var state = { t: 'all' };
 
@@ -22,7 +23,7 @@
   function icon(id) { return '<svg class="icon" aria-hidden="true"><use href="#' + id + '"/></svg>'; }
   // 保存した中身は端末の中のデータなので、使えるものだけ通す
   function safeSrc(u) { return /^https:\/\/[^\s"'<>]+$/.test(u) || /^assets\/photos\/[a-z0-9-]+\.(jpg|png|webp)$/.test(u) ? u : ''; }
-  function safeHref(h) { return /^(index|eat|sake|kanko|car)\.html#\/(stay|eat|sake|spot|car)\/[a-z0-9-]+$/.test(h) ? h : ''; }
+  function safeHref(h) { return /^(index|eat|sake|kanko|car|shop)\.html#\/(stay|eat|sake|spot|car|shop)\/[a-z0-9-]+$/.test(h) ? h : ''; }
 
   function item(x, c) {
     var src = safeSrc(x.img), href = safeHref(x.href) || c.page;

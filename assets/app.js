@@ -22,7 +22,7 @@
     'setouchi-town': '瀬戸内町 宿泊施設の一覧', asat: 'ASATレンタカー 宿泊パックのページ' };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
   var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
-  var SITE = '奄美大島 宿・お店・観光・酒蔵をさがす';
+  var SITE = '奄美大島 宿・お店・観光・酒蔵・買い物をさがす';
   var VER = ((document.querySelector('script[src*="assets/app.js"]') || {}).src || '').replace(/^.*[?&]v=([\w-]+).*$/, '$1') || '';
 
   /* ---------- helpers ---------- */
@@ -78,16 +78,17 @@
   AREA_GUIDE.forEach(function (g, i) { GUIDE[g.key] = g; g.order = i; });
   function areaOrder(k) { return GUIDE[k] ? GUIDE[k].order : 99; }
 
-  /* ---------- さがすものの種類（宿・食べる・観光・酒蔵・レンタカー） ---------- */
-  // 宿のデータは最初から読む。ほかの4つは、最初の表示のあとに読む（ページを軽くするため）
+  /* ---------- さがすものの種類（宿・食べる・観光・酒蔵・レンタカー・買い物） ---------- */
+  // 宿のデータは最初から読む。ほかの5つは、最初の表示のあとに読む（ページを軽くするため）
   var CATS = {
     stay: { label: '泊まる', noun: '宿', ic: 'bed', sorts: ['price', 'distance'], def: 'price', files: null },
     eat: { label: '食べる', noun: 'お店', ic: 'food', sorts: ['area', 'distance'], def: 'area', files: ['eat-data.js', 'eat-photos.js'] },
     kanko: { label: '観光', noun: '観光スポット・体験', ic: 'flag', sorts: ['area', 'distance'], def: 'area', files: ['kanko-data.js', 'kanko-photos.js'] },
     sake: { label: '酒蔵', noun: '酒蔵', ic: 'sake', sorts: ['area', 'distance'], def: 'area', files: ['sake-data.js', 'sake-photos.js'] },
-    car: { label: 'レンタカー', noun: 'レンタカーのお店', ic: 'car', sorts: ['airport', 'area', 'distance'], def: 'airport', files: ['car-data.js', 'car-photos.js'] }
+    car: { label: 'レンタカー', noun: 'レンタカーのお店', ic: 'car', sorts: ['airport', 'area', 'distance'], def: 'airport', files: ['car-data.js', 'car-photos.js'] },
+    shop: { label: '買い物', noun: '買い物のお店', ic: 'bag', sorts: ['area', 'distance'], def: 'area', files: ['shop-data.js', 'shop-photos.js'] }
   };
-  var CAT_KEYS = ['stay', 'eat', 'kanko', 'sake', 'car'];
+  var CAT_KEYS = ['stay', 'eat', 'kanko', 'sake', 'car', 'shop'];
   var SORT_SHORT = { price: '安い順', area: 'エリア順', distance: '近い順', airport: '空港に近い順' };
   var SORT_LONG = { price: '料金が安い順', area: 'エリア順（島の北から南へ）', distance: '現在地から近い順', airport: '奄美空港に近い順' };
   var SORT_SUB = { distance: '位置情報の利用を許可すると、近い順に並びます', area: '島の北（空港のある笠利）から南へ', airport: '奄美空港（笠利）からの直線のきょりの順' };
@@ -119,7 +120,7 @@
     };
   }
 
-  var ITEMS = { stay: FAC.map(stayItem), eat: null, kanko: null, sake: null, car: null };
+  var ITEMS = { stay: FAC.map(stayItem), eat: null, kanko: null, sake: null, car: null, shop: null };
   var BUILD = CARD.build;
   var loading = {};
   function loadScript(src) {
@@ -139,15 +140,18 @@
     }
     return loading[cat];
   }
-  function loadAll() { return Promise.all(['eat', 'kanko', 'sake', 'car'].map(function (c) { return loadCat(c).catch(function () {}); })); }
+  function loadAll() { return Promise.all(['eat', 'kanko', 'sake', 'car', 'shop'].map(function (c) { return loadCat(c).catch(function () {}); })); }
 
   /* ---------- state ---------- */
   var state = { cat: 'stay', area: 'all', q: '', here: null, genre: 'all', kind: 'all', meal: 'all', tg: { parking: false, wifi: false, pickup: false } };
-  var wantSort = { stay: 'price', eat: 'area', kanko: 'area', sake: 'area', car: 'airport' };
+  var wantSort = { stay: 'price', eat: 'area', kanko: 'area', sake: 'area', car: 'airport', shop: 'area' };
   var sortChosen = false; // 自分で並び方を選んだら、現在地が分かっても勝手に変えない
-  var PAGE = 20;
-  var shown = PAGE, lastList = [];
-  function resetShown() { shown = PAGE; }
+  // 一覧は30件ずつ。下のページ番号（1 2 3 …）で切り替える
+  var PAGE = 30;
+  var PAGER_TEXT = { nav: 'ページ', prev: '前へ', next: '次へ', pageOf: '{n}ページ目', range: '{total}件中 {from}〜{to}件目を表示しています', all: '{total}件すべてを表示しています' };
+  function ptx(k, v) { return PAGER_TEXT[k].replace(/\{(\w+)\}/g, function (m, n) { return v[n]; }); }
+  var page = 1, lastList = [];
+  function resetShown() { page = 1; }
   var view = null;
   var listScrollY = 0, lastDetailId = null, tabFocus = false;
   var lastListHash = '#/';
@@ -182,6 +186,7 @@
     if (cat === 'eat' && state.meal !== 'all') list = list.filter(function (it) { return it.meal && it.meal[state.meal]; });
     if (cat === 'kanko' && state.kind !== 'all') list = list.filter(function (it) { return CARD.kankoKindMatch(it, state.kind); });
     if (cat === 'car' && state.tg.pickup) list = list.filter(function (it) { return it.tg.pickup; });
+    if (cat === 'shop' && state.kind !== 'all') list = list.filter(function (it) { return it.kind === state.kind; });
     return list;
   }
   function sorted(cat, list) {
@@ -248,6 +253,9 @@
       html += chip('kind-btn', kindIcon(state.kind), state.kind === 'all' ? KK_TEXT.title : CARD.kankoKindLabel(state.kind), state.kind !== 'all', KK_TEXT.title + '：' + (state.kind === 'all' ? KK_TEXT.all : CARD.kankoKindLabel(state.kind)) + '（押すと種類を選べます）');
     } else if (cat === 'car') {
       html += toggle('data-tg', 'pickup', 'plane', '空港送迎', state.tg.pickup);
+    } else if (cat === 'shop') {
+      // 種類は1つだけ選べる（もう一度押すと外れる）
+      html += CARD.SHOP_KINDS.map(function (k) { return toggle('data-kind', k.key, k.ic, k.label, state.kind === k.key); }).join('');
     }
     // 描き直しても、押したボタンにフォーカスを残す（キーボード・読み上げで迷わないように）
     var box = $('s-chips'), ae = document.activeElement, sel = null;
@@ -284,6 +292,7 @@
     var cat = state.cat, parts = [];
     if (mealMode()) parts.push(MEAL_TEXT[state.meal]);
     if (cat === 'kanko' && state.kind !== 'all') parts.push(CARD.kankoKindLabel(state.kind));
+    if (cat === 'shop' && state.kind !== 'all' && CARD.SHOP_KIND[state.kind]) parts.push(CARD.SHOP_KIND[state.kind].label);
     if (state.area !== 'all') parts.push(areaName(cat, state.area));
     parts.push(SORT_LONG[sortOf(cat)].replace(/（.*）/, ''));
     $('s-count').innerHTML = '<b>' + n + '</b>件<span>・' + esc(parts.join('・')) + '</span>';
@@ -308,7 +317,7 @@
     }
     var list = sorted(cat, filtered(cat));
     lastList = list;
-    shown = Math.max(PAGE, Math.min(shown, list.length));
+    page = Math.min(Math.max(1, page), Math.max(1, Math.ceil(list.length / PAGE)));
     renderCount(list.length);
     var html;
     if (!list.length) {
@@ -318,30 +327,53 @@
           return '<a class="s-other-btn" href="' + listHash(c, 'all') + '">' + icon(CATS[c].ic) + '「' + esc(state.q.trim()) + '」は' + CATS[c].label + 'に' + baseList(c, terms, 'all').length + '件</a>';
         }).join('') + '</p>' : '<p>エリアや絞り込み、キーワードを変えてお試しください。</p>') + '</div>';
     } else {
-      html = '<div class="r-list" id="r-list">' + list.slice(0, shown).map(function (it) { return card(it, distOf(it), { meal: mealMode() }); }).join('') + '</div>' +
-        '<div class="more-wrap" id="more-wrap"></div>';
+      html = '<div class="r-list" id="r-list">' + list.slice((page - 1) * PAGE, page * PAGE).map(function (it) { return card(it, distOf(it), { meal: mealMode() }); }).join('') + '</div>' +
+        '<nav class="pager" id="pager" aria-label="' + PAGER_TEXT.nav + '"></nav>';
     }
     $('results').innerHTML = html;
-    renderMore();
+    renderPager();
   }
-  // 一覧の下の「もっと見る（あと◯件）」と、何件まで出しているか
-  function renderMore() {
-    var box = $('more-wrap');
+  // ページ番号の並び：7ページまでは全部、それより多いときは 1 … 前 今 次 … 最後
+  function pageNums(cur, n) {
+    var out = [], i;
+    if (n <= 7) { for (i = 1; i <= n; i++) out.push(i); return out; }
+    var a = Math.max(2, cur - 1), b = Math.min(n - 1, cur + 1);
+    if (cur <= 3) { a = 2; b = 4; }
+    if (cur >= n - 2) { a = n - 3; b = n - 1; }
+    out.push(1);
+    if (a > 2) out.push(0);
+    for (i = a; i <= b; i++) out.push(i);
+    if (b < n - 1) out.push(0);
+    out.push(n);
+    return out;
+  }
+  // 一覧の下のページ切り替えと、何件目を出しているか
+  function renderPager() {
+    var box = $('pager');
     if (!box) return;
-    var total = lastList.length, n = Math.min(shown, total), rest = total - n;
-    box.innerHTML = (rest > 0
-      ? '<button type="button" class="more-btn" id="more-btn">' + icon('down') + 'もっと見る（あと' + rest + '件）</button>'
-      : '') +
-      '<p class="more-note">' + (rest > 0 ? total + '件中 ' + n + '件を表示しています' : total + '件すべてを表示しています') + '</p>';
+    var total = lastList.length, pages = Math.ceil(total / PAGE);
+    var from = (page - 1) * PAGE + 1, to = Math.min(total, page * PAGE);
+    var note = '<p class="more-note">' + (pages > 1 ? ptx('range', { total: total, from: from, to: to }) : ptx('all', { total: total })) + '</p>';
+    if (pages <= 1) { box.innerHTML = note; return; }
+    var step = function (cls, n, ic, label, off) {
+      return '<button type="button" class="pg-step ' + cls + '" data-page="' + n + '"' + (off ? ' disabled' : '') + '>' +
+        (cls === 'pg-prev' ? icon(ic) + '<span>' + label + '</span>' : '<span>' + label + '</span>' + icon(ic)) + '</button>';
+    };
+    box.innerHTML = '<ol class="pg-nums">' + pageNums(page, pages).map(function (n) {
+        if (!n) return '<li class="pg-gap" aria-hidden="true">…</li>';
+        return '<li><button type="button" class="pg-n" data-page="' + n + '" aria-label="' + ptx('pageOf', { n: n }) + '"' + (n === page ? ' aria-current="page"' : '') + '>' + n + '</button></li>';
+      }).join('') + '</ol>' +
+      step('pg-prev', page - 1, 'left', PAGER_TEXT.prev, page <= 1) +
+      step('pg-next', page + 1, 'right', PAGER_TEXT.next, page >= pages) + note;
   }
-  function showMore() {
-    var from = Math.min(shown, lastList.length);
-    shown = Math.min(lastList.length, from + PAGE);
-    var grid = $('r-list');
-    if (!grid) return;
-    grid.insertAdjacentHTML('beforeend', lastList.slice(from, shown).map(function (it) { return card(it, distOf(it), { meal: mealMode() }); }).join(''));
-    renderMore();
-    var first = grid.children[from], link = first && first.querySelector('.rc-name a');
+  function goPage(n) {
+    var pages = Math.max(1, Math.ceil(lastList.length / PAGE));
+    n = Math.min(Math.max(1, n), pages);
+    if (n === page) return;
+    page = n;
+    renderList();
+    toListTop();
+    var link = document.querySelector('#r-list .rc-name a');
     if (link) link.focus({ preventScroll: true });
   }
   // 条件を変えたら、一覧の先頭が見える位置へ（上に残る帯の下にそろえる）
@@ -656,7 +688,7 @@
     if (m && BY_ID.has(m[1])) return goDetail(BY_ID.get(m[1]));
     m = h.match(/^\/area\/([a-z]+)\/?$/);
     if (m && GUIDE[m[1]]) return goList('stay', m[1]);
-    m = h.match(/^\/(eat|kanko|sake|car)(?:\/area\/([a-z]+))?\/?$/);
+    m = h.match(/^\/(eat|kanko|sake|car|shop)(?:\/area\/([a-z]+))?\/?$/);
     if (m) goList(m[1], m[2] && GUIDE[m[2]] ? m[2] : 'all');
     else goList('stay', 'all');
     if (tabFocus) { tabFocus = false; var t = document.querySelector('#cat-tabs .s-tab[aria-current="page"]'); if (t) t.focus({ preventScroll: true }); }
@@ -825,7 +857,8 @@
     if (b) pickArea(b.getAttribute('data-go'));
   });
   $('results').addEventListener('click', function (e) {
-    if (e.target.closest('#more-btn')) showMore();
+    var pg = e.target.closest('#pager [data-page]');
+    if (pg && !pg.disabled) goPage(+pg.getAttribute('data-page'));
     if (e.target.closest('.s-other-btn')) tabFocus = true;
   });
   // 下のメニューの［さがす］：さがす画面にいるときは、いちばん上へ
@@ -840,7 +873,7 @@
   window.addEventListener('pagehide', function () {
     if (view !== 'list') return;
     try {
-      sessionStorage.setItem(SKEY, JSON.stringify({ hash: location.hash, q: state.q, sort: wantSort, chosen: sortChosen, tg: state.tg, genre: state.genre, kind: state.kind, meal: state.meal, shown: shown, y: window.scrollY, t: Date.now() }));
+      sessionStorage.setItem(SKEY, JSON.stringify({ hash: location.hash, q: state.q, sort: wantSort, chosen: sortChosen, tg: state.tg, genre: state.genre, kind: state.kind, meal: state.meal, page: page, y: window.scrollY, t: Date.now() }));
     } catch (e) { /* 保存できなくてもよい */ }
   });
   function restore() {
@@ -857,7 +890,7 @@
       sortChosen = !!s.chosen;
       ['parking', 'wifi'].forEach(function (k) { state.tg[k] = !!(s.tg && s.tg[k]); });
       state.genre = typeof s.genre === 'string' ? s.genre : 'all';
-      state.kind = typeof s.kind === 'string' && (s.kind === 'spot' || s.kind === 'act' || CARD.kankoKindLabel(s.kind)) ? s.kind : 'all';
+      state.kind = typeof s.kind === 'string' && (s.kind === 'spot' || s.kind === 'act' || CARD.kankoKindLabel(s.kind) || CARD.SHOP_KIND[s.kind]) ? s.kind : 'all';
       state.meal = s.meal === 'lunch' || s.meal === 'dinner' ? s.meal : 'all';
       return s;
     } catch (e) { return null; }
@@ -870,7 +903,7 @@
   if (saved) {
     state.genre = keepGenre; state.kind = keepKind; state.meal = keepMeal;
     var cat = state.cat;
-    var again = function () { shown = Math.max(PAGE, saved.shown || PAGE); renderList(); window.scrollTo(0, saved.y || 0); };
+    var again = function () { page = Math.max(1, +saved.page || 1); renderList(); window.scrollTo(0, saved.y || 0); };
     if (ITEMS[cat]) again(); else loadCat(cat).then(again, function () {});
   }
   // 最初の表示のあと、ほかの種類のデータを読んでおく（タブの件数と、キーワード検索のため）

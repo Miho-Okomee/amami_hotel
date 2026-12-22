@@ -9550,39 +9550,6 @@ window.EAT_DATA = {
    "geoLevel": "village"
   },
   {
-   "id": "naze-245",
-   "area": "naze",
-   "num": 245,
-   "name": "宝勢丸",
-   "genre": "shokudo",
-   "island": null,
-   "addr": "名瀬大熊577-4",
-   "fullAddr": "鹿児島県奄美市名瀬大熊577-4",
-   "addrNote": null,
-   "tel": "0997-52-1418",
-   "hours": "8:30〜19:00(11月〜2月は〜18:00)",
-   "holiday": "不定休",
-   "meal": {
-    "lunch": "8:30〜19:00"
-   },
-   "price": null,
-   "kw": "宝勢丸鰹漁業生産組合",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002390/",
-   "linkType": "tabelog",
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46002390/",
-   "asOf": "2026年12月",
-   "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46002390/"
-   },
-   "lat": 28.402708,
-   "lng": 129.521149,
-   "geoLevel": "block"
-  },
-  {
    "id": "naze-246",
    "area": "naze",
    "num": 246,
@@ -10797,39 +10764,6 @@ window.EAT_DATA = {
    },
    "lat": 28.421741,
    "lng": 129.693466,
-   "geoLevel": "village"
-  },
-  {
-   "id": "kasari-41",
-   "area": "kasari",
-   "num": 41,
-   "name": "シートピア",
-   "genre": "fast",
-   "island": null,
-   "addr": "笠利町和野字長濱金久374-4",
-   "fullAddr": "鹿児島県奄美市笠利町和野字長濱金久374-4",
-   "addrNote": "奄美空港2階の搭乗待合室（保安検査の先）",
-   "tel": "0997-63-2251",
-   "hours": "8:20〜19:00",
-   "holiday": null,
-   "meal": {
-    "lunch": "8:20〜19:00"
-   },
-   "price": null,
-   "kw": "テイクアウト 持ち帰り",
-   "url": "https://amami-airport.co.jp/facilities/shops",
-   "linkType": "facility",
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46010789/",
-   "asOf": "2026年12月",
-   "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46010789/"
-   },
-   "lat": 28.430063,
-   "lng": 129.70314,
    "geoLevel": "village"
   },
   {
@@ -12491,39 +12425,6 @@ window.EAT_DATA = {
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village"
-  },
-  {
-   "id": "naze-334",
-   "area": "naze",
-   "num": 334,
-   "name": "前川水産",
-   "genre": "shokudo",
-   "island": null,
-   "addr": "名瀬港町6-16",
-   "fullAddr": "鹿児島県奄美市名瀬港町6-16",
-   "addrNote": null,
-   "tel": "0997-52-1022",
-   "hours": "月〜土 10:00〜17:00",
-   "holiday": "日曜、祝日、年末年始、お盆",
-   "meal": {
-    "lunch": "10:00〜17:00"
-   },
-   "price": null,
-   "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46018680/",
-   "linkType": "tabelog",
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018680/",
-   "asOf": "2026年12月",
-   "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46018680/"
-   },
-   "lat": 28.380806,
-   "lng": 129.495224,
-   "geoLevel": "block"
   },
   {
    "id": "naze-335",
@@ -15131,39 +15032,6 @@ window.EAT_DATA = {
    "geoLevel": "block"
   },
   {
-   "id": "setouchi-27",
-   "area": "setouchi",
-   "num": 27,
-   "name": "しょう家",
-   "genre": "izakaya",
-   "island": null,
-   "addr": "瀬戸内町大字古仁屋字春日7-4",
-   "fullAddr": "鹿児島県大島郡瀬戸内町大字古仁屋字春日7-4",
-   "addrNote": null,
-   "tel": "0997-76-3570",
-   "hours": "月〜金 10:00〜18:00/土 10:00〜14:00",
-   "holiday": "日曜日",
-   "meal": {
-    "lunch": "10:00〜18:00／10:00〜14:00"
-   },
-   "price": null,
-   "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011688/",
-   "linkType": "tabelog",
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46011688/",
-   "asOf": "2026年12月",
-   "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46011688/"
-   },
-   "lat": 28.148392,
-   "lng": 129.310776,
-   "geoLevel": "block"
-  },
-  {
    "id": "setouchi-28",
    "area": "setouchi",
    "num": 28,
@@ -16186,36 +16054,6 @@ window.EAT_DATA = {
    "lat": 28.148392,
    "lng": 129.310776,
    "geoLevel": "block"
-  },
-  {
-   "id": "setouchi-66",
-   "area": "setouchi",
-   "num": 66,
-   "name": "のむら・かぼちゃアンダーギ",
-   "genre": "cafe",
-   "island": null,
-   "addr": "瀬戸内町大字古仁屋字船津5-1",
-   "fullAddr": "鹿児島県大島郡瀬戸内町大字古仁屋字船津5-1",
-   "addrNote": null,
-   "tel": "0997-72-4322",
-   "hours": "不定",
-   "holiday": "無休",
-   "price": null,
-   "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46011725/",
-   "linkType": "tabelog",
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46011725/",
-   "asOf": "2026年12月",
-   "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46011725/"
-   },
-   "lat": 28.152178,
-   "lng": 129.318085,
-   "geoLevel": "village"
   }
  ]
 };

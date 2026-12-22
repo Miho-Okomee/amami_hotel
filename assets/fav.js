@@ -7,7 +7,7 @@
 (function () {
   'use strict';
   var KEY = 'amami-fav-v1';
-  var TYPES = ['stay', 'eat', 'kanko', 'sake', 'car'];
+  var TYPES = ['stay', 'eat', 'kanko', 'sake', 'car', 'shop'];
   var makers = {};
 
   /* ---------- 言葉（翻訳するのはここだけ。{name}・{n} はそのまま残す） ---------- */

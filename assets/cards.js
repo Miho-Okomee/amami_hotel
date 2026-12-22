@@ -1,4 +1,4 @@
-/* 宿・お店・観光・酒蔵・レンタカーのカード — さがす画面の一覧と、各詳細ページの「近くの〜」で同じ形を使う */
+/* 宿・お店・観光・酒蔵・レンタカー・買い物のカード — さがす画面の一覧と、各詳細ページの「近くの〜」で同じ形を使う */
 (function () {
   'use strict';
 
@@ -6,7 +6,7 @@
   // エリアの短い名前（カードに出す）
   var SHORT = { naze: '名瀬', kasari: '笠利', tatsugo: '龍郷', uken: '宇検', setouchi: '瀬戸内', sumiyou: '住用', yamato: '大和', rito: '加計呂麻ほか' };
   // 写真がないときに出す種類のアイコン
-  var IC = { stay: 'bed', eat: 'food', kanko: 'flag', sake: 'sake', car: 'car' };
+  var IC = { stay: 'bed', eat: 'food', kanko: 'flag', sake: 'sake', car: 'car', shop: 'bag' };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -261,6 +261,41 @@
   }
 
 
+  // 買い物（スーパー・お土産・市場など。言葉はここ。ほかの言語にするときはここを訳す）
+  var SHOP_TEXT = { hoursUnknown: '営業時間はお店へ', holiday: '定休：', all: 'すべて' };
+  var SHOP_KINDS = [
+    { key: 'super', label: 'スーパー', ic: 'cart', kw: 'スーパー 食料品 買い出し 日用品' },
+    { key: 'souvenir', label: 'お土産', ic: 'gift', kw: 'お土産 おみやげ 土産 特産品' },
+    { key: 'market', label: '市場・直売所', ic: 'store', kw: '市場 直売所 産直 道の駅 鮮魚 野菜 果物' },
+    { key: 'food', label: '総菜・おやつ', ic: 'cookie', kw: '総菜 惣菜 お弁当 おやつ お菓子 鮮魚 魚屋 テイクアウト 持ち帰り' }
+  ];
+  var SHOP_KIND = {};
+  SHOP_KINDS.forEach(function (k, i) { SHOP_KIND[k.key] = k; k.order = i; });
+  var SHOP_TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '加計呂麻島' };
+  function shopKind(f) { return (SHOP_KIND[f.kind] || SHOP_KINDS[0]).label; }
+  function buildShop() {
+    var D = window.SHOP_DATA, P = window.SHOP_PHOTOS || {};
+    var items = D.shops.map(function (f, i) {
+      var p = okPhoto(P[f.id]), k = SHOP_KIND[f.kind] || SHOP_KINDS[0];
+      return {
+        cat: 'shop', id: f.id, name: f.name, area: f.area, lat: f.lat, lng: f.lng, ord: i, gord: k.order,
+        kind: f.kind, block: f.geoLevel === 'block', addrQ: f.name + ' ' + f.fullAddr, tel: f.tel,
+        place: f.area === 'rito' ? '加計呂麻島' : SHORT[f.area], ph: f.area === 'rito' ? '加計呂麻' : SHORT[f.area],
+        sub: '<p class="rc-sub"><span class="rc-tag">' + esc(k.label) + '</span>' + (f.items ? '<span class="rc-items">' + esc(clip(f.items, 22)) + '</span>' : '') + '</p>' +
+          '<p class="rc-sub"><span class="rc-hours">' + icon('clock') + '<span>' + (f.hours ? esc(clip(f.hours, 30)) : esc(SHOP_TEXT.hoursUnknown)) +
+          (f.holiday ? '<span class="rc-hol">（' + esc(SHOP_TEXT.holiday + clip(f.holiday, 12)) + '）</span>' : '') + '</span></span></p>',
+        photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
+        href: 'shop.html#/shop/' + f.id, mapSub: [k.label, f.hours ? clip(f.hours, 24) : ''].filter(Boolean).join('・'),
+        hay: norm([f.name, f.company, f.kana, f.fullAddr, f.addrNote, f.tel, k.label, k.kw, f.items, SHOP_TAB[f.area], SHORT[f.area], f.kw, '買い物 お店 ショッピング'].join(' '))
+      };
+    });
+    if (FAV) FAV.register('shop', function (id) {
+      var f = D.shops.filter(function (x) { return x.id === id; })[0], p = f && okPhoto(P[f.id]);
+      return f && { name: f.name, sub: shopKind(f) + '・' + SHOP_TAB[f.area], img: p ? p.src : '', href: 'shop.html#/shop/' + f.id };
+    });
+    return items;
+  }
+
   // 近い順に n 件（自分は外す）。カードの「ここから約◯km」用
   function nearest(items, f, n) {
     return items.filter(function (it) { return it.id !== f.id; })
@@ -334,7 +369,8 @@
 
   window.AmamiCard = {
     card: card, routeUrl: routeUrl, placeUrl: placeUrl, addrBtns: addrBtns, ADDR_TEXT: ADDR_TEXT, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
-    build: { eat: buildEat, kanko: buildKanko, sake: buildSake, car: buildCar },
+    build: { eat: buildEat, kanko: buildKanko, sake: buildSake, car: buildCar, shop: buildShop },
+    SHOP_TEXT: SHOP_TEXT, SHOP_KINDS: SHOP_KINDS, SHOP_KIND: SHOP_KIND, SHOP_TAB: SHOP_TAB, shopKind: shopKind,
     CAR_TEXT: CAR_TEXT, CAR_TAB: CAR_TAB, carKind: carKind,
     MEAL_TEXT: MEAL_TEXT,
     SNS_TEXT: SNS_TEXT, snsOf: snsOf, showSns: showSns, snsExtra: snsExtra, snsFact: snsFact, snsInfo: snsInfo,
