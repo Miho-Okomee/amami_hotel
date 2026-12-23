@@ -187,8 +187,9 @@ window.STAY_DATA = {
    "area": "naze",
    "num": 6,
    "name": "ウエストコート奄美 WA・TERRACE",
-   "url": "https://www.jalan.net/yad387915/",
-   "linkType": "jalan",
+   "url": "https://www.westcourt.co.jp/waterrace",
+   "linkType": "official",
+   "sns": "https://www.instagram.com/westcourt_amami/",
    "island": null,
    "addr": "名瀬矢之脇町32-1",
    "fullAddr": "鹿児島県奄美市名瀬矢之脇町32-1",
@@ -198,15 +199,27 @@ window.STAY_DATA = {
    "tel": "0997-52-8080",
    "lat": 28.383995,
    "lng": 129.491669,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://www.westcourt.co.jp/waterrace"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad387915/"
+    }
+   ],
+   "asOf": "2026年12月"
   },
   {
    "id": "naze-7",
    "area": "naze",
    "num": 7,
    "name": "ウエストコート奄美Ⅱ",
-   "url": "https://www.jalan.net/yad320510/",
-   "linkType": "jalan",
+   "url": "https://www.westcourt.co.jp/",
+   "linkType": "official",
+   "sns": "https://www.instagram.com/westcourt_amami/",
    "island": null,
    "addr": "名瀬入舟町8-8",
    "fullAddr": "鹿児島県奄美市名瀬入舟町8-8",
@@ -216,7 +229,18 @@ window.STAY_DATA = {
    "tel": "0997-52-8080",
    "lat": 28.381847,
    "lng": 129.492691,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://www.westcourt.co.jp/"
+    },
+    {
+     "name": "じゃらんnet",
+     "url": "https://www.jalan.net/yad320510/"
+    }
+   ],
+   "asOf": "2026年12月"
   },
   {
    "id": "naze-8",
@@ -621,6 +645,7 @@ window.STAY_DATA = {
    "name": "エコーアマミ",
    "url": "https://takue2.wixsite.com/takue2",
    "linkType": "official",
+   "sns": "https://www.facebook.com/echoamamigrillhouse/",
    "island": null,
    "addr": "名瀬小宿278",
    "fullAddr": "鹿児島県奄美市名瀬小宿278",
@@ -2538,6 +2563,7 @@ window.STAY_DATA = {
    "name": "みんなのいえ",
    "url": "https://www.uken.net/chiikihoukatu/shisetsu/shukuhaku/093.html",
    "linkType": "uken",
+   "sns": "https://www.instagram.com/minnanoie_uken/",
    "island": null,
    "addr": "宇検194-11",
    "fullAddr": "鹿児島県大島郡宇検村宇検194-11",
@@ -2772,8 +2798,8 @@ window.STAY_DATA = {
    "area": "setouchi",
    "num": 18,
    "name": "カンモーレ",
-   "url": "https://travel.rakuten.co.jp/HOTEL/160995/160995.html",
-   "linkType": "rakuten",
+   "url": "https://r.goope.jp/amami-kanmo-re/",
+   "linkType": "official",
    "island": null,
    "addr": "古仁屋松江17-15",
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江17-15",
@@ -2784,7 +2810,18 @@ window.STAY_DATA = {
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "kw": "ゲストハウスかんもーれ"
+   "kw": "ゲストハウスかんもーれ",
+   "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://r.goope.jp/amami-kanmo-re/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/160995/160995.html"
+    }
+   ],
+   "asOf": "2026年12月"
   },
   {
    "id": "setouchi-19",
@@ -3046,6 +3083,7 @@ window.STAY_DATA = {
    "name": "奄美ホシゾラビレッジやどり浜",
    "url": "https://travel.rakuten.co.jp/HOTEL/172488/172488.html",
    "linkType": "rakuten",
+   "sns": "https://www.instagram.com/amamihoshizoravillage/",
    "island": null,
    "addr": "蘇刈972-5",
    "fullAddr": "鹿児島県大島郡瀬戸内町蘇刈972-5",
@@ -3080,8 +3118,8 @@ window.STAY_DATA = {
    "area": "setouchi",
    "num": 37,
    "name": "民宿よーりよーり",
-   "url": "https://travel.rakuten.co.jp/HOTEL/137887/137887.html",
-   "linkType": "rakuten",
+   "url": "https://yo-ri.la.coocan.jp/",
+   "linkType": "official",
    "island": null,
    "addr": "久根津815-2",
    "fullAddr": "鹿児島県大島郡瀬戸内町久根津815-2",
@@ -3092,7 +3130,18 @@ window.STAY_DATA = {
    "lat": 28.169443,
    "lng": 129.306213,
    "geoLevel": "village",
-   "notice": "休業中（2027年春の再開を目指して準備中と、宿の公式サイトにあります。2026年12月に確認）"
+   "notice": "休業中（2027年春の再開を目指して準備中と、宿の公式サイトにあります。2026年12月に確認）",
+   "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://yo-ri.la.coocan.jp/"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/137887/137887.html"
+    }
+   ],
+   "asOf": "2026年12月"
   },
   {
    "id": "setouchi-39",
@@ -3189,8 +3238,9 @@ window.STAY_DATA = {
    "area": "setouchi",
    "num": 44,
    "name": "海人スタイル奄美",
-   "url": "https://travel.rakuten.co.jp/HOTEL/180099/180099.html",
-   "linkType": "rakuten",
+   "url": "https://ayatin966.wixsite.com/my-site-4",
+   "linkType": "official",
+   "sns": "https://www.instagram.com/uminchustyle_amami/",
    "island": null,
    "addr": "嘉鉄240",
    "fullAddr": "鹿児島県大島郡瀬戸内町嘉鉄240",
@@ -3200,7 +3250,18 @@ window.STAY_DATA = {
    "tel": "0997-76-3010",
    "lat": 28.141426,
    "lng": 129.343277,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://ayatin966.wixsite.com/my-site-4"
+    },
+    {
+     "name": "楽天トラベル",
+     "url": "https://travel.rakuten.co.jp/HOTEL/180099/180099.html"
+    }
+   ],
+   "asOf": "2026年12月"
   },
   {
    "id": "setouchi-45",
@@ -3641,8 +3702,9 @@ window.STAY_DATA = {
    "area": "rito",
    "num": 16,
    "name": "川島フルーツ農園",
-   "url": "https://www.setouchi-welcome.com/spotinfo/%E5%B7%9D%E5%B3%B6%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E8%BE%B2%E5%9C%92",
-   "linkType": "setouchi",
+   "url": "https://kawashima-f.jimdosite.com/",
+   "linkType": "official",
+   "sns": "https://www.instagram.com/kawashima_fruit_nouen/",
    "island": "加計呂麻島",
    "addr": "於斉589",
    "fullAddr": "鹿児島県大島郡瀬戸内町於斉589",
@@ -3652,7 +3714,18 @@ window.STAY_DATA = {
    "tel": "090-7445-8911",
    "lat": 28.110359,
    "lng": 129.257599,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://kawashima-f.jimdosite.com/"
+    },
+    {
+     "name": "奄美せとうち観光協会",
+     "url": "https://www.setouchi-welcome.com/spotinfo/%E5%B7%9D%E5%B3%B6%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E8%BE%B2%E5%9C%92"
+    }
+   ],
+   "asOf": "2026年12月"
   },
   {
    "id": "rito-17",
@@ -3751,6 +3824,7 @@ window.STAY_DATA = {
    "name": "来々夏ハウス",
    "url": "http://mytown.s500.jp/kokonatu/",
    "linkType": "official",
+   "sns": "https://www.facebook.com/100033777766217/",
    "island": "加計呂麻島",
    "addr": "渡連225",
    "fullAddr": "鹿児島県大島郡瀬戸内町渡連225",
@@ -4022,6 +4096,7 @@ window.STAY_DATA = {
    "name": "ホテルウエストコート奄美",
    "url": "https://www.westcourt.co.jp/",
    "linkType": "official",
+   "sns": "https://www.instagram.com/westcourt_amami/",
    "island": null,
    "addr": "名瀬入舟町9-1",
    "fullAddr": "鹿児島県奄美市名瀬入舟町9-1",

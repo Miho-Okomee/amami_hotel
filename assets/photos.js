@@ -1601,5 +1601,19 @@ window.STAY_PHOTOS = {
   "page": "http://www.amamiforest.com/guide.html",
   "credit": "奄美フォレストポリス 公式サイト",
   "via": "公式サイト"
+ },
+ "naze-36": {
+  "src": "assets/photos/naze-36.jpg",
+  "orig": "https://static.wixstatic.com/media/d25174_b6ad0c27cfbf43428e32b54fee33fe7f.jpg",
+  "page": "https://takue2.wixsite.com/takue2/untitled-c248p",
+  "credit": "エコーアマミ 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-18": {
+  "src": "assets/photos/setouchi-18.jpg",
+  "orig": "https://cdn.goope.jp/203753/230802170452-64ca0e24e845b_l.jpg",
+  "page": "https://r.goope.jp/amami-kanmo-re/",
+  "credit": "カンモーレ 公式サイト",
+  "via": "公式サイト"
  }
 };
