@@ -4590,8 +4590,11 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町15-10",
    "addrNote": null,
    "tel": "0997-53-9030",
-   "hours": null,
-   "holiday": null,
+   "hours": "火〜日 19:00〜翌2:00",
+   "holiday": "月曜日",
+   "meal": {
+    "dinner": "19:00〜翌2:00"
+   },
    "price": null,
    "kw": null,
    "url": "http://www.chuuka-shisen.com/",
@@ -4601,6 +4604,10 @@ window.EAT_DATA = {
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46004564/",
    "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "お店の公式サイト",
+    "url": "http://www.chuuka-shisen.com/"
+   },
    "lat": 28.380095,
    "lng": 129.491287,
    "geoLevel": "block"
@@ -4676,7 +4683,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 83,
    "name": "めし処 膳",
-   "genre": "izakaya",
+   "genre": "shokudo",
    "island": null,
    "addr": "名瀬港町4-21 久保薬局ビル 1F",
    "fullAddr": "鹿児島県奄美市名瀬港町4-21 久保薬局ビル 1F",
@@ -4901,8 +4908,11 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬柳町11-25 2F",
    "addrNote": null,
    "tel": "0997-58-5556",
-   "hours": null,
-   "holiday": null,
+   "hours": "月・水〜日 18:00〜22:00（掲載サイトによって時間・定休日が違うため、電話で確かめると安心）",
+   "holiday": "火曜日",
+   "meal": {
+    "dinner": "18:00〜22:00"
+   },
    "price": null,
    "kw": "あさの",
    "url": "https://www.instagram.com/yakitori_asano_/",
@@ -4912,6 +4922,10 @@ window.EAT_DATA = {
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46017579/",
    "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "Yahoo!マップ",
+    "url": "https://map.yahoo.co.jp/v3/place/KDGEfI74TKc"
+   },
    "lat": 28.380344,
    "lng": 129.490295,
    "geoLevel": "block"
@@ -5638,8 +5652,11 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町8-6 伊東ビル 2F",
    "addrNote": null,
    "tel": "0997-54-2300",
-   "hours": null,
-   "holiday": null,
+   "hours": "月〜土 17:30〜23:00（平日の昼は電話注文の弁当 11:30〜14:00）",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:30〜23:00"
+   },
    "price": null,
    "kw": "アリソン",
    "url": "https://www.facebook.com/100057141624390/",
@@ -5649,6 +5666,10 @@ window.EAT_DATA = {
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46013157/",
    "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "奄美なぜまち商店街 店舗ページ",
+    "url": "https://www.amami-nazemachi.com/shops/5648/"
+   },
    "lat": 28.379541,
    "lng": 129.492477,
    "geoLevel": "block"
@@ -6098,8 +6119,11 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬浜里町50-2",
    "addrNote": null,
    "tel": "090-9219-1928",
-   "hours": null,
-   "holiday": null,
+   "hours": "月・火・木〜日 18:00〜23:00",
+   "holiday": "水曜日・最終週の木曜日",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://www.instagram.com/yakitori_yakyukozoo/",
@@ -6109,6 +6133,10 @@ window.EAT_DATA = {
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46018106/",
    "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "かごまが 紹介記事",
+    "url": "https://www.kagomaga.jp/?p=33030"
+   },
    "lat": 28.399054,
    "lng": 129.471268,
    "geoLevel": "block"
@@ -6602,7 +6630,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 161,
    "name": "ポノポノ",
-   "genre": "cafe",
+   "genre": "izakaya",
    "island": null,
    "addr": "名瀬金久町11-13",
    "fullAddr": "鹿児島県奄美市名瀬金久町11-13",
@@ -7485,7 +7513,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 179,
    "name": "飛鳥",
-   "genre": "shokudo",
+   "genre": "izakaya",
    "island": null,
    "addr": "名瀬入舟町7-13",
    "fullAddr": "鹿児島県奄美市名瀬入舟町7-13",
@@ -8026,7 +8054,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 197,
    "name": "おかめ",
-   "genre": "shokudo",
+   "genre": "izakaya",
    "island": null,
    "addr": "名瀬金久町17-6",
    "fullAddr": "鹿児島県奄美市名瀬金久町17-6",
@@ -8619,7 +8647,7 @@ window.EAT_DATA = {
    "area": "kasari",
    "num": 28,
    "name": "cafe 松ェ門",
-   "genre": "shokudo",
+   "genre": "cafe",
    "island": null,
    "addr": "笠利町大字宇宿2152-5",
    "fullAddr": "鹿児島県奄美市笠利町大字宇宿2152-5",
@@ -8818,7 +8846,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 220,
    "name": "こいき",
-   "genre": "restaurant",
+   "genre": "izakaya",
    "island": null,
    "addr": "名瀬金久町13-3",
    "fullAddr": "鹿児島県奄美市名瀬金久町13-3",
@@ -8884,7 +8912,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 222,
    "name": "ひろの",
-   "genre": "shokudo",
+   "genre": "izakaya",
    "island": null,
    "addr": "名瀬柳町10-10",
    "fullAddr": "鹿児島県奄美市名瀬柳町10-10",
@@ -9043,7 +9071,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 230,
    "name": "たかくら",
-   "genre": "shokudo",
+   "genre": "izakaya",
    "island": null,
    "addr": "名瀬金久町7-1",
    "fullAddr": "鹿児島県奄美市名瀬金久町7-1",
@@ -11774,8 +11802,11 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町16-9 進屋ビル 1F",
    "addrNote": null,
    "tel": "0997-53-5077",
-   "hours": null,
-   "holiday": null,
+   "hours": "月〜土 17:30〜22:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:30〜22:00"
+   },
    "price": null,
    "kw": null,
    "url": "http://blog.livedoor.jp/mucyo200641/",
@@ -11785,6 +11816,10 @@ window.EAT_DATA = {
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46010549/",
    "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "お店の公式ブログ",
+    "url": "http://blog.livedoor.jp/mucyo200641/"
+   },
    "lat": 28.377562,
    "lng": 129.495392,
    "geoLevel": "block"
@@ -12021,7 +12056,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 317,
    "name": "海峡",
-   "genre": "shokudo",
+   "genre": "izakaya",
    "island": null,
    "addr": "名瀬入舟町17-14",
    "fullAddr": "鹿児島県奄美市名瀬入舟町17-14",
@@ -12836,7 +12871,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 347,
    "name": "おお気に",
-   "genre": "shokudo",
+   "genre": "izakaya",
    "island": null,
    "addr": "名瀬浜里町65",
    "fullAddr": "鹿児島県奄美市名瀬浜里町65",
@@ -15055,7 +15090,7 @@ window.EAT_DATA = {
    "area": "setouchi",
    "num": 28,
    "name": "Sea-bar",
-   "genre": "restaurant",
+   "genre": "shokudo",
    "island": null,
    "addr": "瀬戸内町阿木名",
    "fullAddr": "鹿児島県大島郡瀬戸内町阿木名",
@@ -15488,8 +15523,11 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1114-59",
    "addrNote": null,
    "tel": "090-9278-3445",
-   "hours": null,
-   "holiday": null,
+   "hours": "月〜土 17:30〜23:00",
+   "holiday": "日曜日",
+   "meal": {
+    "dinner": "17:30〜23:00"
+   },
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46016129/",
@@ -15499,6 +15537,10 @@ window.EAT_DATA = {
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016129/",
    "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "奄美名店ポータル（奄美信用組合）",
+    "url": "https://meiten.amami.jp/%E5%91%91%E5%96%B0%E5%87%A6soulfood%EF%BC%93%E4%B8%81%E7%9B%AE-3/"
+   },
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village"
