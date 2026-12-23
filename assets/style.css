@@ -1400,7 +1400,10 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .s-tab small { min-height: 1.25em; font-size: 11px; font-weight: 600; }
 .s-tab[aria-current="page"] { color: var(--c-sea); border-bottom-color: var(--c-sea); }
 .s-tab:focus-visible { outline: 3px solid var(--c-adan); outline-offset: -3px; }
-@media (min-width: 600px) {
+/* タブの名前は途中で改行しない（「レンタカー」が「レンタカ／ー」に割れないように） */
+.s-tab span { white-space: nowrap; }
+/* 横並び（アイコン・名前・件数を1行）は、6つが1行に収まる幅になってから */
+@media (min-width: 900px) {
   .s-tab { flex-direction: row; gap: 6px; font-size: 15px; }
   .s-tab small { min-height: 0; font-size: 12.5px; }
 }
@@ -1467,7 +1470,7 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
   gap: 0 12px; padding: 12px; background: #fff; border: 1px solid #e6e0d3; border-radius: 14px; box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
 }
 .rcard:hover { border-color: #cbd5d9; box-shadow: 0 3px 10px rgba(0, 0, 0, .08); }
-.rc-ph { grid-area: ph; position: relative; width: 104px; height: 104px; overflow: hidden; border-radius: 10px; background: var(--c-sea); }
+.rc-ph { grid-area: ph; display: block; position: relative; width: 104px; height: 104px; overflow: hidden; border-radius: 10px; background: var(--c-sea); }
 .rc-ph[data-area="sumiyou"] { background: color-mix(in srgb, var(--c-sea) 82%, var(--c-deep)); }
 .rc-ph[data-area="kasari"] { background: color-mix(in srgb, var(--c-sea) 88%, #fff); }
 .rc-ph[data-area="tatsugo"] { background: color-mix(in srgb, var(--c-sea) 90%, #000); }
@@ -1682,7 +1685,7 @@ body.app { --mincho: var(--sans); --en: var(--sans); }
 /* 5つ目のタブ（レンタカー）が入っても、幅の狭いスマホで1行に収める */
 /* タブは6つ。スマホでは「レンタカー」が1行に収まる大きさにする */
 @media (max-width: 599px) { .s-tab { font-size: 12.5px; letter-spacing: -.03em; } }
-@media (max-width: 374px) { .s-tab { font-size: 11.5px; letter-spacing: -.05em; } .s-tab .icon { width: 20px; height: 20px; } }
+@media (max-width: 374px) { .s-tab { font-size: 11px; letter-spacing: -.06em; } .s-tab .icon { width: 20px; height: 20px; } }
 /* レンタカー：空港送迎の印 */
 .rc-note.is-pick { display: inline-flex; align-items: center; gap: 3px; color: var(--c-sea-d); }
 .rc-note.is-pick .icon { width: 14px; height: 14px; }

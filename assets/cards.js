@@ -63,7 +63,8 @@
     var img = p ? '<img class="ph-img' + (p.fit ? ' ph-fit' : '') + '" src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async"' +
       (p.fit ? ' style="background:' + esc(p.bg) + '"' : '') + '>' : '';
     return '<article class="rcard" data-cat="' + it.cat + '">' +
-      '<div class="rc-ph" data-area="' + esc(it.area) + '"><span class="rc-noph" aria-hidden="true">' + icon(IC[it.cat] || 'pin') + '<span>' + esc(it.ph) + '</span></span>' + img + '</div>' +
+      // 写真を押しても詳しいページへ進めるように（名前のリンクと同じ行き先。読み上げは名前のリンクだけにする）
+      '<a class="rc-ph" href="' + esc(it.href) + '" tabindex="-1" aria-hidden="true" data-area="' + esc(it.area) + '"><span class="rc-noph" aria-hidden="true">' + icon(IC[it.cat] || 'pin') + '<span>' + esc(it.ph) + '</span></span>' + img + '</a>' +
       '<div class="rc-body">' +
         '<h3 class="rc-name"><a href="' + esc(it.href) + '">' + esc(it.name) + '</a></h3>' +
         '<p class="rc-meta">' + icon('pin') + (dist ? '<b>' + esc(dist) + '</b><span class="rc-dot" aria-hidden="true">・</span>' : '') + '<span>' + esc(it.place) + '</span></p>' +
