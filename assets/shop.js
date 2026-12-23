@@ -53,7 +53,9 @@
   // 観光のページと同じ建物は観光の写真（assets/photos/kanko-…）をそのまま使う
   function photoOf(f) { var p = PHOTOS[f.id]; return p && (safeUrl(p.src) || /^assets\/photos\/(shop|kanko)-[a-z0-9-]+\.(jpg|png)$/.test(p.src)) ? p : null; }
   function renderDetailPhoto(f) {
-    var fig = $('detail-photo'), p = photoOf(f);
+    // 写真が無いときは、お店のInstagram・Facebookを埋め込む（食べる・泊まると同じ）
+    var fig = $('detail-photo'), p = photoOf(f), sns = !p && (CARD.snsOf(f.sns) || CARD.snsOf(f.url));
+    if (sns) { CARD.showSns(fig, f.name, sns, 'shop'); return; }
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
     fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(f.name + 'の写真') + '" decoding="async">' +
@@ -111,6 +113,7 @@
       '<ul class="detail-facts">' +
         '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(f.urlLabel || TEXT.web) + '</a></li>' : '') +
+        CARD.snsFact(CARD.snsExtra(f)) +
       '</ul>' +
       '<p class="detail-lead">' + esc(TEXT.lead(f, TAB[f.area])) + '</p>';
 
@@ -124,6 +127,7 @@
       infoRow(TEXT.rows.kind, esc(CARD.shopKind(f))) +
       (f.company && f.company !== f.name ? infoRow(TEXT.rows.company, esc(f.company)) : '') +
       infoRow(TEXT.rows.web, url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(f.urlLabel || TEXT.web) + '</a><small>' + esc(shortUrl(url)) + '</small>' : esc(TEXT.none)) +
+      CARD.snsInfo(CARD.snsExtra(f), infoRow) +
       infoRow(TEXT.rows.src, (src ? '<a href="' + esc(src) + '" target="_blank" rel="noopener">' + esc(f.srcName || shortUrl(src)) + '</a>' : esc(f.srcName || TEXT.none)) + (f.asOf ? '<small>' + esc(TEXT.asOf(f.asOf)) + '</small>' : '')) +
       infoRow(TEXT.rows.area, '<a href="' + areaHref(f) + '">' + esc(TAB[f.area]) + '</a><small>' + esc(TEXT.areaLink) + '</small>') +
       infoRow(TEXT.rows.map, '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">' + esc(TEXT.gmaps) + '</a><small>' + esc(f.geoLevel === 'block' ? TEXT.pinBlock : TEXT.pinOther) + '</small>');

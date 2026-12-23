@@ -98,5 +98,26 @@ window.CAR_PHOTOS = {
   "page": "https://asatrc.com/%e3%83%ac%e3%83%b3%e3%82%bf%e3%82%ab%e3%83%bc/",
   "credit": "ASATレンタカー（合同会社サウスランド奄美）公式サイト",
   "via": "公式サイト"
+ },
+ "kasari-19": {
+  "src": "assets/photos/car-kasari-19.jpg",
+  "orig": "https://shima-rental.com/wp-content/uploads/2020/11/アルト　キャリア-4.jpg",
+  "page": "https://shima-rental.com/",
+  "credit": "島レンタカー 公式サイト",
+  "via": "公式サイト"
+ },
+ "naze-4": {
+  "src": "assets/photos/car-naze-4.jpg",
+  "orig": "https://shima-rental.com/wp-content/uploads/2020/11/アルト　キャリア-4.jpg",
+  "page": "https://shima-rental.com/",
+  "credit": "島レンタカー 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-2": {
+  "src": "assets/photos/car-setouchi-2.jpg",
+  "orig": "https://minamirentacar.com/wp-content/uploads/2025/12/34e0498baaaec4b6a32f330dcf6265b5.jpg",
+  "page": "https://minamirentacar.com/",
+  "credit": "みなみレンタカー 公式サイト",
+  "via": "公式サイト"
  }
 };

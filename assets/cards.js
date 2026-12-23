@@ -311,7 +311,7 @@
   // 写真がなく、Instagram・Facebookのページがわかっているところは、Instagram・Facebook公式の「埋め込み」でそのページを出す。
   // 写真はInstagram・Facebookに置いたままで、このサイトには写さない。読み込むのは詳細ページを開いたときだけ
   var SNS_TEXT = {
-    who: { eat: 'お店', stay: '宿', kanko: '施設' },
+    who: { eat: 'お店', stay: '宿', kanko: '施設', shop: 'お店', car: 'お店' },
     igCap: function (w) { return '写真がまだ無いため、' + w + 'のInstagramを表示しています（Instagramの埋め込み機能）'; },
     fbCap: function (w) { return '写真がまだ無いため、' + w + 'のFacebookページを表示しています（Facebookの埋め込み機能）'; },
     igLink: function (w, h) { return w + 'のInstagram（@' + h + '）を見る'; },
@@ -348,7 +348,7 @@
   function snsInfo(x, infoRow) {
     return x ? infoRow(SNS_TEXT.label[x.kind], '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.kind === 'ig' ? '@' + x.handle : SNS_TEXT.label.fb) + '</a>') : '';
   }
-  // kind: eat / stay / kanko（説明の「お店・宿・施設」を変える）
+  // kind: eat / stay / kanko / shop / car（説明の「お店・宿・施設」を変える）
   function showSns(fig, name, sns, kind) {
     var w = SNS_TEXT.who[kind] || SNS_TEXT.who.eat;
     fig.hidden = false;

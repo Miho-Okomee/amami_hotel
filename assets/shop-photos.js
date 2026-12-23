@@ -117,5 +117,12 @@ window.SHOP_PHOTOS = {
   "page": "https://setouchisyuhan.com/",
   "credit": "瀬戸内酒販 公式サイト",
   "via": "公式サイト"
+ },
+ "naze-7": {
+  "src": "assets/photos/shop-naze-7.jpg",
+  "orig": "https://maekawasuisan.com/assets/umami-package.webp",
+  "page": "https://maekawasuisan.com/",
+  "credit": "前川水産 公式サイト",
+  "via": "公式サイト"
  }
 };
