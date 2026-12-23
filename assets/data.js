@@ -7653,7 +7653,7 @@ window.STAY_DATA = {
    "area": "setouchi",
    "num": 63,
    "name": "ゲストハウス minami",
-   "url": "http://www.amami-minami.com",
+   "url": "https://amami-minami.com/",
    "linkType": "official",
    "island": null,
    "addr": "古仁屋1283-115",
@@ -7661,7 +7661,7 @@ window.STAY_DATA = {
    "addrNote": null,
    "price": "¥3,000〜",
    "priceValue": 3000,
-   "tel": "080-5207-1950",
+   "tel": "090-4988-3730",
    "lat": 28.149094,
    "lng": 129.322876,
    "geoLevel": "block",
@@ -7669,6 +7669,10 @@ window.STAY_DATA = {
    "kw": "ゲストハウス 素泊まり",
    "priceNote": "奄美せとうち観光協会の紹介ページ",
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://amami-minami.com/"
+    },
     {
      "name": "奄美せとうち観光協会",
      "url": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9-minami"
