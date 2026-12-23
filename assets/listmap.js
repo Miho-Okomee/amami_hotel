@@ -3,7 +3,8 @@
 (function () {
   'use strict';
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
-  var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
+  var T = (window.I18N && window.I18N.T) || function (s, v) { return v ? String(s).replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; }) : s; };
+  var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">' + T('地理院タイル') + '</a>';
   var dlg = null, map = null, layer = null, opener = null, picked = null, cur = null;
 
   function esc(s) {
@@ -21,12 +22,12 @@
     dlg.setAttribute('aria-labelledby', 'lm-title');
     dlg.innerHTML =
       '<div class="lm-head">' +
-        '<h2 class="lm-title" id="lm-title">' + icon('map') + '<span id="lm-title-t">地図</span></h2>' +
-        '<button type="button" class="lm-close" data-lm-close>' + icon('x') + '<span>一覧に戻る</span></button>' +
+        '<h2 class="lm-title" id="lm-title">' + icon('map') + '<span id="lm-title-t">' + T('地図') + '</span></h2>' +
+        '<button type="button" class="lm-close" data-lm-close>' + icon('x') + '<span>' + T('一覧に戻る') + '</span></button>' +
       '</div>' +
       '<p class="lm-note" id="lm-note"></p>' +
       '<div class="lm-body">' +
-        '<div class="lm-map" id="lm-map" role="region" aria-label="地図"></div>' +
+        '<div class="lm-map" id="lm-map" role="region" aria-label="' + T('地図') + '"></div>' +
         '<div class="lm-panel" id="lm-panel" hidden></div>' +
       '</div>';
     document.body.appendChild(dlg);
@@ -55,8 +56,8 @@
     var p = document.getElementById('lm-panel');
     p.innerHTML =
       '<div class="lm-ph">' +
-        '<p class="lm-pt">' + icon('pin') + '<span>' + esc(g.place) + '・' + g.items.length + '件</span></p>' +
-        '<button type="button" class="lm-pclose" data-lm-pclose aria-label="この一覧を閉じる">' + icon('x') + '</button>' +
+        '<p class="lm-pt">' + icon('pin') + '<span>' + T('{p}・{n}件', { p: esc(g.place), n: g.items.length }) + '</span></p>' +
+        '<button type="button" class="lm-pclose" data-lm-pclose aria-label="' + T('この一覧を閉じる') + '">' + icon('x') + '</button>' +
       '</div>' +
       '<ul class="lm-items">' + g.items.map(function (it) {
         return '<li class="lm-item">' +
@@ -68,8 +69,8 @@
             (it.sub ? '<p class="lm-sub">' + esc(it.sub) + '</p>' : '') +
             (it.price ? '<p class="lm-price"><b>' + esc(it.price) + '</b>' + (it.priceNote ? '<span>' + esc(it.priceNote) + '</span>' : '') + '</p>' : '') +
             '<div class="lm-acts">' +
-              '<a class="btn sm lm-go" href="' + esc(it.href) + '">詳細' + icon('right') + '</a>' +
-              (it.tel ? '<a class="btn sm lm-tel" href="' + esc(telHref(it.tel)) + '" aria-label="' + esc(it.name) + 'に電話する（' + esc(it.tel) + '）">' + icon('tel') + '<span>電話</span></a>' : '') +
+              '<a class="btn sm lm-go" href="' + esc(it.href) + '">' + T('詳細') + icon('right') + '</a>' +
+              (it.tel ? '<a class="btn sm lm-tel" href="' + esc(telHref(it.tel)) + '" aria-label="' + T('{name}に電話する（{tel}）', { name: esc(it.name), tel: esc(T(it.tel)) }) + '">' + icon('tel') + '<span>' + T('電話') + '</span></a>' : '') +
             '</div>' +
           '</div></li>';
       }).join('') + '</ul>';
@@ -119,7 +120,7 @@
       c.lat = la / n; c.lng = ln / n;
       c.items.sort(function (a, b) { return a._i - b._i; }); // 一覧と同じ順に
       var places = new Set(c.items.map(function (it) { return it.place; }));
-      c.place = places.size === 1 ? c.items[0].place : 'この付近';
+      c.place = places.size === 1 ? c.items[0].place : T('この付近');
     });
     return out;
   }
@@ -132,7 +133,7 @@
     cluster(groups).forEach(function (g) {
       var n = g.items.length;
       var names = g.items.map(function (it) { return it.name; });
-      var label = n > 1 ? g.place + 'の' + n + '件（' + names.slice(0, 3).join('、') + (n > 3 ? 'ほか' : '') + '）' : names[0];
+      var label = n > 1 ? T('{p}の{n}件（{names}）', { p: g.place, n: n, names: names.slice(0, 3).join(T('、')) + (n > 3 ? T('ほか') : '') }) : names[0];
       var mk = L.marker([g.lat, g.lng], {
         icon: L.divIcon({ className: 'lm-pin' + (n > 1 ? ' is-many' : ''), html: '<span>' + (n > 1 ? n : '') + '</span>', iconSize: n > 1 ? [34, 34] : [22, 22] }),
         title: label, alt: label, riseOnHover: true
@@ -141,7 +142,7 @@
       mk.addTo(layer);
     });
     if (cur.here) {
-      L.marker(cur.here, { icon: L.divIcon({ className: 'lm-here', html: '<span></span>', iconSize: [18, 18] }), title: '現在地', alt: '現在地', keyboard: false, interactive: false, zIndexOffset: 2000 }).addTo(layer);
+      L.marker(cur.here, { icon: L.divIcon({ className: 'lm-here', html: '<span></span>', iconSize: [18, 18] }), title: T('現在地'), alt: T('現在地'), keyboard: false, interactive: false, zIndexOffset: 2000 }).addTo(layer);
     }
   }
   function fit() {

@@ -4,7 +4,8 @@
   'use strict';
 
   // 言葉（ほかの言語にするときはここを訳す。window.AMAMI_TEXT.sheet で上書きできる）
-  var TEXT = Object.assign({ close: '閉じる', count: function (n) { return n + '件'; } }, (window.AMAMI_TEXT || {}).sheet || {});
+  var T = (window.I18N && window.I18N.T) || function (s, v) { return v ? String(s).replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; }) : s; };
+  var TEXT = Object.assign({ close: T('閉じる'), closeOf: T('{t}を閉じる'), count: function (n) { return T('{n}件', { n: n }); } }, (window.AMAMI_TEXT || {}).sheet || {});
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -51,7 +52,7 @@
     var html = '<dialog class="sheet" id="' + esc(id) + '" aria-labelledby="' + esc(id) + '-t">' +
       '<div class="sh-grab" aria-hidden="true"></div>' +
       '<div class="sh-head"><h2 class="sh-title" id="' + esc(id) + '-t">' + icon(ic) + esc(title) + '</h2>' +
-      '<button type="button" class="sh-close" data-close aria-label="' + esc(title + 'を' + TEXT.close) + '">' + icon('x') + '</button></div>' +
+      '<button type="button" class="sh-close" data-close aria-label="' + esc(TEXT.closeOf.replace('{t}', title)) + '">' + icon('x') + '</button></div>' +
       '<div class="sh-body"><ul class="sh-list" id="' + esc(id) + '-list"></ul></div></dialog>';
     document.body.insertAdjacentHTML('beforeend', html);
     var dlg = document.getElementById(id);

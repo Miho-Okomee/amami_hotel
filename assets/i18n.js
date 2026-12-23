@@ -1,0 +1,152 @@
+/* ============================================================
+   画面の言葉の切り替え（日本語・English）— 全ページ共通。<head> の中で一番先に読む
+   - 言葉は「日本語の文」をそのまま見出しにした辞書（assets/i18n/<言語>-*.js）で置きかえる。
+     辞書に無い文は日本語のまま出す（日本語のときは辞書を読まない＝今までと同じ画面）
+   - JSからは  T('一覧にもどる')  /  T('{n}件', { n: 12 })  のように使う（{…} は差しこむ値）
+   - HTMLに直接書いた文字（見出し・ボタン・読み上げ用の名前など）は、ページを読み終えたときにまとめて置きかえる
+   - ほかの言語を足すときは、LANGS に1行足して assets/i18n/<言語>-*.js を作る。右から左に書く言語は dir: 'rtl'
+   ============================================================ */
+(function () {
+  'use strict';
+  var LANGS = {
+    ja: { name: '日本語', dir: 'ltr' },
+    en: { name: 'English', dir: 'ltr' }
+  };
+  var ORDER = ['ja', 'en'];
+  var KEY = 'amami-lang';
+  var own = Object.prototype.hasOwnProperty;
+
+  function pick() {
+    var m = /[?&]lang=([a-z]{2})(?:&|$)/.exec(location.search);
+    if (m && LANGS[m[1]]) { try { localStorage.setItem(KEY, m[1]); } catch (e) { /* 保存できなくても表示はする */ } return m[1]; }
+    try { var s = localStorage.getItem(KEY); if (s && LANGS[s]) return s; } catch (e) { /* 読めないときは日本語 */ }
+    return 'ja';
+  }
+  var lang = pick();
+  var DICT = {};
+
+  // 文を今の言葉にする。v があれば {名前} を値で置きかえる（値はそのまま入る：HTMLに入れる値は呼ぶ側で esc しておく）
+  function T(s, v) {
+    if (s == null) return '';
+    var r = lang !== 'ja' && own.call(DICT, s) ? DICT[s] : s;
+    if (v) r = String(r).replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; });
+    return r;
+  }
+  // 同じ日本語でも場所によって訳を変えたいとき：辞書の「場所|日本語」を先に見る（例 TC('count', '{n}件', …)）
+  function TC(ctx, s, v) {
+    if (lang !== 'ja' && own.call(DICT, ctx + '|' + s)) return T(ctx + '|' + s, v);
+    return T(s, v);
+  }
+  // 辞書に訳があるか
+  function has(s) { return lang !== 'ja' && s != null && own.call(DICT, s); }
+  // 名前の下に小さく出す日本語（日本語の画面・訳の無い名前では出さない）
+  function orig(s) { return has(s) && DICT[s] !== s ? s : ''; }
+  // 「2026年12月」「2023年4月4日」を今の言葉の書き方に（文の中にあっても置きかえる）
+  var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function date(s) {
+    if (s == null || lang === 'ja') return s == null ? '' : s;
+    return String(s).replace(/(\d{4})年(\d{1,2})月(?:(\d{1,2})日)?/g, function (m, y, mo, d) {
+      return MON[mo - 1] + (d ? ' ' + d + ',' : '') + ' ' + y;
+    });
+  }
+  // 料金「¥4,950〜」→ 英語などでは「from ¥4,950」
+  function price(s) {
+    if (s == null) return '';
+    if (lang === 'ja') return s;
+    var m = /^(.*?)〜$/.exec(String(s));
+    return m ? T('{p}〜', { p: m[1] }) : String(s);
+  }
+  // 日本語のまま見せる所に付ける印（日本語の画面では何も付けない）。例: '<span' + I18N.ja + '>' + esc(住所) + '</span>'
+  var jaAttr = lang === 'ja' ? '' : ' lang="ja"';
+  // 辞書を足す（assets/i18n/<言語>-*.js から呼ぶ）
+  function add(o) { for (var k in o) if (own.call(o, k) && typeof o[k] === 'string') DICT[k] = o[k]; }
+
+  // 辞書ファイルの場所。packs は 'ui' 'stay' 'eat' 'kanko' 'sake' 'car' 'shop' など
+  var me = document.currentScript;
+  var ver = me && /[?&]v=([\w.-]+)/.exec(me.src);
+  var base = me ? me.src.replace(/i18n\.js(?:\?.*)?$/, '') : 'assets/';
+  function packUrl(p) { return base + 'i18n/' + lang + '-' + p + '.js' + (ver ? '?v=' + ver[1] : ''); }
+  function packFiles(p) { return lang === 'ja' ? [] : [('i18n/' + lang + '-' + p + '.js')]; }
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir = LANGS[lang].dir;
+  if (lang !== 'ja') {
+    var packs = ((me && me.getAttribute('data-packs')) || 'ui').split(/\s+/).filter(Boolean);
+    // ページを読みながら同じサイトの辞書ファイルを読む（このあとのスクリプトより先に辞書がそろう）
+    packs.forEach(function (p) { document.write('<script src="' + packUrl(p) + '"><\/script>'); });
+  }
+
+  /* ---------- HTMLに直接書いた文字を置きかえる ---------- */
+  var ATTRS = ['aria-label', 'title', 'placeholder', 'alt', 'content'];
+  function translateDom(root) {
+    if (lang === 'ja' || !root) return;
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n, list = [];
+    while ((n = w.nextNode())) list.push(n);
+    list.forEach(function (t) {
+      var p = t.parentNode;
+      // 日本語のまま見せる所（名前の下の日本語・住所など lang="ja" を付けた所）はそのまま
+      if (!p || /^(SCRIPT|STYLE)$/.test(p.nodeName) || (p.closest && p.closest('[lang="ja"]'))) return;
+      var s = t.nodeValue, k = s.trim();
+      // data-i18n-ctx="tab" の中は「tab|日本語」の訳を先に使う（狭いタブには短い言葉を）
+      var cx = p.closest && p.closest('[data-i18n-ctx]'), ck = cx ? cx.getAttribute('data-i18n-ctx') + '|' + k : '';
+      if (k && ck && has(ck)) t.nodeValue = s.replace(k, DICT[ck]);
+      else if (k && has(k)) t.nodeValue = s.replace(k, DICT[k]);
+    });
+    Array.prototype.forEach.call(root.querySelectorAll ? root.querySelectorAll('[aria-label],[title],[placeholder],[alt],meta[name="description"]') : [], function (el) {
+      if (el.closest('[lang="ja"]')) return;
+      ATTRS.forEach(function (a) {
+        var v = el.getAttribute(a);
+        if (v && has(v.trim())) el.setAttribute(a, DICT[v.trim()]);
+      });
+    });
+  }
+
+  /* ---------- 上の帯の［English］／［日本語］ボタン ---------- */
+  function next() { return ORDER[(ORDER.indexOf(lang) + 1) % ORDER.length]; }
+  function setLang(l) {
+    if (!LANGS[l]) return;
+    var saved = false;
+    try { localStorage.setItem(KEY, l); saved = localStorage.getItem(KEY) === l; } catch (e) { /* 保存できない端末は ?lang= で切りかえる */ }
+    var u = new URL(location.href);
+    if (saved) u.searchParams.delete('lang'); else u.searchParams.set('lang', l);
+    if (u.href === location.href) location.reload(); else location.href = u.href;
+  }
+  function addSwitch() {
+    var head = document.querySelector('.ah-in');
+    if (!head || head.querySelector('.ah-lang')) return;
+    var to = next(), b = document.createElement('button');
+    b.type = 'button'; b.className = 'ah-lang'; b.lang = to;
+    // 押した先の言葉で書く（日本語の画面では「English」、英語の画面では「日本語」）
+    b.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-web"/></svg><span>' + LANGS[to].name + '</span>';
+    b.setAttribute('aria-label', LANGS[to].name);
+    b.addEventListener('click', function () { setLang(to); });
+    var nav = head.querySelector('.ah-nav');
+    head.insertBefore(b, nav || null);
+  }
+
+  // まだ訳していないページ（data-ja-only）では、上の帯の下に「日本語だけです」と出す
+  function jaOnlyNote() {
+    var head = document.querySelector('.ah-in');
+    var bar = head && head.parentNode;
+    if (!bar || !me || !me.hasAttribute('data-ja-only') || document.querySelector('.ja-only-note')) return;
+    var n = document.createElement('p');
+    n.className = 'ja-only-note'; n.setAttribute('role', 'note');
+    n.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-web"/></svg>' + T('このページは、いまは日本語だけです。');
+    bar.parentNode.insertBefore(n, bar.nextSibling);
+  }
+  function onReady() {
+    if (lang !== 'ja') {
+      jaOnlyNote();
+      translateDom(document.body);
+      if (has(document.title)) document.title = DICT[document.title];
+      var md = document.querySelector('meta[name="description"]');
+      if (md && has(md.content)) md.content = DICT[md.content];
+    }
+    addSwitch();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', onReady);
+  else onReady();
+
+  window.I18N = { lang: lang, langs: LANGS, T: T, TC: TC, has: has, orig: orig, date: date, price: price, ja: jaAttr, add: add, packFiles: packFiles, translateDom: translateDom, setLang: setLang };
+  window.T = T;
+})();

@@ -1,6 +1,8 @@
 /* 奄美大島 お店の詳細ページ（一覧はトップのさがす画面の［食べる］タブ） */
 (function () {
   'use strict';
+  var I18N = window.I18N || { lang: 'ja', T: function (s) { return s; }, has: function () { return false; }, orig: function () { return ''; }, date: function (s) { return s; }, price: function (s) { return s; }, ja: '' };
+  var T = I18N.T;
 
   var D = window.EAT_DATA;
   var AREAS = D.areas;
@@ -12,14 +14,14 @@
   D.genres.forEach(function (g, i) { GENRE[g.key] = { label: g.label, order: i }; });
   var BY_ID = new Map(FAC.map(function (f) { return [f.id, f]; }));
 
-  var TAB = { naze: '奄美市（名瀬）', sumiyou: '奄美市（住用）', kasari: '奄美市（笠利）', tatsugo: '龍郷町', yamato: '大和村', uken: '宇検村', setouchi: '瀬戸内町（本島）', rito: '加計呂麻島' };
-  var LINK_LABEL = { official: '公式サイト', instagram: 'Instagram', facebook: 'Facebook', x: 'X（旧Twitter）', sw: '奄美せとうち観光協会 紹介ページ', ym: 'まるごと大和村 紹介ページ',
-    kk: 'かごしまの旅 紹介ページ', michi: '九州の道の駅 紹介ページ',
-    tabelog: '食べログ 掲載ページ', hotpepper: 'ホットペッパーグルメ 掲載ページ', retty: 'Retty 掲載ページ', gnavi: 'ぐるなび 掲載ページ',
-    wagyu: '鹿児島県 和牛日本一鹿児島応援店 紹介ページ', nazemachi: '奄美なぜまち商店街 店舗ページ', blog: '公式ブログ',
-    city: '奄美市 紹介ページ', tatsugo: '龍郷町 紹介ページ', uken: '宇検村 紹介ページ', hotel: 'ホテルの紹介ページ', facility: '入っている施設の案内ページ' };
+  var TAB = { naze: T('奄美市（名瀬）'), sumiyou: T('奄美市（住用）'), kasari: T('奄美市（笠利）'), tatsugo: T('龍郷町'), yamato: T('大和村'), uken: T('宇検村'), setouchi: T('瀬戸内町（本島）'), rito: T('加計呂麻島') };
+  var LINK_LABEL = { official: T('公式サイト'), instagram: 'Instagram', facebook: 'Facebook', x: T('X（旧Twitter）'), sw: T('奄美せとうち観光協会 紹介ページ'), ym: T('まるごと大和村 紹介ページ'),
+    kk: T('かごしまの旅 紹介ページ'), michi: T('九州の道の駅 紹介ページ'),
+    tabelog: T('食べログ 掲載ページ'), hotpepper: T('ホットペッパーグルメ 掲載ページ'), retty: T('Retty 掲載ページ'), gnavi: T('ぐるなび 掲載ページ'),
+    wagyu: T('鹿児島県 和牛日本一鹿児島応援店 紹介ページ'), nazemachi: T('奄美なぜまち商店街 店舗ページ'), blog: T('公式ブログ'),
+    city: T('奄美市 紹介ページ'), tatsugo: T('龍郷町 紹介ページ'), uken: T('宇検村 紹介ページ'), hotel: T('ホテルの紹介ページ'), facility: T('入っている施設の案内ページ') };
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
-  var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
+  var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">' + T('地理院タイル') + '</a>';
   var CARD = window.AmamiCard, NAV = window.AmamiNav;
   var ITEMS = CARD.build.eat(); // 「近くのお店」のカード用（さがす画面と同じ形）
 
@@ -41,7 +43,7 @@
   function telHref(t) { return CARD.telHref(t); }
   function addrText(f) { return f.fullAddr + (f.addrNote ? '（' + f.addrNote + '）' : ''); }
   var FAV = window.AmamiFav || null;
-  function genreLabel(f) { return GENRE[f.genre] ? GENRE[f.genre].label : ''; }
+  function genreLabel(f) { return GENRE[f.genre] ? T(GENRE[f.genre].label) : ''; }
 
   /* ---------- photos ---------- */
   // 写真がなく、WEB欄（または sns 欄）がお店のInstagram・Facebookのページのお店は、公式の埋め込みでお店のページを出す（cards.js）
@@ -55,9 +57,9 @@
     if (sns) { CARD.showSns(fig, f.name, sns, 'eat'); return; }
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
-    fig.innerHTML = '<img class="ph-img' + (p.fit === 'contain' ? ' ph-fit' : '') + '" src="' + esc(p.src) + '" alt="' + esc(f.name) + 'の写真" decoding="async">' +
-      '<figcaption>写真：' + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name + ' 公式サイト') + '</a>' : esc(p.credit || '')) +
-      (p.license ? '（' + (safeUrl(p.licenseUrl) ? '<a href="' + esc(p.licenseUrl) + '" target="_blank" rel="noopener">' + esc(p.license) + '</a>' : esc(p.license)) + '）' : '') + 'より' + (p.note ? '<br>' + esc(p.note) : '') + '</figcaption>';
+    fig.innerHTML = '<img class="ph-img' + (p.fit === 'contain' ? ' ph-fit' : '') + '" src="' + esc(p.src) + '" alt="' + T('{name}の写真', { name: esc(T(f.name)) }) + '" decoding="async">' +
+      '<figcaption>' + T('写真：{c}より', { c: (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit ? T(p.credit) : T('{name} 公式サイト', { name: T(f.name) })) + '</a>' : esc(T(p.credit || ''))) +
+      (p.license ? T('（{x}）', { x: safeUrl(p.licenseUrl) ? '<a href="' + esc(p.licenseUrl) + '" target="_blank" rel="noopener">' + esc(T(p.license)) + '</a>' : esc(T(p.license)) }) : '') }) + (p.note ? '<br>' + esc(T(p.note)) : '') + '</figcaption>';
     fig.hidden = false;
   }
   // 詳細の写真が読み込めなかったら、写真の枠ごと隠す
@@ -75,7 +77,7 @@
   }
   function tiles() { return L.tileLayer(TILE_URL, { maxZoom: 18, attribution: TILE_ATTR }); }
   function mapFallback(el) {
-    el.innerHTML = '<p class="map-fallback">地図を読み込めませんでした。通信状況をご確認のうえ、ページを再読み込みしてください。</p>';
+    el.innerHTML = '<p class="map-fallback">' + T('地図を読み込めませんでした。通信状況をご確認のうえ、ページを再読み込みしてください。') + '</p>';
   }
   function wheelOnFocus(map) {
     map.on('click focus', function () { map.scrollWheelZoom.enable(); });
@@ -95,14 +97,14 @@
     detailNear.clearLayers();
     var dot = L.divIcon({ className: 'pin-icon', html: '<span class="dot-pin"></span>', iconSize: [12, 12], iconAnchor: [6, 6] });
     near.forEach(function (n) {
-      L.marker([n.f.lat, n.f.lng], { icon: dot, title: n.f.name, alt: n.f.name })
-        .bindTooltip(esc(n.f.name), { direction: 'top', offset: [0, -6] })
+      L.marker([n.f.lat, n.f.lng], { icon: dot, title: T(n.f.name), alt: T(n.f.name) })
+        .bindTooltip(esc(T(n.f.name)), { direction: 'top', offset: [0, -6] })
         .on('click', function () { location.hash = '#/eat/' + n.f.id; })
         .addTo(detailNear);
     });
     if (detailMain) detailMain.remove();
-    detailMain = L.marker([f.lat, f.lng], { icon: mainPin(), title: f.name, alt: f.name, zIndexOffset: 1000 })
-      .bindPopup('<div class="pop-name">' + esc(f.name) + '</div><a class="pop-link" href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く ›</a>')
+    detailMain = L.marker([f.lat, f.lng], { icon: mainPin(), title: T(f.name), alt: T(f.name), zIndexOffset: 1000 })
+      .bindPopup('<div class="pop-name">' + esc(T(f.name)) + '</div><a class="pop-link" href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">' + T('Googleマップで開く') + ' ›</a>')
       .addTo(detailMap);
     detailMap.setView([f.lat, f.lng], f.geoLevel === 'block' ? 16 : f.geoLevel === 'town' ? 12 : 14);
   }
@@ -110,9 +112,9 @@
   /* ---------- detail view ---------- */
   function infoRow(label, html) { return '<div class="info-row"><dt>' + label + '</dt><dd>' + html + '</dd></div>'; }
   function pinNote(f) {
-    if (f.geoLevel === 'block') return 'ピン位置：住所の番地付近（目安）';
-    if (f.geoLevel === 'town') return 'ピン位置：町の中心あたり（お店の場所は未確認）';
-    return 'ピン位置：集落の中心あたり（目安）';
+    if (f.geoLevel === 'block') return T('ピン位置：住所の番地付近（目安）');
+    if (f.geoLevel === 'town') return T('ピン位置：町の中心あたり（お店の場所は未確認）');
+    return T('ピン位置：集落の中心あたり（目安）');
   }
   function itemOf(f) { return ITEMS.filter(function (it) { return it.id === f.id; })[0]; }
   // さがす画面の［食べる］（このお店のエリア）
@@ -121,48 +123,49 @@
   function renderDetail(f) {
     var a = AREA[f.area];
     var url = safeUrl(f.url);
-    var linkLabel = url ? (LINK_LABEL[f.linkType] || 'WEBサイト') : null;
+    var linkLabel = url ? (LINK_LABEL[f.linkType] || T('WEBサイト')) : null;
     var g = genreLabel(f);
 
     $('detail-head').innerHTML =
-      '<p class="d-kind">' + icon('food') + '食べる' + (g ? '・' + esc(g) : '') + '<span class="d-sep" aria-hidden="true">｜</span><a href="' + areaHref(f) + '">' + esc(TAB[f.area]) + '</a></p>' +
-      '<h1 class="detail-name">' + esc(f.name) + '</h1>' +
-      '<p class="d-hours">' + icon('clock') + '<span>' + (f.hours ? esc(f.hours) + (f.asOf ? '<small>（' + esc(f.asOf) + '時点）</small>' : '') : '営業時間はお店にご確認ください') +
-        (f.holiday ? '<br><b>定休日</b>：' + esc(f.holiday) : '') + '</span></p>' +
+      '<p class="d-kind">' + icon('food') + T('食べる') + (g ? T('・') + esc(g) : '') + '<span class="d-sep" aria-hidden="true">｜</span><a href="' + areaHref(f) + '">' + esc(TAB[f.area]) + '</a></p>' +
+      '<h1 class="detail-name">' + esc(T(f.name)) + '</h1>' +
+      (I18N.orig(f.name) ? '<p class="detail-ja" lang="ja">' + esc(I18N.orig(f.name)) + '</p>' : '') +
+      '<p class="d-hours">' + icon('clock') + '<span>' + (f.hours ? esc(T(f.hours)) + (f.asOf ? '<small>' + T('（{d}時点）', { d: esc(I18N.date(f.asOf)) }) + '</small>' : '') : T('営業時間はお店にご確認ください')) +
+        (f.holiday ? '<br>' + T('{label}：{value}', { label: '<b>' + T('定休日') + '</b>', value: esc(T(f.holiday)) }) : '') + '</span></p>' +
       '<div class="d-acts">' +
-        (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(f.tel) + '</span></a>' : '') +
+        (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + T('電話する') + '<span class="d-telno">' + esc(T(f.tel)) + '</span></a>' : '') +
         (FAV ? FAV.big('eat', f.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
-          : '<li>' + icon('web') + '<span>WEBサイト：掲載なし</span></li>') +
+          : '<li>' + icon('web') + '<span>' + T('WEBサイト：掲載なし') + '</span></li>') +
         CARD.snsFact(CARD.snsExtra(f)) +
       '</ul>' +
-      '<p class="detail-lead">' + esc(a.label) + 'の' + esc(g) + 'のお店です。営業時間・定休日は変わることがあります。お出かけ前に、お店へ直接ご確認ください。</p>';
+      '<p class="detail-lead">' + T('{area}の{genre}のお店です。営業時間・定休日は変わることがあります。お出かけ前に、お店へ直接ご確認ください。', { area: esc(T(a.label)), genre: esc(g) }) + '</p>';
 
     $('info-grid').innerHTML =
-      infoRow('所在地', '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
-      infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
-      infoRow('営業時間', f.hours ? esc(f.hours) + (f.asOf ? '<small>' + esc(f.asOf) + '時点の情報です' +
-        (f.hoursSrc && safeUrl(f.hoursSrc.url) ? '（出典：<a href="' + esc(f.hoursSrc.url) + '" target="_blank" rel="noopener">' + esc(f.hoursSrc.name) + '</a>）' : '') + '</small>' : '') : '掲載なし') +
-      infoRow('定休日', f.holiday ? esc(f.holiday) : '掲載なし') +
-      infoRow('ジャンル', esc(g)) +
-      (f.price ? infoRow('料金の目安', esc(f.price) + '<small>観光サイト掲載時点の料金です</small>') : '') +
-      infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : '掲載なし') +
+      infoRow(T('所在地'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
+      infoRow(T('電話番号'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
+      infoRow(T('営業時間'), f.hours ? esc(T(f.hours)) + (f.asOf ? '<small>' + T('{d}時点の情報です', { d: esc(I18N.date(f.asOf)) }) +
+        (f.hoursSrc && safeUrl(f.hoursSrc.url) ? T('（出典：{s}）', { s: '<a href="' + esc(f.hoursSrc.url) + '" target="_blank" rel="noopener">' + esc(T(f.hoursSrc.name)) + '</a>' }) : '') + '</small>' : '') : T('掲載なし')) +
+      infoRow(T('定休日'), f.holiday ? esc(T(f.holiday)) : T('掲載なし')) +
+      infoRow(T('ジャンル'), esc(g)) +
+      (f.price ? infoRow(T('料金の目安'), esc(I18N.price(T(f.price))) + '<small>' + T('観光サイト掲載時点の料金です') + '</small>') : '') +
+      infoRow(T('WEB'), url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : T('掲載なし')) +
       CARD.snsInfo(CARD.snsExtra(f), infoRow) +
-      infoRow('エリア', '<a href="' + areaHref(f) + '">' + esc(a.label) + '</a><small>このエリアのお店をさがす画面で見る</small>') +
-      infoRow('地図', '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">Googleマップで開く</a><small>' + esc(pinNote(f)) + '</small>');
+      infoRow(T('エリア'), '<a href="' + areaHref(f) + '">' + esc(T(a.label)) + '</a><small>' + T('このエリアのお店をさがす画面で見る') + '</small>') +
+      infoRow(T('地図'), '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">' + T('Googleマップで開く') + '</a><small>' + esc(pinNote(f)) + '</small>');
 
     var near = CARD.nearest(ITEMS, f, 6);
     $('nearby').innerHTML = CARD.nearCards(ITEMS, f, 6);
 
     $('detail-map-note').textContent = f.geoLevel === 'block'
-      ? 'ピンは住所の番地付近です（目安）。小さな点は近くの飲食店です。'
+      ? T('ピンは住所の番地付近です（目安）。小さな点は近くの飲食店です。')
       : f.geoLevel === 'town'
-        ? 'ピンは町の中心あたりで、お店の正確な場所は分かっていません。「Googleマップで開く」でご確認ください。'
-        : 'ピンは集落の中心あたりです（番地までは分かっていません）。正確な場所は「Googleマップで開く」でご確認ください。';
+        ? T('ピンは町の中心あたりで、お店の正確な場所は分かっていません。「Googleマップで開く」でご確認ください。')
+        : T('ピンは集落の中心あたりです（番地までは分かっていません）。正確な場所は「Googleマップで開く」でご確認ください。');
 
     return near.map(function (x) { return { f: BY_ID.get(x.it.id) }; });
   }
@@ -179,7 +182,7 @@
   function goDetail(f) {
     $('view-detail').hidden = false;
     setBack();
-    document.title = f.name + '｜奄美大島のお店';
+    document.title = T('{name}｜奄美大島のお店', { name: T(f.name) });
     var near = renderDetail(f);
     renderDetailPhoto(f);
     window.scrollTo(0, 0);

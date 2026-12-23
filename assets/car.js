@@ -1,6 +1,8 @@
 /* 奄美大島 レンタカーのお店の詳細ページ（一覧はトップのさがす画面の［レンタカー］タブ） */
 (function () {
   'use strict';
+  var I18N = window.I18N || { lang: 'ja', T: function (s) { return s; }, has: function () { return false; }, orig: function () { return ''; }, date: function (s) { return s; }, price: function (s) { return s; }, ja: '' };
+  var T = I18N.T;
 
   var D = window.CAR_DATA;
   var SHOPS = D.shops;
@@ -10,25 +12,26 @@
   var TAB = CARD.CAR_TAB;
   var ITEMS = CARD.build.car(); // 「近くのレンタカーのお店」のカード用（さがす画面と同じ形）
   var TILE_URL = 'https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png';
-  var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>';
+  var TILE_ATTR = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">' + T('地理院タイル') + '</a>';
   var FAV = window.AmamiFav || null;
 
   // 言葉（ほかの言語にするときはここを訳す。window.AMAMI_TEXT.car で上書きできる）
   var TEXT = Object.assign({
-    site: '奄美大島のレンタカー', kindHead: 'レンタカー', tel: '電話する', route: 'ルート',
-    hoursNone: '営業時間はお店へ', none: '掲載なし',
-    pickupYes: 'あり', pickupNo: 'なし（お店で受け取り）', pickupUnknown: 'お店に確認',
-    rows: { addr: '所在地', tel: '電話番号', hours: '営業時間', holiday: '定休日', pickup: '空港送迎', note: '知っておきたいこと', kind: '貸し出し', company: '会社', web: 'WEB', src: '情報の出どころ', area: 'エリア', map: '地図' },
-    web: '公式サイト', areaLink: 'このエリアのレンタカーをさがす画面で見る', gmaps: 'Googleマップで開く',
+    site: T('奄美大島のレンタカー'), kindHead: T('レンタカー'), tel: T('電話する'), route: T('ルート'),
+    hoursNone: T('営業時間はお店へ'), none: T('掲載なし'),
+    pickupYes: T('あり'), pickupNo: T('なし（お店で受け取り）'), pickupUnknown: T('お店に確認'),
+    rows: { addr: T('所在地'), tel: T('電話番号'), hours: T('営業時間'), holiday: T('定休日'), pickup: T('空港送迎'), note: T('知っておきたいこと'), kind: T('貸し出し'), company: T('会社'), web: T('WEB'), src: T('情報の出どころ'), area: T('エリア'), map: T('地図') },
+    web: T('公式サイト'), areaLink: T('このエリアのレンタカーをさがす画面で見る'), gmaps: T('Googleマップで開く'),
     lead: function (f, area) {
-      return area + 'のレンタカーのお店です。' + (f.pickup === true ? '奄美空港への送迎があります。' : '') +
-        '料金・空き状況・受け取りの場所は、予約の前にお店へ直接ご確認ください。';
+      return f.pickup === true
+        ? T('{area}のレンタカーのお店です。奄美空港への送迎があります。料金・空き状況・受け取りの場所は、予約の前にお店へ直接ご確認ください。', { area: area })
+        : T('{area}のレンタカーのお店です。料金・空き状況・受け取りの場所は、予約の前にお店へ直接ご確認ください。', { area: area });
     },
-    asOf: function (d) { return d + 'に確認した情報です'; },
-    pinBlock: 'ピン位置：住所の番地付近（目安）', pinOther: 'ピン位置：集落の中心あたり（目安）',
-    noteBlock: 'ピンは住所の番地付近です（目安）。小さな点はほかのレンタカーのお店です。',
-    noteOther: 'ピンは集落の中心あたりです（番地までは分かっていません）。正確な場所は「Googleマップで開く」でご確認ください。',
-    mapFail: '地図を読み込めませんでした。通信状況をご確認のうえ、ページを再読み込みしてください。'
+    asOf: function (d) { return T('{d}に確認した情報です', { d: d }); },
+    pinBlock: T('ピン位置：住所の番地付近（目安）'), pinOther: T('ピン位置：集落の中心あたり（目安）'),
+    noteBlock: T('ピンは住所の番地付近です（目安）。小さな点はほかのレンタカーのお店です。'),
+    noteOther: T('ピンは集落の中心あたりです（番地までは分かっていません）。正確な場所は「Googleマップで開く」でご確認ください。'),
+    mapFail: T('地図を読み込めませんでした。通信状況をご確認のうえ、ページを再読み込みしてください。')
   }, (window.AMAMI_TEXT || {}).car || {});
 
   /* ---------- helpers ---------- */
@@ -52,7 +55,7 @@
   function infoRow(label, html) { return '<div class="info-row"><dt>' + esc(label) + '</dt><dd>' + html + '</dd></div>'; }
   function pickupText(f) {
     var t = f.pickup === true ? TEXT.pickupYes : f.pickup === false ? TEXT.pickupNo : TEXT.pickupUnknown;
-    return esc(t) + (f.pickupNote ? '<small>' + esc(f.pickupNote) + '</small>' : '');
+    return esc(t) + (f.pickupNote ? '<small>' + esc(T(f.pickupNote)) + '</small>' : '');
   }
 
   /* ---------- photos ---------- */
@@ -63,8 +66,8 @@
     if (sns) { CARD.showSns(fig, f.name, sns, 'car'); return; }
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
-    fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(f.name + 'の写真') + '" decoding="async">' +
-      '<figcaption>写真：' + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || f.name) + '</a>' : esc(p.credit || '')) + 'より</figcaption>';
+    fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(T('{name}の写真', { name: T(f.name) })) + '" decoding="async">' +
+      '<figcaption>' + T('写真：{c}より', { c: page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(T(p.credit || f.name)) + '</a>' : esc(T(p.credit || '')) }) + '</figcaption>';
     fig.hidden = false;
   }
   document.addEventListener('error', function (e) {
@@ -96,8 +99,8 @@
     });
     if (detailMain) detailMain.remove();
     var pin = L.divIcon({ className: 'pin-icon', html: '<span class="pin main"></span>', iconSize: [32, 32], iconAnchor: [16, 38], popupAnchor: [0, -34] });
-    detailMain = L.marker([f.lat, f.lng], { icon: pin, title: f.name, alt: f.name, zIndexOffset: 1000 })
-      .bindPopup('<div class="pop-name">' + esc(f.name) + '</div><a class="pop-link" href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">' + esc(TEXT.gmaps) + ' ›</a>')
+    detailMain = L.marker([f.lat, f.lng], { icon: pin, title: T(f.name), alt: T(f.name), zIndexOffset: 1000 })
+      .bindPopup('<div class="pop-name">' + esc(T(f.name)) + '</div><a class="pop-link" href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">' + esc(TEXT.gmaps) + ' ›</a>')
       .addTo(detailMap);
     detailMap.setView([f.lat, f.lng], f.geoLevel === 'block' ? 16 : 14);
   }
@@ -107,33 +110,34 @@
     var url = safeUrl(f.url), src = safeUrl(f.srcPage);
     $('detail-head').innerHTML =
       '<p class="d-kind">' + icon('car') + esc(CARD.carKind(f)) + '<span class="d-sep" aria-hidden="true">｜</span><a href="' + areaHref(f) + '">' + esc(TAB[f.area]) + '</a></p>' +
-      '<h1 class="detail-name">' + esc(f.name) + '</h1>' +
-      (f.company && f.company !== f.name ? '<p class="detail-kana">' + esc(f.company) + '</p>' : '') +
-      '<p class="d-hours">' + icon('clock') + '<span>' + esc(f.hours || TEXT.hoursNone) + (f.holiday ? '（' + esc(TEXT.rows.holiday + '：' + f.holiday) + '）' : '') + '</span></p>' +
-      (f.pickup === true ? '<p class="d-hours">' + icon('plane') + '<span>' + esc(TEXT.rows.pickup + '：' + TEXT.pickupYes) + (f.pickupNote ? '（' + esc(f.pickupNote) + '）' : '') + '</span></p>' : '') +
+      '<h1 class="detail-name">' + esc(T(f.name)) + '</h1>' +
+      (I18N.orig(f.name) ? '<p class="detail-ja" lang="ja">' + esc(I18N.orig(f.name)) + '</p>' : '') +
+      (f.company && f.company !== f.name ? '<p class="detail-kana">' + esc(T(f.company)) + '</p>' : '') +
+      '<p class="d-hours">' + icon('clock') + '<span>' + esc(f.hours ? T(f.hours) : TEXT.hoursNone) + (f.holiday ? T('（{x}）', { x: esc(T('{label}：{value}', { label: TEXT.rows.holiday, value: T(f.holiday) })) }) : '') + '</span></p>' +
+      (f.pickup === true ? '<p class="d-hours">' + icon('plane') + '<span>' + esc(T('{label}：{value}', { label: TEXT.rows.pickup, value: TEXT.pickupYes })) + (f.pickupNote ? T('（{x}）', { x: esc(T(f.pickupNote)) }) : '') + '</span></p>' : '') +
       '<div class="d-acts">' +
-        (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(CARD.telHref(f.tel)) + '">' + icon('tel') + esc(TEXT.tel) + '<span class="d-telno">' + esc(f.tel) + '</span></a>' : '') +
+        (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(CARD.telHref(f.tel)) + '">' + icon('tel') + esc(TEXT.tel) + '<span class="d-telno">' + esc(T(f.tel)) + '</span></a>' : '') +
         (FAV ? FAV.big('car', f.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(TEXT.web) + '</a></li>' : '') +
         CARD.snsFact(CARD.snsExtra(f)) +
       '</ul>' +
       '<p class="detail-lead">' + esc(TEXT.lead(f, TAB[f.area])) + '</p>';
 
     $('info-grid').innerHTML =
-      infoRow(TEXT.rows.addr, '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
-      infoRow(TEXT.rows.tel, f.tel ? '<a href="' + esc(CARD.telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : esc(TEXT.none)) +
-      infoRow(TEXT.rows.hours, esc(f.hours || TEXT.hoursNone)) +
-      infoRow(TEXT.rows.holiday, esc(f.holiday || TEXT.none)) +
+      infoRow(TEXT.rows.addr, '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
+      infoRow(TEXT.rows.tel, f.tel ? '<a href="' + esc(CARD.telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : esc(TEXT.none)) +
+      infoRow(TEXT.rows.hours, esc(f.hours ? T(f.hours) : TEXT.hoursNone)) +
+      infoRow(TEXT.rows.holiday, esc(f.holiday ? T(f.holiday) : TEXT.none)) +
       infoRow(TEXT.rows.pickup, pickupText(f)) +
-      (f.note ? infoRow(TEXT.rows.note, esc(f.note)) : '') +
+      (f.note ? infoRow(TEXT.rows.note, esc(T(f.note))) : '') +
       infoRow(TEXT.rows.kind, esc(CARD.carKind(f))) +
-      (f.company && f.company !== f.name ? infoRow(TEXT.rows.company, esc(f.company)) : '') +
+      (f.company && f.company !== f.name ? infoRow(TEXT.rows.company, esc(T(f.company))) : '') +
       infoRow(TEXT.rows.web, url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(TEXT.web) + '</a><small>' + esc(shortUrl(url)) + '</small>' : esc(TEXT.none)) +
       CARD.snsInfo(CARD.snsExtra(f), infoRow) +
-      infoRow(TEXT.rows.src, (src ? '<a href="' + esc(src) + '" target="_blank" rel="noopener">' + esc(f.srcName || shortUrl(src)) + '</a>' : esc(f.srcName || TEXT.none)) + (f.asOf ? '<small>' + esc(TEXT.asOf(f.asOf)) + '</small>' : '')) +
+      infoRow(TEXT.rows.src, (src ? '<a href="' + esc(src) + '" target="_blank" rel="noopener">' + esc(f.srcName ? T(f.srcName) : shortUrl(src)) + '</a>' : esc(f.srcName ? T(f.srcName) : TEXT.none)) + (f.asOf ? '<small>' + esc(TEXT.asOf(I18N.date(f.asOf))) + '</small>' : '')) +
       infoRow(TEXT.rows.area, '<a href="' + areaHref(f) + '">' + esc(TAB[f.area]) + '</a><small>' + esc(TEXT.areaLink) + '</small>') +
       infoRow(TEXT.rows.map, '<a href="' + esc(gmaps(f)) + '" target="_blank" rel="noopener">' + esc(TEXT.gmaps) + '</a><small>' + esc(f.geoLevel === 'block' ? TEXT.pinBlock : TEXT.pinOther) + '</small>');
 
@@ -153,7 +157,7 @@
   function goDetail(f) {
     $('view-detail').hidden = false;
     setBack();
-    document.title = f.name + '｜' + TEXT.site;
+    document.title = T('{name}｜{site}', { name: T(f.name), site: TEXT.site });
     var near = renderDetail(f);
     renderDetailPhoto(f);
     window.scrollTo(0, 0);
