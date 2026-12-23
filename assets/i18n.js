@@ -101,8 +101,7 @@
     });
   }
 
-  /* ---------- 上の帯の言葉ボタン（🌐 JP / EN。今の言葉を太く、押すと次の言葉へ） ---------- */
-  function next() { return ORDER[(ORDER.indexOf(lang) + 1) % ORDER.length]; }
+  /* ---------- 上の帯の言葉ボタン（🌐だけ。押すと JP / EN が縦に並んだ小さな一覧が開き、選ぶと切りかわる） ---------- */
   function setLang(l) {
     if (!LANGS[l]) return;
     var saved = false;
@@ -114,17 +113,50 @@
   function addSwitch() {
     var head = document.querySelector('.ah-in');
     if (!head || head.querySelector('.ah-lang')) return;
-    var to = next(), b = document.createElement('button');
-    b.type = 'button'; b.className = 'ah-lang'; b.lang = to;
-    // 見た目は 🌐 JP / EN（今の言葉を太く）。読み上げは押した先の言葉の名前（日本語の画面では「English」）
-    b.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-web"/></svg><span class="ah-lang-t" aria-hidden="true">' +
-      ORDER.map(function (l) { return '<span' + (l === lang ? ' class="on"' : '') + '>' + LANGS[l].code + '</span>'; }).join('<span class="sl">/</span>') + '</span>';
-    b.setAttribute('aria-label', LANGS[to].name);
-    b.title = LANGS[to].name;
-    b.addEventListener('click', function () { setLang(to); });
+    var box = document.createElement('div'), label = '言語 / Language';
+    box.className = 'ah-lang';
+    box.innerHTML =
+      '<button type="button" class="ah-lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="ah-lang-menu" aria-label="' + label + '" title="' + label + '">' +
+        '<svg class="icon" aria-hidden="true"><use href="#i-web"/></svg></button>' +
+      '<ul class="ah-lang-menu" id="ah-lang-menu" hidden>' +
+        ORDER.map(function (l) {
+          // 見た目は JP / EN。読み上げは「日本語」「English」
+          return '<li><button type="button" class="ah-lang-opt" data-lang="' + l + '" lang="' + l + '" aria-label="' + LANGS[l].name + '"' + (l === lang ? ' aria-current="true"' : '') + '>' +
+            '<span>' + LANGS[l].code + '</span>' +
+            (l === lang ? '<svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>' : '') + '</button></li>';
+        }).join('') +
+      '</ul>';
+    var btn = box.querySelector('.ah-lang-btn'), menu = box.querySelector('.ah-lang-menu');
+    var opts = Array.prototype.slice.call(box.querySelectorAll('.ah-lang-opt'));
+    function openMenu(focus) {
+      menu.hidden = false; btn.setAttribute('aria-expanded', 'true');
+      if (focus) (box.querySelector('.ah-lang-opt[aria-current]') || opts[0]).focus();
+    }
+    function closeMenu(back) {
+      if (menu.hidden) return;
+      menu.hidden = true; btn.setAttribute('aria-expanded', 'false');
+      if (back) btn.focus();
+    }
+    btn.addEventListener('click', function (e) { if (menu.hidden) openMenu(e.detail === 0); else closeMenu(); });
+    opts.forEach(function (o) {
+      o.addEventListener('click', function () {
+        var l = o.getAttribute('data-lang');
+        if (l === lang) closeMenu(true); else setLang(l);
+      });
+    });
+    box.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { closeMenu(true); return; }
+      if (menu.hidden || (e.key !== 'ArrowDown' && e.key !== 'ArrowUp')) return;
+      e.preventDefault();
+      var i = opts.indexOf(document.activeElement), n = opts.length;
+      opts[(i + (e.key === 'ArrowDown' ? 1 : n - 1) + (i < 0 ? 1 : 0)) % n].focus();
+    });
+    // 一覧の外を押したら閉じる
+    document.addEventListener('pointerdown', function (e) { if (!box.contains(e.target)) closeMenu(); });
+    box.addEventListener('focusout', function (e) { if (e.relatedTarget && !box.contains(e.relatedTarget)) closeMenu(); });
     // メニュー（さがす・お気に入り・スタンプ・生き物）の右に置く。スマホではメニューが画面の下なので、上の帯の右はしに出る
     var nav = head.querySelector('.ah-nav');
-    head.insertBefore(b, nav ? nav.nextSibling : null);
+    head.insertBefore(box, nav ? nav.nextSibling : null);
   }
 
   // まだ訳していないページ（data-ja-only）では、上の帯の下に「日本語だけです」と出す

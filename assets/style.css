@@ -1348,18 +1348,29 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .ah-brand { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; color: #fff; text-decoration: none; font-size: 18px; font-weight: 800; letter-spacing: .02em; line-height: 1.3; }
 .ah-brand small { font-size: 12px; font-weight: 600; color: #cfe1e9; letter-spacing: 0; }
 .ah-brand:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 3px; border-radius: 4px; }
-/* 言葉の切り替え：🌐 JP / EN（今の言葉を太く白く）。パソコンではメニューの「生き物」の右、スマホでは上の帯の右はし */
-.ah-lang {
-  margin-inline-start: auto; flex: none; display: inline-flex; align-items: center; gap: 6px;
-  min-height: 44px; min-width: 44px; padding: 0 12px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 999px;
-  background: transparent; color: #fff; font: inherit; font-size: 13px; font-weight: 600; line-height: 1; white-space: nowrap; cursor: pointer;
+/* 言葉の切り替え：上の帯には🌐だけ。押すと JP / EN が縦に並んだ一覧が下に開く。
+   パソコンではメニューの「生き物」の右、スマホでは上の帯の右はし */
+.ah-lang { position: relative; margin-inline-start: auto; flex: none; }
+.ah-lang-btn {
+  display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0;
+  border: 1px solid rgba(255, 255, 255, .45); border-radius: 50%; background: transparent; color: #fff; cursor: pointer;
 }
-.ah-lang-t { display: inline-flex; align-items: center; gap: 3px; letter-spacing: .03em; color: #b9d0da; }
-.ah-lang-t .on { color: #fff; font-weight: 800; }
-.ah-lang-t .sl { opacity: .7; }
-.ah-lang .icon { width: 18px; height: 18px; stroke-width: 2; }
-.ah-lang:hover { background: rgba(255, 255, 255, .12); }
-.ah-lang:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 2px; }
+.ah-lang-btn .icon { width: 22px; height: 22px; stroke-width: 1.9; }
+.ah-lang-btn:hover, .ah-lang-btn[aria-expanded="true"] { background: rgba(255, 255, 255, .14); }
+.ah-lang-btn:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 2px; }
+.ah-lang-menu {
+  position: absolute; top: calc(100% + 6px); inset-inline-end: 0; z-index: 1200; min-width: 104px; margin: 0; padding: 6px;
+  list-style: none; background: #fff; border: 1px solid #e3ddd0; border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+}
+.ah-lang-menu[hidden] { display: none; }
+.ah-lang-opt {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 44px; padding: 0 12px;
+  border: 0; border-radius: 8px; background: transparent; color: #2b2a27; font: inherit; font-size: 15px; font-weight: 700; letter-spacing: .06em; cursor: pointer;
+}
+.ah-lang-opt:hover { background: #eef4f6; }
+.ah-lang-opt:focus-visible { outline: 3px solid var(--c-adan); outline-offset: -3px; }
+.ah-lang-opt[aria-current="true"] { color: var(--c-deep); }
+.ah-lang-opt .ck { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 /* 英語などの画面で、名前の下に出す日本語の名前（看板やお店の人に見せられるように） */
 .rc-ja { margin: 1px 0 0; font-size: 12px; line-height: 1.35; color: #6b675e; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .detail-ja { margin: 2px 0 0; font-size: 14px; line-height: 1.4; color: #6b675e; }
