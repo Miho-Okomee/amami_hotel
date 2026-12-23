@@ -70,7 +70,16 @@
          "title": "奄美大島酒造協同組合「喜界島酒造」",
          "url": "https://www.kokuchu.com/kk_kikai.html"
         }
-       ]
+       ],
+       "photo": {
+        "src": "assets/photos/sake-p-kikaijima-kikaijima.webp",
+        "w": 129,
+        "h": 480,
+        "page": "https://www.honkakushochu.or.jp/product/1413/",
+        "credit": {
+         "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+        }
+       }
       },
       {
        "id": "denzo",
@@ -107,7 +116,19 @@
          "title": "奄美大島酒造協同組合「喜界島酒造」",
          "url": "https://www.kokuchu.com/kk_kikai.html"
         }
-       ]
+       ],
+       "photo": {
+        "src": "assets/photos/sake-p-kikaijima-denzo.webp",
+        "w": 137,
+        "h": 480,
+        "page": "https://www.honkakushochu.or.jp/product/1421/",
+        "credit": {
+         "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+        },
+        "note": {
+         "ja": "写真は、奄美大島だけで売っている25度の瓶です。"
+        }
+       }
       },
       {
        "id": "captain-kidd",
@@ -141,7 +162,16 @@
          "title": "奄美大島酒造協同組合「喜界島酒造」",
          "url": "https://www.kokuchu.com/kk_kikai.html"
         }
-       ]
+       ],
+       "photo": {
+        "src": "assets/photos/sake-p-kikaijima-captain-kidd.webp",
+        "w": 305,
+        "h": 480,
+        "page": "https://www.honkakushochu.or.jp/product/1417/",
+        "credit": {
+         "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+        }
+       }
       }
      ]
     },
@@ -648,7 +678,16 @@
         "title": "奄美酒類 公式サイト「会社案内」",
         "url": "https://amamishurui.co.jp/company.php"
        }
-      ]
+      ],
+      "photo": {
+       "src": "assets/photos/sake-p-amami-shurui-amami.webp",
+       "w": 137,
+       "h": 480,
+       "page": "https://www.honkakushochu.or.jp/product/1733/",
+       "credit": {
+        "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+       }
+      }
      },
      {
       "id": "kuroamami",
@@ -727,7 +766,16 @@
         "title": "奄美酒類 公式サイト「会社案内」",
         "url": "https://amamishurui.co.jp/company.php"
        }
-      ]
+      ],
+      "photo": {
+       "src": "assets/photos/sake-p-amami-shurui-aging.webp",
+       "w": 61,
+       "h": 125,
+       "page": "https://amamishurui.co.jp/item.php",
+       "credit": {
+        "ja": "奄美酒類 公式サイト"
+       }
+      }
      }
     ]
    }
@@ -799,7 +847,16 @@
          "title": "奄美大島酒造協同組合（沖永良部酒造）",
          "url": "https://www.kokuchu.com/ke_erabu.html"
         }
-       ]
+       ],
+       "photo": {
+        "src": "assets/photos/sake-p-okinoerabu-inenotsuyu.webp",
+        "w": 133,
+        "h": 480,
+        "page": "https://www.honkakushochu.or.jp/product/1536/",
+        "credit": {
+         "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+        }
+       }
       },
       {
        "id": "hanatori",
@@ -838,7 +895,16 @@
          "title": "奄美大島酒造協同組合（沖永良部酒造）",
          "url": "https://www.kokuchu.com/ke_erabu.html"
         }
-       ]
+       ],
+       "photo": {
+        "src": "assets/photos/sake-p-okinoerabu-hanatori.webp",
+        "w": 132,
+        "h": 480,
+        "page": "https://www.honkakushochu.or.jp/product/1544/",
+        "credit": {
+         "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+        }
+       }
       },
       {
        "id": "erabu",
@@ -871,7 +937,16 @@
          "title": "奄美大島酒造協同組合（沖永良部酒造）",
          "url": "https://www.kokuchu.com/ke_erabu.html"
         }
-       ]
+       ],
+       "photo": {
+        "src": "assets/photos/sake-p-okinoerabu-erabu.webp",
+        "w": 132,
+        "h": 480,
+        "page": "https://www.honkakushochu.or.jp/product/1540/",
+        "credit": {
+         "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+        }
+       }
       }
      ]
     },
@@ -971,7 +1046,16 @@
          "title": "おきのえらぶ島観光協会「新納酒造販売所」",
          "url": "https://okinoerabujima.info/restaurant-shop/1044"
         }
-       ]
+       ],
+       "photo": {
+        "src": "assets/photos/sake-p-niiro-tenkaichi.webp",
+        "w": 132,
+        "h": 480,
+        "page": "https://www.honkakushochu.or.jp/product/1591/",
+        "credit": {
+         "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+        }
+       }
       },
       {
        "id": "suirendo",
@@ -997,7 +1081,16 @@
          "title": "おきのえらぶ島観光協会「新納酒造販売所」",
          "url": "https://okinoerabujima.info/restaurant-shop/1044"
         }
-       ]
+       ],
+       "photo": {
+        "src": "assets/photos/sake-p-niiro-suirendo.webp",
+        "w": 392,
+        "h": 480,
+        "page": "https://www.honkakushochu.or.jp/product/1593/",
+        "credit": {
+         "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+        }
+       }
       },
       {
        "id": "tenkamuso",
@@ -1024,7 +1117,16 @@
          "title": "おきのえらぶ島観光協会「新納酒造販売所」",
          "url": "https://okinoerabujima.info/restaurant-shop/1044"
         }
-       ]
+       ],
+       "photo": {
+        "src": "assets/photos/sake-p-niiro-tenkamuso.webp",
+        "w": 311,
+        "h": 462,
+        "page": "https://www.honkakushochu.or.jp/product/1595/",
+        "credit": {
+         "ja": "鹿児島県酒造組合「みんなの鹿児島焼酎」"
+        }
+       }
       }
      ]
     },

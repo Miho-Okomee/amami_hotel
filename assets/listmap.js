@@ -103,9 +103,16 @@
     return Array.from(m.values());
   }
   // 今の縮尺で、ピンどうしが重なる場所をひとつにまとめる（拡大すると分かれる）
+  // まとめたあとの丸どうしがまだ重なるなら、もう一度まとめる（数字の丸が重ならないように）
   var R = 30;
+  function pinSize(c) { return c.items.length > 1 ? 34 : 22; }
   function cluster(groups) {
     var z = map.getZoom(), out = [];
+    function center(c) {
+      var la = 0, ln = 0, n = 0;
+      c.members.forEach(function (g) { la += g.lat * g.items.length; ln += g.lng * g.items.length; n += g.items.length; });
+      c.lat = la / n; c.lng = ln / n; c.px = map.project([c.lat, c.lng], z);
+    }
     groups.forEach(function (g) {
       var pt = map.project([g.lat, g.lng], z), hit = null;
       for (var i = 0; i < out.length; i++) {
@@ -114,10 +121,20 @@
       if (hit) { hit.members.push(g); hit.items = hit.items.concat(g.items); }
       else out.push({ px: pt, members: [g], items: g.items.slice() });
     });
+    out.forEach(center);
+    for (var merged = true; merged;) {
+      merged = false;
+      for (var i = 0; i < out.length && !merged; i++) {
+        for (var j = i + 1; j < out.length; j++) {
+          var need = (pinSize(out[i]) + pinSize(out[j])) / 2 + 4;
+          if (out[i].px.distanceTo(out[j].px) < need) {
+            out[i].members = out[i].members.concat(out[j].members); out[i].items = out[i].items.concat(out[j].items);
+            out.splice(j, 1); center(out[i]); merged = true; break;
+          }
+        }
+      }
+    }
     out.forEach(function (c) {
-      var la = 0, ln = 0, n = 0;
-      c.members.forEach(function (g) { la += g.lat * g.items.length; ln += g.lng * g.items.length; n += g.items.length; });
-      c.lat = la / n; c.lng = ln / n;
       c.items.sort(function (a, b) { return a._i - b._i; }); // 一覧と同じ順に
       var places = new Set(c.items.map(function (it) { return it.place; }));
       c.place = places.size === 1 ? c.items[0].place : T('この付近');

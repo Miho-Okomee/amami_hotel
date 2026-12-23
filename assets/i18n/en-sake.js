@@ -358,7 +358,11 @@ I18N.add({
 "有村酒造 公式サイト「有村酒造について」": "Arimura Distillery official website: \"About Arimura Distillery\"",
 "奄美大島酒造協同組合（有村酒造）": "Amami Oshima Shochu Distillers' Cooperative (Arimura Distillery)",
 "有村酒造 公式サイト「島有泉 黒麹仕込み 20度 1800ml」": "Arimura Distillery official website: \"Shimayusen Black Koji 20% 1800ml\"",
+"鹿児島県酒造組合「みんなの鹿児島焼酎」": "Kagoshima Shochu Makers Association, \"Minna no Kagoshima Shochu\"",
+"写真は、奄美大島だけで売っている25度の瓶です。": "The photo shows the 25% bottle sold only on Amami Oshima.",
+"奄美酒類 公式サイト": "Amami Shurui official website",
 "2026年12月": "Dec 2026",
+"奄美大島だけ": "Only on Amami Oshima",
 "奄美群島": "Amami Islands",
 "ウサギ": "Rabbit",
 "2つ": "2"

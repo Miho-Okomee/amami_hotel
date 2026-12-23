@@ -231,8 +231,10 @@
   function bottleImg(p, eager) {
     var ph = p.photo, src = ph && (safeUrl(ph.src) || /^assets\/photos\/sake-p-[a-z0-9-]+\.webp$/.test(ph.src) ? ph.src : null);
     if (!src) return '';
+    // 小さい写真は、くわしいページで2倍までにとどめる（引き伸ばしすぎてぼやけないように）
+    var small = eager && +ph.h && +ph.h < 170 ? ' style="height:' + (+ph.h * 2) + 'px"' : '';
     return '<img src="' + esc(src) + '" width="' + (+ph.w || '') + '" height="' + (+ph.h || '') + '" alt="' + esc(tx('bottleAlt', { name: loc(p.name) })) + '"' +
-      (eager ? '' : ' loading="lazy"') + ' decoding="async">';
+      (eager ? '' : ' loading="lazy"') + small + ' decoding="async">';
   }
   // 銘柄のカード（ボトルの写真・名前・度数と蒸留・ひとこと）。本島の蔵とほかの島の蔵で同じ形
   function pcard(href, p) {
@@ -283,7 +285,7 @@
     var jaName = p.name && typeof p.name === 'object' ? p.name.ja : p.name; // 名前の下に添える日本語
     $('sp-page').innerHTML =
       '<div class="sp-top' + (img ? '' : ' sp-noimg') + '">' +
-        (img ? '<figure class="sp-photo">' + img + (ph.credit ? '<figcaption>' + esc(tx('photo')) + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(loc(ph.credit)) + '</a>' : esc(loc(ph.credit))) + esc(tx('photoFrom')) + '</figcaption>' : '') + '</figure>' : '') +
+        (img ? '<figure class="sp-photo">' + img + (ph.credit ? '<figcaption>' + esc(tx('photo')) + (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(loc(ph.credit)) + '</a>' : esc(loc(ph.credit))) + esc(tx('photoFrom')) + (ph.note ? '<span class="sp-pnote">' + esc(loc(ph.note)) + '</span>' : '') + '</figcaption>' : '') + '</figure>' : '') +
         '<div class="sp-head">' +
           '<p class="d-kind">' + kindHtml + '</p>' +
           '<h1 class="detail-name">' + esc(loc(p.name)) + '</h1>' +
