@@ -22,6 +22,31 @@
   // 電話番号の後ろの注記（「（予約）」や「/」のあとの2つめの番号）は外す
   function telDigits(t) { return String(t || '').replace(/[（(].*$/, '').replace(/\/.*$/, '').replace(/[^0-9+]/g, ''); }
   function telHref(t) { return 'tel:' + telDigits(t); }
+  // 観光スポットの電話番号が、その場所ではなく役場・観光協会など「問い合わせ先」につながるもの。
+  // [詳しいページで出す名前, カードで出す短い名前, その番号が自分の番号になるスポット（問い合わせ扱いにしない）, 'site'＝その場所を管理する施設]
+  var TEL_WHO = {
+    '0997721199': ['奄美せとうち観光協会', 'せとうち観光協会'],
+    '0997572117': ['大和村 企画観光課', '大和村役場'],
+    '0997672218': ['宇検村 企画観光課', '宇検村役場'],
+    '0997631111': ['奄美市 笠利総合支所', '笠利総合支所'],
+    '0997694512': ['龍郷町 企画観光課', '龍郷町役場'],
+    '0997623111': ['龍郷町役場', '龍郷町役場'],
+    '0997521111': ['奄美市 紬観光課', '奄美市役所'],
+    '0997577215': ['県 大島支庁 総務企画課', '大島支庁'],
+    '0997572828': ['まるごと大和村', 'まるごと大和村'],
+    '0997638885': ['あやまる岬観光公園', 'あやまる岬観光公園', null, 'site'],
+    '0997556000': ['奄美海洋展示館（大浜海浜公園の管理）', '奄美海洋展示館', ['k-naze-1'], 'site']
+  };
+  var TEL_TEXT = { ask: '問い合わせ', askTo: function (w) { return '問い合わせ（' + w + '）'; }, row: '問い合わせ先', call: '電話する',
+    office: function (w) { return 'この場所に直接ではなく、' + w + 'につながります'; }, site: 'この場所を管理している施設につながります' };
+  // 観光スポット s の問い合わせ先 { full, short }（その場所に直接つながる番号なら null）
+  function telWho(s) {
+    var w = s && s.tel && TEL_WHO[telDigits(s.tel)];
+    if (!w || (w[2] && w[2].indexOf(s.id) >= 0)) return null;
+    return { full: w[0], short: w[1], site: w[3] === 'site' };
+  }
+  // 「0997-72-1199（奄美せとうち観光協会）」の（）を外した番号だけ
+  function telNo(t) { return String(t || '').replace(/[（(].*$/, '').trim(); }
   function fmtKmShort(d) { return d < 0.1 ? 'すぐ近く' : '約' + (d < 10 ? d.toFixed(1) : Math.round(d)) + 'km'; }
   function km(a, b) {
     var R = 6371, toR = Math.PI / 180;
@@ -76,7 +101,9 @@
       '</div>' +
       '<div class="rc-acts">' +
         (tel
-          ? '<a class="rc-btn rc-tel" href="' + esc(telHref(it.tel)) + '" aria-label="' + esc(it.name) + 'に電話する（' + esc(it.tel) + '）">' + icon('tel') + '電話する</a>'
+          ? (it.telWho
+            ? '<a class="rc-btn rc-tel" href="' + esc(telHref(it.tel)) + '" aria-label="' + esc(it.name) + 'について、' + esc(it.telWho.full) + 'に電話で問い合わせる（' + esc(telNo(it.tel)) + '）">' + icon('tel') + '<span class="rc-telt">' + TEL_TEXT.ask + '<small>' + esc(it.telWho.short) + '</small></span></a>'
+            : '<a class="rc-btn rc-tel" href="' + esc(telHref(it.tel)) + '" aria-label="' + esc(it.name) + 'に電話する（' + esc(it.tel) + '）">' + icon('tel') + TEL_TEXT.call + '</a>')
           : '<a class="rc-btn rc-more" href="' + esc(it.href) + '" aria-label="' + esc(it.name) + 'の詳細を見る">' + icon('right') + '詳細を見る</a>') +
         '<a class="rc-btn rc-route" href="' + esc(routeUrl(it)) + '" target="_blank" rel="noopener" aria-label="' + esc(it.name) + 'までのルートをGoogleマップで見る">' + icon('nav') + 'ルート</a>' +
       '</div>' +
@@ -188,7 +215,7 @@
       var info = s.fee && s.fee.length <= 14 ? s.fee : s.hours ? clip(s.hours, 26) : s.fee ? clip(s.fee, 26) : '';
       return {
         cat: 'kanko', id: s.id, name: s.name, area: s.area, lat: s.lat, lng: s.lng, ord: i, act: isAct(s), kinds: kankoKinds(s),
-        block: s.geoLevel ? s.geoLevel !== 'village' : !s.addrNote, addrQ: s.name + ' ' + (s.addr || s.place || ''), tel: s.tel,
+        block: s.geoLevel ? s.geoLevel !== 'village' : !s.addrNote, addrQ: s.name + ' ' + (s.addr || s.place || ''), tel: s.tel, telWho: telWho(s),
         place: s.area === 'rito' ? '加計呂麻島' : SHORT[s.area], ph: s.area === 'rito' ? '加計呂麻' : SHORT[s.area],
         sub: '<p class="rc-sub"><span class="rc-tag' + (isAct(s) ? ' is-act' : '') + '">' + esc(c.label) + '</span>' +
           (isAct(s) && s.reserve ? '<span class="rc-note">要予約</span>' : '') +
@@ -369,7 +396,7 @@
   }
 
   window.AmamiCard = {
-    card: card, routeUrl: routeUrl, placeUrl: placeUrl, addrBtns: addrBtns, ADDR_TEXT: ADDR_TEXT, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
+    card: card, telWho: telWho, telNo: telNo, TEL_TEXT: TEL_TEXT, routeUrl: routeUrl, placeUrl: placeUrl, addrBtns: addrBtns, ADDR_TEXT: ADDR_TEXT, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
     build: { eat: buildEat, kanko: buildKanko, sake: buildSake, car: buildCar, shop: buildShop },
     SHOP_TEXT: SHOP_TEXT, SHOP_KINDS: SHOP_KINDS, SHOP_KIND: SHOP_KIND, SHOP_TAB: SHOP_TAB, shopKind: shopKind,
     CAR_TEXT: CAR_TEXT, CAR_TAB: CAR_TAB, carKind: carKind,

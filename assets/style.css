@@ -1748,3 +1748,12 @@ body.app { --mincho: var(--sans); --en: var(--sans); }
 .sg-noimg { width: 40px; height: 40px; color: #cdbd8c; }
 .sp-top.sp-noimg { grid-template-columns: minmax(0, 1fr); }
 .sx-brew { max-width: 640px; }
+
+/* 写真の代わりにInstagram・Facebookを出す詳しいページ：1列の画面では、名前・電話・住所を先に見せ、埋め込みはその下へ */
+@media (max-width: 900px) {
+  .detail-top:has(> .detail-photo > .sns-embed) > .detail-photo { order: 1; }
+}
+
+/* 観光スポットの［問い合わせ］ボタン：2行目に、つながる先（役場・観光協会など）を小さく */
+.rc-telt { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
+.rc-telt small { font-size: 10.5px; font-weight: 600; white-space: nowrap; }

@@ -583,7 +583,7 @@
   }
   function renderDetail(s) {
     var c = CAT[s.cat], a = AREA[s.area];
-    var url = safeUrl(s.url);
+    var url = safeUrl(s.url), who = CARD.telWho(s);
     var srcHit = url && (s.src || []).filter(function (x) { return x.url === s.url; })[0];
     var webLabel = srcHit && srcHit.name !== '公式サイト' ? srcHit.name + 'の紹介ページ' : isAct(s) ? '予約・詳細ページ' : '公式ページ';
     $('detail-head').innerHTML =
@@ -592,7 +592,7 @@
       (s.kana ? '<p class="detail-kana">' + esc(s.kana) + '</p>' : '') +
       (s.catch ? '<p class="d-catch">' + esc(s.catch) + '</p>' : '') +
       '<div class="d-acts">' +
-        (s.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(s.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(s.tel) + '</span></a>' : '') +
+        (s.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(s.tel)) + '">' + icon('tel') + (who ? esc(CARD.TEL_TEXT.askTo(who.full)) + '<span class="d-telno">' + esc(CARD.telNo(s.tel)) + '</span>' : '電話する<span class="d-telno">' + esc(s.tel) + '</span>') + '</a>' : '') +
         (FAV ? FAV.big('kanko', s.id) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
@@ -622,7 +622,9 @@
     if (s.memo) rows += infoRow('見ごろ・メモ', esc(s.memo));
     rows += (s.tips ? infoRow('楽しみ方', esc(s.tips)) : '') +
       (s.rules && s.rules.length ? infoRow('気をつけたいこと', '<ul class="rule-list">' + s.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>') : '') +
-      (s.tel ? infoRow('電話番号', '<a href="' + esc(telHref(s.tel)) + '">' + esc(s.tel) + '</a>') : '') +
+      (s.tel ? (CARD.telWho(s)
+        ? infoRow(CARD.TEL_TEXT.row, esc(CARD.telWho(s).full) + '<br><a href="' + esc(telHref(s.tel)) + '">' + esc(CARD.telNo(s.tel)) + '</a><small>' + esc(CARD.telWho(s).site ? CARD.TEL_TEXT.site : CARD.TEL_TEXT.office(CARD.telWho(s).full)) + '</small>')
+        : infoRow('電話番号', '<a href="' + esc(telHref(s.tel)) + '">' + esc(s.tel) + '</a>')) : '') +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(shortUrl(url)) + '</a>' : '掲載なし') +
       CARD.snsInfo(CARD.snsExtra(s), infoRow) +
       infoRow('スタンプ', s.nostamp ? '対象外<small>場所が住所から割り出した目安のため</small>' : esc(s.stampSpot || 'スポット') + 'から、およそ' + radius(s) + 'm以内で押せます（' + pts(s) + 'pt）') +
