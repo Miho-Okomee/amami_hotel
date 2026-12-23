@@ -5658,7 +5658,7 @@ window.STAY_DATA = {
    "addrNote": null,
    "price": null,
    "priceValue": null,
-   "tel": "070-8932-4125",
+   "tel": "080-5804-4903",
    "lat": 28.44241,
    "lng": 129.704346,
    "geoLevel": "village",
