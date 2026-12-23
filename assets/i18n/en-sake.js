@@ -72,7 +72,7 @@ I18N.add({
 "9:30・10:30・13:30・15:00の4回（予約の状況で前後あり）、所要およそ40分から。予約は見学専用電話 080-8557-4497（9:00〜17:00）。日曜・祝日は当面休み": "4 times at 9:30, 10:30, 13:30 and 15:00 (may shift depending on bookings), about 40 min or more. Reserve on the tour phone line 080-8557-4497 (9:00–17:00). Closed Sun and public holidays for the time being",
 "売店あり（日曜・祝日は当面休み）": "Shop on site (closed Sun and public holidays for the time being)",
 "いそべ酒店": "Isobe Liquor Store",
-"アマミノクロウサギ": "Amami rabbit",
+"アマミノクロウサギ": "Amami Rabbit",
 "敷地内": "On the premises",
 "鹿児島県": "Kagoshima Prefecture",
 "彌生": "Yayoi",
@@ -357,5 +357,9 @@ I18N.add({
 "有村酒造 公式サイト「島有泉 20度 1800ml」": "Arimura Distillery official website: \"Shimayusen 20% 1800ml\"",
 "有村酒造 公式サイト「有村酒造について」": "Arimura Distillery official website: \"About Arimura Distillery\"",
 "奄美大島酒造協同組合（有村酒造）": "Amami Oshima Shochu Distillers' Cooperative (Arimura Distillery)",
-"有村酒造 公式サイト「島有泉 黒麹仕込み 20度 1800ml」": "Arimura Distillery official website: \"Shimayusen Black Koji 20% 1800ml\""
+"有村酒造 公式サイト「島有泉 黒麹仕込み 20度 1800ml」": "Arimura Distillery official website: \"Shimayusen Black Koji 20% 1800ml\"",
+"2026年12月": "Dec 2026",
+"奄美群島": "Amami Islands",
+"ウサギ": "Rabbit",
+"2つ": "2"
 });

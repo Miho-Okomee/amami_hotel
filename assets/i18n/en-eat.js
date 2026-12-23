@@ -1139,7 +1139,7 @@ I18N.add({
 "チェーンのお品書きの写真（奄美大島店のメニューにもあるとんこつラーメン）": "Photo from the chain's menu (tonkotsu ramen, also on the menu at the Amami Oshima branch)",
 "チルチルcafe 公式サイト（Wix）": "Chiru Chiru cafe official website (Wix)",
 "ネイティブシー奄美 公式サイト": "Native Sea Amami official website",
-"ハブ": "Habu (venomous snake)",
+"ハブ": "Habu Viper",
 "パスタン 奄美大島店 公式サイト": "Pastan Amami Oshima Branch official website",
 "ホテルビッグマリン奄美 公式サイト": "Hotel Big Marine Amami official website",
 "ホテル・レクストン奄美 公式サイト": "Hotel Rexton Amami official website",
@@ -1205,5 +1205,9 @@ I18N.add({
 "鹿児島県": "Kagoshima Prefecture",
 "朝日": "Kokutoshochu Asahi",
 "奄美": "Amami",
-"満月": "MANGETSU"
+"満月": "MANGETSU",
+"2026年12月": "Dec 2026",
+"リス": "Squirrel",
+"カワセミ": "Common Kingfisher",
+"魚": "Fish"
 });

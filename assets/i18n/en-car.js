@@ -159,5 +159,7 @@ I18N.add({
 "奄美ラッキーレンタカー（株式会社ビッグビジネス）公式サイト": "Amami Lucky Rent-A-Car (Big Business Co., Ltd.) official website",
 "島レンタカー 公式サイト": "Shima Rent-A-Car official website",
 "鹿児島県": "Kagoshima Prefecture",
-"奄美": "Amami"
+"奄美": "Amami",
+"2026年12月": "Dec 2026",
+"奄美大島・加計呂麻島": "Amami Oshima and Kakeroma Island"
 });

@@ -163,7 +163,7 @@ I18N.add({
 "Aコープ鹿児島 公式サイト": "A-Coop Kagoshima official website",
 "せとうち観光協会": "Setouchi Tourism Association",
 "まえだ屋 公式サイト": "Maedaya official website",
-"ハブ": "Habu (venomous snake)",
+"ハブ": "Habu Viper",
 "ビッグツー 公式サイト": "Big II official website",
 "前川水産 公式サイト": "Maekawa Suisan official website",
 "原ハブ屋奄美 公式サイト": "Hara Habu-ya Amami official website",
@@ -173,5 +173,8 @@ I18N.add({
 "有村商事 公式サイト": "Arimura Shoji official website",
 "瀬戸内酒販 公式サイト": "Setouchi Shuhan official website",
 "鹿児島県": "Kagoshima Prefecture",
-"奄美": "Amami"
+"奄美": "Amami",
+"2026年12月": "Dec 2026",
+"奄美大島・加計呂麻島": "Amami Oshima and Kakeroma Island",
+"魚": "Fish"
 });

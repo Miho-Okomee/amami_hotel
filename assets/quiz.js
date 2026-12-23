@@ -2,6 +2,9 @@
 (function () {
   'use strict';
 
+  // 言葉の切り替え（assets/i18n.js）。無いときは日本語のまま。答えの比べ合わせは日本語のままで、出すときに訳す
+  var I18N = window.I18N || { T: function (s, v) { return v ? String(s).replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; }) : s; } };
+  var T = I18N.T;
   var SP = window.IKIMONO_DATA.species;
   var PHOTOS = window.IKIMONO_PHOTOS || {};
   var POOL = window.QUIZ_DATA || [];
@@ -24,9 +27,9 @@
   function okSrc(u) { return safeUrl(u) || /^assets\/photos\/iki-[a-z0-9-]+\.jpg$/.test(u || ''); }
   function photoOf(id) { var p = PHOTOS[id]; return p && okSrc(p.src) ? p : null; }
   function credit(p) {
-    return '写真：' + esc(p.artist || '撮影者不明') + '／' +
-      (safeUrl(p.page) ? '<a href="' + esc(p.page) + '" target="_blank" rel="noopener">' + esc(p.via || 'iNaturalist') + '</a>' : esc(p.via || '')) +
-      (p.license ? '（' + (safeUrl(p.licenseUrl) ? '<a href="' + esc(p.licenseUrl) + '" target="_blank" rel="noopener">' + esc(p.license) + '</a>' : esc(p.license)) + '）' : '') + 'より';
+    return T('写真：{c}より', { c: esc(T(p.artist || '撮影者不明')) + T('／') +
+      (safeUrl(p.page) ? '<a href="' + esc(p.page) + '" target="_blank" rel="noopener">' + esc(T(p.via || 'iNaturalist')) + '</a>' : esc(T(p.via || ''))) +
+      (p.license ? T('（{x}）', { x: safeUrl(p.licenseUrl) ? '<a href="' + esc(p.licenseUrl) + '" target="_blank" rel="noopener">' + esc(T(p.license)) + '</a>' : esc(T(p.license)) }) : '') });
   }
   function bookLink(id) { return 'ikimono.html#/ikimono/' + encodeURIComponent(id); }
 
@@ -35,7 +38,7 @@
     var same = shuffle(SP.filter(function (x) { return x.id !== s.id && x.group === s.group; }));
     var other = shuffle(SP.filter(function (x) { return x.id !== s.id && x.group !== s.group; }));
     var wrong = same.concat(other).slice(0, 3).map(function (x) { return x.name; });
-    return { q: 'この写真の生き物はどれ？', a: s.name, wrong: wrong, exp: s.catch + '。' + s.point, sp: s.id, photo: true };
+    return { q: 'この写真の生き物はどれ？', a: s.name, wrong: wrong, exp: T('{a}。{b}', { a: T(s.catch), b: T(s.point) }), sp: s.id, photo: true };
   }
   function makeRound() {
     var withPhoto = shuffle(SP.filter(function (s) { return photoOf(s.id); })).slice(0, PHOTO_Q);
@@ -52,9 +55,9 @@
   function renderStart() {
     $('quiz').innerHTML =
       '<div class="quiz-card quiz-start">' +
-        '<p class="quiz-lead">奄美大島にしかいない生き物を中心に、<b>全' + TOTAL + '問</b>を出題します。写真を見て答える問題もあります。答えるたびに解説が出るので、図鑑とあわせて楽しんでください。</p>' +
-        '<p class="quiz-sub">問題は毎回ランダムに入れかわります。</p>' +
-        '<button type="button" class="btn quiz-go" id="quiz-start">' + icon('quiz') + 'クイズをはじめる</button>' +
+        '<p class="quiz-lead">' + T('奄美大島にしかいない生き物を中心に、<b>全{n}問</b>を出題します。写真を見て答える問題もあります。答えるたびに解説が出るので、図鑑とあわせて楽しんでください。', { n: TOTAL }) + '</p>' +
+        '<p class="quiz-sub">' + T('問題は毎回ランダムに入れかわります。') + '</p>' +
+        '<button type="button" class="btn quiz-go" id="quiz-start">' + icon('quiz') + T('クイズをはじめる') + '</button>' +
       '</div>';
     $('quiz-start').addEventListener('click', start);
   }
@@ -68,13 +71,13 @@
     var q = round[cur], p = q.photo ? photoOf(q.sp) : null;
     $('quiz').innerHTML =
       '<div class="quiz-card">' +
-        '<div class="quiz-progress"><span>第' + (cur + 1) + '問 ／ 全' + round.length + '問</span><span>正解 ' + score + '問</span></div>' +
-        '<div class="quiz-bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + round.length + '" aria-valuenow="' + cur + '" aria-label="進み具合"><i style="width:' + (cur / round.length * 100) + '%"></i></div>' +
-        (p ? '<figure class="quiz-photo"><img src="' + esc(p.src) + '" alt="問題の生き物の写真" decoding="async"><figcaption>' + credit(p) + '</figcaption></figure>' : '') +
-        '<h2 class="quiz-q" id="quiz-q" tabindex="-1">' + esc(q.q) + '</h2>' +
+        '<div class="quiz-progress"><span>' + T('第{n}問 ／ 全{t}問', { n: cur + 1, t: round.length }) + '</span><span>' + T('正解 {n}問', { n: score }) + '</span></div>' +
+        '<div class="quiz-bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + round.length + '" aria-valuenow="' + cur + '" aria-label="' + esc(T('進み具合')) + '"><i style="width:' + (cur / round.length * 100) + '%"></i></div>' +
+        (p ? '<figure class="quiz-photo"><img src="' + esc(p.src) + '" alt="' + esc(T('問題の生き物の写真')) + '" decoding="async"><figcaption>' + credit(p) + '</figcaption></figure>' : '') +
+        '<h2 class="quiz-q" id="quiz-q" tabindex="-1">' + esc(T(q.q)) + '</h2>' +
         '<div class="quiz-choices" role="group" aria-labelledby="quiz-q">' +
           q.choices.map(function (c, i) {
-            return '<button type="button" class="quiz-choice" data-i="' + i + '"><span class="qc-no">' + 'ABCD'.charAt(i) + '</span><span>' + esc(c) + '</span></button>';
+            return '<button type="button" class="quiz-choice" data-i="' + i + '"><span class="qc-no">' + 'ABCD'.charAt(i) + '</span><span>' + esc(T(c)) + '</span></button>';
           }).join('') +
         '</div>' +
         '<div class="quiz-feedback" id="quiz-feedback" hidden></div>' +
@@ -100,22 +103,22 @@
     Array.prototype.forEach.call(document.querySelectorAll('.quiz-choice'), function (b) {
       var c = q.choices[+b.getAttribute('data-i')];
       b.disabled = true;
-      if (c === q.a) b.classList.add('is-correct');
-      else if (+b.getAttribute('data-i') === i) b.classList.add('is-wrong');
+      if (c === q.a) { b.classList.add('is-correct'); b.setAttribute('data-mark', T('正解')); }
+      else if (+b.getAttribute('data-i') === i) { b.classList.add('is-wrong'); b.setAttribute('data-mark', T('あなたの答え')); }
     });
     var s = BY_ID.get(q.sp), p = !q.photo && s ? photoOf(s.id) : null;
     var last = cur === round.length - 1;
     var fb = $('quiz-feedback');
     fb.innerHTML =
-      '<p class="quiz-judge ' + (ok ? 'ok' : 'ng') + '">' + (ok ? '正解！' : 'ざんねん…　正解は「' + esc(q.a) + '」') + '</p>' +
+      '<p class="quiz-judge ' + (ok ? 'ok' : 'ng') + '">' + (ok ? T('正解！') : T('ざんねん…　正解は「{a}」', { a: esc(T(q.a)) })) + '</p>' +
       '<div class="quiz-exp">' +
-        (p ? '<img class="quiz-exp-img" src="' + esc(p.src) + '" alt="' + esc(s.name + 'の写真') + '" loading="lazy" decoding="async">' : '') +
-        '<div><p>' + esc(q.exp) + '</p>' +
-          (s ? '<p class="quiz-book"><a href="' + bookLink(s.id) + '">「' + esc(s.name) + '」を図鑑で見る ›</a></p>' : '') +
+        (p ? '<img class="quiz-exp-img" src="' + esc(p.src) + '" alt="' + esc(T('{n}の写真', { n: T(s.name) })) + '" loading="lazy" decoding="async">' : '') +
+        '<div><p>' + esc(T(q.exp)) + '</p>' +
+          (s ? '<p class="quiz-book"><a href="' + bookLink(s.id) + '">' + T('「{n}」を図鑑で見る ›', { n: esc(T(s.name)) }) + '</a></p>' : '') +
           (p ? '<p class="quiz-credit">' + credit(p) + '</p>' : '') +
         '</div>' +
       '</div>' +
-      '<button type="button" class="btn quiz-next" id="quiz-next">' + (last ? '結果を見る' : '次の問題へ') + icon('right') + '</button>';
+      '<button type="button" class="btn quiz-next" id="quiz-next">' + (last ? T('結果を見る') : T('次の問題へ')) + icon('right') + '</button>';
     fb.hidden = false;
     var next = $('quiz-next');
     next.addEventListener('click', function () { if (last) renderResult(); else { cur++; renderQuestion(); } });
@@ -126,29 +129,29 @@
 
   function message(n, t) {
     var r = n / t;
-    if (r === 1) return '全問正解！　奄美の森の案内人になれそうです。';
-    if (r >= 0.8) return 'すばらしい！　奄美の生き物にかなりくわしいですね。';
-    if (r >= 0.5) return 'なかなかの物知りです。図鑑で気になる生き物をのぞいてみましょう。';
-    return '知らなかった生き物にたくさん出会えましたね。図鑑を見てから、もう一度挑戦してみてください。';
+    if (r === 1) return T('全問正解！　奄美の森の案内人になれそうです。');
+    if (r >= 0.8) return T('すばらしい！　奄美の生き物にかなりくわしいですね。');
+    if (r >= 0.5) return T('なかなかの物知りです。図鑑で気になる生き物をのぞいてみましょう。');
+    return T('知らなかった生き物にたくさん出会えましたね。図鑑を見てから、もう一度挑戦してみてください。');
   }
 
   function renderResult() {
     $('quiz').innerHTML =
       '<div class="quiz-card quiz-result">' +
-        '<p class="quiz-score"><b>' + score + '</b><span>／' + round.length + '問 正解</span></p>' +
+        '<p class="quiz-score"><b>' + score + '</b><span>' + T('／{t}問 正解', { t: round.length }) + '</span></p>' +
         '<p class="quiz-lead">' + esc(message(score, round.length)) + '</p>' +
         '<ol class="quiz-review">' +
           round.map(function (q) {
             var ok = q.picked === q.a, s = BY_ID.get(q.sp);
-            return '<li class="' + (ok ? 'ok' : 'ng') + '"><span class="rv-mark" aria-label="' + (ok ? '正解' : '不正解') + '">' + (ok ? '○' : '×') + '</span>' +
-              '<span class="rv-body">' + esc(q.photo ? '写真の問題' : q.q) +
-              (ok ? '<small class="rv-ok">答え：' + esc(q.a) + '</small>' : '<small>正解：' + esc(q.a) + '（あなたの答え：' + esc(q.picked) + '）</small>') +
-              (s ? '<a href="' + bookLink(s.id) + '">図鑑で見る ›</a>' : '') + '</span></li>';
+            return '<li class="' + (ok ? 'ok' : 'ng') + '"><span class="rv-mark" aria-label="' + esc(ok ? T('正解') : T('不正解')) + '">' + (ok ? '○' : '×') + '</span>' +
+              '<span class="rv-body">' + esc(q.photo ? T('写真の問題') : T(q.q)) +
+              (ok ? '<small class="rv-ok">' + T('答え：{a}', { a: esc(T(q.a)) }) + '</small>' : '<small>' + T('正解：{a}（あなたの答え：{b}）', { a: esc(T(q.a)), b: esc(T(q.picked)) }) + '</small>') +
+              (s ? '<a href="' + bookLink(s.id) + '">' + T('図鑑で見る ›') + '</a>' : '') + '</span></li>';
           }).join('') +
         '</ol>' +
         '<div class="actions">' +
-          '<button type="button" class="btn" id="quiz-retry">' + icon('retry') + 'もう一度挑戦する</button>' +
-          '<a class="btn ghost" href="ikimono.html">' + icon('paw') + '生き物図鑑を見る</a>' +
+          '<button type="button" class="btn" id="quiz-retry">' + icon('retry') + T('もう一度挑戦する') + '</button>' +
+          '<a class="btn ghost" href="ikimono.html">' + icon('paw') + T('生き物図鑑を見る') + '</a>' +
         '</div>' +
       '</div>';
     $('quiz-retry').addEventListener('click', start);

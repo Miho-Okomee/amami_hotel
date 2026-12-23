@@ -560,8 +560,8 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .quiz-choice.is-correct::after, .quiz-choice.is-wrong::after {
   margin-left: auto; flex: none; font-size: 12px; font-weight: 700; letter-spacing: .06em;
 }
-.quiz-choice.is-correct::after { content: "正解"; }
-.quiz-choice.is-wrong::after { content: "あなたの答え"; }
+/* 札の文字は quiz.js が data-mark に入れる（言葉の切り替えに合わせるため） */
+.quiz-choice.is-correct::after, .quiz-choice.is-wrong::after { content: attr(data-mark); }
 .quiz-feedback { margin-top: 26px; padding-top: 22px; border-top: 1px dashed var(--line); }
 .quiz-judge { font-family: var(--mincho); font-weight: 700; font-size: 21px; letter-spacing: .04em; }
 .quiz-judge.ok { color: var(--deep); }
@@ -1348,12 +1348,15 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .ah-brand { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; color: #fff; text-decoration: none; font-size: 18px; font-weight: 800; letter-spacing: .02em; line-height: 1.3; }
 .ah-brand small { font-size: 12px; font-weight: 600; color: #cfe1e9; letter-spacing: 0; }
 .ah-brand:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 3px; border-radius: 4px; }
-/* 言葉の切り替え（日本語の画面では［English］、英語の画面では［日本語］） */
+/* 言葉の切り替え：🌐 JP / EN（今の言葉を太く白く）。パソコンではメニューの「生き物」の右、スマホでは上の帯の右はし */
 .ah-lang {
   margin-inline-start: auto; flex: none; display: inline-flex; align-items: center; gap: 6px;
-  min-height: 44px; padding: 0 14px; border: 1px solid rgba(255, 255, 255, .6); border-radius: 999px;
-  background: transparent; color: #fff; font: inherit; font-size: 13.5px; font-weight: 700; line-height: 1; white-space: nowrap; cursor: pointer;
+  min-height: 44px; min-width: 44px; padding: 0 12px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 999px;
+  background: transparent; color: #fff; font: inherit; font-size: 13px; font-weight: 600; line-height: 1; white-space: nowrap; cursor: pointer;
 }
+.ah-lang-t { display: inline-flex; align-items: center; gap: 3px; letter-spacing: .03em; color: #b9d0da; }
+.ah-lang-t .on { color: #fff; font-weight: 800; }
+.ah-lang-t .sl { opacity: .7; }
 .ah-lang .icon { width: 18px; height: 18px; stroke-width: 2; }
 .ah-lang:hover { background: rgba(255, 255, 255, .12); }
 .ah-lang:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 2px; }
@@ -1387,7 +1390,8 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 @media (min-width: 900px) {
   body.app { padding-bottom: 0; }
   .ah-in { padding: 8px 20px; }
-  .ah-nav { position: static; display: flex; gap: 4px; padding: 0; background: none; border: 0; box-shadow: none; }
+  .ah-nav { position: static; display: flex; gap: 4px; padding: 0; background: none; border: 0; box-shadow: none; margin-inline-start: auto; }
+  .ah-lang { margin-inline-start: 0; }
   .ah-nav a { flex-direction: row; gap: 6px; min-height: 44px; padding: 0 12px; border-radius: 8px; color: #e3edf1; font-size: 14px; }
   .ah-nav a:hover { background: rgba(255, 255, 255, .1); }
   .ah-nav a[aria-current] { color: #fff; background: rgba(255, 255, 255, .16); }

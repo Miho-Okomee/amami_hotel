@@ -9,8 +9,8 @@
 (function () {
   'use strict';
   var LANGS = {
-    ja: { name: '日本語', dir: 'ltr' },
-    en: { name: 'English', dir: 'ltr' }
+    ja: { name: '日本語', code: 'JP', dir: 'ltr' },
+    en: { name: 'English', code: 'EN', dir: 'ltr' }
   };
   var ORDER = ['ja', 'en'];
   var KEY = 'amami-lang';
@@ -101,7 +101,7 @@
     });
   }
 
-  /* ---------- 上の帯の［English］／［日本語］ボタン ---------- */
+  /* ---------- 上の帯の言葉ボタン（🌐 JP / EN。今の言葉を太く、押すと次の言葉へ） ---------- */
   function next() { return ORDER[(ORDER.indexOf(lang) + 1) % ORDER.length]; }
   function setLang(l) {
     if (!LANGS[l]) return;
@@ -116,12 +116,15 @@
     if (!head || head.querySelector('.ah-lang')) return;
     var to = next(), b = document.createElement('button');
     b.type = 'button'; b.className = 'ah-lang'; b.lang = to;
-    // 押した先の言葉で書く（日本語の画面では「English」、英語の画面では「日本語」）
-    b.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-web"/></svg><span>' + LANGS[to].name + '</span>';
+    // 見た目は 🌐 JP / EN（今の言葉を太く）。読み上げは押した先の言葉の名前（日本語の画面では「English」）
+    b.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-web"/></svg><span class="ah-lang-t" aria-hidden="true">' +
+      ORDER.map(function (l) { return '<span' + (l === lang ? ' class="on"' : '') + '>' + LANGS[l].code + '</span>'; }).join('<span class="sl">/</span>') + '</span>';
     b.setAttribute('aria-label', LANGS[to].name);
+    b.title = LANGS[to].name;
     b.addEventListener('click', function () { setLang(to); });
+    // メニュー（さがす・お気に入り・スタンプ・生き物）の右に置く。スマホではメニューが画面の下なので、上の帯の右はしに出る
     var nav = head.querySelector('.ah-nav');
-    head.insertBefore(b, nav || null);
+    head.insertBefore(b, nav ? nav.nextSibling : null);
   }
 
   // まだ訳していないページ（data-ja-only）では、上の帯の下に「日本語だけです」と出す

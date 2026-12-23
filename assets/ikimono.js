@@ -2,6 +2,11 @@
 (function () {
   'use strict';
 
+  // 言葉の切り替え（assets/i18n.js）。無いときは日本語のまま
+  var I18N = window.I18N || { lang: 'ja', T: function (s, v) { return v ? String(s).replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; }) : s; }, orig: function () { return ''; }, date: function (s) { return s; }, ja: '' };
+  var T = I18N.T;
+  var TC = I18N.TC || function (c, x, v) { return T(x, v); };
+  var EN = I18N.lang !== 'ja';
   var D = window.IKIMONO_DATA;
   var SP = D.species;
   var PHOTOS = window.IKIMONO_PHOTOS || {};
@@ -11,7 +16,7 @@
   D.tiers.forEach(function (t) { TIER[t.key] = t; });
   var BY_ID = new Map(SP.map(function (s) { return [s.id, s]; }));
   var INDEX = new Map(SP.map(function (s, i) { return [s.id, i]; }));
-  var SITE = '奄美大島 生き物図鑑';
+  var SITE = T('奄美大島 生き物図鑑');
 
   /* ---------- helpers ---------- */
   function $(id) { return document.getElementById(id); }
@@ -27,7 +32,10 @@
 
   var HAY = new Map(SP.map(function (s) {
     var g = GROUP[s.group], t = TIER[s.tier];
-    var txt = [s.name, kata2hira(s.name), s.en, s.sci, g.label, t.label, s.dist, s.size, (s.protect || []).join(' '), s.catch, s.look, s.life, s.point, s.see, s.kw].join(' ');
+    var f = [s.name, s.en, s.sci, g.label, t.label, s.dist, s.size, (s.protect || []).join(' '), s.catch, s.look, s.life, s.point, s.see, s.kw];
+    // 英語などの画面では、訳した文でもさがせるようにする
+    var tr = EN ? [s.name, s.sci, g.label, t.label, s.dist, s.size, s.catch, s.look, s.life, s.point, s.see].concat(s.protect || []).map(function (x) { return T(x); }) : [];
+    var txt = f.concat(kata2hira(s.name), tr).join(' ');
     return [s.id, norm(txt)];
   }));
 
@@ -42,9 +50,10 @@
     for (var i = 0; i < terms.length; i++) if (h.indexOf(terms[i]) === -1 && hk.indexOf(terms[i]) === -1) return false;
     return true;
   }
-  var collator = new Intl.Collator('ja');
+  var collator = new Intl.Collator(EN ? I18N.lang : 'ja');
   function sorted(list) {
-    if (state.sort === 'kana') return list.slice().sort(function (a, b) { return collator.compare(kata2hira(a.name), kata2hira(b.name)); });
+    // 日本語は五十音順、英語などは訳した名前のABC順
+    if (state.sort === 'kana') return list.slice().sort(function (a, b) { return EN ? collator.compare(T(a.name), T(b.name)) : collator.compare(kata2hira(a.name), kata2hira(b.name)); });
     return list.slice().sort(function (a, b) { return INDEX.get(a.id) - INDEX.get(b.id); });
   }
 
@@ -54,21 +63,21 @@
   function cardPhoto(s) {
     var p = photoOf(s);
     return p ? '<img class="ph-img cv-photo" src="' + esc(p.src) + '" alt="" loading="lazy" decoding="async">' +
-      '<span class="cv-credit">写真：' + esc(p.via || 'iNaturalist') + 'より</span>' : '';
+      '<span class="cv-credit">' + T('写真：{c}より', { c: esc(T(p.via || 'iNaturalist')) }) + '</span>' : '';
   }
   function renderDetailPhoto(s) {
     var fig = $('detail-photo'), p = photoOf(s);
     if (!p) {
-      fig.innerHTML = '<div class="no-photo" data-group="' + esc(s.group) + '">' + icon(GROUP[s.group].icon) + '<span>写真は準備中です</span></div>';
+      fig.innerHTML = '<div class="no-photo" data-group="' + esc(s.group) + '">' + icon(GROUP[s.group].icon) + '<span>' + T('写真は準備中です') + '</span></div>';
       fig.hidden = false;
       return;
     }
     var page = safeUrl(p.page), lic = safeUrl(p.licenseUrl);
-    fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(s.name + 'の写真') + '" decoding="async">' +
-      '<figcaption>写真：' + esc(p.artist || '撮影者不明') + '／' +
-        (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.via || 'iNaturalist') + '</a>' : esc(p.via || '')) +
-        (p.license ? '（' + (lic ? '<a href="' + esc(lic) + '" target="_blank" rel="noopener">' + esc(p.license) + '</a>' : esc(p.license)) + '）' : '') + 'より' +
-        (p.note ? '<br>' + esc(p.note) : '') +
+    fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(T('{n}の写真', { n: T(s.name) })) + '" decoding="async">' +
+      '<figcaption>' + T('写真：{c}より', { c: esc(T(p.artist || '撮影者不明')) + T('／') +
+        (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(T(p.via || 'iNaturalist')) + '</a>' : esc(T(p.via || ''))) +
+        (p.license ? T('（{x}）', { x: lic ? '<a href="' + esc(lic) + '" target="_blank" rel="noopener">' + esc(T(p.license)) + '</a>' : esc(T(p.license)) }) : '') }) +
+        (p.note ? '<br>' + esc(T(p.note)) : '') +
       '</figcaption>';
     fig.hidden = false;
   }
@@ -83,23 +92,24 @@
   }, true);
 
   /* ---------- card ---------- */
-  function protectShort(s) { return s.protect && s.protect.length ? s.protect[0] + (s.protect.length > 1 ? 'ほか' : '') : '保護の指定：なし'; }
+  function protectShort(s) { return s.protect && s.protect.length ? (s.protect.length > 1 ? T('{x}ほか', { x: T(s.protect[0]) }) : T(s.protect[0])) : T('保護の指定：なし'); }
   function card(s, extra) {
     var g = GROUP[s.group], t = TIER[s.tier];
     return '<a class="card" href="#/ikimono/' + esc(s.id) + '">' +
       '<div class="cv" data-group="' + esc(s.group) + '" aria-hidden="true">' +
-        '<span class="cv-en">' + esc(g.en) + '</span><span class="cv-ja">' + esc(g.label) + '</span>' +
+        '<span class="cv-en">' + esc(g.en) + '</span><span class="cv-ja"' + I18N.ja + '>' + esc(g.label) + '</span>' +
         '<svg class="wave" viewBox="0 0 120 12" stroke-width="1.4"><use href="#i-wave"/></svg>' +
         cardPhoto(s) +
         '<span class="cv-no">No.' + (INDEX.get(s.id) + 1) + '</span>' +
       '</div>' +
       '<div class="card-body">' +
-        '<p class="tags"><span class="tag-cat">' + icon(g.icon) + esc(g.label) + '</span><span class="tag-area tier-' + esc(s.tier) + '">' + esc(t.label) + '</span></p>' +
-        '<h3 class="card-name">' + esc(s.name) + '</h3>' +
-        '<p class="card-sci">' + esc(s.sci) + '</p>' +
-        '<p class="card-catch">' + esc(s.catch) + '</p>' +
+        '<p class="tags"><span class="tag-cat">' + icon(g.icon) + esc(T(g.label)) + '</span><span class="tag-area tier-' + esc(s.tier) + '">' + esc(T(t.label)) + '</span></p>' +
+        '<h3 class="card-name">' + esc(T(s.name)) + '</h3>' +
+        (I18N.orig(s.name) ? '<p class="rc-ja" lang="ja">' + esc(s.name) + '</p>' : '') +
+        '<p class="card-sci">' + esc(T(s.sci)) + '</p>' +
+        '<p class="card-catch">' + esc(T(s.catch)) + '</p>' +
         (extra || '') +
-        '<p class="card-addr">' + icon('pin') + '<span>' + esc(s.dist) + '</span></p>' +
+        '<p class="card-addr">' + icon('pin') + '<span>' + esc(T(s.dist)) + '</span></p>' +
         '<div class="card-meta"><span class="card-protect">' + icon('shield') + '<span>' + esc(protectShort(s)) + '</span></span></div>' +
       '</div></a>';
   }
@@ -107,10 +117,10 @@
   /* ---------- list view（さがす画面と同じ形：キーワード・［図鑑の順▼］［分類▼］［すむ範囲▼］と件数） ---------- */
   // 言葉（ほかの言語にするときはここを訳す。window.AMAMI_TEXT.ikimono で上書きできる）
   var TEXT = Object.assign({
-    sort: '並び順', sortBook: '図鑑の順', sortKana: '五十音順', sortBookLong: '図鑑の順（分類ごと）', sortKanaLong: '五十音順（あいうえお順）',
-    group: '分類', allGroups: 'すべての分類', tier: 'すむ範囲', allTiers: 'すべての範囲',
-    count: '種', unit: function (n) { return n + '種'; },
-    empty: '条件に合う生き物が見つかりませんでした。分類・すむ範囲・キーワードを変えてお試しください。'
+    sort: T('並び順'), sortBook: T('図鑑の順'), sortKana: T('五十音順'), sortBookLong: T('図鑑の順（分類ごと）'), sortKanaLong: T('五十音順（あいうえお順）'),
+    group: T('分類'), allGroups: T('すべての分類'), tier: T('すむ範囲'), allTiers: T('すべての範囲'),
+    count: TC('count', '種'), unit: function (n) { return T('{n}種', { n: n }); },
+    empty: T('条件に合う生き物が見つかりませんでした。分類・すむ範囲・キーワードを変えてお試しください。')
   }, (window.AMAMI_TEXT || {}).ikimono || {});
   var SH = window.AmamiSheet;
 
@@ -120,9 +130,9 @@
 
   function renderChips() {
     var kana = state.sort === 'kana', g = GROUP[state.group], t = TIER[state.tier];
-    var html = SH.chip('i-sort-btn', 'sort', kana ? TEXT.sortKana : TEXT.sortBook, kana, TEXT.sort + '：' + (kana ? TEXT.sortKanaLong : TEXT.sortBookLong)) +
-      SH.chip('i-group-btn', g ? g.icon : 'paw', g ? g.label : TEXT.group, !!g, TEXT.group + '：' + (g ? g.label : TEXT.allGroups)) +
-      SH.chip('i-tier-btn', 'pin', t ? t.label : TEXT.tier, !!t, TEXT.tier + '：' + (t ? t.label : TEXT.allTiers));
+    var html = SH.chip('i-sort-btn', 'sort', kana ? TEXT.sortKana : TEXT.sortBook, kana, T('{k}：{v}', { k: TEXT.sort, v: kana ? TEXT.sortKanaLong : TEXT.sortBookLong })) +
+      SH.chip('i-group-btn', g ? g.icon : 'paw', g ? T(g.label) : TEXT.group, !!g, T('{k}：{v}', { k: TEXT.group, v: g ? T(g.label) : TEXT.allGroups })) +
+      SH.chip('i-tier-btn', 'pin', t ? T(t.label) : TEXT.tier, !!t, T('{k}：{v}', { k: TEXT.tier, v: t ? T(t.label) : TEXT.allTiers }));
     var box = $('s-chips'), ae = document.activeElement, sel = ae && box.contains(ae) && ae.id ? '#' + ae.id : null;
     box.innerHTML = html;
     var again = sel && box.querySelector(sel);
@@ -130,10 +140,10 @@
   }
   function renderCount(n) {
     var parts = [];
-    if (GROUP[state.group]) parts.push(GROUP[state.group].label);
-    if (TIER[state.tier]) parts.push(TIER[state.tier].label);
+    if (GROUP[state.group]) parts.push(T(GROUP[state.group].label));
+    if (TIER[state.tier]) parts.push(T(TIER[state.tier].label));
     parts.push(state.sort === 'kana' ? TEXT.sortKana : TEXT.sortBook);
-    $('s-count').innerHTML = '<b>' + n + '</b>' + esc(TEXT.count) + '<span>・' + esc(parts.join('・')) + '</span>';
+    $('s-count').innerHTML = '<b>' + n + '</b>' + esc(TEXT.count) + '<span>' + esc(T('・') + parts.join(T('・'))) + '</span>';
   }
   function block(title, n, cards, note) {
     return '<section class="area-block">' +
@@ -145,7 +155,7 @@
     var list = sorted(hitByQuery().filter(function (s) { return inGroup(s) && inTier(s); }));
     renderChips();
     renderCount(list.length);
-    var tierNote = TIER[state.tier] ? TIER[state.tier].desc + 'です。' : '';
+    var tierNote = TIER[state.tier] ? T('{d}です。', { d: T(TIER[state.tier].desc) }) : '';
 
     var html = '';
     if (!list.length) {
@@ -157,7 +167,7 @@
       GROUPS.forEach(function (g) {
         var rows = list.filter(function (s) { return s.group === g.key; });
         if (!rows.length) return;
-        html += block(g.label, rows.length, rows.map(function (s) { return card(s); }).join(''));
+        html += block(T(g.label), rows.length, rows.map(function (s) { return card(s); }).join(''));
       });
       if (tierNote) html = '<p class="block-note lead">' + esc(tierNote) + '</p>' + html;
     }
@@ -172,44 +182,46 @@
     if (!K) return '';
     var list = K.spots.filter(function (x) { return (x.creatures || []).indexOf(s.id) !== -1; });
     if (!list.length) return '';
-    return infoRow('観光マップ', list.map(function (x) { return '<a href="kanko.html#/spot/' + esc(x.id) + '">' + esc(x.name) + '</a>'; }).join('、') +
-      '<small>' + (s.id === 'habu' ? 'このあたりでも見かけることがあります。草むらに入らず、足もとに気をつけて歩いてください。' : (list.length === 1 && list[0].cat === 'museum' ? '施設の中で、すぐそばから観察できます。' : 'このあたりで出会えるかもしれないスポットです。')) + 'スタンプラリーもできます。</small>');
+    return infoRow(T('観光マップ'), list.map(function (x) { return '<a href="kanko.html#/spot/' + esc(x.id) + '">' + esc(T(x.name)) + '</a>'; }).join(T('、')) +
+      '<small>' + T('{a}スタンプラリーもできます。', { a: T(s.id === 'habu' ? 'このあたりでも見かけることがあります。草むらに入らず、足もとに気をつけて歩いてください。' : (list.length === 1 && list[0].cat === 'museum' ? '施設の中で、すぐそばから観察できます。' : 'このあたりで出会えるかもしれないスポットです。')) }) + '</small>');
   }
   function renderDetail(s) {
     var g = GROUP[s.group], t = TIER[s.tier];
     $('detail-head').innerHTML =
-      '<div class="detail-tags"><span class="tag-cat lg"><span class="bubble">' + icon(g.icon) + '</span>' + esc(g.label) + '</span><span class="tag-sub">' + esc(t.label) + '</span></div>' +
-      '<p style="margin-top:16px"><a class="area-pill" href="#/group/' + esc(s.group) + '">' + icon(g.icon) + esc(g.label) + 'の一覧</a></p>' +
-      '<h1 class="detail-name">' + esc(s.name) + '</h1>' +
-      '<p class="detail-kana"><i>' + esc(s.sci) + '</i>' + (s.en ? '　' + esc(s.en) : '') + '</p>' +
+      '<div class="detail-tags"><span class="tag-cat lg"><span class="bubble">' + icon(g.icon) + '</span>' + esc(T(g.label)) + '</span><span class="tag-sub">' + esc(T(t.label)) + '</span></div>' +
+      '<p style="margin-top:16px"><a class="area-pill" href="#/group/' + esc(s.group) + '">' + icon(g.icon) + T('{g}の一覧', { g: esc(T(g.label)) }) + '</a></p>' +
+      '<h1 class="detail-name">' + esc(T(s.name)) + '</h1>' +
+      (I18N.orig(s.name) ? '<p class="detail-ja" lang="ja">' + esc(s.name) + '</p>' : '') +
+      // 英語などの画面では名前がもう英語なので、学名だけ
+      '<p class="detail-kana"><i>' + esc(T(s.sci)) + '</i>' + (s.en && !EN ? '　' + esc(s.en) : '') + '</p>' +
       '<ul class="detail-facts">' +
-        '<li>' + icon('pin') + '<span>すんでいる所：' + esc(s.dist) + '</span></li>' +
-        '<li>' + icon('shield') + '<span>' + (s.protect && s.protect.length ? esc(s.protect.join('・')) : '保護の指定：なし') + '</span></li>' +
+        '<li>' + icon('pin') + '<span>' + T('すんでいる所：{d}', { d: esc(T(s.dist)) }) + '</span></li>' +
+        '<li>' + icon('shield') + '<span>' + (s.protect && s.protect.length ? esc(s.protect.map(function (x) { return T(x); }).join(T('・'))) : T('保護の指定：なし')) + '</span></li>' +
       '</ul>' +
-      '<p class="detail-catch"><span class="catch-label">ひとことで言うと</span><strong>' + esc(s.catch) + '</strong></p>' +
-      '<p class="detail-lead">' + esc(s.look) + '</p>' +
+      '<p class="detail-catch"><span class="catch-label">' + T('ひとことで言うと') + '</span><strong>' + esc(T(s.catch)) + '</strong></p>' +
+      '<p class="detail-lead">' + esc(T(s.look)) + '</p>' +
       '<div class="actions">' +
-        '<a class="btn" href="quiz.html">' + icon('quiz') + '生き物クイズに挑戦</a>' +
-        '<a class="btn ghost" href="#/group/' + esc(s.group) + '">' + icon(g.icon) + esc(g.label) + 'をもっと見る</a>' +
+        '<a class="btn" href="quiz.html">' + icon('quiz') + T('生き物クイズに挑戦') + '</a>' +
+        '<a class="btn ghost" href="#/group/' + esc(s.group) + '">' + icon(g.icon) + T('{g}をもっと見る', { g: esc(T(g.label)) }) + '</a>' +
       '</div>';
 
     $('info-grid').innerHTML =
-      infoRow('なかま', esc(g.label)) +
-      infoRow('すむ範囲', esc(t.label) + '<small>' + esc(t.desc) + '</small>') +
-      infoRow('すんでいる所', esc(s.dist)) +
-      infoRow('大きさ', esc(s.size)) +
-      infoRow('見た目', esc(s.look)) +
-      infoRow('暮らし', esc(s.life)) +
-      infoRow('豆知識', esc(s.point)) +
-      infoRow('出会うには', esc(s.see)) +
+      infoRow(T('なかま'), esc(T(g.label))) +
+      infoRow(T('すむ範囲'), esc(T(t.label)) + '<small>' + esc(T(t.desc)) + '</small>') +
+      infoRow(T('すんでいる所'), esc(T(s.dist))) +
+      infoRow(T('大きさ'), esc(T(s.size))) +
+      infoRow(T('見た目'), esc(T(s.look))) +
+      infoRow(T('暮らし'), esc(T(s.life))) +
+      infoRow(T('豆知識'), esc(T(s.point))) +
+      infoRow(T('出会うには'), esc(T(s.see))) +
       spotsRow(s) +
-      infoRow('保護の指定', (s.protect && s.protect.length ? esc(s.protect.join('、')) : 'なし') +
-        '<small>' + esc(D.asOf) + '時点。国内希少野生動植物種は、とったり売り買いしたりすることが法律で原則禁止されています。</small>') +
-      infoRow('学名', '<i>' + esc(s.sci) + '</i>');
+      infoRow(T('保護の指定'), (s.protect && s.protect.length ? esc(s.protect.map(function (x) { return T(x); }).join(T('、'))) : TC('none', 'なし')) +
+        '<small>' + esc(T('{d}時点。国内希少野生動植物種は、とったり売り買いしたりすることが法律で原則禁止されています。', { d: I18N.date(D.asOf) })) + '</small>') +
+      infoRow(T('学名'), '<i>' + esc(T(s.sci)) + '</i>');
 
     var same = SP.filter(function (x) { return x.id !== s.id && x.group === s.group; });
     if (same.length < 3) same = same.concat(SP.filter(function (x) { return x.id !== s.id && x.group !== s.group && x.tier === s.tier; })).slice(0, 8);
-    $('same-title').textContent = SP.some(function (x) { return x.id !== s.id && x.group === s.group; }) ? '同じなかまの生き物' : 'ほかの生き物';
+    $('same-title').textContent = SP.some(function (x) { return x.id !== s.id && x.group === s.group; }) ? T('同じなかまの生き物') : T('ほかの生き物');
     $('nearby').innerHTML = same.map(function (x) { return card(x); }).join('');
   }
 
@@ -234,7 +246,7 @@
     show('list');
     var g = GROUP[group];
     lastListHash = g ? '#/group/' + group : '#/';
-    document.title = g ? g.label + '｜' + SITE : SITE;
+    document.title = g ? T(g.label) + T('｜') + SITE : SITE;
     renderList();
     if (from === 'detail' && !changed) window.scrollTo(0, listScrollY);
     else if (from === 'detail') window.scrollTo(0, 0);
@@ -245,8 +257,8 @@
     view = 'detail';
     show('detail');
     $('back-link').setAttribute('href', lastListHash);
-    $('back-t').textContent = '図鑑にもどる';
-    document.title = s.name + '｜' + SITE;
+    $('back-t').textContent = T('図鑑にもどる');
+    document.title = T(s.name) + T('｜') + SITE;
     renderDetail(s);
     renderDetailPhoto(s);
     window.scrollTo(0, 0);
@@ -287,13 +299,13 @@
     if (b.id === 'i-group-btn') {
       return groupSheet.open(SH.opt('data-group', 'all', TEXT.allGroups, '', countWhere(inTier), state.group === 'all', 'paw') +
         GROUPS.map(function (g) {
-          return SH.opt('data-group', g.key, g.label, '', countWhere(function (s) { return s.group === g.key && inTier(s); }), state.group === g.key, g.icon);
+          return SH.opt('data-group', g.key, T(g.label), '', countWhere(function (s) { return s.group === g.key && inTier(s); }), state.group === g.key, g.icon);
         }).join(''), b);
     }
     if (b.id === 'i-tier-btn') {
       return tierSheet.open(SH.opt('data-tier', 'all', TEXT.allTiers, '', countWhere(inGroup), state.tier === 'all', 'pin') +
         D.tiers.map(function (t) {
-          return SH.opt('data-tier', t.key, t.label, t.desc, countWhere(function (s) { return s.tier === t.key && inGroup(s); }), state.tier === t.key);
+          return SH.opt('data-tier', t.key, T(t.label), T(t.desc), countWhere(function (s) { return s.tier === t.key && inGroup(s); }), state.tier === t.key);
         }).join(''), b);
     }
   });

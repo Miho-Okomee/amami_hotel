@@ -661,7 +661,7 @@ I18N.add({
 "マーサン広場": "Masan Hiroba",
 "ヤマハタマリンサービスあまん": "Yamahata Marine Service Aman",
 "リゾネッチャヴィラ・イン・嘉鉄 公式サイト": "Rizonetcha Villa Inn Katetsu official website",
-"ルリカケス": "Lidth's jay",
+"ルリカケス": "Lidth's Jay",
 "レスト＆ロッジ翔 公式サイト": "Rest & Lodge Sho official website",
 "ロスフィーリゾート": "Losfy Resort",
 "ヴィラ・ファニー（ロスフィー・リゾート）": "Villa Fanny (Losfy Resort)",
@@ -776,5 +776,8 @@ I18N.add({
 "軽自動車なら7台ほど": "About 7 spaces for kei cars",
 "開運の郷 やけうちの宿 公式サイト": "Kaiun no Sato Yakeuchi no Yado official website",
 "鹿児島県": "Kagoshima Prefecture",
-"奄美": "Amami"
+"奄美": "Amami",
+"2026年12月": "Dec 2026",
+"リス": "Squirrel",
+"ハイビスカス": "Hibiscus"
 });
