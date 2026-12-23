@@ -625,5 +625,6 @@ I18N.add({
 "tab|酒蔵": "Shochu",
 "tab|レンタカー": "Cars",
 "tab|買い物": "Shops",
-"credit|公式サイト": "the official website"
+"credit|公式サイト": "the official website",
+"map|奄美空港": "Airport"
 });

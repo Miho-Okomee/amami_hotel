@@ -566,17 +566,54 @@
     areaMap = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.25 });
     tiles().addTo(areaMap);
     wheelOnFocus(areaMap);
+    // 地点には小さな点を置き、名前の札は点の横に出す（向きは重ならないように自動で選ぶ）
     L.marker(AIRPORT, {
-      icon: L.divIcon({ className: 'pin-icon', html: '<span class="ad-airport"><span class="ad-ap-dot"></span>' + icon('plane') + T('奄美空港') + '</span>', iconSize: null }),
+      icon: L.divIcon({ className: 'pin-icon', html: '<span class="ad-pt ad-pt-air"><span class="ad-dot"></span><span class="ad-airport">' + icon('plane') + esc(I18N.TC('map', '奄美空港')) + '</span></span>', iconSize: null }),
       interactive: false, keyboard: false, zIndexOffset: 500
     }).addTo(areaMap);
     AREA_GUIDE.forEach(function (g) {
       L.marker(g.pos, {
-        icon: L.divIcon({ className: 'pin-icon', html: '<span class="ad-label" data-area="' + g.key + '">' + esc(SHORT[g.key]) + '</span>', iconSize: null }),
+        icon: L.divIcon({ className: 'pin-icon', html: '<span class="ad-pt"><span class="ad-dot"></span><span class="ad-label" data-area="' + g.key + '">' + esc(SHORT[g.key]) + '</span></span>', iconSize: null }),
         title: T('{a}を見る', { a: SHORT[g.key] }), alt: T('{a}を見る', { a: SHORT[g.key] }), riseOnHover: true
       }).on('click', function () { pickArea(g.key); }).addTo(areaMap);
     });
-    areaMap.fitBounds(L.latLngBounds(AREA_GUIDE.map(function (g) { return g.pos; }).concat([AIRPORT])), { paddingTopLeft: [62, 26], paddingBottomRight: [62, 40] });
+    areaMap.fitBounds(L.latLngBounds(AREA_GUIDE.map(function (g) { return g.pos; }).concat([AIRPORT])), { paddingTopLeft: [40, 30], paddingBottomRight: [40, 30] });
+    areaMap.on('zoomend moveend resize', layoutAreaLabels);
+    layoutAreaLabels();
+  }
+  // 名前の札の向きを決める：右・左・上・下・ななめの8通りの置き場所を測り、
+  // 地図のふちからはみ出さず、ほかの札や点と重ならない組み合わせを選ぶ（まず順に決め、そのあと何回か見直す）
+  var LABEL_DIRS = ['r', 'l', 't', 'b', 'tr', 'tl', 'br', 'bl'];
+  function layoutAreaLabels() {
+    if (!areaMap) return;
+    var box = areaMap.getContainer().getBoundingClientRect();
+    if (!box.width) return;
+    var pts = Array.prototype.slice.call(areaMap.getContainer().querySelectorAll('.ad-pt'));
+    function rectOf(el) { var r = el.getBoundingClientRect(); return { l: r.left, t: r.top, r: r.right, b: r.bottom }; }
+    var dots = pts.map(function (pt) { return rectOf(pt.querySelector('.ad-dot')); });
+    // それぞれの札について、8通りの置き場所を測っておく
+    var cand = pts.map(function (pt) {
+      var lab = pt.querySelector('.ad-label, .ad-airport');
+      return LABEL_DIRS.map(function (d) { pt.setAttribute('data-dir', d); return rectOf(lab); });
+    });
+    var GAP = 3;
+    function overlap(a, c) { return Math.max(0, Math.min(a.r, c.r) - Math.max(a.l, c.l) + GAP) * Math.max(0, Math.min(a.b, c.b) - Math.max(a.t, c.t) + GAP); }
+    function cost(k, d, pick) {
+      var a = cand[k][d];
+      var c = (Math.max(0, box.left + 4 - a.l) + Math.max(0, a.r - box.right + 4) + Math.max(0, box.top + 4 - a.t) + Math.max(0, a.b - box.bottom + 4)) * 60 + d; // 同じなら先の向き
+      dots.forEach(function (o) { c += overlap(a, o) * 4; }); // 点を隠すのはなるべく避ける
+      pick.forEach(function (pd, m) { if (m !== k && pd != null) c += overlap(a, cand[m][pd]); });
+      return c;
+    }
+    var pick = pts.map(function () { return null; });
+    function bestFor(k) { var b = 0, bc = Infinity; for (var d = 0; d < LABEL_DIRS.length; d++) { var c = cost(k, d, pick); if (c < bc) { bc = c; b = d; } } return b; }
+    pts.forEach(function (pt, k) { pick[k] = bestFor(k); });
+    for (var pass = 0; pass < 6; pass++) {
+      var moved = false;
+      pts.forEach(function (pt, k) { var d = bestFor(k); if (d !== pick[k]) { pick[k] = d; moved = true; } });
+      if (!moved) break;
+    }
+    pts.forEach(function (pt, k) { pt.setAttribute('data-dir', LABEL_DIRS[pick[k]]); });
   }
   function openAreaGuide(opener) {
     var dlg = $('area-dialog');
