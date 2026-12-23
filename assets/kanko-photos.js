@@ -573,5 +573,12 @@ window.KANKO_PHOTOS = {
   "page": "https://amamitabi.com/kakeromajima-tenji/",
   "credit": "奄美旅 AMAMI TABI",
   "via": "奄美旅"
+ },
+ "k-rito-23": {
+  "src": "assets/photos/kanko-k-rito-23.jpg",
+  "orig": "https://yorojima.jp/wp-content/uploads/2025/10/㈰サンゴ石垣_1-1024x576.jpg",
+  "page": "https://yorojima.jp/tourism_spot/",
+  "credit": "与路島観光商工協会",
+  "via": "与路島観光商工協会"
  }
 };
