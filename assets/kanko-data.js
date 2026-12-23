@@ -3135,6 +3135,7 @@ window.KANKO_DATA = {
       "lng": 129.322876,
       "geoLevel": "block",
       "url": "http://www.setouchi-lib.jp/",
+      "sns": "https://www.facebook.com/setouchilibrary/",
       "tel": "0997-72-3799",
       "hours": "火〜土 9:00〜18:00、日・祝 9:00〜17:00／休館：月曜、資料整理日（4/1）、年末年始、特別資料整理日（年1回・14日以内）",
       "fee": "無料",
