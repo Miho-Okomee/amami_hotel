@@ -515,8 +515,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "ジェラート ジェラテリア·アンティカ",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46007733/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/antica.amami/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -1385,8 +1385,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "郷土料理 島唄",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46000825/",
-   "linkType": "tabelog",
+   "url": "http://www.nishikazumi.com/omise.html",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -1443,8 +1443,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "黒豚 島豚 洋食",
-   "url": "https://www.hotpepper.jp/strJ003916418/",
-   "linkType": "hotpepper",
+   "url": "https://www.instagram.com/kakuusyokudo_kurau/",
+   "linkType": "instagram",
    "src": [
     "hotpepper"
    ],
@@ -1718,8 +1718,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "刺身 もずく 魚",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.instagram.com/__gajyumaru__/",
+   "linkType": "instagram",
    "src": [
     "ouen"
    ],
@@ -2117,8 +2117,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://www.instagram.com/banya_amami/",
+   "linkType": "instagram",
    "src": [
     "ouen"
    ],
@@ -2684,7 +2684,8 @@ window.EAT_DATA = {
    "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.instagram.com/setouchiuminoeki/"
   },
   {
    "id": "setouchi-2",
@@ -3066,7 +3067,8 @@ window.EAT_DATA = {
    "asOf": null,
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "sns": "https://www.instagram.com/_izakayatasuke_/"
   },
   {
    "id": "setouchi-15",
@@ -3099,7 +3101,8 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.148392,
    "lng": 129.310776,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "sns": "https://www.instagram.com/rikki.amami/"
   },
   {
    "id": "setouchi-16",
@@ -3938,8 +3941,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "島料理 油そうめん 海鮮",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013822/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/shimasakaba_kuroshio/",
+   "linkType": "instagram",
    "src": [
     "ninsho"
    ],
@@ -4620,8 +4623,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46002381/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/amami_sumiya/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -6779,8 +6782,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46004484/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/yorokobian_amami/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -8728,8 +8731,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46016759/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/syucinikurin/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -10558,8 +10561,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012033/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/yuuraku.en/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -12321,8 +12324,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "Pousser(プッセ)",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46013214/",
-   "linkType": "tabelog",
+   "url": "https://pousser.mystrikingly.com/",
+   "linkType": "official",
    "src": [
     "tabelog"
    ],
@@ -14104,8 +14107,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "Art Jazz Cafe BSB",
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46015554/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/art.cafe.bsb/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],
@@ -14998,8 +15001,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://tabelog.com/kagoshima/A4605/A460502/46019011/",
-   "linkType": "tabelog",
+   "url": "https://www.instagram.com/canaucafe/",
+   "linkType": "instagram",
    "src": [
     "tabelog"
    ],

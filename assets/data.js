@@ -4496,8 +4496,8 @@ window.STAY_DATA = {
    "area": "naze",
    "num": 68,
    "name": "奄美の宿 AZUMAX",
-   "url": "https://www.jalan.net/yad361912/",
-   "linkType": "jalan",
+   "url": "https://amami-no-yado-azumax.jp/",
+   "linkType": "official",
    "island": null,
    "addr": "名瀬金久町16-1",
    "fullAddr": "鹿児島県奄美市名瀬金久町16-1",
@@ -4512,6 +4512,10 @@ window.STAY_DATA = {
    "kw": "民宿",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://amami-no-yado-azumax.jp/"
+    },
     {
      "name": "じゃらんnet",
      "url": "https://www.jalan.net/yad361912/"
@@ -5128,8 +5132,9 @@ window.STAY_DATA = {
    "area": "kasari",
    "num": 65,
    "name": "A-MAMI 315",
-   "url": "https://www.jalan.net/yad303048/",
-   "linkType": "jalan",
+   "url": "https://amami315.com/",
+   "linkType": "official",
+   "sns": "https://www.instagram.com/a_mami.315/",
    "island": null,
    "addr": "外金久念崎210",
    "fullAddr": "鹿児島県奄美市笠利町外金久念崎210",
@@ -5144,6 +5149,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://amami315.com/"
+    },
     {
      "name": "じゃらんnet",
      "url": "https://www.jalan.net/yad303048/"
@@ -5502,8 +5511,8 @@ window.STAY_DATA = {
    "area": "kasari",
    "num": 78,
    "name": "Through Time Amami",
-   "url": "https://travel.rakuten.co.jp/HOTEL/201460/201460.html",
-   "linkType": "rakuten",
+   "url": "https://www.shimatabi-amami.com/",
+   "linkType": "official",
    "island": null,
    "addr": "用1739-1",
    "fullAddr": "鹿児島県奄美市笠利町用1739-1",
@@ -5518,6 +5527,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://www.shimatabi-amami.com/"
+    },
     {
      "name": "楽天トラベル",
      "url": "https://travel.rakuten.co.jp/HOTEL/201460/201460.html"
@@ -5562,8 +5575,8 @@ window.STAY_DATA = {
    "area": "kasari",
    "num": 80,
    "name": "AZHotel奄美",
-   "url": "https://travel.rakuten.co.jp/HOTEL/171606/171606.html",
-   "linkType": "rakuten",
+   "url": "https://rentalvilla.jp/amami-manya/",
+   "linkType": "official",
    "island": null,
    "addr": "万屋中間313-1",
    "fullAddr": "鹿児島県奄美市笠利町万屋中間313-1",
@@ -5578,6 +5591,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘 AZホテル Inn 奄美万屋 よろずや",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://rentalvilla.jp/amami-manya/"
+    },
     {
      "name": "楽天トラベル",
      "url": "https://travel.rakuten.co.jp/HOTEL/171606/171606.html"
@@ -5938,8 +5955,9 @@ window.STAY_DATA = {
    "area": "kasari",
    "num": 92,
    "name": "villiv AMAMI",
-   "url": "https://travel.rakuten.co.jp/HOTEL/199422/199422.html",
-   "linkType": "rakuten",
+   "url": "https://villiv-amami.com/",
+   "linkType": "official",
+   "sns": "https://www.instagram.com/villiv_amami/",
    "island": null,
    "addr": "用安1178",
    "fullAddr": "鹿児島県奄美市笠利町用安1178",
@@ -5954,6 +5972,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://villiv-amami.com/"
+    },
     {
      "name": "楽天トラベル",
      "url": "https://travel.rakuten.co.jp/HOTEL/199422/199422.html"
@@ -6331,8 +6353,9 @@ window.STAY_DATA = {
    "area": "tatsugo",
    "num": 34,
    "name": "LUXE TECH VILLA ASHITOKU",
-   "url": "https://www.jalan.net/yad303800/",
-   "linkType": "jalan",
+   "url": "https://luxetech-villa.jp/",
+   "linkType": "official",
+   "sns": "https://www.instagram.com/luxetech_villa_ashitoku/",
    "island": null,
    "addr": "芦徳81-1",
    "fullAddr": "鹿児島県大島郡龍郷町芦徳81-1",
@@ -6347,6 +6370,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://luxetech-villa.jp/"
+    },
     {
      "name": "じゃらんnet",
      "url": "https://www.jalan.net/yad303800/"
@@ -6511,8 +6538,8 @@ window.STAY_DATA = {
    "area": "tatsugo",
    "num": 40,
    "name": "COCOYADO",
-   "url": "https://travel.rakuten.co.jp/HOTEL/192409/192409.html",
-   "linkType": "rakuten",
+   "url": "https://cocoyado-amami.com/",
+   "linkType": "official",
    "island": null,
    "addr": "赤尾木193-7",
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木193-7",
@@ -6527,6 +6554,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://cocoyado-amami.com/"
+    },
     {
      "name": "楽天トラベル",
      "url": "https://travel.rakuten.co.jp/HOTEL/192409/192409.html"
@@ -6623,8 +6654,9 @@ window.STAY_DATA = {
    "area": "tatsugo",
    "num": 44,
    "name": "villa tumugu",
-   "url": "https://travel.rakuten.co.jp/HOTEL/184881/184881.html",
-   "linkType": "rakuten",
+   "url": "https://www.tumugu-amami.com/",
+   "linkType": "official",
+   "sns": "https://www.instagram.com/villa_tumugu/",
    "island": null,
    "addr": "赤尾木1219-5",
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1219-5",
@@ -6639,6 +6671,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘 omoya",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://www.tumugu-amami.com/"
+    },
     {
      "name": "楽天トラベル",
      "url": "https://travel.rakuten.co.jp/HOTEL/184881/184881.html"
@@ -7136,8 +7172,9 @@ window.STAY_DATA = {
    "area": "yamato",
    "num": 12,
    "name": "奄美フォレストポリス",
-   "url": "https://travel.rakuten.co.jp/HOTEL/191143/191143.html",
-   "linkType": "rakuten",
+   "url": "http://www.amamiforest.com/",
+   "linkType": "official",
+   "sns": "https://www.facebook.com/amamiforest/",
    "island": null,
    "addr": "名音1476",
    "fullAddr": "鹿児島県大島郡大和村名音1476",
@@ -7152,6 +7189,10 @@ window.STAY_DATA = {
    "kw": null,
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "http://www.amamiforest.com/"
+    },
     {
      "name": "楽天トラベル",
      "url": "https://travel.rakuten.co.jp/HOTEL/191143/191143.html"
@@ -7413,8 +7454,8 @@ window.STAY_DATA = {
    "area": "setouchi",
    "num": 59,
    "name": "西古見の宿 達磨",
-   "url": "https://travel.rakuten.co.jp/HOTEL/197592/197592.html",
-   "linkType": "rakuten",
+   "url": "https://amami-nishikomi-daruma.com/",
+   "linkType": "official",
    "island": null,
    "addr": "西古見40-1",
    "fullAddr": "鹿児島県大島郡瀬戸内町西古見40-1",
@@ -7429,6 +7470,10 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": null,
    "src": [
+    {
+     "name": "宿の公式サイト",
+     "url": "https://amami-nishikomi-daruma.com/"
+    },
     {
      "name": "楽天トラベル",
      "url": "https://travel.rakuten.co.jp/HOTEL/197592/197592.html"

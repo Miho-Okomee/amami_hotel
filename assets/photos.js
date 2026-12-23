@@ -1538,5 +1538,68 @@ window.STAY_PHOTOS = {
   "page": "https://www.shinminka-villa.com/uttabaru",
   "credit": "SHINMINKA Villa 公式サイト",
   "via": "公式サイト"
+ },
+ "naze-81": {
+  "src": "assets/photos/naze-81.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_ccf20c1e17eb4ee6925c3f4f0627b8c0~mv2.jpg",
+  "page": "https://www.kariyushiamami.net/asani",
+  "credit": "ウィークリーマンションかりゆし 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-65": {
+  "src": "assets/photos/kasari-65.jpg",
+  "orig": "https://amami315.com/img/stay/ph_room01.jpg",
+  "page": "https://amami315.com/stay/",
+  "credit": "A-MAMI 315 公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-78": {
+  "src": "assets/photos/kasari-78.jpg",
+  "orig": "https://static.wixstatic.com/media/b14abb_17ee468a90744f24bec489e61cfe00ba~mv2.jpg",
+  "page": "https://www.shimatabi-amami.com/",
+  "credit": "島旅（Through Time Amami の運営会社）公式サイト",
+  "via": "公式サイト"
+ },
+ "kasari-80": {
+  "src": "assets/photos/kasari-80.jpg",
+  "orig": "https://rentalvilla.jp/wp-content/uploads/2023/08/amami-17-1024x768.jpg",
+  "page": "https://rentalvilla.jp/amami-manya/",
+  "credit": "Rental Villa 公式サイト（奄美 万屋のページ）",
+  "via": "公式サイト"
+ },
+ "kasari-92": {
+  "src": "assets/photos/kasari-92.jpg",
+  "orig": "https://villiv-amami.com/wp-content/uploads/2025/05/p05-1.jpg",
+  "page": "https://villiv-amami.com/",
+  "credit": "villiv AMAMI 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-34": {
+  "src": "assets/photos/tatsugo-34.jpg",
+  "orig": "https://luxetech-villa.jp/files/img/ashitoku/top/room_01.webp",
+  "page": "https://luxetech-villa.jp/",
+  "credit": "LUXE TECH VILLA ASHITOKU 公式サイト",
+  "via": "公式サイト"
+ },
+ "tatsugo-40": {
+  "src": "assets/photos/tatsugo-40.jpg",
+  "orig": "https://cocoyado-amami.com/wp-content/uploads/00006_cocoyado-photo.jpg",
+  "page": "https://cocoyado-amami.com/our-rooms/",
+  "credit": "COCOYADO 公式サイト",
+  "via": "公式サイト"
+ },
+ "setouchi-59": {
+  "src": "assets/photos/setouchi-59.jpg",
+  "orig": "https://amami-nishikomi-daruma.com/wp-content/themes/%E9%81%94%E7%A3%A82/img/IMG_8918-scaled.jpeg",
+  "page": "https://amami-nishikomi-daruma.com/",
+  "credit": "西古見の宿 達磨 公式サイト",
+  "via": "公式サイト"
+ },
+ "yamato-12": {
+  "src": "assets/photos/yamato-12.jpg",
+  "orig": "http://www.amamiforest.com/img/camp02.jpg",
+  "page": "http://www.amamiforest.com/guide.html",
+  "credit": "奄美フォレストポリス 公式サイト",
+  "via": "公式サイト"
  }
 };
