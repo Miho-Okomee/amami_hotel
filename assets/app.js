@@ -679,7 +679,8 @@
     show('list');
     lastListHash = listHash(cat, area);
     var c = CATS[cat];
-    document.title = area !== 'all' ? T('{a}の{noun}｜{site}', { a: areaName(cat, area), noun: c.noun, site: SITE }) : T('{noun}｜{site}', { noun: c.noun, site: SITE });
+    var title = area !== 'all' ? T('{a}の{noun}｜{site}', { a: areaName(cat, area), noun: c.noun, site: SITE }) : T('{noun}｜{site}', { noun: c.noun, site: SITE });
+    document.title = title.charAt(0).toUpperCase() + title.slice(1); // 英語などで「places to stay」→「Places to stay」
     renderList();
     if (from === 'detail' && !changed) {
       window.scrollTo(0, listScrollY);
