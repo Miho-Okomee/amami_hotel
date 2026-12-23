@@ -1513,6 +1513,7 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .rc-price { margin-top: 4px; font-size: 12.5px; color: #5f5b52; }
 .rc-price b { margin-right: 2px; font-size: 20px; font-weight: 800; color: var(--c-red-d); letter-spacing: -.01em; }
 .rc-price.is-none { font-size: 12.5px; }
+.rc-asof { display: inline-block; margin-left: 6px; font-size: 11px; color: #7a756b; white-space: nowrap; }
 .rc-acts { grid-area: acts; position: relative; z-index: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
 .rc-btn {
   display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 46px; padding: 0 8px; border: 1.5px solid var(--c-sea); border-radius: 10px;

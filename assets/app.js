@@ -112,7 +112,7 @@
       cat: 'stay', id: f.id, name: f.name, area: f.area, lat: f.lat, lng: f.lng, ord: i,
       block: f.geoLevel === 'block', addrQ: f.name + ' ' + f.fullAddr, tel: f.tel,
       place: f.island || SHORT[f.area], ph: SHORT[f.area].replace('ほか', ''),
-      sub: amenLine(f), priceValue: f.priceValue, price: f.priceValue != null ? f.price : null,
+      sub: amenLine(f), priceValue: f.priceValue, price: f.priceValue != null ? f.price : null, priceAsOf: f.priceValue != null ? (f.priceAsOf || null) : null,
       tg: { parking: m.parking === true, wifi: m.net === 'wifi' || m.net === 'net', breakfast: m.breakfast === true },
       photo: p ? { src: p.src, credit: (p.via || '公式サイト') + 'より' } : null,
       href: '#/stay/' + f.id, mapSub: f.island || whereText(f),
@@ -476,7 +476,7 @@
       '<p class="d-kind">' + icon('bed') + '宿<span class="d-sep" aria-hidden="true">｜</span><a href="#/area/' + esc(f.area) + '">' + esc(place(f)) + '</a></p>' +
       '<h1 class="detail-name">' + esc(f.name) + '</h1>' +
       (priceKnown
-        ? '<p class="d-price"><b>' + esc(f.price) + '</b><small>／1泊・1名（税込の目安）</small></p>'
+        ? '<p class="d-price"><b>' + esc(f.price) + '</b><small>／1泊・1名（税込の目安' + (f.priceAsOf ? '・' + esc(f.priceAsOf) + '調べ' : '') + '）</small></p>'
         : '<p class="d-price is-none">料金は宿に電話でご確認ください</p>') +
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + '電話する<span class="d-telno">' + esc(f.tel) + '</span></a>' : '') +
@@ -496,7 +496,7 @@
       infoRow('所在地', '<div class="addr-route"><span>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
       infoRow('電話番号', f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(f.tel) + '</a>' : '掲載なし') +
       infoRow('最低料金', priceKnown
-        ? esc(f.price) + '<small>1泊1名あたり・税込の目安</small>' + (f.priceNote ? '<small>料金の出どころ：' + esc(f.priceNote) + '</small>' : '')
+        ? esc(f.price) + '<small>1泊1名あたり・税込の目安</small>' + (f.priceAsOf ? '<small>' + esc(f.priceAsOf) + 'に調べた料金です</small>' : '') + (f.priceNote ? '<small>料金の出どころ：' + (safeUrl(f.priceSrc) ? '<a href="' + esc(safeUrl(f.priceSrc)) + '" target="_blank" rel="noopener">' + esc(f.priceNote) + '</a>' : esc(f.priceNote)) + '</small>' : '')
         : esc(f.price || '掲載なし') + '<small>宿に電話でご確認ください</small>') +
       amenRow(f) +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : '掲載なし') +
@@ -836,7 +836,7 @@
       return {
         name: it.name, href: it.href, lat: it.lat, lng: it.lng,
         place: it.place, sub: [it.mapSub, d ? '現在地から' + d : ''].filter(Boolean).join('・') || null,
-        price: it.price || null, priceNote: it.price ? '／1泊・1名' : null,
+        price: it.price || null, priceNote: it.price ? '／1泊・1名' + (it.priceAsOf ? '・' + it.priceAsOf + '調べ' : '') : null,
         photo: it.photo ? it.photo.src : null, tel: it.tel
       };
     });

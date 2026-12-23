@@ -70,7 +70,7 @@
         sub +
         (opt && opt.extra ? opt.extra : '') +
         (it.cat === 'stay'
-          ? (it.price ? '<p class="rc-price"><b>' + esc(it.price) + '</b><small>／1泊・1名</small></p>' : '<p class="rc-price is-none">料金は宿に電話で確認</p>')
+          ? (it.price ? '<p class="rc-price"><b>' + esc(it.price) + '</b><small>／1泊・1名</small>' + (it.priceAsOf ? '<span class="rc-asof">' + esc(it.priceAsOf) + '調べ</span>' : '') + '</p>' : '<p class="rc-price is-none">料金は宿に電話で確認</p>')
           : '') +
       '</div>' +
       '<div class="rc-acts">' +
