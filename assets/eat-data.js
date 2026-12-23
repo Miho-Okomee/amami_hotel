@@ -5513,8 +5513,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "http://www5.synapse.ne.jp/momonohana",
-   "linkType": "official",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46012011/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
@@ -15277,8 +15277,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": "https://www.rib-amami.net/",
-   "linkType": "official",
+   "url": "https://tabelog.com/kagoshima/A4605/A460502/46014101/",
+   "linkType": "tabelog",
    "src": [
     "tabelog"
    ],
