@@ -14411,6 +14411,7 @@ window.EAT_DATA = {
    "kw": null,
    "url": "https://www.facebook.com/100070087077023/",
    "linkType": "facebook",
+   "sns": "https://www.instagram.com/teppan_saika_amami/",
    "src": [
     "tabelog"
    ],
