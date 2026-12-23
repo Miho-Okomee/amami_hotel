@@ -6026,7 +6026,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 142,
    "name": "奄美伍郷商店",
-   "genre": "izakaya",
+   "genre": "fast",
    "island": null,
    "addr": "名瀬港町3-10 小原ビル 1F",
    "fullAddr": "鹿児島県奄美市名瀬港町3-10 小原ビル 1F",
@@ -6038,7 +6038,7 @@ window.EAT_DATA = {
     "lunch": "11:30〜17:00"
    },
    "price": null,
-   "kw": null,
+   "kw": "たこ焼き",
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46014734/",
    "linkType": "tabelog",
    "src": [
@@ -6177,7 +6177,7 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 149,
    "name": "めしや 満盛",
-   "genre": "izakaya",
+   "genre": "shokudo",
    "island": null,
    "addr": "名瀬浦上町39-10",
    "fullAddr": "鹿児島県奄美市名瀬浦上町39-10",
@@ -13448,7 +13448,7 @@ window.EAT_DATA = {
    "area": "tatsugo",
    "num": 23,
    "name": "万寿果",
-   "genre": "izakaya",
+   "genre": "restaurant",
    "island": null,
    "addr": "龍郷町浦514-1",
    "fullAddr": "鹿児島県大島郡龍郷町浦514-1",
@@ -13460,7 +13460,7 @@ window.EAT_DATA = {
     "lunch": "11:30〜16:00"
    },
    "price": null,
-   "kw": null,
+   "kw": "タイ料理",
    "url": "https://www.instagram.com/manjuca.kaosoi/",
    "linkType": "instagram",
    "src": [
