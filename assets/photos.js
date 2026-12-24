@@ -39,12 +39,6 @@ window.STAY_PHOTOS = {
   "page": "https://www.bigmarine.co.jp/",
   "credit": "ホテルビッグマリン奄美 公式サイト"
  },
- "naze-19": {
-  "src": "assets/photos/naze-19.jpg",
-  "orig": "https://static.wixstatic.com/media/935076_dc70346cea6c4bffa3a7c25649cfa678~mv2_d_4608_3456_s_4_2.jpg/v1/fill/w_960,h_720,al_c,q_85/935076_dc70346cea6c4bffa3a7c25649cfa678~mv2_d_4608_3456_s_4_2.jpg",
-  "page": "https://best-yamada7.wixsite.com/mysite",
-  "credit": "素泊まり長浜 公式サイト"
- },
  "naze-20": {
   "src": "assets/photos/naze-20.jpg",
   "orig": "https://amami-lucky-life.com/wp-content/uploads/2019/02/002-1.jpg",
@@ -1012,20 +1006,6 @@ window.STAY_PHOTOS = {
   "orig": "https://dotwhy.my.canva.site/yanowakicho/_assets/media/b242d9e361bb279d14917d21d7a827c3.jpg",
   "page": "https://dotwhy.my.canva.site/yanowakicho",
   "credit": "ゲストハウス矢之脇町 公式サイト",
-  "via": "公式サイト"
- },
- "naze-24": {
-  "src": "assets/photos/naze-24.jpg",
-  "orig": "http://img01.amamin.jp/usr/b/r/m/brm/%E3%81%AA%E3%81%94%E3%81%BF202%E3%81%9D%E3%81%AE2_1.jpg",
-  "page": "https://brm.amamin.jp/e442011.html",
-  "credit": "ペンション＆ヒーリングサロン なごみ 公式ブログ",
-  "via": "公式サイト"
- },
- "naze-43": {
-  "src": "assets/photos/naze-43.jpg",
-  "orig": "https://stat.ameba.jp/user_images/20191213/11/ystk4162000/b5/c0/j/o2816211214672653234.jpg",
-  "page": "https://ameblo.jp/ystk4162000/entry-12557332270.html",
-  "credit": "民宿やまだ荘 公式ブログ",
   "via": "公式サイト"
  },
  "naze-72": {
