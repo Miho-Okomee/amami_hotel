@@ -441,7 +441,7 @@
 
   /* ---------- 宿の詳細 ---------- */
   function infoRow(label, html) { return '<div class="info-row"><dt>' + label + '</dt><dd>' + html + '</dd></div>'; }
-  var AMEN_SRC = { official: T('宿の公式サイト'), rakuten: T('楽天トラベル'), jalan: T('じゃらんnet'), pub: T('観光協会・町村のページ'), agoda: 'Agoda', trip: 'Trip.com', stayjapan: 'STAY JAPAN', asat: T('ASATレンタカーの宿泊パックのページ'), head: T('出どころ：'), asOf: T('（2026年12月に確認）') };
+  var AMEN_SRC = { official: T('宿の公式サイト'), rakuten: T('楽天トラベル'), jalan: T('じゃらんnet'), pub: T('観光協会・町村のページ'), agoda: 'Agoda', trip: 'Trip.com', stayjapan: 'STAY JAPAN', asat: T('ASATレンタカーの宿泊パックのページ'), airbnb: 'Airbnb', head: T('出どころ：'), asOf: T('（2026年12月に確認）') };
   var AMEN_TEXT = { parkingMixed: T('駐車場：サイトによって書きが違うため、宿へご確認ください'), unknown: T('宿にご確認ください') };
   function amenRow(f) {
     var m = amenOf(f), parts = [];

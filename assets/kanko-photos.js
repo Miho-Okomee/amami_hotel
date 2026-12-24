@@ -425,7 +425,8 @@ window.KANKO_PHOTOS = {
   "credit": "環境省「国立公園に、行ってみよう！」奄美群島国立公園",
   "via": "環境省",
   "license": "公共データ利用規約 第1.0版",
-  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+  "note": "写真の大きさを変えて掲載しています（加工：奄美大島ガイド 運営）"
  },
  "kinsakubaru": {
   "src": "assets/photos/kanko-kinsakubaru.jpg",
@@ -434,7 +435,8 @@ window.KANKO_PHOTOS = {
   "credit": "環境省「国立公園に、行ってみよう！」奄美群島国立公園",
   "via": "環境省",
   "license": "公共データ利用規約 第1.0版",
-  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+  "note": "写真の大きさを変えて掲載しています（加工：奄美大島ガイド 運営）"
  },
  "k-sumiyou-1": {
   "src": "assets/photos/kanko-k-sumiyou-1.jpg",
@@ -443,7 +445,8 @@ window.KANKO_PHOTOS = {
   "credit": "環境省「国立公園に、行ってみよう！」奄美群島国立公園",
   "via": "環境省",
   "license": "公共データ利用規約 第1.0版",
-  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+  "note": "写真の大きさを変えて掲載しています（加工：奄美大島ガイド 運営）"
  },
  "k-yamato-1": {
   "src": "assets/photos/kanko-k-yamato-1.jpg",
@@ -452,7 +455,8 @@ window.KANKO_PHOTOS = {
   "credit": "環境省「国立公園に、行ってみよう！」奄美群島国立公園",
   "via": "環境省",
   "license": "公共データ利用規約 第1.0版",
-  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+  "note": "写真の大きさを変えて掲載しています（加工：奄美大島ガイド 運営）"
  },
  "k-naze-1": {
   "src": "assets/photos/kanko-k-naze-1.jpg",
@@ -509,7 +513,8 @@ window.KANKO_PHOTOS = {
   "credit": "海上保安庁ホームページ（奄美海上保安部）",
   "via": "海上保安庁",
   "license": "公共データ利用規約 第1.0版",
-  "licenseUrl": "https://www.kaiho.mlit.go.jp/questions/post-1.html"
+  "licenseUrl": "https://www.kaiho.mlit.go.jp/questions/post-1.html",
+  "note": "写真の大きさを変えて掲載しています（加工：奄美大島ガイド 運営）"
  },
  "k-rito-10": {
   "src": "assets/photos/kanko-k-rito-10.jpg",
@@ -580,5 +585,21 @@ window.KANKO_PHOTOS = {
   "page": "https://yorojima.jp/tourism_spot/",
   "credit": "与路島観光商工協会",
   "via": "与路島観光商工協会"
+ },
+ "k-yamato-3": {
+  "src": "assets/photos/kanko-k-yamato-3.jpg",
+  "page": "https://kyushu.env.go.jp/blog/2020/07/post-655.html",
+  "credit": "環境省 九州環境局ホームページ",
+  "via": "環境省",
+  "license": "公共データ利用規約 第1.0版",
+  "licenseUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+  "note": "写真の大きさを変えて掲載しています（加工：奄美大島ガイド 運営）"
+ },
+ "amamie": {
+  "src": "assets/photos/kanko-amamie.jpg",
+  "orig": "https://kyorasa.net/wp-content/uploads/2025/12/3N9A2809-scaled.jpg",
+  "page": "https://kyorasa.net/experience/",
+  "credit": "kyorasa 公式サイト",
+  "via": "kyorasa 公式サイト"
  }
 };

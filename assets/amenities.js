@@ -5,7 +5,7 @@
  * parking: true/false/"mixed"（サイトによって書きが違う。宿へ確認を促す）, parkingNote: 台数など, net: "wifi"（Wi-Fiあり）/"net"（インターネット環境あり）/false,
  * breakfast: true（朝食を出している・朝食付きプランあり）/false（出していない）
  * src: 根拠にしたページの種類（official＝宿の公式サイト、rakuten＝楽天トラベル、jalan＝じゃらんnet、pub＝観光協会・町村のページ、
- *      agoda＝Agoda、trip＝Trip.com、stayjapan＝STAY JAPAN、asat＝ASATレンタカーの宿泊パックのページ）
+ *      agoda＝Agoda、trip＝Trip.com、stayjapan＝STAY JAPAN、asat＝ASATレンタカーの宿泊パックのページ、airbnb＝Airbnb の宿の掲載ページ）
  */
 window.STAY_AMENITIES = {
   "naze-1": {"parking": true, "parkingNote": "88台・無料（先着順・予約不可）", "net": "wifi", "breakfast": true, "src": ["official"]},
@@ -313,5 +313,9 @@ window.STAY_AMENITIES = {
   "setouchi-68": {"parking": true, "net": "wifi", "src": ["official"]},
   "setouchi-69": {"parking": true, "breakfast": true, "src": ["pub"]},
   "rito-38": {"parking": true, "parkingNote": "宿の裏手に駐車可（進入口が狭い）", "net": "wifi", "breakfast": false, "src": ["official"]},
-  "rito-39": {"parking": true, "src": ["pub"]}
+  "rito-39": {"parking": true, "src": ["pub"]},
+  "naze-49": {"parking": true, "parkingNote": "1台・無料・予約不要", "net": "wifi", "src": ["rakuten"]},
+  "tatsugo-25": {"parking": true, "parkingNote": "敷地内・無料", "net": "wifi", "src": ["airbnb"]},
+  "yamato-3": {"parking": true, "parkingNote": "普通車2台", "net": "net", "breakfast": true, "src": ["pub"]},
+  "uken-3": {"parking": true, "parkingNote": "無料", "net": "wifi", "breakfast": true, "src": ["official"]}
 };

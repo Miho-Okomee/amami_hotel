@@ -776,6 +776,8 @@ I18N.add({
 "軽自動車なら7台ほど": "About 7 spaces for kei cars",
 "開運の郷 やけうちの宿 公式サイト": "Kaiun no Sato Yakeuchi no Yado official website",
 "鹿児島県": "Kagoshima Prefecture",
+"1台・無料・予約不要": "1 space, free, no reservation needed",
+"普通車2台": "2 spaces for standard cars",
 "奄美": "Amami",
 "2026年12月": "Dec 2026",
 "リス": "Squirrel",
