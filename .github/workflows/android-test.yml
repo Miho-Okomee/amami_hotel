@@ -1,0 +1,63 @@
+# アプリ（Android）の試しの版を GitHub の上で組み立てる
+# - app/ かこのファイルを直して main に入れたとき、または Actions の画面の［Run workflow］で動く
+# - できたアプリ（APK）は、実行結果の画面のいちばん下「Artifacts」からダウンロードできる
+# - この版に出るのは Google のテスト用の広告だけ（本物の広告ではなく、お金も発生しない）
+name: Android test app
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - '.github/workflows/android-test.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-test
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Android の部品（SDK 37）
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;37.0.0" > /dev/null
+
+      - name: アプリの道具を入れる
+        working-directory: app
+        run: npm ci --no-audit --no-fund
+
+      - name: サイトのページをアプリの中身にまとめる
+        working-directory: app
+        run: |
+          # 広告のオン・オフの設定ファイルは、公開中のサイトの app/remote-config.json
+          export REMOTE_CONFIG_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/app/remote-config.json"
+          bash build-www.sh
+          npx cap sync android
+
+      - name: 組み立て
+        working-directory: app/android
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleDebug
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: amami-guide-test-apk
+          path: app/android/app/build/outputs/apk/debug/*.apk
+          retention-days: 14

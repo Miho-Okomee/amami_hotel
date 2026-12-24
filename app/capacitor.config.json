@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.amamiguide.test",
+  "appName": "奄美大島ガイド（試作）",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

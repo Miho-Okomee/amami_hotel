@@ -201,6 +201,8 @@ amami_hotel/
 │   ├── ikimono-photos.js … 生き物の写真（写真のアドレス・撮影者・ライセンス）
 │   ├── LICENSE-lucide.txt … アイコン（Lucide）のライセンス文
 │   └── photos/         … 公式サイトがhttpのみのため保存した写真と、観光スポットの写真（kanko-*.jpg）
+├── app/                … アプリ版（Android。のちに iOS も）。サイトのページをそのままアプリに入れる。説明は app/README.md
+├── .github/workflows/android-test.yml … 試しの Android アプリを GitHub の上で組み立てる
 └── README.md
 ```
 
@@ -214,7 +216,7 @@ amami_hotel/
 6. ~~生き物図鑑と生き物クイズを追加する~~
 7. ~~観光マップ（スタンプラリー）を追加する~~
 8. 写真・施設情報の充実
-9. アプリ化（Android版は AdMob の広告を入れる予定）
+9. アプリ化（Android版は AdMob の広告を入れる予定）：2026年12月に作り始めた。サイト・Android・iOS・広告は、すべてこのリポジトリで扱う（アプリ1つ＝リポジトリ1つ）。広告の帯は画面のいちばん上、広告のオン・オフは `app/remote-config.json` で切り替える
 
 ## メモ
 

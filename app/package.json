@@ -1,0 +1,19 @@
+{
+  "name": "amami-guide-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "奄美大島ガイドのアプリ版（サイトのページをそのままアプリに入れる。Android・のちにiOS）",
+  "scripts": {
+    "build:www": "bash build-www.sh",
+    "sync": "bash build-www.sh && npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^9.1.2",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "leaflet": "1.9.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1"
+  }
+}

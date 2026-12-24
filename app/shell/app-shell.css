@@ -1,0 +1,29 @@
+/* アプリのときだけ読む（サイトには入れない）
+   広告の帯は画面のいちばん上（2026-12-24 に決めた）。
+   帯の高さ（--ad-h）と、帯の下のすき間（--ad-gap）の分だけ、上に固定している部品と全画面の画面をずらす */
+:root { --ad-h: 0px; --ad-gap: 0px; --ad-top: calc(var(--ad-h) + var(--ad-gap)); }
+body.in-app.has-ad { padding-top: var(--ad-top); }
+/* スクロールしても上に残る帯 */
+body.in-app.has-ad .site-header,
+body.in-app.has-ad .s-bar { top: var(--ad-top); }
+body.in-app.has-ad .filters,
+body.in-app.has-ad .cond-bar { top: calc(var(--header-h) + var(--ad-top)); }
+/* 広告と画面のあいだのすき間（押し間違いを防ぐ） */
+body.in-app.has-ad::before {
+  content: ""; position: fixed; left: 0; right: 0; top: var(--ad-h); height: var(--ad-gap); z-index: 1001;
+  background: #eef2f1; border-bottom: 1px solid #dfe5e3;
+}
+/* 開く画面（地図・エリア・並び替え・スタンプ）：広告の下の残りの場所に出す */
+body.in-app.has-ad dialog:modal { top: var(--ad-top); }
+body.in-app.has-ad .lm-dialog { height: min(860px, calc(100dvh - var(--ad-top) - 32px)); }
+body.in-app.has-ad .area-dialog,
+body.in-app.has-ad .stamp-dialog { max-height: calc(100dvh - var(--ad-top) - 24px); }
+body.in-app.has-ad .sheet { max-height: min(86dvh, calc(100dvh - var(--ad-top) - 12px)); }
+@media (max-width: 640px) {
+  body.in-app.has-ad .lm-dialog { height: calc(100dvh - var(--ad-top)); }
+  body.in-app.has-ad .area-dialog { height: calc(100dvh - var(--ad-top)); max-height: calc(100dvh - var(--ad-top)); }
+}
+/* 🌐 のメニューに足す「広告の設定」（同意の選び直し。同意が要る国の人にだけ出る） */
+.ah-lang-menu .ad-priv-li { margin-top: 4px; padding-top: 4px; border-top: 1px solid #e3ddd0; }
+#ad-privacy.ah-lang-opt { white-space: nowrap; letter-spacing: 0; font-size: 14px; }
+.ad-priv-foot { display: block; margin: 24px auto 120px; min-height: 44px; padding: 0 18px; border: 1px solid #9fb7bf; border-radius: 999px; background: #fff; color: #1a5a7a; font: inherit; font-size: 14px; }
