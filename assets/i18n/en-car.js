@@ -144,6 +144,7 @@ I18N.add({
 "古仁屋でバイク・自転車を貸し出し。営業時間はお店へ": "Motorbike and bicycle rental in Koniya. Ask the shop about opening hours",
 "番地は未確認": "Street number not confirmed",
 "奄美せとうち観光協会（加計呂麻島への行き方）": "Amami Setouchi Tourism Association (how to get to Kakeroma Island)",
+"奄美せとうち観光協会サイト": "Amami Setouchi Tourism Association website",
 "ASATレンタカー（合同会社サウスランド奄美）公式サイト": "ASAT Rent-A-Car (Southland Amami LLC) official website",
 "あすびや 公式サイト": "Asubiya official website",
 "あまみ南国レンタカー（株式会社大豊グループHD） 公式サイト": "Amami Nangoku Rent-A-Car (Taiho Group HD Co., Ltd.) official website",
@@ -159,6 +160,7 @@ I18N.add({
 "奄美ラッキーレンタカー（株式会社ビッグビジネス）公式サイト": "Amami Lucky Rent-A-Car (Big Business Co., Ltd.) official website",
 "島レンタカー 公式サイト": "Shima Rent-A-Car official website",
 "鹿児島県": "Kagoshima Prefecture",
+"古仁屋でバイク・自転車を貸し出し": "Motorbike and bicycle rental in Koniya",
 "奄美": "Amami",
 "2026年12月": "Dec 2026",
 "奄美大島・加計呂麻島": "Amami Oshima and Kakeroma Island"

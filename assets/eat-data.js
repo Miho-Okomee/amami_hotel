@@ -822,7 +822,7 @@ window.EAT_DATA = {
    "addr": "名瀬柳町11-26",
    "fullAddr": "鹿児島県奄美市名瀬柳町11-26",
    "addrNote": null,
-   "tel": "090-5292-6123",
+   "tel": "0997-57-1980",
    "hours": "18:30〜22:00（前日までの予約制）",
    "holiday": "不定休",
    "meal": {
@@ -834,8 +834,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "島料理",
-   "url": null,
-   "linkType": null,
+   "url": "https://www.instagram.com/natsukashaya/",
+   "linkType": "instagram",
    "src": [
     "ouen"
    ],
@@ -901,8 +901,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": "カレー",
-   "url": null,
-   "linkType": null,
+   "url": "https://r.gnavi.co.jp/asrwjaxv0000/",
+   "linkType": "gnavi",
    "src": [
     "ouen"
    ],
@@ -934,8 +934,8 @@ window.EAT_DATA = {
    },
    "price": null,
    "kw": null,
-   "url": null,
-   "linkType": null,
+   "url": "https://r.gnavi.co.jp/jj186n8a0000/",
+   "linkType": "gnavi",
    "src": [
     "wagyu"
    ],
@@ -2260,32 +2260,6 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.422201,
    "lng": 129.618805,
-   "geoLevel": "village"
-  },
-  {
-   "id": "tatsugo-10",
-   "area": "tatsugo",
-   "num": 10,
-   "name": "marshmallow caffe'（マシュマロカフェ）",
-   "genre": "cafe",
-   "island": null,
-   "addr": "戸口343-15",
-   "fullAddr": "鹿児島県大島郡龍郷町戸口343-15",
-   "addrNote": null,
-   "tel": "070-4037-9647",
-   "hours": null,
-   "holiday": null,
-   "price": null,
-   "kw": null,
-   "url": null,
-   "linkType": null,
-   "src": [
-    "ouen"
-   ],
-   "srcPage": null,
-   "asOf": null,
-   "lat": 28.367895,
-   "lng": 129.582016,
    "geoLevel": "village"
   },
   {
@@ -4564,7 +4538,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町15-16",
    "addrNote": null,
    "tel": "0997-53-2828",
-   "hours": null,
+   "hours": "18:00〜24:00",
    "holiday": "不定休",
    "price": null,
    "kw": null,
@@ -4577,7 +4551,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.380095,
    "lng": 129.491287,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=11320029810810117561"
+   }
   },
   {
    "id": "naze-80",
@@ -4856,8 +4837,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町3-10",
    "addrNote": null,
    "tel": "0997-69-3618",
-   "hours": null,
-   "holiday": null,
+   "hours": "月〜土 17:00〜24:00",
+   "holiday": "日曜日",
    "price": null,
    "kw": "ヤーマンサカバ",
    "url": "https://www.instagram.com/yahman_yd/",
@@ -4869,7 +4850,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.380617,
    "lng": 129.492264,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "17:00〜24:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=10917378802511302671"
+   }
   },
   {
    "id": "naze-92",
@@ -4941,8 +4929,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬浦上町56-3",
    "addrNote": null,
    "tel": "0997-54-3148",
-   "hours": null,
-   "holiday": "火曜日",
+   "hours": "17:00〜21:00",
+   "holiday": "火曜日（Googleマップでは火曜も営業）",
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46004717/",
@@ -4954,7 +4942,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.393429,
    "lng": 129.533829,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "dinner": "17:00〜21:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=9718685136599368099"
+   }
   },
   {
    "id": "naze-97",
@@ -4966,8 +4961,8 @@ window.EAT_DATA = {
    "addr": "名瀬金久町14-14 1F",
    "fullAddr": "鹿児島県奄美市名瀬金久町14-14 1F",
    "addrNote": null,
-   "tel": null,
-   "hours": null,
+   "tel": "090-6419-6847",
+   "hours": "12:00〜24:00（ランチ 12:00〜16:00）",
    "holiday": null,
    "price": null,
    "kw": "島酒場もず",
@@ -4980,7 +4975,15 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.380548,
    "lng": 129.490997,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "lunch": "12:00〜16:00",
+    "dinner": "16:00〜24:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=12880625238766590598"
+   }
   },
   {
    "id": "naze-99",
@@ -5058,7 +5061,7 @@ window.EAT_DATA = {
    "addr": "名瀬柳町8-1",
    "fullAddr": "鹿児島県奄美市名瀬柳町8-1",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-52-9333",
    "hours": null,
    "holiday": null,
    "price": null,
@@ -5403,14 +5406,14 @@ window.EAT_DATA = {
    "area": "naze",
    "num": 117,
    "name": "ゆらい処すず",
-   "genre": "izakaya",
+   "genre": "fast",
    "island": null,
    "addr": "名瀬長浜町12-18",
    "fullAddr": "鹿児島県奄美市名瀬長浜町12-18",
    "addrNote": null,
    "tel": "080-6349-5906",
-   "hours": null,
-   "holiday": null,
+   "hours": "月〜木 10:30〜14:00",
+   "holiday": "金・土・日曜日",
    "price": null,
    "kw": "すず お弁当",
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46016461/",
@@ -5422,7 +5425,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.393394,
    "lng": 129.493958,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "lunch": "10:30〜14:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=12659217579141021758"
+   }
   },
   {
    "id": "naze-118",
@@ -5435,7 +5445,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬小浜町4-26",
    "addrNote": null,
    "tel": "0997-53-9608",
-   "hours": null,
+   "hours": "18:00〜23:00（古い情報かもしれません）",
    "holiday": "不定休",
    "price": null,
    "kw": null,
@@ -5448,7 +5458,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.380928,
    "lng": 129.498779,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=4584668815652936465"
+   }
   },
   {
    "id": "naze-119",
@@ -5461,7 +5478,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町6-10",
    "addrNote": null,
    "tel": "0997-54-1997",
-   "hours": null,
+   "hours": "18:00〜23:00",
    "holiday": "不定休",
    "price": null,
    "kw": null,
@@ -5474,7 +5491,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.3822,
    "lng": 129.492645,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=10443813264719845733"
+   }
   },
   {
    "id": "naze-120",
@@ -5718,8 +5742,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬長浜町20-9",
    "addrNote": null,
    "tel": "0997-52-5921",
-   "hours": null,
-   "holiday": null,
+   "hours": "月・木〜日 17:30〜22:30",
+   "holiday": "火・水曜日",
    "price": null,
    "kw": "暖暖",
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46004644/",
@@ -5731,7 +5755,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.395638,
    "lng": 129.494904,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "17:30〜22:30"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=10647746719681446814"
+   }
   },
   {
    "id": "naze-130",
@@ -6026,8 +6057,8 @@ window.EAT_DATA = {
    "addr": "名瀬柳町12-2 福島ビル",
    "fullAddr": "鹿児島県奄美市名瀬柳町12-2 福島ビル",
    "addrNote": null,
-   "tel": null,
-   "hours": null,
+   "tel": "0997-54-3203",
+   "hours": "18:00〜23:00",
    "holiday": null,
    "price": null,
    "kw": "小料理 よねこ",
@@ -6040,7 +6071,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.379948,
    "lng": 129.489807,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "18:00〜23:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=6618023650636184876"
+   }
   },
   {
    "id": "naze-142",
@@ -6184,8 +6222,8 @@ window.EAT_DATA = {
    "addr": "名瀬石橋町10-30",
    "fullAddr": "鹿児島県奄美市名瀬石橋町10-30",
    "addrNote": null,
-   "tel": null,
-   "hours": null,
+   "tel": "0997-53-0064",
+   "hours": "17:30〜23:00（古い情報かもしれません）",
    "holiday": null,
    "price": null,
    "kw": null,
@@ -6198,7 +6236,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.374771,
    "lng": 129.497955,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "17:30〜23:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=18419433268614332349"
+   }
   },
   {
    "id": "naze-149",
@@ -6343,8 +6388,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町9-14",
    "addrNote": null,
    "tel": "050-8889-1345",
-   "hours": null,
-   "holiday": null,
+   "hours": "火・水・金・土・日 11:30〜14:00／18:00〜22:00",
+   "holiday": "月・木曜日",
    "price": null,
    "kw": null,
    "url": "https://www.instagram.com/kitchen_lupin/",
@@ -6356,7 +6401,15 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.378128,
    "lng": 129.494751,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "lunch": "11:30〜14:00",
+    "dinner": "18:00〜22:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=9309881643363439810"
+   }
   },
   {
    "id": "naze-155",
@@ -8034,8 +8087,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町7-5",
    "addrNote": null,
    "tel": "0997-69-3505",
-   "hours": null,
-   "holiday": null,
+   "hours": "月〜土 0:00〜5:00（深夜）",
+   "holiday": "日曜日",
    "price": null,
    "kw": "ふくちゃん",
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46016115/",
@@ -8047,7 +8100,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.381947,
    "lng": 129.49205,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "0:00〜5:00（深夜）"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=6808608226918735746"
+   }
   },
   {
    "id": "naze-197",
@@ -8951,8 +9011,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町11-12 シティハウスビル102号",
    "addrNote": null,
    "tel": "0997-52-2905",
-   "hours": null,
-   "holiday": null,
+   "hours": "火〜日 17:30〜21:00",
+   "holiday": "月曜日",
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46009093/",
@@ -8964,7 +9024,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.380882,
    "lng": 129.493469,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "17:30〜21:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=240884621492144617"
+   }
   },
   {
    "id": "naze-224",
@@ -9731,7 +9798,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町1-11 グリーンストア末広店 1F",
    "addrNote": null,
    "tel": "0997-57-1011",
-   "hours": null,
+   "hours": "9:00〜19:30（木曜は16:30まで）",
    "holiday": null,
    "price": null,
    "kw": null,
@@ -9744,7 +9811,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.378939,
    "lng": 129.494629,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "lunch": "9:00〜19:30"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=11239865891182167278"
+   }
   },
   {
    "id": "naze-251",
@@ -10984,8 +11058,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町9-8",
    "addrNote": null,
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "水・木 21:00〜翌2:00／金・土・日 21:00〜翌3:00",
+   "holiday": "月・火曜日",
    "price": null,
    "kw": null,
    "url": "https://www.instagram.com/daruma3.raumen/",
@@ -10997,7 +11071,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.381546,
    "lng": 129.492996,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "21:00〜翌2:00／21:00〜翌3:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=13023173512409892416"
+   }
   },
   {
    "id": "naze-283",
@@ -11562,7 +11643,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町大字用安891-1",
    "addrNote": null,
    "tel": "090-3706-1616",
-   "hours": null,
+   "hours": "7:00〜15:30",
    "holiday": null,
    "price": null,
    "kw": null,
@@ -11575,7 +11656,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.405819,
    "lng": 129.649109,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "7:00〜15:30"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=16088451709445392854"
+   }
   },
   {
    "id": "naze-301",
@@ -11620,9 +11708,9 @@ window.EAT_DATA = {
    "addr": "笠利町須野83-1",
    "fullAddr": "鹿児島県奄美市笠利町須野83-1",
    "addrNote": null,
-   "tel": "0997-63-8538",
-   "hours": null,
-   "holiday": null,
+   "tel": "080-2716-4309",
+   "hours": "水・木・金 8:30〜16:00／土・日 8:00〜16:00",
+   "holiday": "月・火曜日",
    "price": null,
    "kw": "８カフェ",
    "url": "https://www.instagram.com/iris.and.8/",
@@ -11634,7 +11722,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.468012,
    "lng": 129.703079,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "8:30〜16:00／8:00〜16:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=15529319363564451397"
+   }
   },
   {
    "id": "naze-302",
@@ -11902,8 +11997,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬伊津部町19-27",
    "addrNote": null,
    "tel": "0997-54-1549",
-   "hours": null,
-   "holiday": null,
+   "hours": "火〜土 7:00〜14:15／日 7:00〜12:00",
+   "holiday": "月曜日",
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46004496/",
@@ -11915,7 +12010,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.377958,
    "lng": 129.497299,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "lunch": "7:00〜14:15／7:00〜12:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=13032289819003357693"
+   }
   },
   {
    "id": "naze-313",
@@ -12161,7 +12263,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町2-10",
    "addrNote": null,
    "tel": "0997-58-8345",
-   "hours": null,
+   "hours": "11:00〜17:00（L.O. 16:00）",
    "holiday": "日曜、祝日",
    "price": null,
    "kw": null,
@@ -12174,7 +12276,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.379322,
    "lng": 129.494934,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "lunch": "11:00〜17:00"
+   },
+   "hoursSrc": {
+    "name": "奄美なぜまち商店街 店舗ページ",
+    "url": "https://www.amami-nazemachi.com/shops/48/"
+   }
   },
   {
    "id": "naze-322",
@@ -12978,7 +13087,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町1-6",
    "addrNote": null,
    "tel": "0997-53-2929",
-   "hours": null,
+   "hours": "18:00〜24:00",
    "holiday": null,
    "price": null,
    "kw": "小料理ふく福",
@@ -12991,7 +13100,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.38125,
    "lng": 129.493912,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "dinner": "18:00〜24:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=13148103183134314514"
+   }
   },
   {
    "id": "naze-351",
@@ -13070,8 +13186,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町1-8 ビックビル 2F",
    "addrNote": null,
    "tel": "0997-52-3666",
-   "hours": null,
-   "holiday": null,
+   "hours": "11:00〜15:00／18:00〜22:00",
+   "holiday": "日曜日",
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46004626/",
@@ -13083,7 +13199,15 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.378939,
    "lng": 129.494629,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "lunch": "11:00〜15:00",
+    "dinner": "18:00〜22:00"
+   },
+   "hoursSrc": {
+    "name": "奄美なぜまち商店街 店舗ページ",
+    "url": "https://www.amami-nazemachi.com/shops/5606/"
+   }
   },
   {
    "id": "naze-354",
@@ -13129,9 +13253,9 @@ window.EAT_DATA = {
    "addr": "名瀬末広町13-8 永田橋市場",
    "fullAddr": "鹿児島県奄美市名瀬末広町13-8 永田橋市場",
    "addrNote": null,
-   "tel": null,
-   "hours": null,
-   "holiday": null,
+   "tel": "090-9795-5823",
+   "hours": "水・金・土 9:00〜18:00／木 9:00〜17:00（古い情報かもしれません）",
+   "holiday": "日・月・火曜日",
    "price": null,
    "kw": null,
    "url": "https://www.facebook.com/teisyokuya.teru/",
@@ -13143,7 +13267,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.377386,
    "lng": 129.496338,
-   "geoLevel": "block"
+   "geoLevel": "block",
+   "meal": {
+    "lunch": "9:00〜18:00／9:00〜17:00"
+   },
+   "hoursSrc": {
+    "name": "お店のFacebook",
+    "url": "https://www.facebook.com/teisyokuya.teru/"
+   }
   },
   {
    "id": "kasari-58",
@@ -13789,8 +13920,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町瀬留1477",
    "addrNote": null,
    "tel": "0997-69-4897",
-   "hours": null,
-   "holiday": null,
+   "hours": "平日 10:30〜15:00／土・日・祝 10:30〜16:00（古い情報かもしれません）",
+   "holiday": "不定休",
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46012277/",
@@ -13799,10 +13930,17 @@ window.EAT_DATA = {
     "tabelog"
    ],
    "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46012277/",
-   "asOf": "2026年12月",
+   "asOf": "2021年12月",
    "lat": 28.421967,
    "lng": 129.59111,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "10:30〜15:00／10:30〜16:00"
+   },
+   "hoursSrc": {
+    "name": "龍郷町 紹介ページ",
+    "url": "https://www.town.tatsugo.lg.jp/kikakukanko/shisetsu/taberu/11.html"
+   }
   },
   {
    "id": "tatsugo-33",
@@ -14044,7 +14182,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳377",
    "addrNote": null,
    "tel": null,
-   "hours": null,
+   "hours": "13:00〜17:00",
    "holiday": null,
    "price": null,
    "kw": "テイクアウト 持ち帰り Pranco",
@@ -14057,7 +14195,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.422201,
    "lng": 129.618805,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "13:00〜17:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=11462472624222511680"
+   }
   },
   {
    "id": "tatsugo-43",
@@ -14804,9 +14949,9 @@ window.EAT_DATA = {
    "addr": "瀬戸内町古仁屋船津22-6 1F",
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津22-6 1F",
    "addrNote": null,
-   "tel": "0997-76-3530",
-   "hours": null,
-   "holiday": null,
+   "tel": "0997-76-3555",
+   "hours": "火〜日 7:30〜16:00",
+   "holiday": "月曜日",
    "price": null,
    "kw": "Little BAY coffee&icecream古仁屋店",
    "url": "https://www.instagram.com/littlebaycoffeeicecream/",
@@ -14818,7 +14963,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "7:30〜16:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=1252537379997972103"
+   }
   },
   {
    "id": "setouchi-20",
@@ -15196,8 +15348,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊3-2",
    "addrNote": null,
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "火〜日 8:30〜14:00",
+   "holiday": "月曜日",
    "price": null,
    "kw": null,
    "url": "https://www.instagram.com/amami.kotobuki/",
@@ -15209,7 +15361,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "8:30〜14:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=8934157890483463002"
+   }
   },
   {
    "id": "setouchi-33",
@@ -15252,7 +15411,7 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江13-12",
    "addrNote": null,
    "tel": "0997-72-3872",
-   "hours": null,
+   "hours": "月・金・土・日 17:30〜23:30／水・木 17:30〜23:00",
    "holiday": "火曜日",
    "price": null,
    "kw": null,
@@ -15265,7 +15424,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "dinner": "17:30〜23:30／17:30〜23:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=12856655018595454372"
+   }
   },
   {
    "id": "setouchi-35",
@@ -15338,8 +15504,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江2-4",
    "addrNote": null,
    "tel": null,
-   "hours": null,
-   "holiday": null,
+   "hours": "月〜土 11:00〜18:00",
+   "holiday": "日曜日",
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46016019/",
@@ -15351,7 +15517,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "11:00〜18:00"
+   },
+   "hoursSrc": {
+    "name": "Googleマップのお店の情報",
+    "url": "https://www.google.com/maps?cid=4343473239914604026"
+   }
   },
   {
    "id": "setouchi-38",

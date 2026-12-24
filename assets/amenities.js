@@ -325,7 +325,6 @@ window.STAY_AMENITIES = {
   "naze-35": {"parking": true, "parkingNote": "敷地内・1泊500円", "net": "wifi", "src": ["expedia"]},
   "naze-37": {"parking": true, "net": "wifi", "src": ["gmap"]},
   "naze-52": {"parking": true, "parkingNote": "無料・台数に限りあり", "net": "wifi", "src": ["official", "booking"]},
-  "naze-73": {"parking": true, "parkingNote": "無料", "net": "wifi", "src": ["gmap"]},
   "kasari-23": {"parking": true, "parkingNote": "専用・無料", "net": "wifi", "src": ["official"]},
   "setouchi-19": {"breakfast": true, "src": ["official"]},
   "rito-4": {"parking": true, "src": ["fb"]}

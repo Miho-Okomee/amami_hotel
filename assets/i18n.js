@@ -26,9 +26,15 @@
   var DICT = {};
 
   // 文を今の言葉にする。v があれば {名前} を値で置きかえる（値はそのまま入る：HTMLに入れる値は呼ぶ側で esc しておく）
+  // 時刻だけの書き（「17:00〜21:00」「11:00〜15:00／18:00〜22:00」）は、辞書に無くても記号だけ置きかえる
+  function timeOnly(s) {
+    s = String(s);
+    if (!/^[\d:\s〜～~／\/、,]+$/.test(s) || !/\d:\d/.test(s)) return s;
+    return s.replace(/\s*[〜～~]\s*/g, '–').replace(/\s*[／\/]\s*/g, ' / ').replace(/\s*、\s*/g, ', ');
+  }
   function T(s, v) {
     if (s == null) return '';
-    var r = lang !== 'ja' && own.call(DICT, s) ? DICT[s] : s;
+    var r = lang === 'ja' ? s : own.call(DICT, s) ? DICT[s] : timeOnly(s);
     if (v) r = String(r).replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; });
     return r;
   }
