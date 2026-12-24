@@ -602,6 +602,8 @@ I18N.add({
 "♡を押した宿・お店・観光スポット・酒蔵が、ここに集まります。": "Stays, places to eat, sights and distilleries you marked with ♡ appear here.",
 "お気に入りは、このスマホやパソコンのブラウザの中に保存されます。ほかの端末とは共有されず、ブラウザの履歴やサイトのデータを消すと消えます。": "Favorites are saved in this phone's or computer's browser. They are not shared with other devices and are lost if you clear history or site data.",
 "種類で絞り込む": "Filter by type",
+"このサイトについて・お問い合わせ": "About this site & contact",
+"プライバシーポリシー": "Privacy policy",
 "このページは、いまは日本語だけです。": "This page is only in Japanese for now.",
 "kind|宿": "Lodging",
 "sns-eat|お店": "the restaurant",

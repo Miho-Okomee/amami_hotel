@@ -9,7 +9,7 @@ SITE=${SITE:-$HERE/..}
 OUT=$HERE/www
 LEAF=${LEAF:-$HERE/node_modules/leaflet/dist}
 rm -rf "$OUT"; mkdir -p "$OUT/assets/vendor/leaflet"
-cp "$SITE"/{index,eat,kanko,sake,car,shop,fav,ikimono,quiz}.html "$OUT/"
+cp "$SITE"/{index,eat,kanko,sake,car,shop,fav,ikimono,quiz,about}.html "$OUT/"
 cp -r "$SITE/assets/." "$OUT/assets/"
 cp "$LEAF/leaflet.js" "$LEAF/leaflet.css" "$OUT/assets/vendor/leaflet/"
 cp -r "$LEAF/images" "$OUT/assets/vendor/leaflet/"

@@ -1809,3 +1809,26 @@ body.app { --mincho: var(--sans); --en: var(--sans); }
 /* 観光スポットの［問い合わせ］ボタン：2行目に、つながる先（役場・観光協会など）を小さく */
 .rc-telt { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
 .rc-telt small { font-size: 10.5px; font-weight: 600; white-space: nowrap; }
+
+/* ---------- いちばん下のリンク（このサイトについて・お問い合わせ・プライバシーポリシー。全ページ） ---------- */
+.site-foot {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; margin-top: 8px; padding: 12px 16px 16px;
+  border-top: 1px solid #e3ddd0; font-size: 13px;
+}
+.site-foot a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; color: var(--c-deep); text-underline-offset: 3px; }
+.site-foot a:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 2px; border-radius: 4px; }
+/* さがす画面は［地図］ボタンが下に浮くので、その分あける */
+body:has(#map-btn) .site-foot { padding-bottom: 84px; }
+
+/* ---------- このサイトについて（about.html） ---------- */
+.about { max-width: 760px; margin: 16px auto 8px; padding: 24px 22px 28px; background: #fff; border-radius: 14px; }
+.about .sec-title { margin-top: 0; }
+.about .lead { margin: 10px 0 0; font-size: 15px; line-height: 1.8; }
+.ab-sec { margin-top: 30px; scroll-margin-top: 16px; }
+.ab-sec p { margin: 0 0 10px; font-size: 15px; line-height: 1.8; }
+.ab-h3 { margin: 20px 0 6px; font-size: 15.5px; font-weight: 800; color: var(--c-deep); line-height: 1.5; }
+.ab-list { margin: 0 0 10px; padding-inline-start: 1.3em; font-size: 15px; line-height: 1.8; }
+.ab-list li + li { margin-top: 4px; }
+.ab-sec a { color: var(--c-sea-d, var(--c-deep)); text-underline-offset: 3px; }
+.ab-date { margin-top: 16px !important; color: var(--muted); font-size: 13px !important; }
+@media (max-width: 640px) { .about { margin: 0 0 8px; border-radius: 0; padding: 20px 18px 24px; } }
