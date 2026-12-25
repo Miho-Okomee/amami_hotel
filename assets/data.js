@@ -4852,22 +4852,24 @@ window.STAY_DATA = {
    "addr": "名瀬矢之脇町11-12",
    "fullAddr": "鹿児島県奄美市名瀬矢之脇町11-12",
    "addrNote": null,
-   "price": null,
-   "priceValue": null,
+   "price": "¥9,778〜",
+   "priceValue": 9778,
    "tel": null,
    "lat": 28.383608,
    "lng": 129.491959,
    "geoLevel": "block",
    "kana": "ゲストハウスヤノワキチョウ",
    "kw": "ゲストハウス 素泊まり",
-   "priceNote": null,
+   "priceNote": "宿の公式サイト（2名で泊まるときの1名分。1室2名 19,556円を2で割った額。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
      "url": "https://amamicity-shukuhakuwari.jp/stay/"
     }
    ],
-   "asOf": "2026年12月"
+   "asOf": "2026年12月",
+   "priceSrc": "https://dotwhy.my.canva.site/yanowakicho",
+   "priceAsOf": "2026年12月"
   },
   {
    "id": "naze-63",
@@ -6945,22 +6947,24 @@ window.STAY_DATA = {
    "addr": "用154-1",
    "fullAddr": "鹿児島県奄美市笠利町用154-1",
    "addrNote": null,
-   "price": null,
-   "priceValue": null,
+   "price": "¥32,750〜",
+   "priceValue": 32750,
    "tel": null,
    "lat": 28.515137,
    "lng": 129.688141,
    "geoLevel": "village",
    "kana": "プライベートヴィラ スイム",
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": null,
+   "priceNote": "宿の予約ページ（1棟貸し（15名まで）65,500円を2名で使う場合の1名分。日にち・税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
      "url": "https://amamicity-shukuhakuwari.jp/stay/"
     }
    ],
-   "asOf": "2026年12月"
+   "asOf": "2026年12月",
+   "priceSrc": "https://www.chillnn.com/ja/187dcf5ad993d/room/187ea9697362a",
+   "priceAsOf": "2026年12月"
   },
   {
    "id": "tatsugo-34",
@@ -7837,15 +7841,15 @@ window.STAY_DATA = {
    "addr": "名音1476",
    "fullAddr": "鹿児島県大島郡大和村名音1476",
    "addrNote": null,
-   "price": null,
-   "priceValue": null,
+   "price": "¥3,500〜",
+   "priceValue": 3500,
    "tel": "0997-58-3166",
    "lat": 28.314432,
    "lng": 129.329803,
    "geoLevel": "village",
    "kana": null,
    "kw": null,
-   "priceNote": null,
+   "priceNote": "宿の公式サイト（バンガロー小（3名まで）に大人2名で泊まるときの1名分。1棟5,000円と大人1名1,000円×2名の合計を2で割った額。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "宿の公式サイト",
@@ -7864,7 +7868,9 @@ window.STAY_DATA = {
      "url": "https://www.kagoshima-kankou.com/guide/10257"
     }
    ],
-   "asOf": "2026年12月"
+   "asOf": "2026年12月",
+   "priceSrc": "http://www.amamiforest.com/system.html",
+   "priceAsOf": "2026年12月"
   },
   {
    "id": "yamato-13",
@@ -8500,22 +8506,24 @@ window.STAY_DATA = {
    "addr": "西阿室22",
    "fullAddr": "鹿児島県大島郡瀬戸内町西阿室22",
    "addrNote": null,
-   "price": null,
-   "priceValue": null,
+   "price": "¥12,500〜",
+   "priceValue": 12500,
    "tel": "080-1149-0404",
    "lat": 28.117949,
    "lng": 129.226395,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": null,
+   "priceNote": "奄美せとうち観光協会の紹介ページ（1棟貸し（6〜8名）25,000円〜を2名で使う場合の1名分。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美せとうち観光協会",
      "url": "https://www.setouchi-welcome.com/spotinfo/%E4%B8%80%E6%A3%9F%E8%B2%B8%E3%81%97%E5%AE%BF%E3%80%80villa%E3%81%A8%E3%81%86%E3%81%A8%E3%81%8C%E3%81%AA%E3%81%97"
     }
    ],
-   "asOf": "2026年12月"
+   "asOf": "2026年12月",
+   "priceSrc": "https://www.setouchi-welcome.com/spotinfo/%E4%B8%80%E6%A3%9F%E8%B2%B8%E3%81%97%E5%AE%BF%E3%80%80villa%E3%81%A8%E3%81%86%E3%81%A8%E3%81%8C%E3%81%AA%E3%81%97",
+   "priceAsOf": "2026年12月"
   },
   {
    "id": "rito-39",
