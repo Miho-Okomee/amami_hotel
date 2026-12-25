@@ -107,14 +107,16 @@
   var SORT_IC = { price: 'yen', area: 'pin', distance: 'nav', airport: 'plane' };
   var AIRPORT_PT = { lat: AIRPORT[0], lng: AIRPORT[1] };
 
-  // 宿の種類（宿の公式サイト・予約サイト・町のページで1軒ずつ調べたもの。分からない宿は null）
+  // 宿の種類（宿の公式サイト・予約サイト・町のページで1軒ずつ調べたもの。決められなかった宿は other）
   var STAY_TYPES = [
     { key: 'hotel', label: T('ホテル'), kw: 'ホテル hotel' },
     { key: 'ryokan', label: T('旅館'), kw: '旅館 ryokan' },
     { key: 'minshuku', label: T('民宿'), kw: '民宿 minshuku' },
     { key: 'pension', label: T('ペンション'), kw: 'ペンション pension' },
     { key: 'guesthouse', label: T('ゲストハウス'), kw: 'ゲストハウス ドミトリー 相部屋 guesthouse hostel' },
-    { key: 'house', label: T('一棟貸し'), kw: '一棟貸し 一棟 貸切 貸別荘 コテージ ヴィラ 古民家 villa cottage' },
+    // 建物まるごと貸す宿は、大人2名・1泊の合計で2つに分ける（2万円以上＝ヴィラ・貸別荘／2万円未満＝貸家・古民家。料金のない宿は名前と公式サイトで決めた）
+    { key: 'villa', label: T('ヴィラ・貸別荘'), kw: '一棟貸し 一棟 貸切 貸別荘 ヴィラ villa', note: T('建物をまるごと貸す宿で、大人2名・1泊の合計が2万円以上の宿') },
+    { key: 'house', label: T('貸家・古民家'), kw: '一棟貸し 一棟 貸切 貸家 古民家 民家 コテージ cottage', note: T('建物をまるごと貸す宿で、大人2名・1泊の合計が2万円未満の宿') },
     { key: 'condo', label: T('コンドミニアム・アパート'), kw: 'コンドミニアム アパート ウィークリー マンスリー 長期滞在 condominium apartment' },
     { key: 'sharehouse', label: T('シェアハウス'), kw: 'シェアハウス share house' },
     { key: 'camp', label: T('キャンプ・グランピング'), kw: 'キャンプ グランピング バンガロー camp glamping' },
@@ -542,7 +544,7 @@
     $('info-grid').innerHTML =
       infoRow(T('所在地'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
       infoRow(T('電話番号'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
-      infoRow(T('宿の種類'), stayType(f) ? esc(stayType(f).label) + '<small>' + esc(stayType(f).note || T('宿の公式サイト・予約サイト・町のページで調べた目安')) + '</small>' : T('確認中')) +
+      infoRow(T('宿の種類'), stayType(f) ? esc(stayType(f).label) + '<small>' + esc((f.priceValue == null && (f.type === 'villa' || f.type === 'house')) ? T('建物をまるごと貸す宿。料金が分からないため、宿の名前と公式サイトで分けた') : (stayType(f).note || T('宿の公式サイト・予約サイト・町のページで調べた目安'))) + '</small>' : T('確認中')) +
       infoRow(T('最低料金'), priceKnown
         ? esc(I18N.price(f.price)) + '<small>' + T('大人2名・1泊の合計・税込の目安') + '</small>' + perPerson(f) + (f.priceAsOf ? '<small>' + T('{d}に調べた料金です', { d: esc(I18N.date(f.priceAsOf)) }) + '</small>' : '') + (f.priceNote ? '<small>' + T('料金の出どころ：{s}', { s: safeUrl(f.priceSrc) ? '<a href="' + esc(safeUrl(f.priceSrc)) + '" target="_blank" rel="noopener">' + esc(T(f.priceNote)) + '</a>' : esc(T(f.priceNote)) }) + '</small>' : '')
         : esc(f.price ? I18N.price(f.price) : T('掲載なし')) + '<small>' + T('宿に電話でご確認ください') + '</small>') +
