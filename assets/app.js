@@ -107,15 +107,33 @@
   var SORT_IC = { price: 'yen', area: 'pin', distance: 'nav', airport: 'plane' };
   var AIRPORT_PT = { lat: AIRPORT[0], lng: AIRPORT[1] };
 
+  // 宿の種類（宿の公式サイト・予約サイト・町のページで1軒ずつ調べたもの。分からない宿は null）
+  var STAY_TYPES = [
+    { key: 'hotel', label: T('ホテル'), kw: 'ホテル hotel' },
+    { key: 'ryokan', label: T('旅館'), kw: '旅館 ryokan' },
+    { key: 'minshuku', label: T('民宿'), kw: '民宿 minshuku' },
+    { key: 'pension', label: T('ペンション'), kw: 'ペンション pension' },
+    { key: 'guesthouse', label: T('ゲストハウス'), kw: 'ゲストハウス ドミトリー 相部屋 guesthouse hostel' },
+    { key: 'house', label: T('一棟貸し'), kw: '一棟貸し 一棟 貸切 貸別荘 コテージ ヴィラ 古民家 villa cottage' },
+    { key: 'condo', label: T('コンドミニアム・アパート'), kw: 'コンドミニアム アパート ウィークリー マンスリー 長期滞在 condominium apartment' },
+    { key: 'sharehouse', label: T('シェアハウス'), kw: 'シェアハウス share house' },
+    { key: 'camp', label: T('キャンプ・グランピング'), kw: 'キャンプ グランピング バンガロー camp glamping' }
+  ];
+  var STAY_TYPE = {};
+  STAY_TYPES.forEach(function (t) { STAY_TYPE[t.key] = t; });
+  function stayType(f) { return STAY_TYPE[f.type] || null; }
+
   // 宿
   function amenOf(f) { return AMEN[f.id] || {}; }
+  // カードの設備の行。宿の種類が分かっていれば行の頭に札で出す（行を増やさない）
   function amenLine(f) {
-    var m = amenOf(f), out = [];
+    var m = amenOf(f), out = [], t = stayType(f);
+    if (t) out.push('<span class="rc-tag">' + esc(t.label) + '</span>');
     if (m.parking === true) out.push('<span>' + icon('parking') + T('駐車場') + '</span>');
     if (m.net === 'wifi') out.push('<span>' + icon('wifi') + 'Wi-Fi</span>');
     else if (m.net === 'net') out.push('<span>' + icon('wifi') + T('ネット') + '</span>');
     if (m.breakfast === true) out.push('<span>' + icon('cup') + T('朝食') + '</span>');
-    return out.length ? '<p class="rc-amen" aria-label="' + T('設備') + '">' + out.join('') + '</p>' : '';
+    return out.length ? '<p class="rc-amen">' + out.join('') + '</p>' : '';
   }
   function photoOf(f) { return okPhoto(PHOTOS[f.id]); }
   function stayItem(f, i) {
@@ -124,11 +142,11 @@
       cat: 'stay', id: f.id, name: T(f.name), nameJa: I18N.orig(f.name), area: f.area, lat: f.lat, lng: f.lng, ord: i,
       block: f.geoLevel === 'block', addrQ: f.name + ' ' + f.fullAddr, tel: f.tel,
       place: f.island ? T(f.island) : SHORT[f.area], ph: f.area === 'rito' ? T('加計呂麻') : SHORT[f.area],
-      sub: amenLine(f), priceValue: f.priceValue, price: f.priceValue != null ? I18N.price(f.price) : null, priceAsOf: f.priceValue != null ? (f.priceAsOf || null) : null,
+      kind: f.type || null, sub: amenLine(f), priceValue: f.priceValue, price: f.priceValue != null ? I18N.price(f.price) : null, priceAsOf: f.priceValue != null ? (f.priceAsOf || null) : null,
       tg: { parking: m.parking === true, wifi: m.net === 'wifi' || m.net === 'net', breakfast: m.breakfast === true },
       photo: p ? { src: p.src, credit: T('{v}より', { v: I18N.TC('credit', p.via || '公式サイト') }) } : null,
       href: '#/stay/' + f.id, mapSub: f.island ? T(f.island) : whereText(f),
-      hay: norm([f.name, tx(f.name), f.kana, f.fullAddr, f.addrNote, f.tel, f.island, tx(f.island), T(AREA[f.area].label), TAB[f.area], SHORT[f.area], whereText(f), f.kw, T('宿 宿泊 ホテル')].join(' '))
+      hay: norm([f.name, tx(f.name), f.kana, f.fullAddr, f.addrNote, f.tel, f.island, tx(f.island), T(AREA[f.area].label), TAB[f.area], SHORT[f.area], whereText(f), f.kw, stayType(f) ? stayType(f).label + ' ' + stayType(f).kw : '', T('宿 宿泊')].join(' '))
     };
   }
 
@@ -196,6 +214,7 @@
   function filtered(cat) {
     var list = baseList(cat, queryTerms(), state.area);
     if (cat === 'stay') ['parking', 'wifi'].forEach(function (k) { if (state.tg[k]) list = list.filter(function (it) { return it.tg[k]; }); });
+    if (cat === 'stay' && state.kind !== 'all') list = list.filter(function (it) { return it.kind === state.kind; });
     if (cat === 'eat' && state.genre !== 'all') list = list.filter(function (it) { return it.genre === state.genre; });
     if (cat === 'eat' && state.meal !== 'all') list = list.filter(function (it) { return it.meal && it.meal[state.meal]; });
     if (cat === 'kanko' && state.kind !== 'all') list = list.filter(function (it) { return CARD.kankoKindMatch(it, state.kind); });
@@ -260,6 +279,7 @@
     var html = chip('sort-btn', 'sort', SORT_SHORT[wantSort[cat] === 'distance' ? 'distance' : s], wantSort[cat] === 'distance', T('並び替え：{s}（押すと並び方を選べます）', { s: SORT_SHORT[s] })) +
       chip('area-btn', 'pin', state.area === 'all' ? T('エリア') : btnAreaName(cat, state.area), state.area !== 'all', T('エリア：{a}（押すとエリアを選べます）', { a: state.area === 'all' ? T('すべて') : areaName(cat, state.area) }));
     if (cat === 'stay') {
+      html += chip('kind-btn', 'bed', state.kind === 'all' || !STAY_TYPE[state.kind] ? T('宿の種類') : STAY_TYPE[state.kind].label, state.kind !== 'all', T('宿の種類：{k}（押すと種類を選べます）', { k: state.kind === 'all' || !STAY_TYPE[state.kind] ? T('すべて') : STAY_TYPE[state.kind].label }));
       html += toggle('data-tg', 'parking', 'parking', T('駐車場'), state.tg.parking) + toggle('data-tg', 'wifi', 'wifi', 'Wi-Fi', state.tg.wifi);
     } else if (cat === 'eat') {
       html += chip('genre-btn', 'food', state.genre === 'all' ? T('ジャンル') : (GENRE_SHORT[state.genre] || T('ジャンル')), state.genre !== 'all', T('ジャンル：{g}（押すとジャンルを選べます）', { g: state.genre === 'all' ? T('すべて') : (GENRE_SHORT[state.genre] || '') }));
@@ -306,6 +326,7 @@
     var cat = state.cat, parts = [];
     if (mealMode()) parts.push(MEAL_TEXT[state.meal]);
     if (cat === 'kanko' && state.kind !== 'all') parts.push(CARD.kankoKindLabel(state.kind));
+    if (cat === 'stay' && STAY_TYPE[state.kind]) parts.push(STAY_TYPE[state.kind].label);
     if (cat === 'shop' && state.kind !== 'all' && CARD.SHOP_KIND[state.kind]) parts.push(CARD.SHOP_KIND[state.kind].label);
     if (state.area !== 'all') parts.push(areaName(cat, state.area));
     parts.push(sortName(sortOf(cat)));
@@ -487,7 +508,7 @@
     var routeBtn = CARD.addrBtns(it);
 
     $('detail-head').innerHTML =
-      '<p class="d-kind">' + icon('bed') + I18N.TC('kind', '宿') + '<span class="d-sep" aria-hidden="true">｜</span><a href="#/area/' + esc(f.area) + '">' + esc(place(f)) + '</a></p>' +
+      '<p class="d-kind">' + icon('bed') + (stayType(f) ? esc(stayType(f).label) : I18N.TC('kind', '宿')) + '<span class="d-sep" aria-hidden="true">｜</span><a href="#/area/' + esc(f.area) + '">' + esc(place(f)) + '</a></p>' +
       '<h1 class="detail-name">' + esc(T(f.name)) + '</h1>' +
       // 英語などの画面では、名前の下に日本語の名前も（看板・宿の人に見せられるように）
       (I18N.orig(f.name) ? '<p class="detail-ja" lang="ja">' + esc(I18N.orig(f.name)) + '</p>' : '') +
@@ -511,6 +532,7 @@
     $('info-grid').innerHTML =
       infoRow(T('所在地'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
       infoRow(T('電話番号'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
+      infoRow(T('宿の種類'), stayType(f) ? esc(stayType(f).label) + '<small>' + esc(T('宿の公式サイト・予約サイト・町のページで調べた目安')) + '</small>' : T('確認中')) +
       infoRow(T('最低料金'), priceKnown
         ? esc(I18N.price(f.price)) + '<small>' + T('1泊1名あたり・税込の目安') + '</small>' + (f.priceAsOf ? '<small>' + T('{d}に調べた料金です', { d: esc(I18N.date(f.priceAsOf)) }) + '</small>' : '') + (f.priceNote ? '<small>' + T('料金の出どころ：{s}', { s: safeUrl(f.priceSrc) ? '<a href="' + esc(safeUrl(f.priceSrc)) + '" target="_blank" rel="noopener">' + esc(T(f.priceNote)) + '</a>' : esc(T(f.priceNote)) }) + '</small>' : '')
         : esc(f.price ? I18N.price(f.price) : T('掲載なし')) + '<small>' + T('宿に電話でご確認ください') + '</small>') +
@@ -688,6 +710,8 @@
     return k ? k.ic : kind === 'act' ? 'backpack' : 'flag';
   }
   function renderKindSheet() {
+    if (state.cat === 'stay') return renderStayTypeSheet();
+    $('ks-title').innerHTML = icon('flag') + esc(KK_TEXT.title);
     var all = baseList('kanko', queryTerms(), state.area);
     function n(kind) { return all.filter(function (it) { return CARD.kankoKindMatch(it, kind); }).length; }
     function row(kind, label, ic) { return opt('data-kkind', kind, label, '', n(kind), state.kind === kind, ic); }
@@ -697,6 +721,16 @@
     }
     $('ks-list').innerHTML = [row('all', KK_TEXT.all, '')]
       .concat(grp('spot', 'spot', KK_TEXT.spotAll, KK_TEXT.spot), grp('act', 'act', KK_TEXT.actAll, KK_TEXT.act)).join('');
+  }
+
+  // 宿の種類：今のエリア・キーワードで1軒もない種類は出さない
+  function renderStayTypeSheet() {
+    $('ks-title').innerHTML = icon('bed') + esc(T('宿の種類'));
+    var all = baseList('stay', queryTerms(), state.area);
+    function n(k) { return all.filter(function (it) { return it.kind === k; }).length; }
+    $('ks-list').innerHTML = [opt('data-kkind', 'all', T('すべて'), '', all.length, state.kind === 'all')]
+      .concat(STAY_TYPES.filter(function (t) { return n(t.key) || state.kind === t.key; }).map(function (t) { return opt('data-kkind', t.key, t.label, '', n(t.key), state.kind === t.key); }))
+      .concat(['<li class="sh-note" role="presentation">' + esc(T('種類は宿の公式サイト・予約サイト・町のページで調べた目安です。分からなかった宿は「すべて」にだけ出ます。')) + '</li>']).join('');
   }
 
   /* ---------- router ---------- */
