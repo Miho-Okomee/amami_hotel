@@ -858,7 +858,7 @@ window.STAY_DATA = {
    "addr": "名瀬有良13",
    "fullAddr": "鹿児島県奄美市名瀬有良13",
    "addrNote": null,
-   "type": "minshuku",
+   "type": "lodge",
    "price": "¥8,800〜",
    "priceValue": 8800,
    "tel": "0997-57-1380",
@@ -1133,7 +1133,7 @@ window.STAY_DATA = {
    "addr": "用安1084",
    "fullAddr": "鹿児島県奄美市笠利町用安1084",
    "addrNote": null,
-   "type": "house",
+   "type": "lodge",
    "price": "¥19,800〜",
    "priceValue": 19800,
    "tel": "090-7399-7686",
@@ -1543,7 +1543,7 @@ window.STAY_DATA = {
    "addr": "宇宿2152-1",
    "fullAddr": "鹿児島県奄美市笠利町宇宿2152-1",
    "addrNote": null,
-   "type": "pension",
+   "type": "lodge",
    "price": "¥13,200〜",
    "priceValue": 13200,
    "tel": "0997-63-8588",
@@ -1566,7 +1566,7 @@ window.STAY_DATA = {
    "addr": "須野字アヤマル743-2",
    "fullAddr": "鹿児島県奄美市笠利町須野字アヤマル743-2",
    "addrNote": null,
-   "type": "villa",
+   "type": "lodge",
    "price": "¥33,000〜",
    "priceValue": 33000,
    "tel": "080-1708-4644",
@@ -1865,7 +1865,7 @@ window.STAY_DATA = {
    "addr": "喜瀬3568-2",
    "fullAddr": "鹿児島県奄美市笠利町喜瀬3568-2",
    "addrNote": null,
-   "type": "house",
+   "type": "lodge",
    "tel": "080-8575-2799",
    "lat": 28.439337,
    "lng": 129.656418,
@@ -2134,7 +2134,7 @@ window.STAY_DATA = {
    "addr": "戸口351-20",
    "fullAddr": "鹿児島県大島郡龍郷町戸口351-20",
    "addrNote": null,
-   "type": "villa",
+   "type": "lodge",
    "price": "¥20,900〜",
    "priceValue": 20900,
    "tel": "0997-62-3288",
@@ -2940,7 +2940,7 @@ window.STAY_DATA = {
    "addr": "湯湾2937-86",
    "fullAddr": "鹿児島県大島郡宇検村湯湾2937-86",
    "addrNote": null,
-   "type": "house",
+   "type": "lodge",
    "price": "¥14,040〜",
    "priceValue": 14040,
    "tel": "0997-56-5656",
@@ -2963,7 +2963,7 @@ window.STAY_DATA = {
    "addr": "屋鈍1-1",
    "fullAddr": "鹿児島県大島郡宇検村屋鈍1-1",
    "addrNote": null,
-   "type": "house",
+   "type": "lodge",
    "tel": "090-4243-3298",
    "lat": 28.26041,
    "lng": 129.182877,
@@ -3032,7 +3032,7 @@ window.STAY_DATA = {
    "addr": "屋鈍59",
    "fullAddr": "鹿児島県大島郡宇検村屋鈍59",
    "addrNote": null,
-   "type": "house",
+   "type": "lodge",
    "tel": "090-5723-3212",
    "lat": 28.26041,
    "lng": 129.182877,
@@ -4466,7 +4466,7 @@ window.STAY_DATA = {
    "addr": "西阿室146-2",
    "fullAddr": "鹿児島県大島郡瀬戸内町西阿室146-2",
    "addrNote": null,
-   "type": "house",
+   "type": "lodge",
    "price": "¥16,500〜",
    "priceValue": 16500,
    "tel": "0997-76-3776",
@@ -4571,7 +4571,7 @@ window.STAY_DATA = {
    "addr": "諸数518",
    "fullAddr": "鹿児島県大島郡瀬戸内町諸数518",
    "addrNote": null,
-   "type": "other",
+   "type": "lodge",
    "price": "¥15,400〜",
    "priceValue": 15400,
    "tel": "0997-73-2024",
@@ -5567,7 +5567,7 @@ window.STAY_DATA = {
    "lng": 129.490295,
    "geoLevel": "block",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -5725,7 +5725,7 @@ window.STAY_DATA = {
    "lng": 129.502609,
    "geoLevel": "block",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -5757,7 +5757,7 @@ window.STAY_DATA = {
    "lng": 129.502609,
    "geoLevel": "block",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -5789,7 +5789,7 @@ window.STAY_DATA = {
    "lng": 129.519485,
    "geoLevel": "block",
    "kana": "ラックアマミオオシマ",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の公式サイト（素泊まり。1棟を大人2名で1泊、1名12,000円×2名、税込）",
    "src": [
     {
@@ -5993,7 +5993,7 @@ window.STAY_DATA = {
    "lng": 129.440857,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -6174,7 +6174,7 @@ window.STAY_DATA = {
    "lng": 129.656418,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -6326,7 +6326,7 @@ window.STAY_DATA = {
    "lng": 129.677979,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -6395,7 +6395,7 @@ window.STAY_DATA = {
    "lng": 129.688141,
    "geoLevel": "village",
    "kana": "アマオト",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -6432,7 +6432,7 @@ window.STAY_DATA = {
    "lng": 129.703079,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -6468,7 +6468,7 @@ window.STAY_DATA = {
    "lng": 129.689621,
    "geoLevel": "village",
    "kana": "コミンカウムイ",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -6540,7 +6540,7 @@ window.STAY_DATA = {
    "lng": 129.674576,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベル（素泊まり一棟貸し・2名利用時の1人分）",
    "src": [
     {
@@ -6572,7 +6572,7 @@ window.STAY_DATA = {
    "lng": 129.674576,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベル（素泊まり・2名利用時の1名分）",
    "src": [
     {
@@ -6604,7 +6604,7 @@ window.STAY_DATA = {
    "lng": 129.709244,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベル（一棟貸し（1〜8人）・2名で泊まるときの1名分）",
    "src": [
     {
@@ -6636,7 +6636,7 @@ window.STAY_DATA = {
    "lng": 129.688141,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -6672,7 +6672,7 @@ window.STAY_DATA = {
    "lng": 129.673874,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -6735,7 +6735,7 @@ window.STAY_DATA = {
    "addr": "須野崎原744-2",
    "fullAddr": "鹿児島県奄美市笠利町須野崎原744-2",
    "addrNote": null,
-   "type": "villa",
+   "type": "lodge",
    "price": "¥20,880〜",
    "priceValue": 20880,
    "tel": "090-7349-1600",
@@ -6775,7 +6775,7 @@ window.STAY_DATA = {
    "lng": 129.709244,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の公式サイト（1棟を2名で使う場合。2名 39,800円。税込）",
    "src": [
     {
@@ -6806,7 +6806,7 @@ window.STAY_DATA = {
    "lng": 129.674576,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -6846,7 +6846,7 @@ window.STAY_DATA = {
    "lng": 129.656418,
    "geoLevel": "village",
    "kana": "アマミコミンカイットウガシヤドアマハラシ",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -6886,7 +6886,7 @@ window.STAY_DATA = {
    "lng": 129.656418,
    "geoLevel": "village",
    "kana": "アマミウッタバルノヤド",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -6925,7 +6925,7 @@ window.STAY_DATA = {
    "lng": 129.673874,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -6957,7 +6957,7 @@ window.STAY_DATA = {
    "lng": 129.656418,
    "geoLevel": "village",
    "kana": "キセ",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の公式サイト（1棟貸し。2名 27,500円）",
    "src": [
     {
@@ -7026,7 +7026,7 @@ window.STAY_DATA = {
    "lng": 129.649109,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "src": [
     {
      "name": "楽天トラベル",
@@ -7097,7 +7097,7 @@ window.STAY_DATA = {
    "lng": 129.703079,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの以前の掲載（2名1室の1名分7,400円×2名）",
    "src": [
     {
@@ -7130,7 +7130,7 @@ window.STAY_DATA = {
    "lng": 129.649109,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": null,
    "src": [
     {
@@ -7192,7 +7192,7 @@ window.STAY_DATA = {
    "lng": 129.682129,
    "geoLevel": "village",
    "kana": "シマグラシタイケンハウスインイノリ",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の公式サイト（1棟・大人2名（3泊から）。大人1～2名 16,500円）",
    "src": [
     {
@@ -7282,7 +7282,7 @@ window.STAY_DATA = {
    "lng": 129.673874,
    "geoLevel": "village",
    "kana": "バードログアマミ",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の公式サイト（冬季の1泊料金（2名までの利用例）15,000円。税込かどうかの書き方なし）",
    "src": [
     {
@@ -7334,7 +7334,7 @@ window.STAY_DATA = {
    "addr": "外金久868-7",
    "fullAddr": "鹿児島県奄美市笠利町外金久868-7",
    "addrNote": null,
-   "type": "other",
+   "type": "lodge",
    "price": null,
    "priceValue": null,
    "tel": "070-4393-5783",
@@ -7431,7 +7431,7 @@ window.STAY_DATA = {
    "lng": 129.673874,
    "geoLevel": "village",
    "kana": "レブルーアマミ",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -7495,7 +7495,7 @@ window.STAY_DATA = {
    "lng": 129.709244,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の公式サイト（1名1泊5,000円×2名。2泊から。税込かどうかの書き方なし）",
    "src": [
     {
@@ -7527,7 +7527,7 @@ window.STAY_DATA = {
    "lng": 129.688141,
    "geoLevel": "village",
    "kana": "プライベートヴィラ スイム",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の予約ページ（1棟貸し（15名まで）65,500円を2名で使う場合の1名分。日にち・税込かどうかの書き方なし）",
    "src": [
     {
@@ -7560,7 +7560,7 @@ window.STAY_DATA = {
    "lng": 129.621063,
    "geoLevel": "block",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -7599,7 +7599,7 @@ window.STAY_DATA = {
    "lng": 129.582016,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -7631,7 +7631,7 @@ window.STAY_DATA = {
    "lng": 129.582016,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -7666,7 +7666,7 @@ window.STAY_DATA = {
    "lng": 129.582016,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -7701,7 +7701,7 @@ window.STAY_DATA = {
    "lng": 129.629883,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベル（一棟貸切・2名利用時の1人分）",
    "src": [
     {
@@ -7765,7 +7765,7 @@ window.STAY_DATA = {
    "lng": 129.629883,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベル（一棟貸し素泊まり・1室料金）",
    "src": [
     {
@@ -7864,7 +7864,7 @@ window.STAY_DATA = {
    "lng": 129.573242,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -7933,7 +7933,7 @@ window.STAY_DATA = {
    "lng": 129.629883,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベル（一棟・2名利用時の1人分）",
    "src": [
     {
@@ -7965,7 +7965,7 @@ window.STAY_DATA = {
    "lng": 129.629883,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": null,
    "src": [
     {
@@ -7998,7 +7998,7 @@ window.STAY_DATA = {
    "lng": 129.618805,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -8034,7 +8034,7 @@ window.STAY_DATA = {
    "lng": 129.568085,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -8066,7 +8066,7 @@ window.STAY_DATA = {
    "lng": 129.618805,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -8101,7 +8101,7 @@ window.STAY_DATA = {
    "lng": 129.604355,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -8238,7 +8238,7 @@ window.STAY_DATA = {
    "lng": 129.620163,
    "geoLevel": "block",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": null,
    "src": [
     {
@@ -8267,7 +8267,7 @@ window.STAY_DATA = {
    "lng": 129.629883,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": null,
    "src": [
     {
@@ -8357,7 +8357,7 @@ window.STAY_DATA = {
    "lng": 129.629883,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -8392,7 +8392,7 @@ window.STAY_DATA = {
    "lng": 129.618805,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -8427,7 +8427,7 @@ window.STAY_DATA = {
    "lng": 129.59111,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -8506,7 +8506,7 @@ window.STAY_DATA = {
    "lng": 129.272934,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -8542,7 +8542,7 @@ window.STAY_DATA = {
    "lng": 129.272934,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -8574,7 +8574,7 @@ window.STAY_DATA = {
    "lng": 129.3311,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の公式サイト（1棟を大人2名で1泊。基本料金11,000円と清掃料3,000円の合計。税込かどうかの書き方なし）",
    "src": [
     {
@@ -8605,7 +8605,7 @@ window.STAY_DATA = {
    "lng": 129.338379,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -8706,7 +8706,7 @@ window.STAY_DATA = {
    "lng": 129.327271,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "楽天トラベル（一棟貸し・素泊まり・1泊プランを2名で使う場合の1名分（最低額））",
    "src": [
     {
@@ -8738,7 +8738,7 @@ window.STAY_DATA = {
    "lng": 129.322876,
    "geoLevel": "block",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
@@ -8777,7 +8777,7 @@ window.STAY_DATA = {
    "lng": 129.156937,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の公式サイト（一棟貸し定額（金〜月）。税込かどうかの書き方なし）",
    "src": [
     {
@@ -8955,7 +8955,7 @@ window.STAY_DATA = {
    "lng": 129.318085,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "宿の公式サイト（6名の棟の料金 30,000円を2名で利用）",
    "src": [
     {
@@ -8990,7 +8990,7 @@ window.STAY_DATA = {
    "lng": 129.318085,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -9097,7 +9097,7 @@ window.STAY_DATA = {
    "lng": 129.274536,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "奄美せとうち観光協会の紹介ページ（1棟貸し。2名 20,000円。税込かどうかの書き方なし）",
    "src": [
     {
@@ -9161,7 +9161,7 @@ window.STAY_DATA = {
    "lng": 129.226395,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": "一棟貸し 貸切 貸別荘",
    "priceNote": "奄美せとうち観光協会の紹介ページ（1棟貸し（6〜8名）25,000円〜を2名で使う場合の1名分。税込かどうかの書き方なし）",
    "src": [
     {

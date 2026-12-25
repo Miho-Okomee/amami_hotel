@@ -663,6 +663,8 @@ I18N.add({
 "建物をまるごと貸す宿で、大人2名・1泊の合計が2万円以上の宿": "Whole-building rental costing ¥20,000 or more for 2 adults, 1 night",
 "建物をまるごと貸す宿で、大人2名・1泊の合計が2万円未満の宿": "Whole-building rental costing under ¥20,000 for 2 adults, 1 night",
 "建物をまるごと貸す宿。料金が分からないため、宿の名前と公式サイトで分けた": "Whole-building rental. The price is unknown, so we sorted it by its name and official website",
+"ロッジ・コテージ": "Lodge / cottage",
+"コテージやキャビンなど、小さな建物を1棟ずつ貸す宿": "Each group rents its own small building, such as a cottage or cabin",
 "このページは、いまは日本語だけです。": "This page is only in Japanese for now.",
 "kind|宿": "Lodging",
 "sns-eat|お店": "the restaurant",
