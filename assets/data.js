@@ -104,15 +104,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬矢之脇町30-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥4,950〜",
-   "priceValue": 4950,
+   "price": "¥9,900〜",
+   "priceValue": 9900,
    "tel": "0997-53-5151",
    "lat": 28.383232,
    "lng": 129.494429,
    "geoLevel": "block",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad390202/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4950
   },
   {
    "id": "naze-2",
@@ -126,15 +127,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬大熊字鳩1382-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥7,800〜",
-   "priceValue": 7800,
+   "price": "¥15,600〜",
+   "priceValue": 15600,
    "tel": "0997-54-5111",
    "lat": 28.413351,
    "lng": 129.519318,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad344602/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7800
   },
   {
    "id": "naze-3",
@@ -148,13 +150,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町3-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥5,700〜",
-   "priceValue": 5700,
    "tel": "0997-52-7222",
    "lat": 28.381811,
    "lng": 129.493561,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,700〜",
+    "priceValue": 5700,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-4",
@@ -168,15 +172,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町10-8",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "0997-52-7141",
    "lat": 28.381161,
    "lng": 129.493286,
    "geoLevel": "block",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad349118/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "naze-5",
@@ -190,15 +195,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町9-2",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥3,200〜",
-   "priceValue": 3200,
+   "price": "¥6,400〜",
+   "priceValue": 6400,
    "tel": "0997-52-2000",
    "lat": 28.381546,
    "lng": 129.492996,
    "geoLevel": "block",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad374669/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3200
   },
   {
    "id": "naze-6",
@@ -213,8 +219,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬矢之脇町32-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥4,950〜",
-   "priceValue": 4950,
+   "price": "¥9,900〜",
+   "priceValue": 9900,
    "tel": "0997-52-8080",
    "lat": 28.383995,
    "lng": 129.491669,
@@ -232,7 +238,8 @@ window.STAY_DATA = {
    "asOf": "2026年12月",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad387915/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4950
   },
   {
    "id": "naze-7",
@@ -247,8 +254,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町8-8",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥3,657〜",
-   "priceValue": 3657,
+   "price": "¥7,314〜",
+   "priceValue": 7314,
    "tel": "0997-52-8080",
    "lat": 28.381847,
    "lng": 129.492691,
@@ -266,7 +273,8 @@ window.STAY_DATA = {
    "asOf": "2026年12月",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad320510/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3657
   },
   {
    "id": "naze-8",
@@ -280,13 +288,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町6-8",
    "addrNote": null,
    "type": "ryokan",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
    "tel": "0997-52-0557",
    "lat": 28.3822,
    "lng": 129.492645,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,500〜",
+    "priceValue": 5500,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-9",
@@ -300,15 +310,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町15-18",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "0997-52-0260",
    "lat": 28.381329,
    "lng": 129.492599,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（1泊1名）",
+   "priceNote": "宿の公式サイト（素泊まり1名4,000円×2名。税込）",
    "priceSrc": "https://tatsuya-ryokan.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "naze-12",
@@ -322,15 +333,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬塩浜町4-12",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥3,645〜",
-   "priceValue": 3645,
+   "price": "¥7,290〜",
+   "priceValue": 7290,
    "tel": "0997-54-1111",
    "lat": 28.386435,
    "lng": 129.49382,
    "geoLevel": "block",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad336377/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3645
   },
   {
    "id": "naze-15",
@@ -344,13 +356,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬塩浜町5-24",
    "addrNote": null,
    "type": "condo",
-   "price": "¥7,000〜",
-   "priceValue": 7000,
    "tel": "0997-58-5151",
    "lat": 28.386192,
    "lng": 129.493362,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥7,000〜",
+    "priceValue": 7000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-16",
@@ -364,15 +378,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬長浜町27-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥5,830〜",
-   "priceValue": 5830,
+   "price": "¥11,660〜",
+   "priceValue": 11660,
    "tel": "0997-53-1321",
    "lat": 28.396544,
    "lng": 129.495087,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（素泊まり・大人1名(2名以上は1名ごと同額)）",
-   "priceSrc": "https://www.bigmarine.co.jp/stay/",
-   "priceAsOf": "2026年12月"
+   "priceNote": "宿の公式サイト（和室の素泊まり1名5,830円×2名。税・サービス料込）",
+   "priceSrc": "https://www.bigmarine.co.jp/stay/japanese-style-room/",
+   "priceAsOf": "2026年12月",
+   "pricePP": 5830
   },
   {
    "id": "naze-18",
@@ -386,13 +401,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬長浜町3-29",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
    "tel": "0997-52-0534",
    "lat": 28.391312,
    "lng": 129.492889,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,000〜",
+    "priceValue": 5000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-20",
@@ -406,13 +423,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬長浜町29-38",
    "addrNote": null,
    "type": "condo",
-   "price": "¥4,785〜",
-   "priceValue": 4785,
+   "price": "¥9,570〜",
+   "priceValue": 9570,
    "tel": "0997-58-8665",
    "lat": 28.396976,
    "lng": 129.493378,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（素泊まり・2名1室の1名分（1〜6泊）。(6,270円 + 3,300円)を2で割った額）",
+   "priceNote": "宿の公式サイト（素泊まり・2名1室（1〜6泊）。6,270円 + 3,300円）",
    "priceSrc": "https://amami-lucky-life.com/%E6%96%BD%E8%A8%AD%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
    "priceAsOf": "2026年12月"
   },
@@ -428,15 +445,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬長浜町7-17",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥5,900〜",
-   "priceValue": 5900,
+   "price": "¥11,800〜",
+   "priceValue": 11800,
    "tel": "0997-54-1770",
    "lat": 28.391424,
    "lng": 129.494141,
    "geoLevel": "block",
    "priceNote": "楽天トラベル（素泊まりツイン・2名利用の1人分（最低））",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/178463",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5900
   },
   {
    "id": "naze-23",
@@ -450,13 +468,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町13-6",
    "addrNote": null,
    "type": "ryokan",
-   "price": "¥4,700〜",
-   "priceValue": 4700,
    "tel": "0997-52-0565",
    "lat": 28.381067,
    "lng": 129.490936,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥4,700〜",
+    "priceValue": 4700,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-25",
@@ -470,13 +490,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町8-13",
    "addrNote": null,
    "type": "other",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
    "tel": "090-8354-2217",
    "lat": 28.379541,
    "lng": 129.492477,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥3,500〜",
+    "priceValue": 3500,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-26",
@@ -490,13 +512,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬大字知名瀬2380-1",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,200〜",
-   "priceValue": 3200,
    "tel": "0997-54-8969",
    "lat": 28.369473,
    "lng": 129.448608,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥3,200〜",
+    "priceValue": 3200,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-27",
@@ -510,13 +534,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬幸町11-17",
    "addrNote": null,
    "type": "ryokan",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
    "tel": "0997-52-0329",
    "lat": 28.378763,
    "lng": 129.492996,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,000〜",
+    "priceValue": 5000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-28",
@@ -530,13 +556,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬幸町14-24",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
    "tel": "0997-58-8585",
    "lat": 28.378349,
    "lng": 129.492157,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥4,500〜",
+    "priceValue": 4500,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-29",
@@ -550,15 +578,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町6-2",
    "addrNote": null,
    "type": "condo",
-   "price": "¥3,080〜",
-   "priceValue": 3080,
+   "price": "¥6,160〜",
+   "priceValue": 6160,
    "tel": "0997-53-3430",
    "lat": 28.378662,
    "lng": 129.496201,
    "geoLevel": "block",
    "priceNote": "楽天トラベル（末広本館シングル・2名利用時の1名分）",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/30905",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3080
   },
   {
    "id": "naze-30",
@@ -572,13 +601,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町12-9",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
    "tel": "0997-52-0773",
    "lat": 28.37812,
    "lng": 129.496277,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥4,000〜",
+    "priceValue": 4000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-31",
@@ -592,13 +623,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町1-9",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥20,000〜",
+   "priceValue": 20000,
    "tel": "050-1536-1395",
    "lat": 28.378939,
    "lng": 129.494629,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（2名1泊の1名分。2名 20,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（2名1泊 20,000円。税込かどうかの書き方なし）",
    "priceSrc": "https://millionpointz.com/%E3%83%9B%E3%83%BC%E3%83%A0/",
    "priceAsOf": "2026年12月"
   },
@@ -614,13 +645,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町9-24",
    "addrNote": null,
    "type": "condo",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
+   "price": "¥9,000〜",
+   "priceValue": 9000,
    "tel": "080-8350-1781",
    "lat": 28.378128,
    "lng": 129.494751,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（素泊まり・2階2名利用の1名分。(1名 7,000円 + 追加1名 2,000円)を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり・2階2名利用。1名 7,000円 + 追加1名 2,000円。税込かどうかの書き方なし）",
    "priceSrc": "https://weekly-mansion-hub.jp/",
    "priceAsOf": "2026年12月"
   },
@@ -636,13 +667,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町18-10",
    "addrNote": null,
    "type": "condo",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "0997-54-0836",
    "lat": 28.377197,
    "lng": 129.494751,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（2名利用の1名分（通常料金）。2名 8,000円を2で割った額）",
+   "priceNote": "宿の公式サイト（2名利用（通常料金）。2名 8,000円）",
    "priceSrc": "https://heartmarket.jimdofree.com/",
    "priceAsOf": "2026年12月"
   },
@@ -658,13 +689,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬伊津部町30-7",
    "addrNote": null,
    "type": "condo",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "0997-54-0836",
    "lat": 28.376608,
    "lng": 129.498672,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（1泊・大人2名利用の1名分。2名 8,000円を2で割った額）",
+   "priceNote": "宿の公式サイト（1泊・大人2名利用。2名 8,000円）",
    "priceSrc": "https://heartmarket.jimdofree.com/",
    "priceAsOf": "2026年12月"
   },
@@ -680,13 +711,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬伊津部町19-13",
    "addrNote": null,
    "type": "condo",
-   "price": "¥7,000〜",
-   "priceValue": 7000,
    "tel": "0997-58-5151",
    "lat": 28.377958,
    "lng": 129.497299,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥7,000〜",
+    "priceValue": 7000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-36",
@@ -701,15 +734,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬小宿278",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "0997-54-8700",
    "lat": 28.38316,
    "lng": 129.467789,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（素泊まり・一室2名の1名分。税込かどうかの書き方なし）",
    "priceSrc": "https://takue2.wixsite.com/takue2/untitled-cyg",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "naze-37",
@@ -723,13 +757,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬柳町20-1",
    "addrNote": null,
    "type": "other",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
    "tel": "0997-53-7776",
    "lat": 28.380156,
    "lng": 129.487595,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥4,500〜",
+    "priceValue": 4500,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "naze-41",
@@ -743,8 +779,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬朝仁町8-18",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥5,760〜",
+   "priceValue": 5760,
    "tel": "080-2721-5332",
    "lat": 28.397011,
    "lng": 129.482712,
@@ -760,7 +796,10 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 2880,
+   "priceNote": "じゃらんnetの一覧（女性用の部屋の素泊まり1名2,880円×2名。税込）",
+   "priceSrc": "https://www.jalan.net/yad310750/plan/"
   },
   {
    "id": "naze-44",
@@ -774,15 +813,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬小浜町6-5",
    "addrNote": null,
    "type": "condo",
-   "price": "¥2,700〜",
-   "priceValue": 2700,
+   "price": "¥5,400〜",
+   "priceValue": 5400,
    "tel": "080-8385-2332",
    "lat": 28.381109,
    "lng": 129.500183,
    "geoLevel": "block",
    "priceNote": "宿の公式サイト（1〜29日の滞在・2名利用時の1人分）",
    "priceSrc": "https://kokoroyurubi-amami.jimdofree.com/%E6%96%99%E9%87%91/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 2700
   },
   {
    "id": "naze-50",
@@ -796,15 +836,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬小俣町15-17",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "0997-52-6620",
    "lat": 28.369986,
    "lng": 129.50177,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（通常プラン（人数の表記なし・1名分とみなす））",
+   "priceNote": "宿の公式サイト（素泊まり1名3,500円×2名。税込）",
    "priceSrc": "https://guesthouse-aman.com/facility/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "naze-51",
@@ -818,15 +859,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬有良13",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥4,400〜",
-   "priceValue": 4400,
+   "price": "¥8,800〜",
+   "priceValue": 8800,
    "tel": "0997-57-1380",
    "lat": 28.430708,
    "lng": 129.528107,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad398421/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4400
   },
   {
    "id": "naze-52",
@@ -840,13 +882,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬古田町17-2",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
    "tel": "080-5797-3636",
    "lat": 28.369287,
    "lng": 129.498871,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥3,500〜",
+    "priceValue": 3500,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "sumiyou-1",
@@ -860,15 +904,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市住用町城383-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "080-1793-2325",
    "lat": 28.313354,
    "lng": 129.458679,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad352366/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6000
   },
   {
    "id": "sumiyou-2",
@@ -882,13 +927,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市住用町見里510",
    "addrNote": null,
    "type": "camp",
-   "price": "¥3,665〜",
-   "priceValue": 3665,
+   "price": "¥7,330〜",
+   "priceValue": 7330,
    "tel": "0997-69-5081",
    "lat": 28.27828,
    "lng": 129.440857,
    "geoLevel": "village",
-   "priceNote": "奄美市のサイト（バンガロー1棟(4人まで)・2名利用の1名分。1棟 7,330円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "奄美市のサイト（バンガロー1棟(4人まで)・2名利用。1棟 7,330円。税込かどうかの書き方なし）",
    "priceSrc": "https://www.city.amami.lg.jp/ssangyo/kanko/uchiumi.html",
    "priceAsOf": "2026年12月"
   },
@@ -904,15 +949,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市住用町見里33-5",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥7,800〜",
-   "priceValue": 7800,
+   "price": "¥15,600〜",
+   "priceValue": 15600,
    "tel": "090-4342-1317",
    "lat": 28.27828,
    "lng": 129.440857,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（朝食付き・大人1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（朝食付き1名7,800円×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://www.lupinsuzume.com/rooms",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7800,
+   "meal": "breakfast"
   },
   {
    "id": "sumiyou-5",
@@ -926,15 +973,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市住用町役勝38",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥7,800〜",
-   "priceValue": 7800,
+   "price": "¥15,600〜",
+   "priceValue": 15600,
    "tel": "090-3665-2912",
    "lat": 28.238171,
    "lng": 129.372742,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（朝食付き・大人1人（最安プラン））",
+   "priceNote": "宿の公式サイト（朝食付き1名7,800円×2名。税込）",
    "priceSrc": "https://www.horashaya.com/room",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7800,
+   "meal": "breakfast"
   },
   {
    "id": "sumiyou-6",
@@ -948,13 +997,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市住用町役勝303",
    "addrNote": null,
    "type": "ryokan",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
    "tel": "0997-69-2433",
    "lat": 28.238171,
    "lng": 129.372742,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,000〜",
+    "priceValue": 5000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "sumiyou-7",
@@ -968,15 +1019,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市住用町和瀬124",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "0997-69-5525",
    "lat": 28.298841,
    "lng": 129.477173,
    "geoLevel": "village",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/44163/44163.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5500
   },
   {
    "id": "kasari-2",
@@ -990,13 +1042,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町宇宿109-1",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
    "tel": "0997-63-1489",
    "lat": 28.455927,
    "lng": 129.709244,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,000〜",
+    "priceValue": 5000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "kasari-4",
@@ -1010,13 +1064,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町宇宿2490-6",
    "addrNote": null,
    "type": "pension",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "0997-63-8989",
    "lat": 28.455927,
    "lng": 129.709244,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5500,
+   "meal": "breakfast",
+   "priceNote": "宿の公式サイト（2名以上で1室・朝食付き1名5,500円×2名。税込かどうかの書き方なし）",
+   "priceSrc": "https://amamibird.com/%e3%81%82%e3%83%bc%e3%82%8a%e3%83%bc%e3%81%b0%e3%83%bc%e3%81%a9/"
   },
   {
    "id": "kasari-6",
@@ -1030,15 +1088,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町宇宿2573-9",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,600〜",
-   "priceValue": 11600,
+   "price": "¥23,200〜",
+   "priceValue": 23200,
    "tel": "090-1927-4102",
    "lat": 28.455927,
    "lng": 129.709244,
    "geoLevel": "village",
    "priceNote": "楽天トラベル（2名利用時の1名分。2泊から）",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/201461",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11600
   },
   {
    "id": "kasari-7",
@@ -1052,15 +1111,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安1246-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥22,000〜",
+   "priceValue": 22000,
    "tel": "0997-63-1178",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（オフシーズン・大人1名の最安（食事条件の記載なし）。税込かどうかの書き方なし）",
-   "priceSrc": "http://basyayama-mura.com/stay",
-   "priceAsOf": "2026年12月"
+   "priceNote": "じゃらんnetの宿泊プラン（ツインか和室の素泊まり・大人2名1泊の合計。税込）",
+   "priceSrc": "https://www.jalan.net/yad325560/plan/",
+   "priceAsOf": "2026年12月",
+   "pricePP": 11000
   },
   {
    "id": "kasari-8",
@@ -1074,13 +1134,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安1084",
    "addrNote": null,
    "type": "house",
-   "price": "¥9,900〜",
-   "priceValue": 9900,
+   "price": "¥19,800〜",
+   "priceValue": 19800,
    "tel": "090-7399-7686",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1棟貸し（7人まで）を2名で使う場合の1名分。税別の料金に消費税を足した額）",
+   "priceNote": "宿の公式サイト（1棟貸し（7人まで）を2名で使う場合。税別の料金に消費税を足した額）",
    "priceSrc": "https://asatrc.com/%E5%AE%BF%E6%B3%8A%E3%83%91%E3%83%83%E3%82%AF%E3%80%80%E3%82%B3%E3%83%86%E3%83%BC%E3%82%B8%E3%80%80%E3%83%95%E3%82%A7%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9/",
    "priceAsOf": "2026年12月"
   },
@@ -1096,15 +1156,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安1318-3",
    "addrNote": null,
    "type": "house",
-   "price": "¥18,150〜",
-   "priceValue": 18150,
+   "price": "¥36,300〜",
+   "priceValue": 36300,
    "tel": "099-259-5555",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
    "priceNote": "楽天トラベル（2名利用時の1人分（2名向けプラン））",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/76928",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 18150
   },
   {
    "id": "kasari-10",
@@ -1118,13 +1179,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安1318-4",
    "addrNote": null,
    "type": "house",
-   "price": "¥15,000〜",
-   "priceValue": 15000,
    "tel": "099-259-5555",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥15,000〜",
+    "priceValue": 15000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "kasari-13",
@@ -1138,13 +1201,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安字フンニヤト1252-8",
    "addrNote": null,
    "type": "house",
-   "price": "¥8,000〜",
-   "priceValue": 8000,
    "tel": "0997-63-0115",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥8,000〜",
+    "priceValue": 8000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "kasari-16",
@@ -1159,15 +1224,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安1264-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥50,112〜",
-   "priceValue": 50112,
    "tel": "080-1775-2075",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
-   "priceNote": "楽天トラベル（一棟貸し・大人2名利用時の1人分（素泊まり等の目安））",
-   "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/169282",
-   "priceAsOf": "2026年12月"
+   "priceOld": {
+    "price": "¥50,112〜",
+    "priceValue": 50112,
+    "priceNote": "楽天トラベル（一棟貸し・大人2名利用時の1人分（素泊まり等の目安））",
+    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/169282",
+    "priceAsOf": "2026年12月"
+   }
   },
   {
    "id": "kasari-17",
@@ -1181,14 +1248,14 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安1260-5",
    "addrNote": null,
    "type": "house",
-   "price": "¥12,000〜",
-   "priceValue": 12000,
+   "price": "¥24,000〜",
+   "priceValue": 24000,
    "tel": "090-6897-5024",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
    "priceAsOf": "2026年12月",
-   "priceNote": "宿の公式サイト（1棟を2名で使う場合の1名分。2名まで 24,000円（税込）を2で割った額）",
+   "priceNote": "宿の公式サイト（1棟を2名で使う場合。2名まで 24,000円（税込））",
    "priceSrc": "https://asatrc.com/%E5%AE%BF%E6%B3%8A%E3%83%91%E3%83%83%E3%82%AF%E3%80%80%E3%83%9A%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E3%80%80%E3%83%9E%E3%83%BC%E3%83%A1%E3%83%BC%E3%83%89/"
   },
   {
@@ -1203,15 +1270,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町平1260",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥18,400〜",
-   "priceValue": 18400,
+   "price": "¥36,800〜",
+   "priceValue": 36800,
    "tel": "0997-63-0006",
    "lat": 28.416056,
    "lng": 129.673019,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad356606/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 18400
   },
   {
    "id": "kasari-19",
@@ -1225,13 +1293,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町平1030",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
    "tel": "0997-57-1960",
    "lat": 28.416056,
    "lng": 129.673019,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥4,500〜",
+    "priceValue": 4500,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "kasari-21",
@@ -1245,15 +1315,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町外金久816-4",
    "addrNote": null,
    "type": "house",
-   "price": "¥19,150〜",
-   "priceValue": 19150,
+   "price": "¥38,300〜",
+   "priceValue": 38300,
    "tel": "0997-63-0366",
    "lat": 28.463863,
    "lng": 129.677979,
    "geoLevel": "village",
    "priceNote": "楽天トラベル（素泊まり・2名利用時の1人分）",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/184905",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 19150
   },
   {
    "id": "kasari-22",
@@ -1267,15 +1338,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町外金久字屋仁肥田815",
    "addrNote": null,
    "type": "camp",
-   "price": "¥15,000〜",
-   "priceValue": 15000,
+   "price": "¥30,000〜",
+   "priceValue": 30000,
    "tel": "0997-63-1628",
    "lat": 28.463863,
    "lng": 129.677979,
    "geoLevel": "village",
    "priceNote": "楽天トラベル（2名利用時の1名分）",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/178233",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 15000
   },
   {
    "id": "kasari-23",
@@ -1289,13 +1361,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町外金久66",
    "addrNote": null,
    "type": "house",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
+   "price": "¥21,420〜",
+   "priceValue": 21420,
    "tel": "0997-63-1831",
    "lat": 28.463863,
    "lng": 129.677979,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceAsOf": "2026年12月",
+   "priceNote": "宿の公式サイト（オフシーズンに1棟を大人2名で使うときの1泊分。2泊から。税込）",
+   "priceSrc": "https://lemonsou.com/lodging/"
   },
   {
    "id": "kasari-25",
@@ -1309,15 +1383,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町外金久ミドリヤ861-4",
    "addrNote": null,
    "type": "house",
-   "price": "¥16,290〜",
-   "priceValue": 16290,
+   "price": "¥32,580〜",
+   "priceValue": 32580,
    "tel": "0997-63-1910",
    "lat": 28.463863,
    "lng": 129.677979,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad317114/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 16290
   },
   {
    "id": "kasari-26",
@@ -1331,13 +1406,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町外金久亀崎988-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,000〜",
-   "priceValue": 11000,
+   "price": "¥36,200〜",
+   "priceValue": 36200,
    "tel": "0997-63-1910",
    "lat": 28.463863,
    "lng": 129.677979,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 18100,
+   "priceNote": "宿の公式予約ページ（素泊まり1名18,100円×2名。税込）",
+   "priceSrc": "https://reserve.489ban.net/client/den-paku-mijora/0/detail/717160"
   },
   {
    "id": "kasari-28",
@@ -1351,15 +1429,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町中金久147-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,600〜",
-   "priceValue": 11600,
+   "price": "¥23,200〜",
+   "priceValue": 23200,
    "tel": "070-1503-6023",
    "lat": 28.444548,
    "lng": 129.682129,
    "geoLevel": "village",
    "priceNote": "楽天トラベル（一棟貸切・2名利用時の1人分）",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/185182",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11600
   },
   {
    "id": "kasari-29",
@@ -1373,15 +1452,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町里50-2",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥4,200〜",
-   "priceValue": 4200,
+   "price": "¥8,400〜",
+   "priceValue": 8400,
    "tel": "0997-63-1910",
    "lat": 28.449841,
    "lng": 129.688873,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad300900/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4200
   },
   {
    "id": "kasari-32",
@@ -1395,15 +1475,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町佐仁2873",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥20,000〜",
+   "priceValue": 20000,
    "tel": "0997-63-1910",
    "lat": 28.512499,
    "lng": 129.674576,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（素泊まり・2名利用時の1名分。税込かどうかの書き方なし）",
    "priceSrc": "https://reserve.489ban.net/client/den-paku-kominka/0/plan/room/23209/stay",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 10000
   },
   {
    "id": "kasari-33",
@@ -1417,13 +1498,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町節田1817-1",
    "addrNote": null,
    "type": "other",
-   "price": "¥8,000〜",
-   "priceValue": 8000,
    "tel": "0997-63-2567",
    "lat": 28.421741,
    "lng": 129.693466,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥8,000〜",
+    "priceValue": 8000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "kasari-35",
@@ -1437,15 +1520,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町万屋1839-1",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥7,000〜",
-   "priceValue": 7000,
+   "price": "¥14,000〜",
+   "priceValue": 14000,
    "tel": "0997-63-2424",
    "lat": 28.44241,
    "lng": 129.704346,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（ダイバー民宿・朝食付・1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（ダイバー向け民宿・朝食付き1名7,000円×2名。税込）",
    "priceSrc": "http://www.hikarudivers.com/guesthouse.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7000,
+   "meal": "breakfast"
   },
   {
    "id": "kasari-38",
@@ -1459,15 +1544,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町宇宿2152-1",
    "addrNote": null,
    "type": "pension",
-   "price": "¥6,600〜",
-   "priceValue": 6600,
+   "price": "¥13,200〜",
+   "priceValue": 13200,
    "tel": "0997-63-8588",
    "lat": 28.455927,
    "lng": 129.709244,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad354134/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6600
   },
   {
    "id": "kasari-39",
@@ -1481,13 +1567,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野字アヤマル743-2",
    "addrNote": null,
    "type": "house",
-   "price": "¥16,500〜",
-   "priceValue": 16500,
+   "price": "¥33,000〜",
+   "priceValue": 33000,
    "tel": "080-1708-4644",
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1棟貸し・2名で泊まる場合の1名分。1棟 33,000円を2で割った額）",
+   "priceNote": "宿の公式サイト（1棟貸し・2名で泊まる場合。1棟 33,000円）",
    "priceSrc": "https://mh-nagi.sakura.ne.jp/ayamaru.htm",
    "priceAsOf": "2026年12月"
   },
@@ -1503,15 +1589,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野字アヤマル731",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "0997-63-1188",
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（大人2名利用の1名分）",
    "priceSrc": "https://sora.minamijidousya.com/about/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5500
   },
   {
    "id": "kasari-41",
@@ -1525,15 +1612,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野95",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,500〜",
-   "priceValue": 7500,
+   "price": "¥15,000〜",
+   "priceValue": 15000,
    "tel": "0997-63-1910",
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（一棟貸し・2名利用時の1人分）",
    "priceSrc": "https://reserve.489ban.net/client/den-paku-kominka/0/detail/522247",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7500
   },
   {
    "id": "kasari-42",
@@ -1547,15 +1635,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野1254-1",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥8,800〜",
-   "priceValue": 8800,
+   "price": "¥17,600〜",
+   "priceValue": 17600,
    "tel": "0997-63-9370",
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1泊2食・大人1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（1泊2食1名8,800円×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://amami-daikoku.sakura.ne.jp/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8800,
+   "meal": "two"
   },
   {
    "id": "kasari-43",
@@ -1569,15 +1659,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野776-1",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "0997-63-8160",
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり1名3,500円から×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://ama-terrace.jp/rooms",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "kasari-44",
@@ -1591,15 +1682,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野19",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,500〜",
-   "priceValue": 11500,
+   "price": "¥23,000〜",
+   "priceValue": 23000,
    "tel": "080-8572-0972",
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village",
    "priceNote": "楽天トラベル（素泊まり・2名利用時の1名分）",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/178214",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11500
   },
   {
    "id": "kasari-45",
@@ -1613,15 +1705,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野97-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,800〜",
-   "priceValue": 11800,
+   "price": "¥23,600〜",
+   "priceValue": 23600,
    "tel": "0997-63-8787",
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad332809/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11800
   },
   {
    "id": "kasari-46",
@@ -1635,15 +1728,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用49",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥20,000〜",
+   "priceValue": 20000,
    "tel": "0997-63-8787",
    "lat": 28.515137,
    "lng": 129.688141,
    "geoLevel": "village",
    "priceNote": "楽天トラベル（一棟貸し素泊まり・2名利用の1人分（最低）。予約は2泊から）",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/178216",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 10000
   },
   {
    "id": "kasari-47",
@@ -1657,13 +1751,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用111",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
    "tel": "0997-63-9075",
    "lat": 28.515137,
    "lng": 129.688141,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3000,
+   "meal": "breakfast",
+   "priceNote": "宿の公式サイト（素泊まり・朝食サービス付き3,000円×2名。税込かどうかの書き方なし）",
+   "priceSrc": "https://jitsushiozaki2357.wixsite.com/shiozaki-so/plan"
   },
   {
    "id": "kasari-48",
@@ -1677,15 +1775,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用26-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥20,000〜",
+   "priceValue": 20000,
    "tel": "0997-63-1910",
    "lat": 28.515137,
    "lng": 129.688141,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（一棟貸し・2名利用時の1人分）",
    "priceSrc": "https://reserve.489ban.net/client/den-paku-kominka/0/detail/522247",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 10000
   },
   {
    "id": "kasari-51",
@@ -1699,15 +1798,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町手花部3323-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,600〜",
-   "priceValue": 6600,
+   "price": "¥13,200〜",
+   "priceValue": 13200,
    "tel": "0997-58-8907",
    "lat": 28.444433,
    "lng": 129.673874,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1名1泊（食事条件の記載なし））",
+   "priceNote": "以前確認した宿の公式サイトの料金（1名1泊6,600円×2名。食事と税の書き方なし）",
    "priceSrc": "https://amami-fc.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6600
   },
   {
    "id": "kasari-52",
@@ -1721,13 +1821,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町手花部2991-7",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
    "tel": "070-5539-0248",
    "lat": 28.444433,
    "lng": 129.673874,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,000〜",
+    "priceValue": 5000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "kasari-54",
@@ -1741,15 +1843,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町手花部2994-4",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "0997-69-3233",
    "lat": 28.444433,
    "lng": 129.673874,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（素泊まり・大人2名以上の1名分。税込かどうかの書き方なし）",
    "priceSrc": "https://marine-craft-maehida.eyado.net/10881.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "kasari-55",
@@ -1763,13 +1866,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町喜瀬3568-2",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
    "tel": "080-8575-2799",
    "lat": 28.439337,
    "lng": 129.656418,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,000〜",
+    "priceValue": 5000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "kasari-57",
@@ -1783,13 +1888,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町喜瀬打田原",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "0997-58-8664",
    "lat": 28.439337,
    "lng": 129.656418,
    "geoLevel": "village",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計11,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "priceSrc": "https://www.jalan.net/yad365440/",
    "priceAsOf": "2026年12月"
   },
@@ -1805,13 +1910,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町喜瀬3533-6",
    "addrNote": null,
    "type": "house",
-   "price": "¥20,000〜",
-   "priceValue": 20000,
+   "price": "¥32,000〜",
+   "priceValue": 32000,
    "tel": null,
    "lat": 28.439337,
    "lng": 129.656418,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceAsOf": "2026年12月",
+   "priceNote": "宿の公式予約ページ（1棟を大人2名で1泊使うときの最安表示。税込かどうかの書き方なし）",
+   "priceSrc": "https://shinminkavillauttabaru.booking.chillnn.com/ja/"
   },
   {
    "id": "kasari-59",
@@ -1825,15 +1932,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町笠利2899-1",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥31,000〜",
-   "priceValue": 31000,
+   "price": "¥62,000〜",
+   "priceValue": 62000,
    "tel": "0997-69-3988",
    "lat": 28.487978,
    "lng": 129.689621,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad355154/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 31000
   },
   {
    "id": "kasari-60",
@@ -1847,13 +1955,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町和野字上平田955-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥8,250〜",
-   "priceValue": 8250,
+   "price": "¥16,500〜",
+   "priceValue": 16500,
    "tel": "0997-63-1331",
    "lat": 28.430063,
    "lng": 129.70314,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（一棟貸し・4名まで定額を2名で割った1人分。税別の料金に消費税を足した額）",
+   "priceNote": "宿の公式サイト（一棟貸し・4名まで定額。税別の料金に消費税を足した額）",
    "priceSrc": "https://asatrc.com/%E5%AE%BF%E6%B3%8A%E3%83%91%E3%83%83%E3%82%AF%E3%80%80%E8%B2%B8%E5%88%A5%E8%8D%98%E3%80%80%E5%A5%84%E7%BE%8E%E3%81%AE%E5%AE%BF/",
    "priceAsOf": "2026年12月"
   },
@@ -1869,13 +1977,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町戸口343-11",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥20,000〜",
+   "priceValue": 20000,
    "tel": null,
    "lat": 28.367895,
    "lng": 129.582016,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり1棟・ローシーズン、2名の1名分。1棟 20,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり1棟・ローシーズン。1棟 20,000円。税込かどうかの書き方なし）",
    "priceSrc": "https://www.saikai-amami.com/",
    "priceAsOf": "2026年12月"
   },
@@ -1891,15 +1999,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳800",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥15,400〜",
-   "priceValue": 15400,
+   "price": "¥30,800〜",
+   "priceValue": 30800,
    "tel": "0997-55-4066",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad371365/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 15400
   },
   {
    "id": "tatsugo-3",
@@ -1913,15 +2022,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳835",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥11,520〜",
-   "priceValue": 11520,
+   "price": "¥23,040〜",
+   "priceValue": 23040,
    "tel": "0997-62-2385",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad315960/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11520
   },
   {
    "id": "tatsugo-4",
@@ -1935,15 +2045,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳910-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥15,950〜",
-   "priceValue": 15950,
+   "price": "¥31,900〜",
+   "priceValue": 31900,
    "tel": "0997-69-3601",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（素泊まり・2名1室の大人1名（安い期間））",
    "priceSrc": "https://www.native-sea.com/adan/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 15950
   },
   {
    "id": "tatsugo-5",
@@ -1957,15 +2068,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳419-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥4,370〜",
-   "priceValue": 4370,
+   "price": "¥8,740〜",
+   "priceValue": 8740,
    "tel": "0997-62-3821",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad338616/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4370
   },
   {
    "id": "tatsugo-6",
@@ -1979,13 +2091,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町戸口343-23",
    "addrNote": null,
    "type": "house",
-   "price": "¥15,000〜",
-   "priceValue": 15000,
+   "price": "¥30,000〜",
+   "priceValue": 30000,
    "tel": null,
    "lat": 28.367895,
    "lng": 129.582016,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり1棟・オフシーズン、2名の1名分。1棟 30,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり1棟・オフシーズン。1棟 30,000円。税込かどうかの書き方なし）",
    "priceSrc": "http://chlorobianco.com/",
    "priceAsOf": "2026年12月"
   },
@@ -2001,13 +2113,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳71-3",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,940〜",
-   "priceValue": 5940,
+   "price": "¥11,880〜",
+   "priceValue": 11880,
    "tel": "070-8333-5575",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（ツイン・オフシーズン2名利用の1名分。1室2名 11,880円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（ツイン・オフシーズン2名利用。1室2名 11,880円。税込かどうかの書き方なし）",
    "priceSrc": "https://www.legrandbleu-amami.com/twin",
    "priceAsOf": "2026年12月"
   },
@@ -2023,13 +2135,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町戸口351-20",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,450〜",
-   "priceValue": 10450,
+   "price": "¥20,900〜",
+   "priceValue": 20900,
    "tel": "0997-62-3288",
    "lat": 28.367895,
    "lng": 129.582016,
    "geoLevel": "village",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計20,900円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "priceSrc": "https://www.jalan.net/yad364381/",
    "priceAsOf": "2026年12月"
   },
@@ -2045,15 +2157,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1732-2",
    "addrNote": null,
    "type": "pension",
-   "price": "¥9,975〜",
-   "priceValue": 9975,
+   "price": "¥19,950〜",
+   "priceValue": 19950,
    "tel": "0997-69-3388",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad346650/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9975
   },
   {
    "id": "tatsugo-10",
@@ -2067,15 +2180,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木手広1728-2",
    "addrNote": null,
    "type": "pension",
-   "price": "¥4,950〜",
-   "priceValue": 4950,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "0997-62-5180",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・2名以上1室の大人1名。税込かどうかの書き方なし）",
-   "priceSrc": "https://greenhill-amami.com/pension/pricelist/",
-   "priceAsOf": "2026年12月"
+   "priceNote": "じゃらんnetの宿泊プラン（バス・トイレなしの部屋の素泊まり1名5,500円×2名。税込）",
+   "priceSrc": "https://www.jalan.net/yad327031/plan/plan02832019/",
+   "priceAsOf": "2026年12月",
+   "pricePP": 5500
   },
   {
    "id": "tatsugo-11",
@@ -2089,15 +2203,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1696-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥23,375〜",
-   "priceValue": 23375,
+   "price": "¥46,750〜",
+   "priceValue": 46750,
    "tel": "080-8589-1789",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/201804/201804.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 23375
   },
   {
    "id": "tatsugo-12",
@@ -2111,15 +2226,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町瀬留925-12",
    "addrNote": null,
    "type": "house",
-   "price": "¥4,490〜",
-   "priceValue": 4490,
+   "price": "¥8,980〜",
+   "priceValue": 8980,
    "tel": "070-1941-7333",
    "lat": 28.421967,
    "lng": 129.59111,
    "geoLevel": "village",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/171929/171929.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4490
   },
   {
    "id": "tatsugo-13",
@@ -2133,8 +2249,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安1274-6",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,800〜",
-   "priceValue": 3800,
+   "price": "¥7,600〜",
+   "priceValue": 7600,
    "tel": "0997-69-3390",
    "lat": 28.405819,
    "lng": 129.649109,
@@ -2142,7 +2258,8 @@ window.STAY_DATA = {
    "kw": "ハレマカナ",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/149381/149381.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3800
   },
   {
    "id": "tatsugo-14",
@@ -2156,15 +2273,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町幾里423",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
+   "price": "¥9,000〜",
+   "priceValue": 9000,
    "tel": "090-7470-3143",
    "lat": 28.446148,
    "lng": 129.562927,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（1名分（2名利用でも同額）。税込かどうかの書き方なし）",
    "priceSrc": "https://yado.e-akina.com/shima-yado/arabanoyadori/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4500
   },
   {
    "id": "tatsugo-15",
@@ -2178,13 +2296,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木196-3",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,950〜",
-   "priceValue": 4950,
+   "price": "¥9,900〜",
+   "priceValue": 9900,
    "tel": "0997-58-8001",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（2名1室の1名分。2名 9,900円を2で割った額）",
+   "priceNote": "宿の公式サイト（2名1室。2名 9,900円）",
    "priceSrc": "https://mi-man.jp/stay/",
    "priceAsOf": "2026年12月"
   },
@@ -2200,13 +2318,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町龍郷字港271",
    "addrNote": null,
    "type": "house",
-   "price": "¥4,100〜",
-   "priceValue": 4100,
    "tel": "070-6656-0278",
    "lat": 28.45105,
    "lng": 129.604355,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥4,100〜",
+    "priceValue": 4100,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "tatsugo-17",
@@ -2220,15 +2340,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳430-3",
    "addrNote": null,
    "type": "house",
-   "price": "¥14,850〜",
-   "priceValue": 14850,
+   "price": "¥29,700〜",
+   "priceValue": 29700,
    "tel": "0997-63-8787",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
    "priceNote": "楽天トラベル（素泊まり一棟貸し・2名利用時の1人分）",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/180481",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 14850
   },
   {
    "id": "tatsugo-18",
@@ -2242,15 +2363,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1332-1",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,400〜",
-   "priceValue": 4400,
+   "price": "¥8,800〜",
+   "priceValue": 8800,
    "tel": "080-6317-0790",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（素泊まり・2名利用の1名分）",
    "priceSrc": "https://yadoamami.wixsite.com/guesthouse/the-rooms",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4400
   },
   {
    "id": "tatsugo-19",
@@ -2264,13 +2386,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1690-2",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "070-4178-3400",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（個室・2名1室の1名分。1部屋2名 7,000円を2で割った額）",
+   "priceNote": "宿の公式サイト（個室・2名1室。1部屋2名 7,000円）",
    "priceSrc": "http://amamiguesthouse.com/price/",
    "priceAsOf": "2026年12月"
   },
@@ -2286,15 +2408,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町瀬留宮久田原1114-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,920〜",
-   "priceValue": 7920,
+   "price": "¥15,840〜",
+   "priceValue": 15840,
    "tel": "0997-62-3179",
    "lat": 28.421967,
    "lng": 129.59111,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad396316/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7920
   },
   {
    "id": "tatsugo-21",
@@ -2308,15 +2431,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳508",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥14,850〜",
-   "priceValue": 14850,
+   "price": "¥29,700〜",
+   "priceValue": 29700,
    "tel": "0997-62-5504",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（1泊夕朝食付き・2名1室の1名分）",
    "priceSrc": "http://yurimunya.chu.jp/plan.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 14850,
+   "meal": "two"
   },
   {
    "id": "tatsugo-22",
@@ -2331,15 +2456,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳629",
    "addrNote": null,
    "type": "other",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
+   "price": "¥9,000〜",
+   "priceValue": 9000,
    "tel": "070-4171-0540",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
    "priceNote": "楽天トラベル（素泊まり・2名利用時の1名分）",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/177024",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4500
   },
   {
    "id": "tatsugo-23",
@@ -2353,15 +2479,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1747-4",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "0997-55-4333",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1泊1名）",
+   "priceNote": "宿の公式サイトの以前の掲載（1名1泊5,000円×2名。食事と税込かどうかは不明）",
    "priceSrc": "https://www.yuinoie.com/home",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5000
   },
   {
    "id": "tatsugo-25",
@@ -2375,13 +2502,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳6-3",
    "addrNote": null,
    "type": "other",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
    "tel": "0997-57-1551",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥6,000〜",
+    "priceValue": 6000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "tatsugo-26",
@@ -2395,15 +2524,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木628-1",
    "addrNote": null,
    "type": "pension",
-   "price": "¥8,800〜",
-   "priceValue": 8800,
+   "price": "¥17,600〜",
+   "priceValue": 17600,
    "tel": "0997-62-3785",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad326438/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8800
   },
   {
    "id": "tatsugo-27",
@@ -2417,8 +2547,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木151-3",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥4,200〜",
-   "priceValue": 4200,
+   "price": "¥8,400〜",
+   "priceValue": 8400,
    "tel": "080-8080-2290",
    "lat": 28.413851,
    "lng": 129.632736,
@@ -2436,7 +2566,8 @@ window.STAY_DATA = {
    "asOf": "2026年12月",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad366098/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4200
   },
   {
    "id": "tatsugo-28",
@@ -2450,15 +2581,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町龍郷123-3",
    "addrNote": null,
    "type": "other",
-   "price": "¥7,000〜",
-   "priceValue": 7000,
+   "price": "¥14,000〜",
+   "priceValue": 14000,
    "tel": "0997-69-3869",
    "lat": 28.45105,
    "lng": 129.604355,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（朝食付き・2～5名利用の大人1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイトの以前の掲載（朝食付き・2～5名利用の1名7,000円×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://pineapplevalleyinn.mystrikingly.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7000,
+   "meal": "breakfast"
   },
   {
    "id": "tatsugo-29",
@@ -2472,15 +2605,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1694-1",
    "addrNote": null,
    "type": "camp",
-   "price": "¥14,500〜",
-   "priceValue": 14500,
+   "price": "¥29,000〜",
+   "priceValue": 29000,
    "tel": "0997-69-4299",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/171041/171041.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 14500
   },
   {
    "id": "tatsugo-30",
@@ -2494,13 +2628,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町大勝2247-7",
    "addrNote": null,
    "type": "other",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
    "tel": "090-3011-1030",
    "lat": 28.394787,
    "lng": 129.582916,
    "geoLevel": "block",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥3,500〜",
+    "priceValue": 3500,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "tatsugo-31",
@@ -2514,13 +2650,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町幾里863-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "090-5478-6251",
    "lat": 28.446148,
    "lng": 129.562927,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（一棟貸切・2名利用の1名分。1棟 12,000円を2で割った額）",
+   "priceNote": "宿の公式サイト（一棟貸切・2名利用。1棟 12,000円）",
    "priceSrc": "https://www.sukegachinoyado.com/room",
    "priceAsOf": "2026年12月"
   },
@@ -2536,13 +2672,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町秋名1787",
    "addrNote": null,
    "type": "house",
-   "price": "¥3,900〜",
-   "priceValue": 3900,
+   "price": "¥7,800〜",
+   "priceValue": 7800,
    "tel": "090-7470-3143",
    "lat": 28.447042,
    "lng": 129.558365,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1棟貸し・2名の1名分（朝食別）。2名まで 7,800円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（1棟貸し（朝食別）。2名まで 7,800円。税込かどうかの書き方なし）",
    "priceSrc": "https://yado.e-akina.com/shima-yado/gamaya/",
    "priceAsOf": "2026年12月"
   },
@@ -2558,13 +2694,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町幾里39",
    "addrNote": null,
    "type": "house",
-   "price": "¥3,600〜",
-   "priceValue": 3600,
+   "price": "¥7,200〜",
+   "priceValue": 7200,
    "tel": "090-7470-3143",
    "lat": 28.446148,
    "lng": 129.562927,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（一棟貸し・2名利用の1名分。2名まで 7,200円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（一棟貸し・2名利用。2名まで 7,200円。税込かどうかの書き方なし）",
    "priceSrc": "https://yado.e-akina.com/shima-yado/dwunuya/",
    "priceAsOf": "2026年12月"
   },
@@ -2580,15 +2716,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村国直68",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥6,500〜",
-   "priceValue": 6500,
+   "price": "¥13,000〜",
+   "priceValue": 13000,
    "tel": "0997-57-2580",
    "lat": 28.375336,
    "lng": 129.408768,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・大人1名）",
+   "priceNote": "宿の公式サイト（素泊まり1名6,500円×2名・税込）",
    "priceSrc": "https://amami-sango-beach.com/rooms/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6500
   },
   {
    "id": "yamato-3",
@@ -2602,13 +2739,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村国直69",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "0997-57-2433",
    "lat": 28.375336,
    "lng": 129.408768,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000,
+   "priceNote": "大和村の観光サイト（素泊まり1名4,000円×2名。税込かどうかの書き方なし）",
+   "priceSrc": "https://amami.org/sightseeing/%E6%B0%91%E5%AE%BF-%E4%B8%AD%E6%9D%91%E8%8D%98"
   },
   {
    "id": "yamato-4",
@@ -2622,15 +2762,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村戸円",
    "addrNote": "ヒエン浜",
    "type": "house",
-   "price": "¥8,000〜",
-   "priceValue": 8000,
+   "price": "¥16,000〜",
+   "priceValue": 16000,
    "tel": "090-7168-3218",
    "lat": 28.338078,
    "lng": 129.3311,
    "geoLevel": "village",
-   "priceNote": "大和村の観光サイト「まるごと大和村」（1棟貸し・1名あたり。税込かどうかの書き方なし）",
+   "priceNote": "大和村の観光サイト（1棟貸し・1名8,000円×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://amami.org/sightseeing/%E3%83%92%E3%82%A8%E3%83%B3%E6%B5%9C%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8000
   },
   {
    "id": "yamato-5",
@@ -2644,15 +2785,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村大和浜字松崎17-30",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥6,500〜",
-   "priceValue": 6500,
+   "price": "¥13,000〜",
+   "priceValue": 13000,
    "tel": "080-5208-6646",
    "lat": 28.334623,
    "lng": 129.374069,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad302363/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6500
   },
   {
    "id": "yamato-6",
@@ -2666,15 +2808,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村国直73",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "0997-55-8070",
    "lat": 28.375336,
    "lng": 129.408768,
    "geoLevel": "village",
-   "priceNote": "大和村の観光サイト「まるごと大和村」（素泊まり・1名。税込かどうかの書き方なし）",
+   "priceNote": "大和村の観光サイト（素泊まり1名6,000円×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://amami.org/sightseeing/%E6%B0%91%E5%AE%BF%E3%81%A6%E3%82%8B%E3%81%BC%E3%83%BC%E3%81%9A",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6000
   },
   {
    "id": "yamato-7",
@@ -2688,14 +2831,14 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村国直104",
    "addrNote": null,
    "type": "house",
-   "price": "¥9,091〜",
-   "priceValue": 9091,
+   "price": "¥19,000〜",
+   "priceValue": 19000,
    "tel": null,
    "lat": 28.375336,
    "lng": 129.408768,
    "geoLevel": "village",
-   "priceNote": "楽天トラベル（一軒貸し・2名利用時の1人分）",
-   "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/185114",
+   "priceNote": "宿の公式サイト（1棟を1～5名で1泊。清掃料3,000円を含む。税込かどうかの書き方なし）",
+   "priceSrc": "https://kuninao.com/",
    "priceAsOf": "2026年12月"
   },
   {
@@ -2710,13 +2853,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村大金久74",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "070-5593-0888",
    "lat": 28.360607,
    "lng": 129.342834,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（基本料金（最安の部屋タイプ）・2名の1名分、清掃料別。11,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（基本料金（最安の部屋タイプ）11,000円、清掃料別。税込かどうかの書き方なし）",
    "priceSrc": "https://yamatoinn.jp/",
    "priceAsOf": "2026年12月"
   },
@@ -2732,13 +2875,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村大棚191",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,500〜",
-   "priceValue": 7500,
+   "price": "¥15,000〜",
+   "priceValue": 15000,
    "tel": "0997-57-2828（まるごと大和村）",
    "lat": 28.338531,
    "lng": 129.355026,
    "geoLevel": "village",
-   "priceNote": "大和村の観光サイト「まるごと大和村」（素泊まり・一棟2名利用の1名分。(1人 14,000円 + 追加1人 1,000円)を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "大和村の観光サイト「まるごと大和村」（素泊まり・一棟2名利用。1人 14,000円 + 追加1人 1,000円。税込かどうかの書き方なし）",
    "priceSrc": "https://amami.org/sightseeing/%E5%B3%B6%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AE%E5%AE%BF%E3%81%B2%E3%81%95%E3%81%AE",
    "priceAsOf": "2026年12月"
   },
@@ -2754,14 +2897,14 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村名音294番地1",
    "addrNote": null,
    "type": "house",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "080-5215-9348",
    "lat": 28.314432,
    "lng": 129.329803,
    "geoLevel": "village",
    "priceAsOf": "2026年12月",
-   "priceNote": "宿の公式サイト（1棟を2名で使う場合の1名分。3泊から。1泊 8,000円（3〜10泊目・税込）を2で割った額。11泊目からはさらに安い）",
+   "priceNote": "宿の公式サイト（1棟を2名で使う場合。3泊から。1泊 8,000円（3〜10泊目・税込）。11泊目からはさらに安い）",
    "priceSrc": "https://www.kamimichi-naon.com/guide.php"
   },
   {
@@ -2776,13 +2919,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村大棚1233",
    "addrNote": "温泉・プール・コテージ",
    "type": "camp",
-   "price": "¥14,000〜",
-   "priceValue": 14000,
+   "price": "¥28,000〜",
+   "priceValue": 28000,
    "tel": "0997-55-8711",
    "lat": 28.338531,
    "lng": 129.355026,
    "geoLevel": "village",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計28,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "priceSrc": "https://www.jalan.net/yad354991/",
    "priceAsOf": "2026年12月"
   },
@@ -2798,15 +2941,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡宇検村湯湾2937-86",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,020〜",
-   "priceValue": 7020,
+   "price": "¥14,040〜",
+   "priceValue": 14040,
    "tel": "0997-56-5656",
    "lat": 28.265137,
    "lng": 129.338379,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad343175/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7020
   },
   {
    "id": "uken-2",
@@ -2820,14 +2964,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡宇検村屋鈍1-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
    "tel": "090-4243-3298",
    "lat": 28.26041,
    "lng": 129.182877,
    "geoLevel": "village",
    "kw": "Yadon Cottage",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,000〜",
+    "priceValue": 5000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "uken-3",
@@ -2841,13 +2987,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡宇検村田検12-1",
    "addrNote": null,
    "type": "ryokan",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥16,060〜",
+   "priceValue": 16060,
    "tel": "0997-67-2015",
    "lat": 28.296318,
    "lng": 129.296829,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8030,
+   "meal": "two",
+   "priceNote": "宿の公式サイト（2食付き・和室1名8,030円×2名。税込かどうかの書き方なし）",
+   "priceSrc": "https://tatsumisou.iyasaka-web.com/"
   },
   {
    "id": "uken-4",
@@ -2861,13 +3011,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡宇検村湯湾711-2",
    "addrNote": null,
    "type": "ryokan",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
    "tel": "0997-67-2011",
    "lat": 28.265137,
    "lng": 129.338379,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,500〜",
+    "priceValue": 5500,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "uken-5",
@@ -2881,13 +3033,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡宇検村屋鈍59",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
    "tel": "090-5723-3212",
    "lat": 28.26041,
    "lng": 129.182877,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥5,500〜",
+    "priceValue": 5500,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "uken-6",
@@ -2902,13 +3056,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡宇検村宇検194-11",
    "addrNote": null,
    "type": "other",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
    "tel": "090-1161-7521",
    "lat": 28.306761,
    "lng": 129.239685,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceOld": {
+    "price": "¥4,000〜",
+    "priceValue": 4000,
+    "priceAsOf": "2026年4月"
+   }
   },
   {
    "id": "setouchi-1",
@@ -2922,15 +3078,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋宮前24-1",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥2,200〜",
-   "priceValue": 2200,
+   "price": "¥4,400〜",
+   "priceValue": 4400,
    "tel": "0997-72-2006",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（ドミトリー1名）",
+   "priceNote": "宿の公式サイト（ドミトリー1名2,200円×2名・税込）",
    "priceSrc": "https://shouwasou.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 2200
   },
   {
    "id": "setouchi-2",
@@ -2944,16 +3101,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1114-14",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥3,000〜",
-   "priceValue": 3000,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
    "tel": "0997-72-1516",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
    "kw": "みさき民宿",
-   "priceNote": "瀬戸内町のサイト（素泊まり。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,000円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3000
   },
   {
    "id": "setouchi-4",
@@ -2967,15 +3125,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津13-8",
    "addrNote": null,
    "type": "other",
-   "price": "¥3,000〜",
-   "priceValue": 3000,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
    "tel": "070-4036-2963",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1人。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,000円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3000
   },
   {
    "id": "setouchi-5",
@@ -2989,15 +3148,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋春日3-1",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,300〜",
-   "priceValue": 3300,
+   "price": "¥6,600〜",
+   "priceValue": 6600,
    "tel": "0997-72-0644",
    "lat": 28.147346,
    "lng": 129.310654,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（素泊まり・和室1名。税込かどうかの書き方なし）",
-   "priceSrc": "https://www.ries-current.net/wasitu.html",
-   "priceAsOf": "2026年12月"
+   "priceNote": "瀬戸内町のサイト（素泊まり・和室1名3,300円×2名・税込）",
+   "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
+   "priceAsOf": "2026年12月",
+   "pricePP": 3300
   },
   {
    "id": "setouchi-7",
@@ -3011,15 +3171,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江1-5",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,300〜",
-   "priceValue": 3300,
+   "price": "¥6,600〜",
+   "priceValue": 6600,
    "tel": "090-1917-3968",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（個室・1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（個室1名3,300円×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://sakaigh-amami.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3300
   },
   {
    "id": "setouchi-8",
@@ -3033,16 +3194,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1012-3",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "0997-72-3552",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
    "kw": "ダイバー民宿ふじ",
-   "priceNote": "瀬戸内町のサイト（素泊まり）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,500円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "setouchi-9",
@@ -3056,15 +3218,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町阿木名430",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "090-2107-3031",
    "lat": 28.17498,
    "lng": 129.327271,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,500円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "setouchi-10",
@@ -3078,15 +3241,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1283-270",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "090-3050-6968",
    "lat": 28.149094,
    "lng": 129.322876,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（素泊まり・大人1名）",
+   "priceNote": "宿の公式サイト（素泊まり大人1名3,500円×2名・税込）",
    "priceSrc": "https://withdio-amami.com/accommodation/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "setouchi-11",
@@ -3100,14 +3264,14 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津2-7",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥6,300〜",
+   "priceValue": 6300,
    "tel": "080-5257-2643",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり大人・2名から）",
-   "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
+   "priceNote": "宿の公式サイト（1部屋を大人2名で1泊、直接予約の料金。税込かどうかの書き方なし）",
+   "priceSrc": "https://www.xn--u9j231h6v1c.com/%e3%81%94%e5%88%a9%e7%94%a8%e6%96%99%e9%87%91%ef%bc%88%e7%b9%81%e5%bf%99%e6%9c%9f%ef%bc%89/",
    "priceAsOf": "2026年12月"
   },
   {
@@ -3122,15 +3286,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津11-7",
    "addrNote": null,
    "type": "house",
-   "price": "¥3,600〜",
-   "priceValue": 3600,
+   "price": "¥7,200〜",
+   "priceValue": 7200,
    "tel": "0997-72-0355",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1名（1日1組）。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,600円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3600
   },
   {
    "id": "setouchi-16",
@@ -3144,15 +3309,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町清水375-1",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "090-2395-1584",
    "lat": 28.141169,
    "lng": 129.33017,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（素泊まり・1室2名以上の1人分）",
    "priceSrc": "https://www.marine-services-aman.com/lodging/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "setouchi-17",
@@ -3166,15 +3332,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津24-8",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "080-5608-2948",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・大人1名）",
+   "priceNote": "宿の公式サイト（素泊まり大人1名4,000円×2名・税込）",
    "priceSrc": "https://hikarusou.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "setouchi-18",
@@ -3188,8 +3355,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江17-15",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "0997-72-3117",
    "lat": 28.152178,
    "lng": 129.318085,
@@ -3206,9 +3373,10 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1名）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名4,000円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "setouchi-19",
@@ -3222,15 +3390,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町手安176",
    "addrNote": null,
    "type": "other",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "080-1724-1407",
    "lat": 28.15686,
    "lng": 129.301682,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・2名から受付）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名4,000円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "setouchi-20",
@@ -3244,13 +3413,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町阿木名482",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "090-9488-4365",
    "lat": 28.17498,
    "lng": 129.327271,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・個室2名利用の1名分。2名 8,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり・個室2名利用。2名 8,000円。税込かどうかの書き方なし）",
    "priceSrc": "https://tottoitto.wixsite.com/amami-guesthouse",
    "priceAsOf": "2026年12月"
   },
@@ -3266,15 +3435,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町嘉鉄327",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "090-8416-9708",
    "lat": 28.141426,
    "lng": 129.343277,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1人。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名4,000円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "setouchi-22",
@@ -3288,15 +3458,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊17-6",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "090-4344-4817",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1名）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名4,000円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "setouchi-24",
@@ -3311,15 +3482,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町清水911-1",
    "addrNote": null,
    "type": "other",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "0997-72-1098",
    "lat": 28.141169,
    "lng": 129.33017,
    "geoLevel": "village",
    "priceNote": "瀬戸内町のサイト（2名利用の1人分）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "setouchi-26",
@@ -3333,13 +3505,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江7-17",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥7,600〜",
+   "priceValue": 7600,
    "tel": "080-5257-2643",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceAsOf": "2026年4月"
+   "priceAsOf": "2026年12月",
+   "priceNote": "宿の公式サイト（個室を大人2名で1泊、直接予約の料金。税込かどうかの書き方なし）",
+   "priceSrc": "https://jjamami.jp/%e3%81%94%e5%88%a9%e7%94%a8%e6%96%99%e9%87%91%ef%bc%88%e7%b9%81%e5%bf%99%e6%9c%9f%ef%bc%89/"
   },
   {
    "id": "setouchi-27",
@@ -3353,15 +3527,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋春日11-8",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "080-5282-8626",
    "lat": 28.148794,
    "lng": 129.310806,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（1人あたり（下限）。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（1名5,000円から×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://amamiurara.wixsite.com/my-site-1",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5000
   },
   {
    "id": "setouchi-28",
@@ -3375,15 +3550,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町清水122",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "0997-76-3901",
    "lat": 28.141169,
    "lng": 129.33017,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（2F・2名利用の1名分。税込かどうかの書き方なし）",
    "priceSrc": "https://zerogravity.jp/stay/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5500
   },
   {
    "id": "setouchi-29",
@@ -3397,15 +3573,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊8-3",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥5,300〜",
-   "priceValue": 5300,
    "tel": "0997-72-1970",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（朝食付き・1名）",
-   "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceOld": {
+    "price": "¥5,300〜",
+    "priceValue": 5300,
+    "priceNote": "瀬戸内町のサイト（朝食付き・1名）",
+    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
+    "priceAsOf": "2026年12月"
+   }
   },
   {
    "id": "setouchi-30",
@@ -3419,15 +3597,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町蘇刈468",
    "addrNote": null,
    "type": "house",
-   "price": "¥8,250〜",
-   "priceValue": 8250,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "090-4494-2001",
    "lat": 28.130217,
    "lng": 129.369476,
    "geoLevel": "village",
-   "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
-   "priceSrc": "https://travel.rakuten.co.jp/HOTEL/180393/180393.html",
-   "priceAsOf": "2026年12月"
+   "priceNote": "瀬戸内町のサイト（1棟貸し・素泊まり2名以上は1名5,500円×2名・税込）",
+   "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
+   "priceAsOf": "2026年12月",
+   "pricePP": 5500
   },
   {
    "id": "setouchi-31",
@@ -3441,15 +3620,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江5-9",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
+   "price": "¥9,000〜",
+   "priceValue": 9000,
    "tel": "0997-72-0350",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad378352/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4500
   },
   {
    "id": "setouchi-32",
@@ -3463,15 +3643,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津18-6",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "0997-72-0226",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・1名分）",
+   "priceNote": "宿の公式サイト（素泊まり1名6,000円×2名・税込）",
    "priceSrc": "https://www.tanpopoyaa-amami.com/rooms",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6000
   },
   {
    "id": "setouchi-33",
@@ -3485,15 +3666,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1283-77",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "0997-72-5111",
    "lat": 28.149094,
    "lng": 129.322876,
    "geoLevel": "block",
-   "priceNote": "瀬戸内町のサイト（2食付き（素泊まりの掲載なし））",
+   "priceNote": "瀬戸内町のサイト（2食付き1名6,000円×2名・税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6000,
+   "meal": "two"
   },
   {
    "id": "setouchi-34",
@@ -3507,15 +3690,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋宮前18-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "0997-72-0226",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・1名）",
+   "priceNote": "宿の公式サイト（素泊まり1名6,000円×2名・税込）",
    "priceSrc": "https://www.amami-iwaike.com/rooms",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6000
   },
   {
    "id": "setouchi-35",
@@ -3530,15 +3714,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町蘇刈972-5",
    "addrNote": null,
    "type": "camp",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "090-8220-8929",
    "lat": 28.130217,
    "lng": 129.369476,
    "geoLevel": "village",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/172488/172488.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5500
   },
   {
    "id": "setouchi-36",
@@ -3552,15 +3737,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊8-6",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "0997-76-3703",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・1名分（4〜6月、11〜12月）。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり1名6,000円×2名。4～6月・11～12月。税込かどうかの書き方なし）",
    "priceSrc": "https://seagoblins.com/stay/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6000
   },
   {
    "id": "setouchi-37",
@@ -3574,8 +3760,6 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町久根津815-2",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥6,930〜",
-   "priceValue": 6930,
    "tel": "0997-72-5035",
    "lat": 28.169443,
    "lng": 129.306213,
@@ -3593,7 +3777,11 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceAsOf": "2026年12月"
+   "priceOld": {
+    "price": "¥6,930〜",
+    "priceValue": 6930,
+    "priceAsOf": "2026年12月"
+   }
   },
   {
    "id": "setouchi-39",
@@ -3607,15 +3795,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町清水859-5",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "0997-72-5235",
    "lat": 28.141169,
    "lng": 129.33017,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・1名分。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり1名4,000円×2名。税込かどうかの書き方なし）",
    "priceSrc": "http://utopia.iinaa.net/joho1.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "setouchi-40",
@@ -3629,15 +3818,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江10-21",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥4,290〜",
-   "priceValue": 4290,
+   "price": "¥8,580〜",
+   "priceValue": 8580,
    "tel": "0997-72-0815",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad375733/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4290
   },
   {
    "id": "setouchi-41",
@@ -3651,15 +3841,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町嘉鉄352",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "0997-72-2393",
    "lat": 28.141426,
    "lng": 129.343277,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・大人1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり1名4,000円×2名、税込）",
    "priceSrc": "https://nepusu.com/reservation.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4000
   },
   {
    "id": "setouchi-42",
@@ -3673,13 +3864,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町嘉鉄",
    "addrNote": null,
    "type": "house",
-   "price": "¥27,500〜",
-   "priceValue": 27500,
+   "price": "¥55,000〜",
+   "priceValue": 55000,
    "tel": "080-3982-8329",
    "lat": 28.141426,
    "lng": 129.343277,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1棟貸し・2名で泊まる場合の1名分。4名まで 55,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（1棟貸し・2名で泊まる場合。4名まで 55,000円。税込かどうかの書き方なし）",
    "priceSrc": "https://rurikatetsu.com/",
    "priceAsOf": "2026年12月"
   },
@@ -3695,15 +3886,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町手安470",
    "addrNote": null,
    "type": "pension",
-   "price": "¥8,800〜",
-   "priceValue": 8800,
+   "price": "¥17,600〜",
+   "priceValue": 17600,
    "tel": "0997-72-1615",
    "lat": 28.15686,
    "lng": 129.301682,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1名）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名8,800円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8800
   },
   {
    "id": "setouchi-44",
@@ -3718,8 +3910,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町嘉鉄240",
    "addrNote": null,
    "type": "pension",
-   "price": "¥9,680〜",
-   "priceValue": 9680,
+   "price": "¥19,360〜",
+   "priceValue": 19360,
    "tel": "0997-76-3010",
    "lat": 28.141426,
    "lng": 129.343277,
@@ -3737,7 +3929,8 @@ window.STAY_DATA = {
    "asOf": "2026年12月",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/180099/180099.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9680
   },
   {
    "id": "setouchi-45",
@@ -3751,15 +3944,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町嘉鉄472-1",
    "addrNote": null,
    "type": "camp",
-   "price": "¥6,600〜",
-   "priceValue": 6600,
+   "price": "¥13,200〜",
+   "priceValue": 13200,
    "tel": "0997-76-3431",
    "lat": 28.141426,
    "lng": 129.343277,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad367510/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6600
   },
   {
    "id": "setouchi-46",
@@ -3773,13 +3967,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町勝浦202-2",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "090-9488-4365",
    "lat": 28.185446,
    "lng": 129.34256,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり貸切・2名の1名分。2名 12,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり貸切。2名 12,000円。税込かどうかの書き方なし）",
    "priceSrc": "https://tottoitto.wixsite.com/---------oitoma",
    "priceAsOf": "2026年12月"
   },
@@ -3795,13 +3989,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋宮前16-5",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "090-6773-0815",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1棟貸し・2名利用の1名分。1棟（2名まで）10,000円を2で割った額）",
+   "priceNote": "宿の公式サイト（1棟貸し・2名利用。1棟（2名まで）10,000円）",
    "priceSrc": "https://www.yunagi-amami.com/",
    "priceAsOf": "2026年12月"
   },
@@ -3817,13 +4011,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町網野子285",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,500〜",
-   "priceValue": 7500,
+   "price": "¥15,000〜",
+   "priceValue": 15000,
    "tel": "090-7618-3831",
    "lat": 28.175793,
    "lng": 129.36528,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1日1組貸切（7名まで）・2名の1名分。15,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（1日1組貸切（7名まで）15,000円。税込かどうかの書き方なし）",
    "priceSrc": "https://minpakushione.wixsite.com/shione/rooms-rates-1",
    "priceAsOf": "2026年12月"
   },
@@ -3839,13 +4033,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町西古見265",
    "addrNote": null,
    "type": "camp",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥20,000〜",
+   "priceValue": 20000,
    "tel": "070-9009-4133",
    "lat": 28.238478,
    "lng": 129.156937,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（宿泊棟1棟・2名の1名分（大浴場込み）。1～4名 20,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（宿泊棟1棟（大浴場込み）。1～4名 20,000円。税込かどうかの書き方なし）",
    "priceSrc": "https://nishikomigate.com/",
    "priceAsOf": "2026年12月"
   },
@@ -3861,13 +4055,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江10-10",
    "addrNote": null,
    "type": "house",
-   "price": "¥15,000〜",
-   "priceValue": 15000,
+   "price": "¥30,000〜",
+   "priceValue": 30000,
    "tel": "080-1500-3186",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（一棟貸し(6名まで同額)・2名利用の1名分。1棟 30,000円を2で割った額）",
+   "priceNote": "宿の公式サイト（一棟貸し(6名まで同額)。1棟 30,000円）",
    "priceSrc": "https://www.laulele-amami.com/rooms",
    "priceAsOf": "2026年12月"
   },
@@ -3883,13 +4077,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町清水859-4",
    "addrNote": null,
    "type": "house",
-   "price": "¥12,500〜",
-   "priceValue": 12500,
+   "price": "¥25,000〜",
+   "priceValue": 25000,
    "tel": "0997-72-3033",
    "lat": 28.141169,
    "lng": 129.33017,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（一棟貸し素泊まり（1〜3名）を2名で割った1人分）",
+   "priceNote": "瀬戸内町のサイト（一棟貸し素泊まり・1〜3名の定額）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
    "priceAsOf": "2026年12月"
   },
@@ -3905,15 +4099,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町蘇刈970",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥22,550〜",
-   "priceValue": 22550,
+   "price": "¥45,100〜",
+   "priceValue": 45100,
    "tel": "0997-72-0111",
    "lat": 28.130217,
    "lng": 129.369476,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad361062/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 22550
   },
   {
    "id": "setouchi-53",
@@ -3927,15 +4122,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町蘇刈853-5",
    "addrNote": null,
    "type": "house",
-   "price": "¥12,100〜",
-   "priceValue": 12100,
+   "price": "¥24,200〜",
+   "priceValue": 24200,
    "tel": "0997-76-3722",
    "lat": 28.130217,
    "lng": 129.369476,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad376958/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 12100
   },
   {
    "id": "setouchi-54",
@@ -3949,13 +4145,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋瀬久井西1013-23",
    "addrNote": null,
    "type": "condo",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "090-6964-1824",
    "lat": 28.146067,
    "lng": 129.320053,
    "geoLevel": "block",
-   "priceNote": "宿の公式サイト（平日・2名利用の1名分。平日 11,000円(2名まで)を2で割った額）",
+   "priceNote": "宿の公式サイト（平日・2名利用。平日 11,000円(2名まで)）",
    "priceSrc": "https://koniyado.com/charge/",
    "priceAsOf": "2026年12月"
   },
@@ -3971,15 +4167,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町実久184",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥2,500〜",
-   "priceValue": 2500,
+   "price": "¥5,000〜",
+   "priceValue": 5000,
    "tel": "0997-75-0100",
    "lat": 28.173931,
    "lng": 129.190369,
    "geoLevel": "village",
    "priceNote": "瀬戸内町のサイト（素泊まり・2名以上または連泊の1人分。税込かどうかの書き方なし）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 2500
   },
   {
    "id": "rito-2",
@@ -3993,15 +4190,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町西阿室60",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥2,750〜",
-   "priceValue": 2750,
+   "price": "¥5,600〜",
+   "priceValue": 5600,
    "tel": "0997-75-0555",
    "lat": 28.117949,
    "lng": 129.226395,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり。税込かどうかの書き方なし）",
-   "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceNote": "宿の公式サイト（別館ドミトリー1名2,800円×2名。税込かどうかの書き方なし）",
+   "priceSrc": "https://guesthouse-kawa.com/",
+   "priceAsOf": "2026年12月",
+   "pricePP": 2800
   },
   {
    "id": "rito-4",
@@ -4015,15 +4213,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町花富125",
    "addrNote": null,
    "type": "other",
-   "price": "¥3,000〜",
-   "priceValue": 3000,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
    "tel": "080-5208-4081",
    "lat": 28.092054,
    "lng": 129.227158,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,000円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3000
   },
   {
    "id": "rito-5",
@@ -4037,15 +4236,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町三浦48",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥3,000〜",
-   "priceValue": 3000,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
    "tel": "090-5725-2401",
    "lat": 28.156832,
    "lng": 129.271332,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1名（1日1組）。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,000円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3000
   },
   {
    "id": "rito-6",
@@ -4059,15 +4259,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町諸鈍981",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,000〜",
-   "priceValue": 3000,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
    "tel": "090-1603-6367",
    "lat": 28.082241,
    "lng": 129.329758,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1人。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,000円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3000
   },
   {
    "id": "rito-7",
@@ -4081,15 +4282,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町薩川908-2",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
+   "price": "¥9,000〜",
+   "priceValue": 9000,
    "tel": "0997-75-0202",
    "lat": 28.177416,
    "lng": 129.202469,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（大人1名（食事条件の記載なし）。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（大人1名4,500円×2名。食事と税込かどうかの書き方なし）",
    "priceSrc": "https://kakeromanoyadohirara.com/service-fees",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4500
   },
   {
    "id": "rito-8",
@@ -4103,15 +4305,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町瀬武196",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
+   "price": "¥9,000〜",
+   "priceValue": 9000,
    "tel": "090-6241-1214",
    "lat": 28.167187,
    "lng": 129.206528,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1名(非会員)。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名4,500円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4500
   },
   {
    "id": "rito-9",
@@ -4125,15 +4328,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町嘉入25",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "090-9570-2646",
    "lat": 28.137568,
    "lng": 129.225403,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1名1泊。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり1名5,000円×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://kamudy.com/hostel",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5000
   },
   {
    "id": "rito-10",
@@ -4147,15 +4351,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町伊子茂6",
    "addrNote": null,
    "type": "condo",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
+   "price": "¥9,000〜",
+   "priceValue": 9000,
    "tel": "080-5286-7055",
    "lat": 28.107553,
    "lng": 129.239883,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad382596/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4500
   },
   {
    "id": "rito-11",
@@ -4170,15 +4375,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町須子茂117",
    "addrNote": null,
    "type": "other",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "080-6403-6310",
    "lat": 28.148466,
    "lng": 129.21286,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・大人1名。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名5,000円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5000
   },
   {
    "id": "rito-12",
@@ -4192,15 +4398,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町諸鈍308",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,500〜",
-   "priceValue": 6500,
+   "price": "¥13,000〜",
+   "priceValue": 13000,
    "tel": "0997-76-0064",
    "lat": 28.082241,
    "lng": 129.329758,
    "geoLevel": "village",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/176705/176705.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6500
   },
   {
    "id": "rito-13",
@@ -4215,15 +4422,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町諸数587-1",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥6,600〜",
-   "priceValue": 6600,
+   "price": "¥13,200〜",
+   "priceValue": 13200,
    "tel": "0997-76-0385",
    "lat": 28.111061,
    "lng": 129.304199,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり・最低料金。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名6,600円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6600
   },
   {
    "id": "rito-14",
@@ -4237,13 +4445,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町実久254",
    "addrNote": null,
    "type": "house",
-   "price": "¥4,000〜",
-   "priceValue": 4000,
+   "price": "¥8,000〜",
+   "priceValue": 8000,
    "tel": "090-4993-2837",
    "lat": 28.173931,
    "lng": 129.190369,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・1棟2名の1名分。1棟2名 8,000円を2で割った額）",
+   "priceNote": "宿の公式サイト（素泊まり・1棟2名 8,000円）",
    "priceSrc": "http://www.marine-village.com/",
    "priceAsOf": "2026年12月"
   },
@@ -4259,13 +4467,13 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町西阿室146-2",
    "addrNote": null,
    "type": "house",
-   "price": "¥8,250〜",
-   "priceValue": 8250,
+   "price": "¥16,500〜",
+   "priceValue": 16500,
    "tel": "0997-76-3776",
    "lat": 28.117949,
    "lng": 129.226395,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（オフシーズン素泊まり・1棟を2名利用の1名分。1棟 16,500円（税込）を2で割った額（5名まで））",
+   "priceNote": "宿の公式サイト（オフシーズン素泊まり・1棟を2名利用。1棟 16,500円（税込・5名まで））",
    "priceSrc": "https://kakeromamocca.com/cottage/",
    "priceAsOf": "2026年12月"
   },
@@ -4282,8 +4490,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町於斉589",
    "addrNote": null,
    "type": "other",
-   "price": "¥7,000〜",
-   "priceValue": 7000,
+   "price": "¥14,000〜",
+   "priceValue": 14000,
    "tel": "090-7445-8911",
    "lat": 28.110359,
    "lng": 129.257599,
@@ -4299,9 +4507,10 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceNote": "瀬戸内町のサイト（素泊まり・1名。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名7,000円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7000
   },
   {
    "id": "rito-17",
@@ -4315,15 +4524,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町生間51-4",
    "addrNote": null,
    "type": "other",
-   "price": "¥7,500〜",
-   "priceValue": 7500,
+   "price": "¥15,000〜",
+   "priceValue": 15000,
    "tel": "0997-76-0231",
    "lat": 28.1052,
    "lng": 129.327026,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（2食付き・1人。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（2食付き1名7,500円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7500,
+   "meal": "two"
   },
   {
    "id": "rito-18",
@@ -4337,15 +4548,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町於斉222",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥8,000〜",
-   "priceValue": 8000,
+   "price": "¥16,000〜",
+   "priceValue": 16000,
    "tel": "090-4352-9647",
    "lat": 28.110359,
    "lng": 129.257599,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（3食付き・1名。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（3食付き1名8,000円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8000,
+   "meal": "three"
   },
   {
    "id": "rito-19",
@@ -4359,15 +4572,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町諸数518",
    "addrNote": null,
    "type": "other",
-   "price": "¥7,700〜",
-   "priceValue": 7700,
+   "price": "¥15,400〜",
+   "priceValue": 15400,
    "tel": "0997-73-2024",
    "lat": 28.111061,
    "lng": 129.304199,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・1名分（1人利用は追加料金）。7,000円に消費税10%を足した額）",
+   "priceNote": "宿の公式サイトの以前の記載（素泊まり1名7,700円×2名、税込）",
    "priceSrc": "https://horizonclub-kakeroma.mystrikingly.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7700
   },
   {
    "id": "rito-20",
@@ -4381,15 +4595,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町須子茂86",
    "addrNote": null,
    "type": "house",
-   "price": "¥8,200〜",
-   "priceValue": 8200,
+   "price": "¥16,400〜",
+   "priceValue": 16400,
    "tel": "090-5089-3147",
    "lat": 28.148466,
    "lng": 129.21286,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad342288/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8200
   },
   {
    "id": "rito-21",
@@ -4403,15 +4618,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町西阿室11",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "0997-75-0159",
    "lat": 28.117949,
    "lng": 129.226395,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・大人1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり1名3,500円×2名。税込かどうかの書き方なし）",
    "priceSrc": "https://nannryu-tatigami.com/stay",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "rito-22",
@@ -4426,16 +4642,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町渡連225",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥9,350〜",
-   "priceValue": 9350,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "0997-76-0077",
    "lat": 28.106859,
    "lng": 129.341522,
    "geoLevel": "village",
    "kw": "ココナツハウス",
-   "priceNote": "瀬戸内町のサイト（2食付き・1名（最低額）。税込かどうかの書き方なし）",
-   "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceNote": "宿の公式サイト（素泊まり1名5,000円（税別）に10%を足して×2名）",
+   "priceSrc": "http://mytown.s500.jp/kokonatu/ryoukin.html",
+   "priceAsOf": "2026年12月",
+   "pricePP": 5500
   },
   {
    "id": "rito-23",
@@ -4449,15 +4666,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町諸鈍金久原394",
    "addrNote": null,
    "type": "house",
-   "price": "¥9,180〜",
-   "priceValue": 9180,
+   "price": "¥18,360〜",
+   "priceValue": 18360,
    "tel": "0997-63-1910",
    "lat": 28.082241,
    "lng": 129.329758,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad371452/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9180
   },
   {
    "id": "rito-24",
@@ -4471,15 +4689,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町須子茂54-2",
    "addrNote": null,
    "type": "house",
-   "price": "¥8,755〜",
-   "priceValue": 8755,
+   "price": "¥17,510〜",
+   "priceValue": 17510,
    "tel": "0997-63-1910",
    "lat": 28.148466,
    "lng": 129.21286,
    "geoLevel": "village",
    "priceNote": "じゃらんnetの一覧（2名1室で泊まるときの1名分）",
    "priceSrc": "https://www.jalan.net/yad363670/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8755
   },
   {
    "id": "rito-25",
@@ -4493,15 +4712,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町於斉523",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,300〜",
-   "priceValue": 10300,
+   "price": "¥20,600〜",
+   "priceValue": 20600,
    "tel": "0997-63-1910",
    "lat": 28.110359,
    "lng": 129.257599,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（一棟貸し・2名利用時の1人分）",
    "priceSrc": "https://reserve.489ban.net/client/den-paku-osai/0/detail/828584",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 10300
   },
   {
    "id": "rito-26",
@@ -4515,15 +4735,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町於斉523",
    "addrNote": null,
    "type": "house",
-   "price": "¥9,000〜",
-   "priceValue": 9000,
+   "price": "¥18,000〜",
+   "priceValue": 18000,
    "tel": "0997-63-1910",
    "lat": 28.110359,
    "lng": 129.257599,
    "geoLevel": "village",
    "priceNote": "宿の公式サイト（素泊まり・2名利用時の1名分）",
    "priceSrc": "https://reserve.489ban.net/client/den-paku-osai/0/detail/825910",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9000
   },
   {
    "id": "rito-27",
@@ -4537,15 +4758,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町諸数527-1",
    "addrNote": null,
    "type": "pension",
-   "price": "¥9,900〜",
-   "priceValue": 9900,
+   "price": "¥22,000〜",
+   "priceValue": 22000,
    "tel": "0997-76-0069",
    "lat": 28.111061,
    "lng": 129.304199,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（2食付き・最低料金（素泊まりの掲載なし）。税込かどうかの書き方なし）",
-   "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceNote": "宿の公式サイト（2名1室の2食付き1名11,000円×2名。税込かどうかの書き方なし）",
+   "priceSrc": "https://rikikakeroma.net/price/",
+   "priceAsOf": "2026年12月",
+   "pricePP": 11000,
+   "meal": "two"
   },
   {
    "id": "rito-28",
@@ -4559,15 +4782,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町諸数587-1",
    "addrNote": null,
    "type": "pension",
-   "price": "¥9,900〜",
-   "priceValue": 9900,
+   "price": "¥19,800〜",
+   "priceValue": 19800,
    "tel": "0997-76-0743",
    "lat": 28.111061,
    "lng": 129.304199,
    "geoLevel": "village",
    "priceNote": "瀬戸内町のサイト（2食付き・2名以上の1名分。税込かどうかの書き方なし）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9900,
+   "meal": "two"
   },
   {
    "id": "rito-29",
@@ -4581,15 +4806,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町伊子茂437",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥6,600〜",
-   "priceValue": 6600,
+   "price": "¥13,200〜",
+   "priceValue": 13200,
    "tel": "0997-76-0585",
    "lat": 28.107553,
    "lng": 129.239883,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（素泊まり・2～3名1室の1名分。6,000円に消費税10%を足した額）",
+   "priceNote": "宿の公式サイト（素泊まり2～3名1室の1名6,000円に税10%を足して×2名）",
    "priceSrc": "https://amami5mile.exblog.jp/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6600
   },
   {
    "id": "rito-30",
@@ -4603,15 +4829,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町薩川193-1",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥12,000〜",
-   "priceValue": 12000,
+   "price": "¥24,000〜",
+   "priceValue": 24000,
    "tel": "0997-75-0628",
    "lat": 28.177416,
    "lng": 129.202469,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1泊2食付き・大人1名）",
+   "priceNote": "宿の公式サイト（2食付き1名12,000円×2名、税込）",
    "priceSrc": "https://shibiranka.com/fee",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 12000,
+   "meal": "two"
   },
   {
    "id": "rito-31",
@@ -4625,15 +4853,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町諸数618",
    "addrNote": null,
    "type": "other",
-   "price": "¥9,900〜",
-   "priceValue": 9900,
+   "price": "¥19,800〜",
+   "priceValue": 19800,
    "tel": "0997-76-0381",
    "lat": 28.111061,
    "lng": 129.304199,
    "geoLevel": "village",
-   "priceNote": "宿の公式サイト（1泊2食付き・大人1名。9,000円に消費税10%を足した額）",
+   "priceNote": "宿の公式サイトの以前の記載（2食付き1名9,900円×2名、税込）",
    "priceSrc": "https://housein-kakeroma.mystrikingly.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9900,
+   "meal": "two"
   },
   {
    "id": "rito-32",
@@ -4647,15 +4877,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町徳浜1156-2",
    "addrNote": null,
    "type": "other",
-   "price": "¥11,000〜",
-   "priceValue": 11000,
+   "price": "¥22,000〜",
+   "priceValue": 22000,
    "tel": "0997-76-0811",
    "lat": 28.146521,
    "lng": 129.314651,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（2食付き・1人。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（2食付き1名11,000円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11000,
+   "meal": "two"
   },
   {
    "id": "rito-34",
@@ -4669,15 +4901,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町請阿室118",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥7,000〜",
-   "priceValue": 7000,
+   "price": "¥14,000〜",
+   "priceValue": 14000,
    "tel": "0997-76-1012",
    "lat": 28.022894,
    "lng": 129.255493,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（2食付き・1名。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（2食付き1名7,000円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7000,
+   "meal": "two"
   },
   {
    "id": "rito-35",
@@ -4691,15 +4925,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町与路351",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥3,000〜",
-   "priceValue": 3000,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
    "tel": "0997-76-1363",
    "lat": 28.041458,
    "lng": 129.157242,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,000円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3000
   },
   {
    "id": "rito-36",
@@ -4713,15 +4948,16 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町与路511",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "0997-76-1335",
    "lat": 28.041458,
    "lng": 129.157242,
    "geoLevel": "village",
-   "priceNote": "瀬戸内町のサイト（素泊まり。税込かどうかの書き方なし）",
+   "priceNote": "瀬戸内町のサイト（素泊まり1名3,500円×2名、税込）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "rito-37",
@@ -4735,15 +4971,17 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町与路427-2",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥7,000〜",
-   "priceValue": 7000,
+   "price": "¥14,000〜",
+   "priceValue": 14000,
    "tel": "0997-76-1372",
    "lat": 28.041458,
    "lng": 129.157242,
    "geoLevel": "village",
    "priceNote": "瀬戸内町のサイト（2食付き・2名以上の場合の1人分。税込かどうかの書き方なし）",
    "priceSrc": "https://www.town.setouchi.lg.jp/kankou/kan/shukuhaku.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7000,
+   "meal": "two"
   },
   {
    "id": "naze-53",
@@ -4758,8 +4996,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町9-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥3,420〜",
-   "priceValue": 3420,
+   "price": "¥6,840〜",
+   "priceValue": 6840,
    "tel": "0997-52-8080",
    "lat": 28.381546,
    "lng": 129.492996,
@@ -4783,7 +5021,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad339062/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3420
   },
   {
    "id": "naze-54",
@@ -4797,8 +5036,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬矢之脇町2221-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥3,700〜",
-   "priceValue": 3700,
+   "price": "¥7,400〜",
+   "priceValue": 7400,
    "tel": "0997-52-2000",
    "lat": 28.383995,
    "lng": 129.491669,
@@ -4822,7 +5061,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad355584/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3700
   },
   {
    "id": "naze-55",
@@ -4836,8 +5076,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬小湊12-1",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "0997-58-4400",
    "lat": 28.30909,
    "lng": 129.519791,
@@ -4857,7 +5097,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad353868/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5000
   },
   {
    "id": "naze-56",
@@ -4871,15 +5112,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬小宿284-2",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "090-8407-8500",
    "lat": 28.38316,
    "lng": 129.467789,
    "geoLevel": "village",
    "kana": "ゲストハウスアマミロングビーチツー",
    "kw": "ゲストハウス 素泊まり",
-   "priceNote": "宿の公式サイト（ドミトリー・1名分（繁忙期は変動））",
+   "priceNote": "宿の公式サイト（ドミトリー1名3,500円×2名、税込。7～9月は変動あり）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -4896,7 +5137,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://amami-guesthouse.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "naze-57",
@@ -4910,8 +5152,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬幸町8-12",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,150〜",
-   "priceValue": 4150,
+   "price": "¥8,300〜",
+   "priceValue": 8300,
    "tel": "090-7243-1215",
    "lat": 28.379225,
    "lng": 129.494217,
@@ -4931,7 +5173,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad375489/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4150
   },
   {
    "id": "naze-58",
@@ -4945,15 +5188,12 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬幸町2-7",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,000〜",
-   "priceValue": 3000,
    "tel": "0997-58-8366",
    "lat": 28.380096,
    "lng": 129.494171,
    "geoLevel": "block",
    "kana": null,
    "kw": "ゲストハウス 素泊まり",
-   "priceNote": "楽天トラベルの宿泊プラン（1名1室で泊まるときの1名分）",
    "src": [
     {
      "name": "楽天トラベル",
@@ -4961,8 +5201,13 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceSrc": "https://travel.rakuten.co.jp/HOTEL/165605/165605.html",
-   "priceAsOf": "2026年12月"
+   "priceOld": {
+    "price": "¥3,000〜",
+    "priceValue": 3000,
+    "priceNote": "楽天トラベルの宿泊プラン（1名1室で泊まるときの1名分）",
+    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/165605/165605.html",
+    "priceAsOf": "2026年12月"
+   }
   },
   {
    "id": "naze-59",
@@ -4976,8 +5221,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町1-6 あらがきビル2F",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥8,000〜",
-   "priceValue": 8000,
+   "price": "¥16,000〜",
+   "priceValue": 16000,
    "tel": "090-7982-9454",
    "lat": 28.378939,
    "lng": 129.494629,
@@ -4993,7 +5238,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/188190/188190.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8000
   },
   {
    "id": "naze-60",
@@ -5007,8 +5253,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町11-13",
    "addrNote": null,
    "type": "condo",
-   "price": "¥8,468〜",
-   "priceValue": 8468,
+   "price": "¥16,936〜",
+   "priceValue": 16936,
    "tel": null,
    "lat": 28.380882,
    "lng": 129.493469,
@@ -5024,7 +5270,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/170697/170697.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8468
   },
   {
    "id": "naze-61",
@@ -5038,15 +5285,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬入舟町10-1",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,500〜",
-   "priceValue": 4500,
+   "price": "¥9,000〜",
+   "priceValue": 9000,
    "tel": "0997-69-3773",
    "lat": 28.381161,
    "lng": 129.493286,
    "geoLevel": "block",
    "kana": "エンホステルアンドカフェバー",
    "kw": "ゲストハウス 素泊まり",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計9,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -5077,15 +5324,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬矢之脇町11-12",
    "addrNote": null,
    "type": "condo",
-   "price": "¥9,778〜",
-   "priceValue": 9778,
+   "price": "¥19,556〜",
+   "priceValue": 19556,
    "tel": null,
    "lat": 28.383608,
    "lng": 129.491959,
    "geoLevel": "block",
    "kana": "ゲストハウスヤノワキチョウ",
    "kw": null,
-   "priceNote": "宿の公式サイト（2名で泊まるときの1名分。1室2名 19,556円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（2名で泊まるとき。1室2名 19,556円。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -5108,15 +5355,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町5-11 2階",
    "addrNote": null,
    "type": "condo",
-   "price": "¥4,675〜",
-   "priceValue": 4675,
+   "price": "¥9,350〜",
+   "priceValue": 9350,
    "tel": "080-1391-3057",
    "lat": 28.379095,
    "lng": 129.49617,
    "geoLevel": "block",
    "kana": "トマルアナナス",
    "kw": null,
-   "priceNote": "宿の公式サイト（2名で泊まるときの1名分。1名 5,000円＋1名追加 3,500円（税別）に税を足して2で割った額）",
+   "priceNote": "宿の公式サイト（2名で泊まるとき。1名 5,000円＋1名追加 3,500円（税別）に税を足した額）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -5143,8 +5390,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬久里町9-13 JOOOYビル2階",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,091〜",
-   "priceValue": 3091,
+   "price": "¥6,182〜",
+   "priceValue": 6182,
    "tel": "0997-69-3881",
    "lat": 28.37504,
    "lng": 129.497406,
@@ -5164,7 +5411,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/192615/192615.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3091
   },
   {
    "id": "naze-65",
@@ -5178,8 +5426,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬長浜町28-16",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,700〜",
-   "priceValue": 10700,
+   "price": "¥21,400〜",
+   "priceValue": 21400,
    "tel": "080-9509-6183",
    "lat": 28.396847,
    "lng": 129.494278,
@@ -5199,7 +5447,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/192179/192179.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 10700
   },
   {
    "id": "naze-66",
@@ -5275,8 +5524,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬金久町16-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥3,300〜",
-   "priceValue": 3300,
+   "price": "¥6,600〜",
+   "priceValue": 6600,
    "tel": "080-2426-0007",
    "lat": 28.379616,
    "lng": 129.491608,
@@ -5296,7 +5545,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad361912/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3300
   },
   {
    "id": "naze-69",
@@ -5310,15 +5560,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬柳町11-18",
    "addrNote": null,
    "type": "house",
-   "price": "¥4,600〜",
-   "priceValue": 4600,
+   "price": "¥9,200〜",
+   "priceValue": 9200,
    "tel": "050-6877-5947",
    "lat": 28.380344,
    "lng": 129.490295,
    "geoLevel": "block",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計9,200円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -5345,8 +5595,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬井根町5-3",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,600〜",
-   "priceValue": 11600,
+   "price": "¥23,200〜",
+   "priceValue": 23200,
    "tel": "090-5088-2300",
    "lat": 28.377377,
    "lng": 129.491486,
@@ -5362,7 +5612,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/201167/201167.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11600
   },
   {
    "id": "naze-71",
@@ -5405,15 +5656,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬柳町9-42",
    "addrNote": null,
    "type": "condo",
-   "price": "¥6,600〜",
-   "priceValue": 6600,
+   "price": "¥13,200〜",
+   "priceValue": 13200,
    "tel": "080-3174-4995",
    "lat": 28.379732,
    "lng": 129.490723,
    "geoLevel": "block",
    "kana": "ゲストハウスナギビト",
    "kw": null,
-   "priceNote": "宿の公式サイト（ベッド・2名利用の1名分。2人まで 13,200円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（ベッド・2名利用。2人まで 13,200円。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -5436,15 +5687,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬久里町1-11",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "090-3064-8833",
    "lat": 28.375896,
    "lng": 129.497147,
    "geoLevel": "block",
    "kana": "アマミゲストハウスイロハ",
    "kw": null,
-   "priceNote": "宿の公式サイト（最大4名の料金を2名で利用した1名分。12,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（最大4名の料金 12,000円を2名で利用。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -5467,8 +5718,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬小俣町13-10",
    "addrNote": null,
    "type": "house",
-   "price": "¥4,640〜",
-   "priceValue": 4640,
+   "price": "¥9,280〜",
+   "priceValue": 9280,
    "tel": null,
    "lat": 28.370289,
    "lng": 129.502609,
@@ -5484,7 +5735,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/186141/186141.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4640
   },
   {
    "id": "naze-76",
@@ -5498,8 +5750,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬小俣町13-10",
    "addrNote": null,
    "type": "house",
-   "price": "¥4,640〜",
-   "priceValue": 4640,
+   "price": "¥9,280〜",
+   "priceValue": 9280,
    "tel": "080-9241-9297",
    "lat": 28.370289,
    "lng": 129.502609,
@@ -5515,7 +5767,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/194662/194662.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4640
   },
   {
    "id": "naze-77",
@@ -5529,15 +5782,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬和光町40-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥12,000〜",
-   "priceValue": 12000,
+   "price": "¥24,000〜",
+   "priceValue": 24000,
    "tel": "050-5236-0438",
    "lat": 28.386389,
    "lng": 129.519485,
    "geoLevel": "block",
    "kana": "ラックアマミオオシマ",
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "宿の公式サイト（素泊まり・2〜4名利用の1名分）",
+   "priceNote": "宿の公式サイト（素泊まり。1棟を大人2名で1泊、1名12,000円×2名、税込）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -5554,7 +5807,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://luck-life.biz/price/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 12000
   },
   {
    "id": "naze-78",
@@ -5568,8 +5822,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬末広町2-28",
    "addrNote": null,
    "type": "condo",
-   "price": "¥4,015〜",
-   "priceValue": 4015,
+   "price": "¥8,030〜",
+   "priceValue": 8030,
    "tel": "0997-53-3430",
    "lat": 28.379322,
    "lng": 129.494934,
@@ -5589,7 +5843,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/198384",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4015
   },
   {
    "id": "naze-79",
@@ -5603,8 +5858,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬平田町11-11",
    "addrNote": null,
    "type": "house",
-   "price": "¥4,015〜",
-   "priceValue": 4015,
+   "price": "¥8,030〜",
+   "priceValue": 8030,
    "tel": "0997-53-3430",
    "lat": 28.362242,
    "lng": 129.500473,
@@ -5620,7 +5875,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/30905",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4015
   },
   {
    "id": "naze-80",
@@ -5634,8 +5890,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬港町24-4",
    "addrNote": null,
    "type": "condo",
-   "price": "¥3,355〜",
-   "priceValue": 3355,
+   "price": "¥6,710〜",
+   "priceValue": 6710,
    "tel": "0997-53-3430",
    "lat": 28.380468,
    "lng": 129.49736,
@@ -5651,7 +5907,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/30905",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3355
   },
   {
    "id": "naze-81",
@@ -5665,8 +5922,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬朝仁新町25-10",
    "addrNote": null,
    "type": "condo",
-   "price": "¥3,300〜",
-   "priceValue": 3300,
+   "price": "¥6,600〜",
+   "priceValue": 6600,
    "tel": "0997-53-3430",
    "lat": 28.396385,
    "lng": 129.487289,
@@ -5682,7 +5939,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/30905",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3300
   },
   {
    "id": "naze-82",
@@ -5696,8 +5954,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市名瀬小宿平河2100",
    "addrNote": null,
    "type": "house",
-   "price": "¥8,250〜",
-   "priceValue": 8250,
+   "price": "¥16,500〜",
+   "priceValue": 16500,
    "tel": "090-4774-5984",
    "lat": 28.38316,
    "lng": 129.467789,
@@ -5713,7 +5971,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/192116",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8250
   },
   {
    "id": "sumiyou-8",
@@ -5727,15 +5986,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市住用町見里35",
    "addrNote": null,
    "type": "house",
-   "price": "¥12,500〜",
-   "priceValue": 12500,
+   "price": "¥25,000〜",
+   "priceValue": 25000,
    "tel": "090-9015-1927",
    "lat": 28.27828,
    "lng": 129.440857,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計25,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -5762,8 +6021,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市住用町見里46",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,400〜",
-   "priceValue": 4400,
+   "price": "¥8,800〜",
+   "priceValue": 8800,
    "tel": "0997-56-2201",
    "lat": 28.27828,
    "lng": 129.440857,
@@ -5779,7 +6038,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://guest-in-shallman.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4400
   },
   {
    "id": "kasari-61",
@@ -5793,8 +6053,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安1264-5",
    "addrNote": null,
    "type": "condo",
-   "price": "¥14,300〜",
-   "priceValue": 14300,
+   "price": "¥28,600〜",
+   "priceValue": 28600,
    "tel": "0997-69-4958",
    "lat": 28.405819,
    "lng": 129.649109,
@@ -5818,7 +6078,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad343444/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 14300
   },
   {
    "id": "kasari-62",
@@ -5832,15 +6093,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安上金久1052-1",
    "addrNote": null,
    "type": "pension",
-   "price": "¥15,000〜",
-   "priceValue": 15000,
+   "price": "¥30,000〜",
+   "priceValue": 30000,
    "tel": "0997-58-8999",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
    "kana": "ヨアン",
    "kw": null,
-   "priceNote": "宿の公式サイト（1室料金・2名利用の1名分。1室 30,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（1室料金・2名利用。1室 30,000円。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -5867,15 +6128,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安長川1236-5",
    "addrNote": null,
    "type": "condo",
-   "price": "¥4,785〜",
-   "priceValue": 4785,
+   "price": "¥9,570〜",
+   "priceValue": 9570,
    "tel": "0997-58-8608",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
    "kana": "アマミラッキーウミノイエ",
    "kw": null,
-   "priceNote": "宿の公式サイト（素泊まり(1〜6泊)・2名1室の1名分。(6,270円 + 追加1名 3,300円)を2で割った額）",
+   "priceNote": "宿の公式サイト（素泊まり(1〜6泊)・2名1室。6,270円 + 追加1名 3,300円）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -5906,15 +6167,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町喜瀬マカリ3529-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥31,000〜",
-   "priceValue": 31000,
+   "price": "¥62,000〜",
+   "priceValue": 62000,
    "tel": "090-6995-5002",
    "lat": 28.439337,
    "lng": 129.656418,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計62,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -5942,8 +6203,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町外金久念崎210",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥2,800〜",
-   "priceValue": 2800,
+   "price": "¥5,600〜",
+   "priceValue": 5600,
    "tel": "090-9570-4436",
    "lat": 28.463863,
    "lng": 129.677979,
@@ -5967,7 +6228,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/197999/197999.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 2800
   },
   {
    "id": "kasari-66",
@@ -5981,15 +6243,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町和野1381-3",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥5,500〜",
-   "priceValue": 5500,
+   "price": "¥11,000〜",
+   "priceValue": 11000,
    "tel": "090-6670-3139",
    "lat": 28.430063,
    "lng": 129.70314,
    "geoLevel": "village",
    "kana": "ゲストハウスミンカ",
    "kw": "ゲストハウス 素泊まり",
-   "priceNote": "楽天トラベル（素泊まり・1名分（1〜4名利用で同額））",
+   "priceNote": "楽天トラベルの以前の掲載（素泊まり1名5,500円×2名）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -6002,7 +6264,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/192363",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5500
   },
   {
    "id": "kasari-67",
@@ -6016,8 +6279,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町外金久898",
    "addrNote": null,
    "type": "condo",
-   "price": "¥7,500〜",
-   "priceValue": 7500,
+   "price": "¥15,000〜",
+   "priceValue": 15000,
    "tel": "090-5252-9729",
    "lat": 28.463863,
    "lng": 129.677979,
@@ -6041,7 +6304,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.hollycamp-casa.com/stay",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7500
   },
   {
    "id": "kasari-68",
@@ -6055,8 +6319,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町外金久135",
    "addrNote": null,
    "type": "house",
-   "price": "¥9,500〜",
-   "priceValue": 9500,
+   "price": "¥19,000〜",
+   "priceValue": 19000,
    "tel": "070-9055-2939",
    "lat": 28.463863,
    "lng": 129.677979,
@@ -6076,7 +6340,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad368191/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9500
   },
   {
    "id": "kasari-69",
@@ -6090,8 +6355,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町和野311",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,440〜",
-   "priceValue": 10440,
+   "price": "¥20,880〜",
+   "priceValue": 20880,
    "tel": "0997-63-1651",
    "lat": 28.430063,
    "lng": 129.70314,
@@ -6107,7 +6372,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/195312/195312.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 10440
   },
   {
    "id": "kasari-70",
@@ -6122,8 +6388,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用132-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥14,100〜",
-   "priceValue": 14100,
+   "price": "¥28,200〜",
+   "priceValue": 28200,
    "tel": "090-7656-5178",
    "lat": 28.515137,
    "lng": 129.688141,
@@ -6143,7 +6409,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/197896/197896.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 14100
   },
   {
    "id": "kasari-71",
@@ -6158,8 +6425,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野里83-10",
    "addrNote": null,
    "type": "house",
-   "price": "¥15,700〜",
-   "priceValue": 15700,
+   "price": "¥31,400〜",
+   "priceValue": 31400,
    "tel": "090-3901-4140",
    "lat": 28.468012,
    "lng": 129.703079,
@@ -6179,7 +6446,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad373661/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 15700
   },
   {
    "id": "kasari-72",
@@ -6193,8 +6461,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町笠利70-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥12,500〜",
-   "priceValue": 12500,
+   "price": "¥25,000〜",
+   "priceValue": 25000,
    "tel": "090-9570-0602",
    "lat": 28.487978,
    "lng": 129.689621,
@@ -6218,7 +6486,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad320444/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 12500
   },
   {
    "id": "kasari-73",
@@ -6232,8 +6501,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町宇宿土盛2222",
    "addrNote": null,
    "type": "camp",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "090-3338-8144",
    "lat": 28.455927,
    "lng": 129.709244,
@@ -6249,7 +6518,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/189169/189169.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3500
   },
   {
    "id": "kasari-75",
@@ -6263,8 +6533,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町佐仁34-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥13,200〜",
-   "priceValue": 13200,
+   "price": "¥26,400〜",
+   "priceValue": 26400,
    "tel": "050-1721-8310",
    "lat": 28.512499,
    "lng": 129.674576,
@@ -6280,7 +6550,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/196827",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 13200
   },
   {
    "id": "kasari-76",
@@ -6294,8 +6565,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町佐仁22",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,400〜",
-   "priceValue": 11400,
+   "price": "¥22,800〜",
+   "priceValue": 22800,
    "tel": "050-1721-8310",
    "lat": 28.512499,
    "lng": 129.674576,
@@ -6311,7 +6582,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/196828",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11400
   },
   {
    "id": "kasari-77",
@@ -6325,8 +6597,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町宇宿半川原2599-4",
    "addrNote": null,
    "type": "house",
-   "price": "¥23,780〜",
-   "priceValue": 23780,
+   "price": "¥47,560〜",
+   "priceValue": 47560,
    "tel": "050-1721-8310",
    "lat": 28.455927,
    "lng": 129.709244,
@@ -6342,7 +6614,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/195074",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 23780
   },
   {
    "id": "kasari-78",
@@ -6356,8 +6629,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用1739-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥15,080〜",
-   "priceValue": 15080,
+   "price": "¥30,160〜",
+   "priceValue": 30160,
    "tel": "090-1927-4102",
    "lat": 28.515137,
    "lng": 129.688141,
@@ -6377,7 +6650,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/201460/201460.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 15080
   },
   {
    "id": "kasari-79",
@@ -6391,15 +6665,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町手花部3234-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥15,500〜",
-   "priceValue": 15500,
+   "price": "¥31,000〜",
+   "priceValue": 31000,
    "tel": "070-9068-6824",
    "lat": 28.444433,
    "lng": 129.673874,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計31,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -6426,8 +6700,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町万屋中間313-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥12,180〜",
-   "priceValue": 12180,
+   "price": "¥24,360〜",
+   "priceValue": 24360,
    "tel": "080-5804-4903",
    "lat": 28.44241,
    "lng": 129.704346,
@@ -6447,7 +6721,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/171606/171606.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 12180
   },
   {
    "id": "kasari-81",
@@ -6461,8 +6736,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野崎原744-2",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,440〜",
-   "priceValue": 10440,
+   "price": "¥20,880〜",
+   "priceValue": 20880,
    "tel": "090-7349-1600",
    "lat": 28.468012,
    "lng": 129.703079,
@@ -6478,7 +6753,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/170810/170810.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 10440
   },
   {
    "id": "kasari-82",
@@ -6492,15 +6768,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町宇宿半川原2572-3",
    "addrNote": null,
    "type": "house",
-   "price": "¥19,900〜",
-   "priceValue": 19900,
+   "price": "¥39,800〜",
+   "priceValue": 39800,
    "tel": "0997-58-8366",
    "lat": 28.455927,
    "lng": 129.709244,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "宿の公式サイト（1棟を2名で使う場合の1名分。2名 39,800円を2で割った額。税込）",
+   "priceNote": "宿の公式サイト（1棟を2名で使う場合。2名 39,800円。税込）",
    "src": [
     {
      "name": "楽天トラベル",
@@ -6523,8 +6799,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町佐仁2716",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,900〜",
-   "priceValue": 11900,
+   "price": "¥23,800〜",
+   "priceValue": 23800,
    "tel": "070-9068-6824",
    "lat": 28.512499,
    "lng": 129.674576,
@@ -6548,7 +6824,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad377962/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11900
   },
   {
    "id": "kasari-84",
@@ -6562,8 +6839,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町喜瀬75",
    "addrNote": null,
    "type": "house",
-   "price": "¥14,500〜",
-   "priceValue": 14500,
+   "price": "¥29,000〜",
+   "priceValue": 29000,
    "tel": "080-9838-1691",
    "lat": 28.439337,
    "lng": 129.656418,
@@ -6587,7 +6864,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/200210/200210.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 14500
   },
   {
    "id": "kasari-85",
@@ -6601,15 +6879,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町喜瀬3389",
    "addrNote": null,
    "type": "house",
-   "price": "¥16,000〜",
-   "priceValue": 16000,
+   "price": "¥32,000〜",
+   "priceValue": 32000,
    "tel": "090-9548-3644",
    "lat": 28.439337,
    "lng": 129.656418,
    "geoLevel": "village",
    "kana": "アマミウッタバルノヤド",
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計32,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -6640,8 +6918,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町手花部3233-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥29,000〜",
-   "priceValue": 29000,
+   "price": "¥58,000〜",
+   "priceValue": 58000,
    "tel": "050-5444-6620",
    "lat": 28.444433,
    "lng": 129.673874,
@@ -6657,7 +6935,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/185123/185123.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 29000
   },
   {
    "id": "kasari-87",
@@ -6671,15 +6950,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町喜瀬2443-4",
    "addrNote": null,
    "type": "house",
-   "price": "¥13,750〜",
-   "priceValue": 13750,
+   "price": "¥27,500〜",
+   "priceValue": 27500,
    "tel": "070-1503-6023",
    "lat": 28.439337,
    "lng": 129.656418,
    "geoLevel": "village",
    "kana": "キセ",
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "宿の公式サイト（1棟貸し・2名の1名分。2名 27,500円を2で割った額）",
+   "priceNote": "宿の公式サイト（1棟貸し。2名 27,500円）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -6706,8 +6985,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町辺留814-1",
    "addrNote": null,
    "type": "other",
-   "price": "¥36,000〜",
-   "priceValue": 36000,
+   "price": "¥72,000〜",
+   "priceValue": 72000,
    "tel": "080-4434-2798",
    "lat": 28.478575,
    "lng": 129.694626,
@@ -6727,7 +7006,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/203157/203157.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 36000
   },
   {
    "id": "kasari-89",
@@ -6741,15 +7021,12 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用安885-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥159,000〜",
-   "priceValue": 159000,
    "tel": "080-8500-9217",
    "lat": 28.405819,
    "lng": 129.649109,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "楽天トラベル（ヴィラ1棟〈6名まで〉318,000円を2名で泊まるときの1名分。2泊から）",
    "src": [
     {
      "name": "楽天トラベル",
@@ -6757,8 +7034,13 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/197311",
-   "priceAsOf": "2026年12月"
+   "priceOld": {
+    "price": "¥159,000〜",
+    "priceValue": 159000,
+    "priceNote": "楽天トラベル（ヴィラ1棟〈6名まで〉318,000円を2名で泊まるときの1名分。2泊から）",
+    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/197311",
+    "priceAsOf": "2026年12月"
+   }
   },
   {
    "id": "kasari-90",
@@ -6772,15 +7054,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用95",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥6,500〜",
-   "priceValue": 6500,
+   "price": "¥13,000〜",
+   "priceValue": 13000,
    "tel": "080-8450-8250",
    "lat": 28.515137,
    "lng": 129.688141,
    "geoLevel": "village",
    "kana": "ゲストハウス ウミノヤドカリ",
    "kw": null,
-   "priceNote": "宿の公式サイト（素泊まり・1名）",
+   "priceNote": "宿の公式サイト（素泊まり1名6,500円×2名、税込）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -6793,7 +7075,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://uminoyadokari.com/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6500
   },
   {
    "id": "kasari-91",
@@ -6807,15 +7090,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町須野83-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,400〜",
-   "priceValue": 7400,
+   "price": "¥14,800〜",
+   "priceValue": 14800,
    "tel": "080-2716-4309",
    "lat": 28.468012,
    "lng": 129.703079,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
+   "priceNote": "楽天トラベルの以前の掲載（2名1室の1名分7,400円×2名）",
    "src": [
     {
      "name": "楽天トラベル",
@@ -6824,7 +7107,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/197960/197960.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7400
   },
   {
    "id": "kasari-92",
@@ -6901,15 +7185,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町中金久19",
    "addrNote": null,
    "type": "house",
-   "price": "¥8,250〜",
-   "priceValue": 8250,
+   "price": "¥16,500〜",
+   "priceValue": 16500,
    "tel": "070-6656-0278",
    "lat": 28.444548,
    "lng": 129.682129,
    "geoLevel": "village",
    "kana": "シマグラシタイケンハウスインイノリ",
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "宿の公式サイト（1棟・大人2名の1名分（3泊から）。大人1～2名 16,500円を2で割った額）",
+   "priceNote": "宿の公式サイト（1棟・大人2名（3泊から）。大人1～2名 16,500円）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -6991,15 +7275,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町手花部3318",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,500〜",
-   "priceValue": 7500,
+   "price": "¥15,000〜",
+   "priceValue": 15000,
    "tel": "090-7272-0800",
    "lat": 28.444433,
    "lng": 129.673874,
    "geoLevel": "village",
    "kana": "バードログアマミ",
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "宿の公式サイト（冬季の1泊料金（2名までの利用例）の1名分。15,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（冬季の1泊料金（2名までの利用例）15,000円。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -7109,15 +7393,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町万屋297-5",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥13,000〜",
-   "priceValue": 13000,
+   "price": "¥26,000〜",
+   "priceValue": 26000,
    "tel": "090-6606-2599",
    "lat": 28.44241,
    "lng": 129.704346,
    "geoLevel": "village",
    "kana": "ハレアマミ",
    "kw": "ゲストハウス 素泊まり",
-   "priceNote": "宿の公式サイト（1室の料金表・2名1泊 26,000円を2で割った1名分）",
+   "priceNote": "宿の公式サイト（1室の料金表・2名1泊 26,000円）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -7140,8 +7424,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町手花部前肥田原3022-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥31,000〜",
-   "priceValue": 31000,
+   "price": "¥62,000〜",
+   "priceValue": 62000,
    "tel": "080-7981-9301",
    "lat": 28.444433,
    "lng": 129.673874,
@@ -7157,7 +7441,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/202029/202029.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 31000
   },
   {
    "id": "kasari-103",
@@ -7171,8 +7456,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町節田241-2",
    "addrNote": null,
    "type": "minshuku",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "0997-57-1936",
    "lat": 28.421741,
    "lng": 129.693466,
@@ -7188,7 +7473,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://amamieoide.boyfriend.jp/wp-cs1/%E6%96%99%E9%87%91",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5000
   },
   {
    "id": "kasari-104",
@@ -7202,15 +7488,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町宇宿85-4",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "090-9577-9978",
    "lat": 28.455927,
    "lng": 129.709244,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "宿の公式サイト（1泊・1名分（定員6名）。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（1名1泊5,000円×2名。2泊から。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美市 あまみゆったり島泊割 参画施設一覧",
@@ -7219,7 +7505,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://ushuku-kyorazukurikai.com/stay/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 5000
   },
   {
    "id": "kasari-105",
@@ -7233,8 +7520,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町用154-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥32,750〜",
-   "priceValue": 32750,
+   "price": "¥65,500〜",
+   "priceValue": 65500,
    "tel": null,
    "lat": 28.515137,
    "lng": 129.688141,
@@ -7250,7 +7537,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.chillnn.com/ja/187dcf5ad993d/room/187ea9697362a",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 32750
   },
   {
    "id": "tatsugo-34",
@@ -7265,15 +7553,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳81-1",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥5,013〜",
-   "priceValue": 5013,
+   "price": "¥10,026〜",
+   "priceValue": 10026,
    "tel": "090-1125-8047",
    "lat": 28.414381,
    "lng": 129.621063,
    "geoLevel": "block",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計10,026円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "宿の公式サイト",
@@ -7304,8 +7592,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町戸口343-18",
    "addrNote": null,
    "type": "house",
-   "price": "¥14,500〜",
-   "priceValue": 14500,
+   "price": "¥29,000〜",
+   "priceValue": 29000,
    "tel": "090-1125-8047",
    "lat": 28.367895,
    "lng": 129.582016,
@@ -7321,7 +7609,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/185610/185610.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 14500
   },
   {
    "id": "tatsugo-36",
@@ -7335,15 +7624,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町戸口343-67",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,000〜",
-   "priceValue": 11000,
+   "price": "¥22,000〜",
+   "priceValue": 22000,
    "tel": "090-1125-8047",
    "lat": 28.367895,
    "lng": 129.582016,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計22,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -7370,15 +7659,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町戸口343-63",
    "addrNote": null,
    "type": "house",
-   "price": "¥39,000〜",
-   "priceValue": 39000,
+   "price": "¥78,000〜",
+   "priceValue": 78000,
    "tel": "0997-57-0727",
    "lat": 28.367895,
    "lng": 129.582016,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計78,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -7405,8 +7694,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1735",
    "addrNote": null,
    "type": "house",
-   "price": "¥9,900〜",
-   "priceValue": 9900,
+   "price": "¥19,800〜",
+   "priceValue": 19800,
    "tel": "090-3196-4022",
    "lat": 28.412792,
    "lng": 129.629883,
@@ -7422,7 +7711,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/179395",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9900
   },
   {
    "id": "tatsugo-39",
@@ -7436,8 +7726,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町瀬留玉里1731-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥3,800〜",
-   "priceValue": 3800,
+   "price": "¥7,600〜",
+   "priceValue": 7600,
    "tel": "090-2716-4651",
    "lat": 28.421967,
    "lng": 129.59111,
@@ -7453,7 +7743,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/188696",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 3800
   },
   {
    "id": "tatsugo-40",
@@ -7467,15 +7758,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木193-7",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥20,000〜",
+   "priceValue": 20000,
    "tel": "090-5027-8259",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "楽天トラベル（一棟貸し素泊まり・1室料金を2名で割った1人分）",
+   "priceNote": "楽天トラベル（一棟貸し素泊まり・1室料金）",
    "src": [
     {
      "name": "宿の公式サイト",
@@ -7502,8 +7793,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町瀬留1410",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,640〜",
-   "priceValue": 4640,
+   "price": "¥9,280〜",
+   "priceValue": 9280,
    "tel": null,
    "lat": 28.421967,
    "lng": 129.59111,
@@ -7519,7 +7810,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/184981/184981.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4640
   },
   {
    "id": "tatsugo-42",
@@ -7533,8 +7825,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町戸口1970",
    "addrNote": null,
    "type": "condo",
-   "price": "¥8,100〜",
-   "priceValue": 8100,
+   "price": "¥16,200〜",
+   "priceValue": 16200,
    "tel": "080-2242-9353",
    "lat": 28.367895,
    "lng": 129.582016,
@@ -7550,7 +7842,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/201763",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 8100
   },
   {
    "id": "tatsugo-43",
@@ -7564,8 +7857,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町中勝1233-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥15,750〜",
-   "priceValue": 15750,
+   "price": "¥31,500〜",
+   "priceValue": 31500,
    "tel": "090-6633-0873",
    "lat": 28.384666,
    "lng": 129.573242,
@@ -7581,7 +7874,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/196110/196110.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 15750
   },
   {
    "id": "tatsugo-44",
@@ -7596,8 +7890,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木1219-5",
    "addrNote": null,
    "type": "house",
-   "price": "¥11,500〜",
-   "priceValue": 11500,
+   "price": "¥23,000〜",
+   "priceValue": 23000,
    "tel": "080-8389-9273",
    "lat": 28.412792,
    "lng": 129.629883,
@@ -7617,7 +7911,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/184881/184881.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 11500
   },
   {
    "id": "tatsugo-45",
@@ -7631,8 +7926,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木星久保1525-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥26,500〜",
-   "priceValue": 26500,
+   "price": "¥53,000〜",
+   "priceValue": 53000,
    "tel": "03-6231-0330",
    "lat": 28.412792,
    "lng": 129.629883,
@@ -7648,7 +7943,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/187606",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 26500
   },
   {
    "id": "tatsugo-46",
@@ -7695,8 +7991,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳1802",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,600〜",
-   "priceValue": 6600,
+   "price": "¥13,200〜",
+   "priceValue": 13200,
    "tel": "090-7136-0312",
    "lat": 28.422201,
    "lng": 129.618805,
@@ -7716,7 +8012,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad388182/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6600
   },
   {
    "id": "tatsugo-48",
@@ -7730,8 +8027,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町嘉渡2514-2",
    "addrNote": null,
    "type": "house",
-   "price": "¥17,400〜",
-   "priceValue": 17400,
+   "price": "¥34,800〜",
+   "priceValue": 34800,
    "tel": "070-3172-2735",
    "lat": 28.455561,
    "lng": 129.568085,
@@ -7747,7 +8044,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/200612/200612.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 17400
   },
   {
    "id": "tatsugo-49",
@@ -7761,15 +8059,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳当原1647-5",
    "addrNote": null,
    "type": "house",
-   "price": "¥21,850〜",
-   "priceValue": 21850,
+   "price": "¥43,700〜",
+   "priceValue": 43700,
    "tel": "090-6185-2188",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計43,700円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -7796,8 +8094,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町龍郷碇濱1949-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥37,800〜",
-   "priceValue": 37800,
+   "price": "¥75,600〜",
+   "priceValue": 75600,
    "tel": "0997-58-9090",
    "lat": 28.45105,
    "lng": 129.604355,
@@ -7821,7 +8119,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad315940/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 37800
   },
   {
    "id": "tatsugo-51",
@@ -7835,8 +8134,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町龍郷足徳44-1",
    "addrNote": null,
    "type": "camp",
-   "price": "¥7,000〜",
-   "priceValue": 7000,
+   "price": "¥14,000〜",
+   "priceValue": 14000,
    "tel": "080-9527-3256",
    "lat": 28.422201,
    "lng": 129.618805,
@@ -7856,7 +8155,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad374332/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7000
   },
   {
    "id": "tatsugo-52",
@@ -7899,15 +8199,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町安木屋場2887",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥20,000〜",
+   "priceValue": 20000,
    "tel": "0997-62-4115",
    "lat": 28.475376,
    "lng": 129.610001,
    "geoLevel": "village",
    "kana": null,
    "kw": "貸切 1日1組",
-   "priceNote": "宿の公式サイト（1日1組の貸切。1〜4名 20,000円（税込）を2名で割った1名分）",
+   "priceNote": "宿の公式サイト（1日1組の貸切。1〜4名 20,000円（税込））",
    "src": [
     {
      "name": "楽天トラベル",
@@ -8018,8 +8318,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳352-2",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥9,000〜",
-   "priceValue": 9000,
+   "price": "¥18,000〜",
+   "priceValue": 18000,
    "tel": "090-7108-5607",
    "lat": 28.422201,
    "lng": 129.618805,
@@ -8035,7 +8335,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/197318",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9000
   },
   {
    "id": "tatsugo-59",
@@ -8049,15 +8350,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町赤尾木416-7",
    "addrNote": null,
    "type": "house",
-   "price": "¥38,888〜",
-   "priceValue": 38888,
+   "price": "¥77,777〜",
+   "priceValue": 77777,
    "tel": "090-6249-8562",
    "lat": 28.412792,
    "lng": 129.629883,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計77,777円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -8084,15 +8385,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町芦徳431-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,800〜",
-   "priceValue": 7800,
+   "price": "¥15,600〜",
+   "priceValue": 15600,
    "tel": "080-5710-0070",
    "lat": 28.422201,
    "lng": 129.618805,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計15,600円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -8119,15 +8420,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡龍郷町瀬留893-5",
    "addrNote": null,
    "type": "house",
-   "price": "¥8,500〜",
-   "priceValue": 8500,
+   "price": "¥17,000〜",
+   "priceValue": 17000,
    "tel": "080-7802-0720",
    "lat": 28.421967,
    "lng": 129.59111,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計17,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -8155,15 +8456,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村名音1476",
    "addrNote": null,
    "type": "camp",
-   "price": "¥3,500〜",
-   "priceValue": 3500,
+   "price": "¥7,000〜",
+   "priceValue": 7000,
    "tel": "0997-58-3166",
    "lat": 28.314432,
    "lng": 129.329803,
    "geoLevel": "village",
    "kana": null,
    "kw": null,
-   "priceNote": "宿の公式サイト（バンガロー小（3名まで）に大人2名で泊まるときの1名分。1棟5,000円と大人1名1,000円×2名の合計を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（バンガロー小（3名まで）に大人2名。1棟5,000円と大人1名1,000円×2名の合計 7,000円。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "宿の公式サイト",
@@ -8198,8 +8499,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村今里223-3",
    "addrNote": null,
    "type": "house",
-   "price": "¥9,900〜",
-   "priceValue": 9900,
+   "price": "¥19,800〜",
+   "priceValue": 19800,
    "tel": "050-1725-0502",
    "lat": 28.31852,
    "lng": 129.272934,
@@ -8219,7 +8520,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/192616/192616.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 9900
   },
   {
    "id": "yamato-14",
@@ -8233,8 +8535,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村今里369",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,989〜",
-   "priceValue": 7989,
+   "price": "¥15,978〜",
+   "priceValue": 15978,
    "tel": "070-5593-0888",
    "lat": 28.31852,
    "lng": 129.272934,
@@ -8250,7 +8552,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/200400/200400.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7989
   },
   {
    "id": "yamato-15",
@@ -8264,15 +8567,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡大和村戸円279",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,714〜",
-   "priceValue": 7714,
+   "price": "¥14,000〜",
+   "priceValue": 14000,
    "tel": "070-5593-0888",
    "lat": 28.338078,
    "lng": 129.3311,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
+   "priceNote": "宿の公式サイト（1棟を大人2名で1泊。基本料金11,000円と清掃料3,000円の合計。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "楽天トラベル",
@@ -8280,7 +8583,7 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceSrc": "https://travel.rakuten.co.jp/HOTEL/190634/190634.html",
+   "priceSrc": "https://yamatoinn.jp/reserve/",
    "priceAsOf": "2026年12月"
   },
   {
@@ -8295,8 +8598,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡宇検村湯湾717-2",
    "addrNote": null,
    "type": "house",
-   "price": "¥6,380〜",
-   "priceValue": 6380,
+   "price": "¥12,760〜",
+   "priceValue": 12760,
    "tel": "090-8289-8566",
    "lat": 28.265137,
    "lng": 129.338379,
@@ -8312,7 +8615,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/194955/194955.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6380
   },
   {
    "id": "uken-8",
@@ -8327,8 +8631,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡宇検村芦検523",
    "addrNote": null,
    "type": "other",
-   "price": "¥7,424〜",
-   "priceValue": 7424,
+   "price": "¥14,848〜",
+   "priceValue": 14848,
    "tel": "090-8579-5982",
    "lat": 28.291685,
    "lng": 129.266769,
@@ -8344,7 +8648,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://travel.rakuten.co.jp/HOTEL/200138/200138.html",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7424
   },
   {
    "id": "setouchi-55",
@@ -8358,8 +8663,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊34",
    "addrNote": null,
    "type": "hotel",
-   "price": "¥6,061〜",
-   "priceValue": 6061,
+   "price": "¥12,122〜",
+   "priceValue": 12122,
    "tel": "0997-76-3356",
    "lat": 28.152178,
    "lng": 129.318085,
@@ -8379,7 +8684,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad383685/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 6061
   },
   {
    "id": "setouchi-56",
@@ -8393,8 +8699,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町阿木名2135-2",
    "addrNote": null,
    "type": "house",
-   "price": "¥15,000〜",
-   "priceValue": 15000,
+   "price": "¥30,000〜",
+   "priceValue": 30000,
    "tel": "080-5274-3836",
    "lat": 28.17498,
    "lng": 129.327271,
@@ -8410,7 +8716,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/196332?f_otona_su=2",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 15000
   },
   {
    "id": "setouchi-57",
@@ -8424,15 +8731,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1283-46",
    "addrNote": null,
    "type": "house",
-   "price": "¥14,000〜",
-   "priceValue": 14000,
+   "price": "¥28,000〜",
+   "priceValue": 28000,
    "tel": "090-9570-4436",
    "lat": 28.149094,
    "lng": 129.322876,
    "geoLevel": "block",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計28,000円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "宿の公式サイト",
@@ -8463,15 +8770,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町西古見40-1",
    "addrNote": null,
    "type": "house",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "080-6890-9342",
    "lat": 28.238478,
    "lng": 129.156937,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "宿の公式サイト（一棟貸し定額を2名で割った1人分（金〜月）。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（一棟貸し定額（金〜月）。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "宿の公式サイト",
@@ -8498,15 +8805,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町網野子192",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥2,500〜",
-   "priceValue": 2500,
+   "price": "¥5,000〜",
+   "priceValue": 5000,
    "tel": "080-6131-5445",
    "lat": 28.175793,
    "lng": 129.36528,
    "geoLevel": "village",
    "kana": null,
    "kw": null,
-   "priceNote": "じゃらんnetの観光ページ（1名1泊。税込かどうかの書き方なし）",
+   "priceNote": "じゃらんnetの観光ページ（1名2,500円×2名。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "楽天トラベル",
@@ -8515,7 +8822,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/kankou/spt_guide000000206188/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 2500
   },
   {
    "id": "setouchi-61",
@@ -8529,15 +8837,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津32-4",
    "addrNote": null,
    "type": "other",
-   "price": "¥5,950〜",
-   "priceValue": 5950,
+   "price": "¥11,900〜",
+   "priceValue": 11900,
    "tel": "080-1500-3186",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
    "kana": null,
    "kw": null,
-   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計11,900円を2で割った1名分）",
+   "priceNote": "じゃらんnetの一覧（大人2名1泊の合計）",
    "src": [
     {
      "name": "じゃらんnet",
@@ -8560,8 +8868,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋春日3-14",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,200〜",
-   "priceValue": 4200,
+   "price": "¥8,400〜",
+   "priceValue": 8400,
    "tel": "090-4903-0528",
    "lat": 28.147346,
    "lng": 129.310654,
@@ -8585,7 +8893,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad344182/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4200
   },
   {
    "id": "setouchi-63",
@@ -8599,15 +8908,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1283-115",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥3,000〜",
-   "priceValue": 3000,
+   "price": "¥6,000〜",
+   "priceValue": 6000,
    "tel": "090-4988-3730",
    "lat": 28.149094,
    "lng": 129.322876,
    "geoLevel": "block",
    "kana": null,
    "kw": "ゲストハウス 素泊まり",
-   "priceNote": "奄美せとうち観光協会の紹介ページ（素泊まり・1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（素泊まり1名3,000円×2名、税込）",
    "src": [
     {
      "name": "宿の公式サイト",
@@ -8623,8 +8932,9 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceSrc": "https://www.setouchi-welcome.com/spotinfo/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9-minami",
-   "priceAsOf": "2026年12月"
+   "priceSrc": "https://amami-minami.com/",
+   "priceAsOf": "2026年12月",
+   "pricePP": 3000
   },
   {
    "id": "setouchi-64",
@@ -8638,15 +8948,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1368-3",
    "addrNote": null,
    "type": "house",
-   "price": "¥15,000〜",
-   "priceValue": 15000,
+   "price": "¥30,000〜",
+   "priceValue": 30000,
    "tel": "080-1500-3186",
    "lat": 28.152178,
    "lng": 129.318085,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "宿の公式サイト（6名の棟の料金を2名で利用した1名分。30,000円を2で割った額）",
+   "priceNote": "宿の公式サイト（6名の棟の料金 30,000円を2名で利用）",
    "src": [
     {
      "name": "奄美せとうち観光協会",
@@ -8673,8 +8983,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊16-3",
    "addrNote": null,
    "type": "house",
-   "price": "¥7,500〜",
-   "priceValue": 7500,
+   "price": "¥15,000〜",
+   "priceValue": 15000,
    "tel": "080-1500-3186",
    "lat": 28.152178,
    "lng": 129.318085,
@@ -8694,7 +9004,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad310162/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 7500
   },
   {
    "id": "setouchi-66",
@@ -8708,8 +9019,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋大湊19-3",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥4,800〜",
-   "priceValue": 4800,
+   "price": "¥9,600〜",
+   "priceValue": 9600,
    "tel": "0997-76-3017",
    "lat": 28.152178,
    "lng": 129.318085,
@@ -8733,7 +9044,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.jalan.net/yad342237/",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 4800
   },
   {
    "id": "setouchi-67",
@@ -8747,15 +9059,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋1283-172",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥5,000〜",
-   "priceValue": 5000,
+   "price": "¥10,000〜",
+   "priceValue": 10000,
    "tel": "090-1705-1675",
    "lat": 28.149094,
    "lng": 129.322876,
    "geoLevel": "block",
    "kana": null,
    "kw": "ゲストハウス 素泊まり",
-   "priceNote": "奄美せとうち観光協会の紹介ページ（ベッドルーム・2名利用の1名分。2名 10,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "奄美せとうち観光協会の紹介ページ（ベッドルーム・2名利用。2名 10,000円。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美せとうち観光協会",
@@ -8778,15 +9090,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町阿室釜558",
    "addrNote": null,
    "type": "house",
-   "price": "¥10,000〜",
-   "priceValue": 10000,
+   "price": "¥20,000〜",
+   "priceValue": 20000,
    "tel": "080-6209-5454",
    "lat": 28.202656,
    "lng": 129.274536,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "奄美せとうち観光協会の紹介ページ（1棟貸し・2名の1名分。2名 20,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "奄美せとうち観光協会の紹介ページ（1棟貸し。2名 20,000円。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美せとうち観光協会",
@@ -8809,15 +9121,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町久慈255、257",
    "addrNote": null,
    "type": "guesthouse",
-   "price": "¥7,000〜",
-   "priceValue": 7000,
+   "price": "¥16,000〜",
+   "priceValue": 16000,
    "tel": "090-5040-1910",
    "lat": 28.23406,
    "lng": 129.248917,
    "geoLevel": "village",
    "kana": null,
    "kw": "ゲストハウス 素泊まり",
-   "priceNote": "奄美せとうち観光協会の紹介ページ（素泊まり・1名。税込かどうかの書き方なし）",
+   "priceNote": "宿の公式サイト（朝食付き1名8,000円×2名。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美せとうち観光協会",
@@ -8825,8 +9137,10 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceSrc": "https://www.setouchi-welcome.com/spotinfo/aratonton",
-   "priceAsOf": "2026年12月"
+   "priceSrc": "https://aratonton.com/stay/",
+   "priceAsOf": "2026年12月",
+   "pricePP": 8000,
+   "meal": "breakfast"
   },
   {
    "id": "rito-38",
@@ -8840,8 +9154,8 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町西阿室22",
    "addrNote": null,
    "type": "house",
-   "price": "¥12,500〜",
-   "priceValue": 12500,
+   "price": "¥25,000〜",
+   "priceValue": 25000,
    "tel": "080-1149-0404",
    "lat": 28.117949,
    "lng": 129.226395,
@@ -8857,7 +9171,8 @@ window.STAY_DATA = {
    ],
    "asOf": "2026年12月",
    "priceSrc": "https://www.setouchi-welcome.com/spotinfo/%E4%B8%80%E6%A3%9F%E8%B2%B8%E3%81%97%E5%AE%BF%E3%80%80villa%E3%81%A8%E3%81%86%E3%81%A8%E3%81%8C%E3%81%AA%E3%81%97",
-   "priceAsOf": "2026年12月"
+   "priceAsOf": "2026年12月",
+   "pricePP": 12500
   },
   {
    "id": "rito-39",
@@ -8872,15 +9187,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町諸鈍903",
    "addrNote": null,
    "type": "other",
-   "price": "¥6,000〜",
-   "priceValue": 6000,
+   "price": "¥12,000〜",
+   "priceValue": 12000,
    "tel": "090-2703-1529",
    "lat": 28.082241,
    "lng": 129.329758,
    "geoLevel": "village",
    "kana": null,
    "kw": null,
-   "priceNote": "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合の1名分（食事別）。3名まで 12,000円を2で割った額。税込かどうかの書き方なし）",
+   "priceNote": "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合（食事別）。3名まで 12,000円。税込かどうかの書き方なし）",
    "src": [
     {
      "name": "奄美せとうち観光協会",

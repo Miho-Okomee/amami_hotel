@@ -123,6 +123,15 @@
   var STAY_TYPE = {};
   STAY_TYPES.forEach(function (t) { STAY_TYPE[t.key] = t; });
   function stayType(f) { return STAY_TYPE[f.type] || null; }
+  // 料金は「大人2名・1泊の合計」。1名分の料金から出したときは「1名分 ¥○ × 2名」、そうでなければ「1名あたり約 ¥○」を添える。
+  // 食事付きの料金なら、その札も出す（素泊まりの料金がない宿）
+  function yen(n) { return '¥' + Number(n).toLocaleString('ja-JP'); }
+  function perPerson(f) {
+    if (f.priceValue == null) return '';
+    var s = f.pricePP != null ? T('1名分 {p} × 2名', { p: yen(f.pricePP) }) : T('1名あたり約 {p}', { p: yen(Math.round(f.priceValue / 2 / 10) * 10) });
+    var m = f.meal === 'breakfast' ? T('朝食付きの料金') : f.meal === 'two' ? T('2食付きの料金') : f.meal === 'three' ? T('3食付きの料金') : '';
+    return '<small>' + esc(s) + '</small>' + (m ? '<small>' + esc(m) + '</small>' : '');
+  }
 
   // 宿
   function amenOf(f) { return AMEN[f.id] || {}; }
@@ -143,7 +152,7 @@
       cat: 'stay', id: f.id, name: T(f.name), nameJa: I18N.orig(f.name), area: f.area, lat: f.lat, lng: f.lng, ord: i,
       block: f.geoLevel === 'block', addrQ: f.name + ' ' + f.fullAddr, tel: f.tel,
       place: f.island ? T(f.island) : SHORT[f.area], ph: f.area === 'rito' ? T('加計呂麻') : SHORT[f.area],
-      kind: f.type || null, sub: (f.noticeShort ? '<p class="rc-sub"><span class="rc-note is-warn">' + icon('alert') + esc(T(f.noticeShort)) + '</span></p>' : '') + amenLine(f), priceValue: f.priceValue, price: f.priceValue != null ? I18N.price(f.price) : null, priceAsOf: f.priceValue != null ? (f.priceAsOf || null) : null,
+      kind: f.type || null, sub: (f.noticeShort ? '<p class="rc-sub"><span class="rc-note is-warn">' + icon('alert') + esc(T(f.noticeShort)) + '</span></p>' : '') + amenLine(f), priceValue: f.priceValue, price: f.priceValue != null ? I18N.price(f.price) : null, priceAsOf: f.priceValue != null ? (f.priceAsOf || null) : null, meal: f.priceValue != null ? (f.meal || null) : null,
       tg: { parking: m.parking === true, wifi: m.net === 'wifi' || m.net === 'net', breakfast: m.breakfast === true },
       photo: p ? { src: p.src, credit: T('{v}より', { v: I18N.TC('credit', p.via || '公式サイト') }) } : null,
       href: '#/stay/' + f.id, mapSub: f.island ? T(f.island) : whereText(f),
@@ -514,7 +523,7 @@
       // 英語などの画面では、名前の下に日本語の名前も（看板・宿の人に見せられるように）
       (I18N.orig(f.name) ? '<p class="detail-ja" lang="ja">' + esc(I18N.orig(f.name)) + '</p>' : '') +
       (priceKnown
-        ? '<p class="d-price"><b>' + esc(I18N.price(f.price)) + '</b><small>' + (f.priceAsOf ? T('／1泊・1名（税込の目安・{d}調べ）', { d: esc(I18N.date(f.priceAsOf)) }) : T('／1泊・1名（税込の目安）')) + '</small></p>'
+        ? '<p class="d-price"><b>' + esc(I18N.price(f.price)) + '</b><small>' + (f.priceAsOf ? T('／大人2名・1泊の合計（税込の目安・{d}調べ）', { d: esc(I18N.date(f.priceAsOf)) }) : T('／大人2名・1泊の合計（税込の目安）')) + '</small></p>'
         : '<p class="d-price is-none">' + T('料金は宿に電話でご確認ください') + '</p>') +
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + T('電話する') + '<span class="d-telno">' + esc(T(f.tel)) + '</span></a>' : '') +
@@ -528,14 +537,14 @@
           : '<li>' + icon('web') + '<span>' + T('WEBサイト：掲載なし') + '</span></li>') +
         CARD.snsFact(CARD.snsExtra(f)) +
       '</ul>' +
-      '<p class="detail-lead">' + T('{a}の宿泊施設です。料金は1泊1名あたりの目安（税込）で、時期や部屋タイプによって変わります。予約・最新情報は施設へ直接ご確認ください。', { a: esc(T(a.label)) }) + '</p>';
+      '<p class="detail-lead">' + T('{a}の宿泊施設です。料金は大人2名で1泊したときの合計の目安（税込）で、時期や部屋タイプによって変わります。予約・最新情報は施設へ直接ご確認ください。', { a: esc(T(a.label)) }) + '</p>';
 
     $('info-grid').innerHTML =
       infoRow(T('所在地'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
       infoRow(T('電話番号'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
       infoRow(T('宿の種類'), stayType(f) ? esc(stayType(f).label) + '<small>' + esc(stayType(f).note || T('宿の公式サイト・予約サイト・町のページで調べた目安')) + '</small>' : T('確認中')) +
       infoRow(T('最低料金'), priceKnown
-        ? esc(I18N.price(f.price)) + '<small>' + T('1泊1名あたり・税込の目安') + '</small>' + (f.priceAsOf ? '<small>' + T('{d}に調べた料金です', { d: esc(I18N.date(f.priceAsOf)) }) + '</small>' : '') + (f.priceNote ? '<small>' + T('料金の出どころ：{s}', { s: safeUrl(f.priceSrc) ? '<a href="' + esc(safeUrl(f.priceSrc)) + '" target="_blank" rel="noopener">' + esc(T(f.priceNote)) + '</a>' : esc(T(f.priceNote)) }) + '</small>' : '')
+        ? esc(I18N.price(f.price)) + '<small>' + T('大人2名・1泊の合計・税込の目安') + '</small>' + perPerson(f) + (f.priceAsOf ? '<small>' + T('{d}に調べた料金です', { d: esc(I18N.date(f.priceAsOf)) }) + '</small>' : '') + (f.priceNote ? '<small>' + T('料金の出どころ：{s}', { s: safeUrl(f.priceSrc) ? '<a href="' + esc(safeUrl(f.priceSrc)) + '" target="_blank" rel="noopener">' + esc(T(f.priceNote)) + '</a>' : esc(T(f.priceNote)) }) + '</small>' : '')
         : esc(f.price ? I18N.price(f.price) : T('掲載なし')) + '<small>' + T('宿に電話でご確認ください') + '</small>') +
       amenRow(f) +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a><small>' + esc(shortUrl(url)) + '</small>' : T('掲載なし')) +
@@ -563,7 +572,7 @@
   if (FAV) FAV.register('stay', function (id) {
     var f = BY_ID.get(id), p = f && photoOf(f);
     // お気に入りに保存する説明は日本語のまま（お気に入りのページで、その時の言葉に置きかえる）
-    return f && { name: f.name, sub: (f.island || SHORT_JA[f.area] + 'エリア') + (f.priceValue != null ? '・' + f.price + '／1泊' : ''), img: p ? p.src : '', href: 'index.html#/stay/' + f.id };
+    return f && { name: f.name, sub: (f.island || SHORT_JA[f.area] + 'エリア') + (f.priceValue != null ? '・' + f.price + '／2名1泊' : ''), img: p ? p.src : '', href: 'index.html#/stay/' + f.id };
   });
 
   /* ---------- エリア地図（ボタンを押したときだけ開く地図） ---------- */
@@ -926,7 +935,7 @@
       return {
         name: it.name, href: it.href, lat: it.lat, lng: it.lng,
         place: it.place, sub: [it.mapSub, d ? T('現在地から{d}', { d: d }) : ''].filter(Boolean).join(SEP) || null,
-        price: it.price || null, priceNote: it.price ? T('／1泊・1名') + (it.priceAsOf ? SEP + T('{d}調べ', { d: I18N.date(it.priceAsOf) }) : '') : null,
+        price: it.price || null, priceNote: it.price ? T('／2名1泊') + (it.priceAsOf ? SEP + T('{d}調べ', { d: I18N.date(it.priceAsOf) }) : '') : null,
         photo: it.photo ? it.photo.src : null, tel: it.tel
       };
     });

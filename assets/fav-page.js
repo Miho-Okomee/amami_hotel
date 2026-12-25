@@ -24,6 +24,7 @@
     var m;
     if ((m = /^(.+)エリア$/.exec(s))) return T('{a}エリア', { a: T(m[1]) });
     if ((m = /^代表銘柄：(.+)$/.exec(s))) return T('代表銘柄：{x}', { x: T(m[1]) });
+    if ((m = /^(.+)／2名1泊$/.exec(s))) return T('{p}／2名1泊', { p: I18N.price(m[1]) });
     if ((m = /^(.+)／1泊$/.exec(s))) return T('{p}／1泊', { p: I18N.price(m[1]) });
     return T(s);
   }

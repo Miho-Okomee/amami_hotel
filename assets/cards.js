@@ -104,7 +104,7 @@
         sub +
         (opt && opt.extra ? opt.extra : '') +
         (it.cat === 'stay'
-          ? (it.price ? '<p class="rc-price"><b>' + esc(it.price) + '</b><small>' + T('／1泊・1名') + '</small>' + (it.priceAsOf ? '<span class="rc-asof">' + T('{d}調べ', { d: esc(I18N.date(it.priceAsOf)) }) + '</span>' : '') + '</p>' : '<p class="rc-price is-none">' + T('料金は宿に電話で確認') + '</p>')
+          ? (it.price ? '<p class="rc-price"><b>' + esc(it.price) + '</b><small>' + T('／2名1泊') + '</small>' + (it.meal ? '<span class="rc-meal">' + T(it.meal === 'two' ? '2食付き' : it.meal === 'three' ? '3食付き' : '朝食付き') + '</span>' : '') + (it.priceAsOf ? '<span class="rc-asof">' + T('{d}調べ', { d: esc(I18N.date(it.priceAsOf)) }) + '</span>' : '') + '</p>' : '<p class="rc-price is-none">' + T('料金は宿に電話で確認') + '</p>')
           : '') +
       '</div>' +
       '<div class="rc-acts">' +
