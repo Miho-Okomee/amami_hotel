@@ -783,6 +783,7 @@ I18N.add({
 "宿の公式サイト（バンガロー小（3名まで）に大人2名で泊まるときの1名分。1棟5,000円と大人1名1,000円×2名の合計を2で割った額。税込かどうかの書き方なし）": "Lodging's official website (per person for 2 adults in a small bungalow for up to 3: ¥5,000 per bungalow plus ¥1,000 per adult × 2, divided by 2; does not say whether tax is included)",
 "奄美せとうち観光協会の紹介ページ（1棟貸し（6〜8名）25,000円〜を2名で使う場合の1名分。税込かどうかの書き方なし）": "Amami Setouchi Tourism Association listing (per person when 2 guests use the whole house for 6–8: from ¥25,000 divided by 2; does not say whether tax is included)",
 "休業中・2027年春に再開予定": "Closed for now; planning to reopen in spring 2027",
+"宿の公式サイト（1棟を2名で使う場合の1名分。2名 39,800円を2で割った額。税込）": "Lodging's official website (per person when 2 guests use the whole house: ¥39,800 for 2, divided by 2; tax included)",
 "奄美": "Amami",
 "2026年12月": "Dec 2026",
 "リス": "Squirrel",

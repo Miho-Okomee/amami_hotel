@@ -1221,7 +1221,7 @@ window.STAY_PHOTOS = {
  "kasari-86": {
   "src": "assets/photos/kasari-86.jpg",
   "orig": "https://www.piano-amami.com/wp-content/themes/Template/data/img/views/index/pc/img-slide-1.jpg",
-  "page": "https://www.piano-amami.com/",
+  "page": null,
   "credit": "Piano AMAMI 公式サイト",
   "via": "公式サイト"
  },

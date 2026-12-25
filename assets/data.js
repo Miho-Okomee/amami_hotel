@@ -6488,15 +6488,15 @@ window.STAY_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町宇宿半川原2572-3",
    "addrNote": null,
    "type": "house",
-   "price": "¥9,950〜",
-   "priceValue": 9950,
+   "price": "¥19,900〜",
+   "priceValue": 19900,
    "tel": "0997-58-8366",
    "lat": 28.455927,
    "lng": 129.709244,
    "geoLevel": "village",
    "kana": null,
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
-   "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
+   "priceNote": "宿の公式サイト（1棟を2名で使う場合の1名分。2名 39,800円を2で割った額。税込）",
    "src": [
     {
      "name": "楽天トラベル",
@@ -6504,7 +6504,7 @@ window.STAY_DATA = {
     }
    ],
    "asOf": "2026年12月",
-   "priceSrc": "https://travel.rakuten.co.jp/HOTEL/183736/183736.html",
+   "priceSrc": "https://www.goldenmilehostel.com/golden-mile-villa",
    "priceAsOf": "2026年12月"
   },
   {
@@ -6646,10 +6646,6 @@ window.STAY_DATA = {
    "kw": "一棟貸し 貸切 コテージ 貸別荘",
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
-    {
-     "name": "宿の公式サイト",
-     "url": "https://www.piano-amami.com/"
-    },
     {
      "name": "楽天トラベル",
      "url": "https://travel.rakuten.co.jp/HOTEL/185123/185123.html"
