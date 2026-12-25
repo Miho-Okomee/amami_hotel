@@ -635,6 +635,8 @@ I18N.add({
 "種類は宿の公式サイト・予約サイト・町のページで調べた目安です。分からなかった宿は「すべて」にだけ出ます。": "Types are a guide, based on each lodging's own website, booking sites and town pages. Lodgings whose type is unknown appear only under \"All\".",
 "宿の公式サイト・予約サイト・町のページで調べた目安": "A guide, based on the lodging's website, booking sites and town pages",
 "確認中": "Being checked",
+"その他": "Other",
+"公開されている情報だけでは種類を決められなかった宿": "We could not tell the type from public information",
 "このページは、いまは日本語だけです。": "This page is only in Japanese for now.",
 "kind|宿": "Lodging",
 "sns-eat|お店": "the restaurant",

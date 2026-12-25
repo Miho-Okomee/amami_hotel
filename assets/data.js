@@ -4281,7 +4281,7 @@ window.STAY_DATA = {
    "addr": "於斉589",
    "fullAddr": "鹿児島県大島郡瀬戸内町於斉589",
    "addrNote": null,
-   "type": "house",
+   "type": "other",
    "price": "¥7,000〜",
    "priceValue": 7000,
    "tel": "090-7445-8911",
@@ -6931,7 +6931,7 @@ window.STAY_DATA = {
    "addr": "平1871-1",
    "fullAddr": "鹿児島県奄美市笠利町平1871-1",
    "addrNote": null,
-   "type": "house",
+   "type": "other",
    "price": null,
    "priceValue": null,
    "tel": "080-1790-6897",
@@ -6939,7 +6939,7 @@ window.STAY_DATA = {
    "lng": 129.673019,
    "geoLevel": "village",
    "kana": "テリャ",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": null,
    "priceNote": null,
    "src": [
     {
@@ -7050,7 +7050,7 @@ window.STAY_DATA = {
    "addr": "外金久868-7",
    "fullAddr": "鹿児島県奄美市笠利町外金久868-7",
    "addrNote": null,
-   "type": "house",
+   "type": "other",
    "price": null,
    "priceValue": null,
    "tel": "070-4393-5783",
@@ -7058,7 +7058,7 @@ window.STAY_DATA = {
    "lng": 129.677979,
    "geoLevel": "village",
    "kana": "ミジョラシーバナコテージ",
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": null,
    "priceNote": null,
    "src": [
     {
@@ -8326,7 +8326,7 @@ window.STAY_DATA = {
    "addr": "芦検523",
    "fullAddr": "鹿児島県大島郡宇検村芦検523",
    "addrNote": null,
-   "type": "house",
+   "type": "other",
    "price": "¥7,424〜",
    "priceValue": 7424,
    "tel": "090-8579-5982",
@@ -8334,7 +8334,7 @@ window.STAY_DATA = {
    "lng": 129.266769,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": null,
    "priceNote": "楽天トラベルの宿泊プラン（2名1室で泊まるときの1名分）",
    "src": [
     {
@@ -8528,7 +8528,7 @@ window.STAY_DATA = {
    "addr": "古仁屋船津32-4",
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋船津32-4",
    "addrNote": null,
-   "type": "house",
+   "type": "other",
    "price": "¥5,950〜",
    "priceValue": 5950,
    "tel": "080-1500-3186",
@@ -8536,7 +8536,7 @@ window.STAY_DATA = {
    "lng": 129.318085,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": null,
    "priceNote": "じゃらんnetの一覧（大人2名1泊の合計11,900円を2で割った1名分）",
    "src": [
     {
@@ -8871,7 +8871,7 @@ window.STAY_DATA = {
    "addr": "諸鈍903",
    "fullAddr": "鹿児島県大島郡瀬戸内町諸鈍903",
    "addrNote": null,
-   "type": "house",
+   "type": "other",
    "price": "¥6,000〜",
    "priceValue": 6000,
    "tel": "090-2703-1529",
@@ -8879,7 +8879,7 @@ window.STAY_DATA = {
    "lng": 129.329758,
    "geoLevel": "village",
    "kana": null,
-   "kw": "一棟貸し 貸切 コテージ 貸別荘",
+   "kw": null,
    "priceNote": "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合の1名分（食事別）。3名まで 12,000円を2で割った額。税込かどうかの書き方なし）",
    "src": [
     {

@@ -117,7 +117,8 @@
     { key: 'house', label: T('一棟貸し'), kw: '一棟貸し 一棟 貸切 貸別荘 コテージ ヴィラ 古民家 villa cottage' },
     { key: 'condo', label: T('コンドミニアム・アパート'), kw: 'コンドミニアム アパート ウィークリー マンスリー 長期滞在 condominium apartment' },
     { key: 'sharehouse', label: T('シェアハウス'), kw: 'シェアハウス share house' },
-    { key: 'camp', label: T('キャンプ・グランピング'), kw: 'キャンプ グランピング バンガロー camp glamping' }
+    { key: 'camp', label: T('キャンプ・グランピング'), kw: 'キャンプ グランピング バンガロー camp glamping' },
+    { key: 'other', label: T('その他'), kw: 'その他 other', note: T('公開されている情報だけでは種類を決められなかった宿') }
   ];
   var STAY_TYPE = {};
   STAY_TYPES.forEach(function (t) { STAY_TYPE[t.key] = t; });
@@ -532,7 +533,7 @@
     $('info-grid').innerHTML =
       infoRow(T('所在地'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
       infoRow(T('電話番号'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
-      infoRow(T('宿の種類'), stayType(f) ? esc(stayType(f).label) + '<small>' + esc(T('宿の公式サイト・予約サイト・町のページで調べた目安')) + '</small>' : T('確認中')) +
+      infoRow(T('宿の種類'), stayType(f) ? esc(stayType(f).label) + '<small>' + esc(stayType(f).note || T('宿の公式サイト・予約サイト・町のページで調べた目安')) + '</small>' : T('確認中')) +
       infoRow(T('最低料金'), priceKnown
         ? esc(I18N.price(f.price)) + '<small>' + T('1泊1名あたり・税込の目安') + '</small>' + (f.priceAsOf ? '<small>' + T('{d}に調べた料金です', { d: esc(I18N.date(f.priceAsOf)) }) + '</small>' : '') + (f.priceNote ? '<small>' + T('料金の出どころ：{s}', { s: safeUrl(f.priceSrc) ? '<a href="' + esc(safeUrl(f.priceSrc)) + '" target="_blank" rel="noopener">' + esc(T(f.priceNote)) + '</a>' : esc(T(f.priceNote)) }) + '</small>' : '')
         : esc(f.price ? I18N.price(f.price) : T('掲載なし')) + '<small>' + T('宿に電話でご確認ください') + '</small>') +
