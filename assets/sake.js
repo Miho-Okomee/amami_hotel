@@ -325,7 +325,7 @@
   var XT = Object.assign({
     title: T('ほかの島の蔵と代表銘柄'), lead: T('喜界島・徳之島・沖永良部島・与論島'),
     loading: T('読み込んでいます…'), failed: T('読み込めませんでした。通信状況をご確認のうえ、ページを再読み込みしてください。'),
-    isle: T('島'), allIsles: T('すべての島'), isleAria: T('島：{v}（押すと島を選べます）'),
+    isle: T('島をえらぶ'), nItems: T('{n}件'), clear: T('「{x}」の絞り込みを外す'),
     kind: T('黒糖焼酎'), bottlerTag: T('びん詰めの会社'), bottler: T('びん詰めの会社（蔵の数には入れていません）'),
     sharedBrand: T('原酒を{name}に出しています'), since: T('創業：{y}'), place: T('{isle}・{town}'),
     about: T('酒蔵のこと'), picks: T('代表銘柄{n}選'), brands: T('代表銘柄'),
@@ -394,16 +394,19 @@
       '<p class="sg-src">' + esc(xt('checked', { date: fmtDate(d.checked) })) + '</p>' +
       '<p class="sx-age">' + esc(tx('age')) + '</p></section>';
   }
-  // 一覧：さがす画面の［酒蔵］と同じ（［島▼］で絞り込み・件数・カード）
+  // 一覧：さがす画面の［酒蔵］と同じ（島のボタンで絞り込み・件数・カード）。島のボタンはもう一度押すと外れる
   function renderIslandList(d, is) {
     var list = is ? isleKura(is) : allKura(d);
     $('sx-page').innerHTML =
       '<header class="sx-head"><h1 class="detail-name">' + esc(xt('title')) + '</h1>' +
       '<p class="sx-sub">' + esc(xt('lead')) + '</p>' +
       '<p class="sg-intro">' + esc(T(d.intro)) + '</p></header>' +
-      (SH ? '<div class="s-chips sx-chips" role="group" aria-label="' + esc(xt('isle')) + '">' +
-        SH.chip('sx-isle-btn', 'pin', is ? T(is.name) : xt('isle'), !!is, xt('isleAria', { v: is ? T(is.name) : xt('allIsles') })) + '</div>' : '') +
-      '<p class="s-count" aria-live="polite">' + I18N.TC('count', '{n}件', { n: '<b>' + list.length + '</b>' }) + (is ? '<span>' + esc(T('・') + T(is.name)) + '</span>' : '') + '</p>' +
+      '<div class="sx-jump" role="group" aria-label="' + esc(xt('isle')) + '">' + d.islands.map(function (x) {
+        return '<button type="button" class="sx-jbtn" data-isle="' + esc(x.id) + '" aria-pressed="' + String(!!is && is.id === x.id) + '">' + icon('pin') +
+          '<span>' + esc(T(x.name)) + '</span><small>' + esc(xt('nItems', { n: isleKura(x).length })) + '</small></button>';
+      }).join('') + '</div>' +
+      '<div class="sx-res"><p class="s-count" aria-live="polite">' + I18N.TC('count', '{n}件', { n: '<b>' + list.length + '</b>' }) + (is ? '<span>' + esc(T('・') + T(is.name)) + '</span>' : '') + '</p>' +
+      (is ? '<ul class="cb-list"><li><button type="button" class="cb-pill" data-isle="all" aria-label="' + esc(xt('clear', { x: T(is.name) })) + '">' + esc(T(is.name)) + '<span class="cb-x" aria-hidden="true">×</span></button></li></ul>' : '') + '</div>' +
       xCards(list) + xFoot(d, true);
   }
   // 蔵のページ：本島の蔵の詳しいページと同じ並び（写真・名前・代表銘柄 → 酒蔵のこと → 代表銘柄 → 同じ島の蔵）
@@ -448,21 +451,16 @@
     if (others.length) html += sec('sx-same-t', xt('sameIsle', { name: T(is.name) }), xCards(others, 'near-list'));
     $('sx-page').innerHTML = html + xFoot(d, false);
   }
-  // 島をえらぶ画面（［島▼］を押したとき）
-  var SH = window.AmamiSheet || null;
-  var isleSheet = SH ? SH.make('sx-isle-sheet', 'pin', xt('isle'), 'data-isle', function (k) {
-    location.replace('#/islands' + (k === 'all' ? '' : '/' + k));
-  }) : null;
   var listIsle = '';  // 一覧の今の島（'' はすべて）
   var listY = {};     // 一覧のスクロール位置（蔵のページから戻ったときに同じところへ）
+  var refocus = null; // 島のボタンを押して描き直したあと、そのボタンにフォーカスを戻す
   $('sx-page').addEventListener('click', function (e) {
-    var b = e.target.closest('#sx-isle-btn');
-    if (!b || !isleSheet) return;
-    loadIslands().then(function (d) {
-      isleSheet.open(SH.opt('data-isle', 'all', xt('allIsles'), '', allKura(d).length, !listIsle, 'pin') + d.islands.map(function (is) {
-        return SH.opt('data-isle', is.id, T(is.name), I18N.lang === 'ja' ? is.kana : '', isleKura(is).length, listIsle === is.id, 'pin');
-      }).join(''), b);
-    });
+    var b = e.target.closest('[data-isle]');
+    if (!b) return;
+    var k = b.getAttribute('data-isle');
+    refocus = k === 'all' ? listIsle : k;
+    if (k === listIsle) k = 'all';
+    location.replace('#/islands' + (k === 'all' ? '' : '/' + k));
   });
   function goIslandProduct(isle, kid, pid) {
     current = 'islands/' + isle + '/' + kid + '/' + pid;
@@ -517,6 +515,11 @@
       $('x-back-t').textContent = xt('back');
       document.title = T('{title}｜奄美群島の黒糖焼酎', { title: xt('title') });
       renderIslandList(d, is);
+      if (refocus) {
+        var fb = page.querySelector('.sx-jbtn[data-isle="' + refocus + '"]');
+        refocus = null;
+        if (fb) { fb.focus({ preventScroll: true }); return; }
+      }
       window.scrollTo(0, listY[key] || 0);
     }, function () { if (current === key) page.innerHTML = '<p class="empty">' + esc(xt('failed')) + '</p>'; });
   }

@@ -1752,8 +1752,20 @@ body.app { --mincho: var(--sans); --en: var(--sans); }
 .sx-go-btn .sx-go-r { width: 18px; height: 18px; }
 .sx-head { padding: 4px 0 8px; }
 .sx-sub { margin: 4px 0 12px; font-size: 13.5px; font-weight: 700; color: var(--c-gold-d); }
-/* 一覧の［島▼］（さがす画面の［エリア▼］と同じボタン） */
-.sx-chips { max-width: none; margin: 0; padding: 4px 0 10px; border-top: 0; }
+/* 一覧の島のボタン（4つの島を並べる。押してある島は海の青。もう一度押すと外れる） */
+.sx-jump { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 4px; max-width: 640px; }
+.sx-jbtn { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 64px; padding: 8px 4px; border-radius: 12px; border: 1px solid var(--line); background: #fff; color: var(--ink); font: inherit; text-align: center; cursor: pointer; }
+.sx-jbtn:hover { border-color: var(--c-sea); background: var(--theme-ll); }
+.sx-jbtn:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 2px; }
+.sx-jbtn .icon { width: 18px; height: 18px; color: var(--c-gold-d); }
+.sx-jbtn span { font-size: 14px; font-weight: 800; line-height: 1.3; }
+.sx-jbtn small { font-size: 12px; color: #6b675e; }
+.sx-jbtn[aria-pressed="true"] { background: #e3edf2; border-color: var(--c-sea); box-shadow: inset 0 0 0 1px var(--c-sea); color: var(--c-sea-d); }
+.sx-jbtn[aria-pressed="true"] .icon, .sx-jbtn[aria-pressed="true"] small { color: var(--c-sea-d); }
+@media (max-width: 374px) { .sx-jbtn span { font-size: 12.5px; letter-spacing: -.03em; } }
+.sx-res { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 14px 0 8px; }
+.sx-res .s-count { margin: 0; }
+.sx-res .cb-list { flex-basis: auto; }
 .sx-shn { margin: 0 0 10px; font-size: 14px; line-height: 1.75; }
 .sx-foot { border-top: 1px solid var(--line); }
 .sx-note { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; line-height: 1.75; }

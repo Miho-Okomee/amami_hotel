@@ -620,6 +620,7 @@ I18N.add({
 "{isle}・{town}": "{town}, {isle}",
 "{name}のほかの蔵": "Other distilleries on {name}",
 "ほかの島の蔵の一覧にもどる": "Back to the other islands' distilleries",
+"「{x}」の絞り込みを外す": "Remove the filter \"{x}\"",
 "このページは、いまは日本語だけです。": "This page is only in Japanese for now.",
 "kind|宿": "Lodging",
 "sns-eat|お店": "the restaurant",
