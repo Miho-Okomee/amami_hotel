@@ -817,7 +817,7 @@ window.STAY_DATA = {
    "addr": "名瀬有良13",
    "fullAddr": "鹿児島県奄美市名瀬有良13",
    "addrNote": null,
-   "type": "house",
+   "type": "minshuku",
    "price": "¥4,400〜",
    "priceValue": 4400,
    "tel": "0997-57-1380",
