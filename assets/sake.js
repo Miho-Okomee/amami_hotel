@@ -228,8 +228,9 @@
     if (p.en && (I18N.lang === 'ja' || p.en !== loc(p.name))) parts.push(p.en); // 英語の画面で名前と同じ表記は重ねて出さない
     return parts.join(T('｜'));
   }
+  function bottleSrc(p) { var ph = p && p.photo; return ph && (safeUrl(ph.src) || /^assets\/photos\/sake-p-[a-z0-9-]+\.webp$/.test(ph.src)) ? ph.src : null; }
   function bottleImg(p, eager) {
-    var ph = p.photo, src = ph && (safeUrl(ph.src) || /^assets\/photos\/sake-p-[a-z0-9-]+\.webp$/.test(ph.src) ? ph.src : null);
+    var ph = p.photo, src = bottleSrc(p);
     if (!src) return '';
     // 小さい写真は、くわしいページで2倍までにとどめる（引き伸ばしすぎてぼやけないように）
     var small = eager && +ph.h && +ph.h < 170 ? ' style="height:' + (+ph.h * 2) + 'px"' : '';
@@ -319,17 +320,20 @@
   }
 
   /* ---------- ほかの島（喜界島・徳之島・沖永良部島・与論島）の蔵と代表銘柄 ---------- */
+  // 本島の酒蔵と同じ作り：蔵のカードの一覧（島で絞り込み）→ 蔵のページ（代表銘柄3選）→ 銘柄のページ
   // 言葉（ほかの言語にするときは window.AMAMI_TEXT.sakeIslands で差し替える）
   var XT = Object.assign({
     title: T('ほかの島の蔵と代表銘柄'), lead: T('喜界島・徳之島・沖永良部島・与論島'),
     loading: T('読み込んでいます…'), failed: T('読み込めませんでした。通信状況をご確認のうえ、ページを再読み込みしてください。'),
-    kuraN: T('{n}蔵'), total: T('4つの島で{n}蔵'), jump: T('島をえらぶ'),
-    brands: T('代表銘柄'), picks: T('代表銘柄{n}選'), backIsle: T('{name}の蔵にもどる'), kind: T('黒糖焼酎'), since: T('創業'), town: T('所在地'), web: T('公式サイト'),
-    bottler: T('びん詰めの会社（蔵の数には入れていません）'),
+    isle: T('島'), allIsles: T('すべての島'), isleAria: T('島：{v}（押すと島を選べます）'),
+    kind: T('黒糖焼酎'), bottlerTag: T('びん詰めの会社'), bottler: T('びん詰めの会社（蔵の数には入れていません）'),
+    sharedBrand: T('原酒を{name}に出しています'), since: T('創業：{y}'), place: T('{isle}・{town}'),
+    about: T('酒蔵のこと'), picks: T('代表銘柄{n}選'), brands: T('代表銘柄'),
     sharedHead: T('原酒を{name}に出している蔵'), sharedNote: T('自分の名前の銘柄は持たず、合わせた酒が{brands}などの名前で出ています。'),
-    sources: T('出典：'), checked: T('（{date}時点）'), listSep: T('、'),
+    sameIsle: T('{name}のほかの蔵'), web: T('公式サイト'), noWeb: T('WEBサイト：掲載なし'),
+    checked: T('（{date}時点）'),
     oshima: T('奄美大島の蔵は、さがす画面の［酒蔵］で探せます。'), oshimaBtn: T('奄美大島の酒蔵をさがす'),
-    back: T('酒蔵の一覧にもどる')
+    back: T('酒蔵の一覧にもどる'), backList: T('ほかの島の蔵の一覧にもどる')
   }, (window.AMAMI_TEXT || {}).sakeIslands || {});
   function xt(k, v) { return String(XT[k] == null ? k : XT[k]).replace(/\{(\w+)\}/g, function (m, n) { return v && v[n] != null ? v[n] : ''; }); }
   var islandsData = null;
@@ -341,127 +345,180 @@
     }
     return islandsData;
   }
-  function xSrc(list) {
-    var links = (list || []).map(function (s) { var u = safeUrl(s.url); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(T(s.title)) + '</a>' : ''; }).filter(Boolean);
-    return links.length ? '<p class="sg-src">' + esc(xt('sources')) + links.join(esc(xt('listSep'))) + '</p>' : '';
+  function isleOf(d, id) { return d.islands.filter(function (x) { return x.id === id; })[0] || null; }
+  // 島ごとの並び：自分の銘柄を持つ蔵 → びん詰めの会社 → 原酒を出している蔵
+  function isleKura(is) {
+    var one = function (k, b) { return { is: is, k: k, bottler: !!b }; };
+    return is.kura.filter(function (k) { return !k.shared; }).map(function (k) { return one(k); })
+      .concat(is.bottler ? [one(is.bottler, true)] : [])
+      .concat(is.kura.filter(function (k) { return k.shared; }).map(function (k) { return one(k); }));
   }
-  function xBrands(list) {
-    return list && list.length ? '<div class="sx-brands"><span class="sx-lbl">' + esc(xt('brands')) + '</span><span class="sg-chips">' +
-      list.map(function (b) { return '<span>' + esc(T(b)) + '</span>'; }).join('') + '</span></div>' : '';
+  function allKura(d) { return d.islands.reduce(function (a, is) { return a.concat(isleKura(is)); }, []); }
+  function findKura(d, isle, kid) {
+    var is = isleOf(d, isle);
+    return is ? isleKura(is).filter(function (x) { return x.k.id === kid; })[0] || null : null;
   }
-  function xMeta(k) {
-    var a = [];
-    if (k.town) a.push(icon('pin') + '<span>' + esc(T(k.town)) + '</span>');
-    if (k.since) a.push(icon('clock') + '<span>' + esc(xt('since') + ' ' + T(k.since)) + '</span>');
-    return a.length ? '<p class="sx-meta">' + a.map(function (h) { return '<span class="sx-mi">' + h + '</span>'; }).join('') + '</p>' : '';
+  function xHref(x) { return '#/islands/' + x.is.id + '/' + x.k.id; }
+  function xProdHref(x, p) { return xHref(x) + '/' + p.id; }
+  function xFavId(x) { return 'x-' + x.is.id + '-' + x.k.id; } // 本島の蔵（naze-1 など）と重ならない名前
+  function xPlace(x) { return x.k.town ? xt('place', { isle: T(x.is.name), town: T(x.k.town) }) : T(x.is.name); }
+  function xPhoto(k) { return (k.products || []).filter(function (p) { return bottleSrc(p); })[0] || null; }
+  // さがす画面の酒蔵カードと同じ形のカード（AmamiCard.card に渡す中身）
+  function xItem(x) {
+    var k = x.k, pp = xPhoto(k), b = k.brands || [];
+    return {
+      cat: 'sake', id: xFavId(x), name: T(k.name), nameJa: I18N.orig(k.name), area: x.is.id,
+      addrQ: k.name + ' ' + (k.town || ''), place: xPlace(x), ph: T(x.is.name),
+      sub: '<p class="rc-sub"><span class="rc-tag">' + esc(x.bottler ? xt('bottlerTag') : xt('kind')) + '</span>' +
+          (k.shared ? '<span class="rc-brand">' + esc(xt('sharedBrand', { name: T(k.shared) })) + '</span>'
+            : b.length ? '<span class="rc-brand">' + T('代表銘柄：{b}{more}', { b: '<b>' + esc(T(b[0])) + '</b>', more: b.length > 1 ? T('ほか') : '' }) + '</span>' : '') + '</p>' +
+        (k.since ? '<p class="rc-sub"><span class="rc-hours">' + icon('clock') + '<span>' + esc(xt('since', { y: T(k.since) })) + '</span></span></p>' : ''),
+      photo: pp ? { src: bottleSrc(pp), credit: T('{v}より', { v: loc(pp.photo.credit) }), fit: true, bg: '#fff' } : null,
+      href: xHref(x)
+    };
   }
-  function xWeb(k) {
-    var u = safeUrl(k.url);
-    return u ? '<a class="sx-web" href="' + esc(u) + '" target="_blank" rel="noopener">' + icon('web') + '<span>' + esc(k.urlLabel ? T(k.urlLabel) : xt('web')) + '</span>' + icon('ext', 'icon sx-ext') + '</a>' : '';
+  function xCards(list, cls) { return '<div class="r-list' + (cls ? ' ' + cls : '') + '">' + list.map(function (x) { return CARD.card(xItem(x), null); }).join('') + '</div>'; }
+  // お気に入りに保存する中身（日本語のまま。お気に入りのページで、その時の言葉に置きかえる）
+  function setIsleFav(d) {
+    var all = allKura(d);
+    CARD.isleFav = function (id) {
+      var x = all.filter(function (y) { return xFavId(y) === id; })[0];
+      if (!x) return null;
+      var pp = xPhoto(x.k), b = x.k.brands || [];
+      return { name: x.k.name, sub: (b.length ? '代表銘柄：' + b[0] : x.bottler ? 'びん詰めの会社' : '黒糖焼酎') + '・' + x.is.name, img: pp ? bottleSrc(pp) : '', fit: !!pp, href: 'sake.html' + xHref(x) };
+    };
   }
-  function xProdHref(is, k, p) { return '#/islands/' + is.id + '/' + k.id + '/' + p.id; }
-  // 銘柄3選があれば本島の蔵と同じ銘柄カードで、無ければ銘柄の名前だけ並べる（bare：銘柄ページの「この銘柄の酒蔵」用。3選の名前を並べる）
-  function xCard(k, badge, is, bare) {
-    var ps = !bare && is && k.products && k.products.length ? k.products : null;
-    return '<div class="sx-card' + (ps ? ' sx-wide' : '') + '"' + (k.id && !bare ? ' id="kura-' + esc(k.id) + '"' : '') + '>' +
-      (badge ? '<p class="sx-badge">' + esc(badge) + '</p>' : '') +
-      (bare ? '<p class="sx-name">' : '<h3 class="sx-name">') + esc(T(k.name)) + (bare ? '</p>' : '</h3>') + xMeta(k) +
-      (k.fact ? '<p class="sx-fact">' + esc(T(k.fact)) + '</p>' : '') +
-      (ps ? '<h4 class="sx-ph">' + esc(xt('picks', { n: ps.length })) + '</h4><div class="sg-plist sx-plist">' + ps.map(function (p) { return pcard(xProdHref(is, k, p), p); }).join('') + '</div>' :
-        xBrands(bare && k.products && k.products.length ? k.products.map(function (p) { return loc(p.name); }) : k.brands)) +
-      xWeb(k) + xSrc(k.src) + '</div>';
-  }
-  // 自分の銘柄を持たず、原酒を共同のびん詰め会社に出している蔵は、まとめて短く並べる（同じ銘柄を何度も出さない）
-  function sharedExtra(k) {
-    var rest = String(k.fact || '').replace(/^原酒を[^。]*。/, '');
-    return rest ? '<span class="sx-sf">' + esc(T(rest)) + '</span>' : '';
-  }
-  function xShared(name, brands, list) {
-    if (!list.length) return '';
-    return '<div class="sx-shared"><h4 class="sx-sh">' + esc(xt('sharedHead', { name: T(name) })) + '</h4>' +
-      '<p class="sx-shn">' + esc(xt('sharedNote', { brands: brands.slice(0, 2).map(function (b) { return T('「{x}」', { x: T(b) }); }).join(I18N.lang === 'ja' ? '' : ', ') })) + '</p>' +
-      '<ul class="sx-slist">' + list.map(function (k) {
-        return '<li><b>' + esc(T(k.name)) + '</b>' + xMeta(k) + sharedExtra(k) + xSrc(k.src) + '</li>';
-      }).join('') + '</ul></div>';
-  }
-  function renderIslands(d) {
-    var page = $('sx-page');
-    var count = function (is) { return is.kura.length; };
-    var total = d.islands.reduce(function (n, is) { return n + count(is); }, 0);
-    var h = '<header class="sx-head"><h1 class="detail-name">' + esc(xt('title')) + '</h1>' +
-      '<p class="sx-sub">' + esc(xt('lead')) + T('｜') + esc(xt('total', { n: total })) + '</p>' +
-      '<p class="sg-intro">' + esc(T(d.intro)) + '</p>' +
-      '<nav class="sx-jump" aria-label="' + esc(xt('jump')) + '">' + d.islands.map(function (is) {
-        return '<a class="sx-jbtn" href="#/islands/' + esc(is.id) + '" data-jump="' + esc(is.id) + '">' + icon('pin') + '<span>' + esc(T(is.name)) + '</span><small>' + esc(xt('kuraN', { n: count(is) })) + '</small></a>';
-      }).join('') + '</nav></header>';
-    h += d.islands.map(function (is) {
-      var own = is.kura.filter(function (k) { return !k.shared; });
-      var sharedTo = function (name) { return is.kura.filter(function (k) { return k.shared === name; }); };
-      var body = own.map(function (k) {
-        var sh = sharedTo(k.name);
-        return xCard(k, null, is) + xShared(k.name, k.brands || [], sh);
-      }).join('');
-      if (is.bottler) {
-        body += xCard(is.bottler, xt('bottler'), is) + xShared(is.bottler.name, is.bottler.brands || [], sharedTo(is.bottler.name));
-      }
-      return '<section class="info sx-isle" id="isle-' + esc(is.id) + '" aria-labelledby="isle-' + esc(is.id) + '-t">' +
-        '<h2 class="d-h2" id="isle-' + esc(is.id) + '-t">' + esc(T(is.name)) + (I18N.lang === 'ja' ? '<small class="sx-kana">' + esc(is.kana) + '</small>' : '') + '<span class="sx-n">' + esc(xt('kuraN', { n: count(is) })) + '</span></h2>' +
-        '<p class="sx-lead">' + esc(T(is.lead)) + '</p><div class="sx-list">' + body + '</div></section>';
-    }).join('');
-    h += '<section class="info sx-foot">' + (d.note ? '<p class="sx-note">' + icon('alert') + '<span>' + esc(T(d.note)) + '</span></p>' : '') +
-      '<p class="sx-oshima">' + esc(xt('oshima')) + '</p><p><a class="sx-go-btn" href="./#/sake">' + icon('search') + '<span>' + esc(xt('oshimaBtn')) + '</span>' + icon('right', 'icon sx-go-r') + '</a></p>' +
+  function xFoot(d, list) {
+    return '<section class="info sx-foot">' + (d.note ? '<p class="sx-note">' + icon('alert') + '<span>' + esc(T(d.note)) + '</span></p>' : '') +
+      (list ? '<p class="sx-oshima">' + esc(xt('oshima')) + '</p><p><a class="sx-go-btn" href="./#/sake">' + icon('search') + '<span>' + esc(xt('oshimaBtn')) + '</span>' + icon('right', 'icon sx-go-r') + '</a></p>' : '') +
       '<p class="sg-src">' + esc(xt('checked', { date: fmtDate(d.checked) })) + '</p>' +
       '<p class="sx-age">' + esc(tx('age')) + '</p></section>';
-    page.innerHTML = h;
   }
-  function findKura(d, isle, kid) {
-    var is = d.islands.filter(function (x) { return x.id === isle; })[0];
-    if (!is) return null;
-    var k = is.kura.concat(is.bottler ? [is.bottler] : []).filter(function (x) { return x.id === kid; })[0];
-    return k ? { is: is, k: k } : null;
+  // 一覧：さがす画面の［酒蔵］と同じ（［島▼］で絞り込み・件数・カード）
+  function renderIslandList(d, is) {
+    var list = is ? isleKura(is) : allKura(d);
+    $('sx-page').innerHTML =
+      '<header class="sx-head"><h1 class="detail-name">' + esc(xt('title')) + '</h1>' +
+      '<p class="sx-sub">' + esc(xt('lead')) + '</p>' +
+      '<p class="sg-intro">' + esc(T(d.intro)) + '</p></header>' +
+      (SH ? '<div class="s-chips sx-chips" role="group" aria-label="' + esc(xt('isle')) + '">' +
+        SH.chip('sx-isle-btn', 'pin', is ? T(is.name) : xt('isle'), !!is, xt('isleAria', { v: is ? T(is.name) : xt('allIsles') })) + '</div>' : '') +
+      '<p class="s-count" aria-live="polite">' + I18N.TC('count', '{n}件', { n: '<b>' + list.length + '</b>' }) + (is ? '<span>' + esc(T('・') + T(is.name)) + '</span>' : '') + '</p>' +
+      xCards(list) + xFoot(d, true);
   }
+  // 蔵のページ：本島の蔵の詳しいページと同じ並び（写真・名前・代表銘柄 → 酒蔵のこと → 代表銘柄 → 同じ島の蔵）
+  function renderIslandKura(d, x) {
+    var k = x.k, is = x.is, it = xItem(x), pp = xPhoto(k), b = k.brands || [], url = safeUrl(k.url), ps = k.products || [];
+    var ph = pp && pp.photo, phPage = ph && safeUrl(ph.page);
+    var chk = function (date) { return xt('checked', { date: date }); };
+    var fig = pp
+      ? '<figure class="detail-photo"><img class="ph-img ph-fit" style="object-fit:contain;box-sizing:border-box;padding:5% 5%;background:#fff" src="' + esc(bottleSrc(pp)) + '" alt="' + esc(tx('bottleAlt', { name: loc(pp.name) })) + '" decoding="async">' +
+        '<figcaption>' + T('写真：{brand}{credit}より', { brand: esc(loc(pp.name)) + T('／'), credit: phPage ? '<a href="' + esc(phPage) + '" target="_blank" rel="noopener">' + esc(loc(ph.credit)) + '</a>' : esc(loc(ph.credit)) }) + '</figcaption></figure>'
+      : '<figure class="detail-photo" hidden></figure>';
+    var head = '<div>' +
+      '<p class="d-kind">' + icon('sake') + (x.bottler ? esc(xt('bottlerTag')) : T('酒蔵・{kind}', { kind: esc(xt('kind')) })) + '<span class="d-sep" aria-hidden="true">' + T('｜') + '</span><a href="#/islands/' + esc(is.id) + '">' + esc(T(is.name)) + '</a></p>' +
+      '<h1 class="detail-name">' + esc(T(k.name)) + '</h1>' +
+      (I18N.orig(k.name) ? '<p class="detail-ja" lang="ja">' + esc(I18N.orig(k.name)) + '</p>' : '') +
+      (b.length ? '<p class="d-brand">' + T('代表銘柄：{b}', { b: '<b>' + esc(T(b[0])) + '</b>' }) + (b.length > 1 ? '<small>' + T('ほかに {list}', { list: esc(b.slice(1).map(function (s) { return T(s); }).join(T('、'))) }) + '</small>' : '') + '</p>'
+        : k.shared ? '<p class="d-brand">' + esc(xt('sharedBrand', { name: T(k.shared) })) + '</p>' : '') +
+      (k.since ? '<p class="d-hours">' + icon('clock') + '<span>' + esc(xt('since', { y: T(k.since) })) + '</span></p>' : '') +
+      (FAV ? '<div class="d-acts">' + FAV.big('sake', xFavId(x)) + '</div>' : '') +
+      '<ul class="detail-facts">' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + esc(xPlace(x)) + '</span>' + CARD.addrBtns(it) + '</li>' +
+        (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(k.urlLabel ? T(k.urlLabel) : xt('web')) + '</a></li>'
+          : '<li>' + icon('web') + '<span>' + esc(xt('noWeb')) + '</span></li>') +
+      '</ul></div>';
+    var sec = function (id, h2, body) { return '<section class="info sg-sec" aria-labelledby="' + id + '"><h2 class="d-h2" id="' + id + '">' + esc(h2) + '</h2>' + body + '</section>'; };
+    var html = '<div class="detail-top">' + fig + head + '</div>';
+    if (k.fact || (k.src && k.src.length)) html += sec('sx-about-t', xt('about'), (k.fact ? '<p class="sg-intro">' + esc(T(k.fact)) + '</p>' : '') + srcLine(k.src, d.checked, chk));
+    var shown = [x];
+    if (ps.length) {
+      html += sec('sx-prod-t', xt('picks', { n: ps.length }), '<div class="sg-plist">' + ps.map(function (p) { return pcard(xProdHref(x, p), p); }).join('') + '</div>');
+    } else if (k.shared) {
+      // 原酒を出している蔵：銘柄は、びん詰めの会社（または島の蔵）の名前で出ている
+      var to = isleKura(is).filter(function (y) { return y.k.name === k.shared; })[0];
+      if (to) {
+        html += sec('sx-prod-t', xt('brands'), '<p class="sx-shn">' + esc(xt('sharedNote', { brands: (to.k.brands || []).slice(0, 2).map(function (s) { return T('「{x}」', { x: T(s) }); }).join(I18N.lang === 'ja' ? '' : ', ') })) + '</p>' + xCards([to], 'near-list'));
+        shown.push(to);
+      }
+    }
+    var from = isleKura(is).filter(function (y) { return y.k.shared === k.name; });
+    if (from.length) { html += sec('sx-from-t', xt('sharedHead', { name: T(k.name) }), xCards(from, 'near-list')); shown = shown.concat(from); }
+    var others = isleKura(is).filter(function (y) { return shown.indexOf(y) < 0 && !shown.some(function (s) { return s.k === y.k; }); });
+    if (others.length) html += sec('sx-same-t', xt('sameIsle', { name: T(is.name) }), xCards(others, 'near-list'));
+    $('sx-page').innerHTML = html + xFoot(d, false);
+  }
+  // 島をえらぶ画面（［島▼］を押したとき）
+  var SH = window.AmamiSheet || null;
+  var isleSheet = SH ? SH.make('sx-isle-sheet', 'pin', xt('isle'), 'data-isle', function (k) {
+    location.replace('#/islands' + (k === 'all' ? '' : '/' + k));
+  }) : null;
+  var listIsle = '';  // 一覧の今の島（'' はすべて）
+  var listY = {};     // 一覧のスクロール位置（蔵のページから戻ったときに同じところへ）
+  $('sx-page').addEventListener('click', function (e) {
+    var b = e.target.closest('#sx-isle-btn');
+    if (!b || !isleSheet) return;
+    loadIslands().then(function (d) {
+      isleSheet.open(SH.opt('data-isle', 'all', xt('allIsles'), '', allKura(d).length, !listIsle, 'pin') + d.islands.map(function (is) {
+        return SH.opt('data-isle', is.id, T(is.name), I18N.lang === 'ja' ? is.kana : '', isleKura(is).length, listIsle === is.id, 'pin');
+      }).join(''), b);
+    });
+  });
   function goIslandProduct(isle, kid, pid) {
     current = 'islands/' + isle + '/' + kid + '/' + pid;
     var key = current;
     loadIslands().then(function (d) {
       if (current !== key) return;
-      var hit = findKura(d, isle, kid), p = hit && (hit.k.products || []).filter(function (x) { return x.id === pid; })[0];
-      if (!p) { location.replace('#/islands/' + isle); return; }
+      setIsleFav(d);
+      var x = findKura(d, isle, kid), p = x && (x.k.products || []).filter(function (y) { return y.id === pid; })[0];
+      if (!p) { location.replace(x ? xHref(x) : '#/islands'); return; }
       $('view-detail').hidden = true;
       $('view-islands').hidden = true;
       $('view-product').hidden = false;
-      $('p-back').setAttribute('href', '#/islands/' + isle + '/' + kid);
+      $('p-back').setAttribute('href', xHref(x));
       $('p-back').removeAttribute('data-search');
-      $('p-back-t').textContent = xt('backIsle', { name: T(hit.is.name) });
-      document.title = T('{p}（{k}）｜{title}', { p: loc(p.name), k: T(hit.k.name), title: xt('title') });
+      $('p-back-t').textContent = tx('backTo', { name: T(x.k.name) });
+      document.title = T('{p}（{k}）｜{title}', { p: loc(p.name), k: T(x.k.name), title: xt('title') });
       productPage(p, d.checked,
-        icon('sake') + esc(xt('kind')) + '<span class="d-sep" aria-hidden="true">' + T('｜') + '</span><a href="#/islands/' + esc(isle) + '/' + esc(kid) + '">' + esc(T(hit.is.name) + T('・') + T(hit.k.name)) + '</a>',
-        '<div class="sx-brew">' + xCard(hit.k, null, hit.is, true) + '</div>',
+        icon('sake') + esc(xt('kind')) + '<span class="d-sep" aria-hidden="true">' + T('｜') + '</span><a href="' + esc(xHref(x)) + '">' + esc(T(x.is.name) + T('・') + T(x.k.name)) + '</a>',
+        xCards([x], 'near-list'),
         function (date) { return xt('checked', { date: date }); });
       window.scrollTo(0, 0);
     }, function () { location.replace('#/islands'); });
   }
   function goIslands(isle, kid) {
-    current = 'islands';
+    var key = 'islands/' + (isle || '') + '/' + (kid || '');
+    current = key;
     $('view-detail').hidden = true;
     $('view-product').hidden = true;
     $('view-islands').hidden = false;
-    var b = $('x-back'), fromSearch = NAV && NAV.fromSearch();
-    b.setAttribute('href', fromSearch ? NAV.searchHref('#/sake') : './#/sake');
-    if (fromSearch) b.setAttribute('data-search', 'back'); else b.removeAttribute('data-search');
-    $('x-back-t').textContent = xt('back');
-    document.title = T('{title}｜奄美群島の黒糖焼酎', { title: xt('title') });
-    var page = $('sx-page');
-    var scroll = function () {
-      var el = (kid && document.getElementById('kura-' + kid)) || (isle && document.getElementById('isle-' + isle));
-      if (el) el.scrollIntoView({ block: 'start' }); else window.scrollTo(0, 0);
-    };
+    var page = $('sx-page'), b = $('x-back');
     if (!page.firstChild) page.innerHTML = '<p class="s-loading" role="status">' + esc(xt('loading')) + '</p>';
     loadIslands().then(function (d) {
-      if (current !== 'islands') return;
-      if (!page.querySelector('.sx-head')) renderIslands(d);
-      scroll();
-    }, function () { if (current === 'islands') page.innerHTML = '<p class="empty">' + esc(xt('failed')) + '</p>'; });
+      if (current !== key) return;
+      setIsleFav(d);
+      if (kid) {
+        var x = findKura(d, isle, kid);
+        if (!x) { location.replace('#/islands' + (isleOf(d, isle) ? '/' + isle : '')); return; }
+        b.setAttribute('href', '#/islands' + (listIsle ? '/' + listIsle : ''));
+        b.removeAttribute('data-search');
+        $('x-back-t').textContent = xt('backList');
+        document.title = T('{p}（{k}）｜{title}', { p: T(x.k.name), k: T(x.is.name), title: xt('title') });
+        renderIslandKura(d, x);
+        window.scrollTo(0, 0);
+        return;
+      }
+      var is = isle ? isleOf(d, isle) : null;
+      if (isle && !is) { location.replace('#/islands'); return; }
+      listIsle = is ? is.id : '';
+      var fromSearch = NAV && NAV.fromSearch();
+      b.setAttribute('href', fromSearch ? NAV.searchHref('#/sake') : './#/sake');
+      if (fromSearch) b.setAttribute('data-search', 'back'); else b.removeAttribute('data-search');
+      $('x-back-t').textContent = xt('back');
+      document.title = T('{title}｜奄美群島の黒糖焼酎', { title: xt('title') });
+      renderIslandList(d, is);
+      window.scrollTo(0, listY[key] || 0);
+    }, function () { if (current === key) page.innerHTML = '<p class="empty">' + esc(xt('failed')) + '</p>'; });
   }
 
   /* ---------- router ---------- */
@@ -498,6 +555,7 @@
   }
   // 詳細のアドレスでなければ、さがす画面の［酒蔵］へ（前のアドレス sake.html・sake.html#/area/〇〇 も）
   function route() {
+    if (current && /^islands\/[a-z]*\/$/.test(current)) listY[current] = window.scrollY;
     var h = decodeURIComponent(location.hash.replace(/^#/, ''));
     var m = h.match(/^\/sake\/([a-z]+-\d+)\/?$/);
     if (m && BY_ID.has(m[1])) return goDetail(BY_ID.get(m[1]));

@@ -48,7 +48,7 @@
   function icon(id) { return '<svg class="icon" aria-hidden="true"><use href="#' + id + '"/></svg>'; }
   // 保存した中身は端末の中のデータなので、使えるものだけ通す
   function safeSrc(u) { return /^https:\/\/[^\s"'<>]+$/.test(u) || /^assets\/photos\/[a-z0-9-]+\.(jpg|png|webp)$/.test(u) ? u : ''; }
-  function safeHref(h) { return /^(index|eat|sake|kanko|car|shop)\.html#\/(stay|eat|sake|spot|car|shop)\/[a-z0-9-]+$/.test(h) ? h : ''; }
+  function safeHref(h) { return /^(index|eat|sake|kanko|car|shop)\.html#\/(stay|eat|sake|spot|car|shop)\/[a-z0-9-]+$/.test(h) || /^sake\.html#\/islands\/[a-z]+\/[a-z0-9-]+$/.test(h) ? h : ''; }
 
   function item(x, c) {
     var src = safeSrc(x.img), href = safeHref(x.href) || c.page;

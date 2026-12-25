@@ -266,7 +266,9 @@
     });
     if (FAV) FAV.register('sake', function (id) {
       var f = S.facilities.filter(function (x) { return x.id === id; })[0], p = f && okPhoto(P[f.id]);
-      return f && { name: f.name, sub: (flagship(f) ? '代表銘柄：' + flagship(f) + '・' : '') + (f.area === 'setouchi' ? '瀬戸内町' : TAB_JA[f.area]), img: p ? p.src : '', fit: !!(p && p.fit === 'contain'), href: 'sake.html#/sake/' + f.id };
+      // ほかの島の蔵（id が x- で始まる）は、酒蔵のページ（sake.js）がデータを読んだあとに用意する
+      if (!f) return window.AmamiCard && window.AmamiCard.isleFav ? window.AmamiCard.isleFav(id) : null;
+      return { name: f.name, sub: (flagship(f) ? '代表銘柄：' + flagship(f) + '・' : '') + (f.area === 'setouchi' ? '瀬戸内町' : TAB_JA[f.area]), img: p ? p.src : '', fit: !!(p && p.fit === 'contain'), href: 'sake.html#/sake/' + f.id };
     });
     return items;
   }
