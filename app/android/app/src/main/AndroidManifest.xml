@@ -24,7 +24,7 @@
 
         </activity>
 
-        <!-- AdMob のアプリの番号（今は Google のテスト用） -->
+        <!-- AdMob のアプリの番号（試しの版はテスト用、Google Play に出す版は本物。app/build.gradle で切り替え） -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
             android:value="@string/admob_app_id" />

@@ -30,8 +30,13 @@ Actions の画面で「Android test app」の実行を開き、いちばん下�
 アイコンは A 案「海の青×丸文字」（2026年12月26日に決定。海の青のグラデーションに、白い丸文字の「奄美」と波）。起動画面も同じ色とロゴ。
 パッケージ名は `jp.ritoguide.amami`（2026年12月26日に決定。Google Play に出したあとは変えられない）。試しの版（GitHub で組み立てる APK）だけは `jp.ritoguide.amami.test` になり、本番の版とは別のアプリとして入る。
 
+## 広告の番号
+
+- 本物の番号（2026年12月26日に AdMob で登録）：アプリ `ca-app-pub-9448363013118734~4956535821`、上の帯のバナー `ca-app-pub-9448363013118734/4517552121`
+- 試しの版（GitHub で組み立てる APK）は、今までどおり Google のテスト用の広告を出す。自分の本物の広告を押すと不正なクリックと見なされ、AdMob のアカウントを止められるおそれがあるため
+- Google Play に出す版は、`APP_RELEASE=1 bash build-www.sh` でサイトをまとめ、`./gradlew bundleRelease` で組み立てると本物の番号になる（アプリの番号は `android/app/build.gradle`、バナーの番号は `shell/app-config.js`）
+
 ## まだのこと
 
-- AdMob の本物の番号（アカウントを作ったあと）
 - Google Play に出す版（署名つき）の組み立て
 - iOS 版

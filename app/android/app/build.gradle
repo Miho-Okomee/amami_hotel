@@ -27,8 +27,12 @@ android {
         // Google Play から入れる本番の版と同じスマホに並べて入れられ、ぶつからない
         debug {
             applicationIdSuffix ".test"
+            // AdMob のアプリの番号：試しの版は Google のテスト用
+            resValue "string", "admob_app_id", "ca-app-pub-3940256099942544~3347511713"
         }
         release {
+            // AdMob のアプリの番号：本物（2026年12月26日に AdMob で登録した「奄美大島ガイド」）
+            resValue "string", "admob_app_id", "ca-app-pub-9448363013118734~4956535821"
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }

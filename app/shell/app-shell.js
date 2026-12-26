@@ -75,6 +75,6 @@
   }).then(function (c) {
     if (c && c.privacyOptionsRequirementStatus === 'REQUIRED') { storeLocal(PKEY, 1); addPrivacyButton(); }
     if (c && c.canRequestAds === false) { setH(0); return; }
-    return AdMob.showBanner({ adId: CFG.bannerId, adSize: 'ADAPTIVE_BANNER', position: 'TOP_CENTER', margin: 0, isTesting: !!CFG.testing });
+    return AdMob.showBanner({ adId: CFG.testing ? CFG.testBannerId : CFG.bannerId, adSize: 'ADAPTIVE_BANNER', position: 'TOP_CENTER', margin: 0, isTesting: !!CFG.testing });
   }).catch(function () { setH(0); try { sessionStorage.removeItem(SKEY); } catch (e) { /* なし */ } }); }
 })();

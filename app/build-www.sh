@@ -19,6 +19,11 @@ if [ -n "${REMOTE_CONFIG_URL:-}" ]; then
   sed -i "s#remoteConfig: ''#remoteConfig: '${REMOTE_CONFIG_URL}'#" "$OUT/assets/app-config.js"
   grep -q "remoteConfig: 'https://" "$OUT/assets/app-config.js" || { echo "remoteConfig を入れられなかった" >&2; exit 1; }
 fi
+# Google Play に出す版は APP_RELEASE=1 で組み立てる：本物の広告の番号を使う（試しの版はテスト用の広告のまま）
+if [ "${APP_RELEASE:-}" = 1 ]; then
+  sed -i "s#testing: true,#testing: false,#" "$OUT/assets/app-config.js"
+  grep -q "testing: false," "$OUT/assets/app-config.js" || { echo "本物の広告に切り替えられなかった" >&2; exit 1; }
+fi
 for f in "$OUT"/*.html; do
   sed -i -E \
     -e 's#<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"[^>]*>#<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">#' \
