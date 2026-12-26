@@ -9,7 +9,7 @@ I18N.add({
 "運営": "Run by",
 "奄美大島ガイド 運営": "Amami Oshima Guide team",
 "お問い合わせ": "Contact",
-"お問い合わせ先は、いま準備しています。準備ができしだい、ここに載せます。": "We are setting up a contact address. It will be posted here as soon as it is ready.",
+"メール：": "Email: ",
 "載っている情報のまちがい、内容の直しや取り下げのご希望も、お問い合わせ先で受け付けます。": "Please use it as well to report mistakes, or to ask us to correct or remove something.",
 "載っている情報について": "About the information",
 "宿・お店・観光スポットなどの情報は、それぞれの公式サイトや、町村・観光協会などが公開している情報をもとに調べたものです。調べた時期は、各ページに出しています。": "Information on lodgings, shops, sights and other places is based on their official websites and on information published by the towns, villages and tourism associations. Each page shows when it was checked.",
