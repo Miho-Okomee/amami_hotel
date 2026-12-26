@@ -5,6 +5,7 @@
 #     AMAMI_KEYSTORE_BASE64   … 鍵のファイル（upload-keystore.jks）を base64 にした文字
 #     AMAMI_KEYSTORE_PASSWORD … 鍵のパスワード
 #   2つがまだ無いときは、署名なしで組み立てる（Google Play には出せない。組み立ての確かめ用）
+# - 署名つきのときは、署名を確かめてから、鍵の指紋を実行の結果のページに出す
 # - できたファイル（.aab）は、実行結果の画面のいちばん下「Artifacts」からダウンロードして、Play Console に上げる
 # - 版の番号（versionCode）は、このワークフローを動かした回数（100 + 回数）。上げるたびに増える
 name: Android release (Google Play)
@@ -83,6 +84,14 @@ jobs:
           ./gradlew --no-daemon bundleRelease
           ls -l app/build/outputs/bundle/release/
           echo "版の番号 $AMAMI_VERSION_CODE（名前 $AMAMI_VERSION_NAME）" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 署名を確かめる
+        if: env.AMAMI_KEYSTORE != ''
+        run: |
+          AAB=app/android/app/build/outputs/bundle/release/app-release.aab
+          jarsigner -verify "$AAB" | tee /dev/stderr | grep -q "jar verified" || { echo "::error::署名を確かめられなかった"; exit 1; }
+          # Play Console の「アプリの完全性」に出るアップロード鍵の指紋と見くらべられるように、実行の結果のページに出す
+          echo "アップロード鍵の指紋（SHA-256）：$(keytool -printcert -jarfile "$AAB" | grep -m1 'SHA256:' | sed 's/.*SHA256: *//')" >> "$GITHUB_STEP_SUMMARY"
 
       - name: 鍵のファイルを消す
         if: always()
