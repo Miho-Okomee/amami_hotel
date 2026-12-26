@@ -50,7 +50,9 @@
   function telHref(t) { return window.AmamiCard.telHref(t); }
   function place(f) { return f.island ? T('瀬戸内町（{i}）', { i: T(f.island) }) : T(AREA[f.area].label); }
   function addrText(f) { return f.fullAddr + (f.addrNote ? T('（{x}）', { x: T(f.addrNote) }) : ''); }
-  function norm(s) { return String(s || '').normalize('NFKC').toLowerCase().replace(/[\s\-‐‑–—−]/g, ''); }
+  // キーワード検索：search-words.js の言いかえ辞書（ビーチ→浜・海岸、シュノーケリング→ダイビング・海あそび など）を使う
+  var SRCH = window.AmamiSearch || null;
+  function norm(s) { return SRCH ? SRCH.norm(s) : String(s || '').normalize('NFKC').toLowerCase().replace(/[\s\-‐‑–—−]/g, ''); }
   function clip(s, n) { s = String(s || ''); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
   function km(a, b) {
     var R = 6371, toR = Math.PI / 180;
@@ -159,7 +161,9 @@
       tg: { parking: m.parking === true, wifi: m.net === 'wifi' || m.net === 'net', breakfast: m.breakfast === true },
       photo: p ? { src: p.src, credit: T('{v}より', { v: I18N.TC('credit', p.via || '公式サイト') }) } : null,
       href: '#/stay/' + f.id, mapSub: f.island ? T(f.island) : whereText(f),
-      hay: norm([f.name, tx(f.name), f.kana, f.fullAddr, f.addrNote, f.tel, f.island, tx(f.island), T(AREA[f.area].label), TAB[f.area], SHORT[f.area], whereText(f), f.kw, stayType(f) ? stayType(f).label + ' ' + stayType(f).kw : '', T('宿 宿泊')].join(' '))
+      hay: norm([f.name, tx(f.name), f.kana, f.fullAddr, f.addrNote, f.tel, f.island, tx(f.island), T(AREA[f.area].label), TAB[f.area], SHORT[f.area], whereText(f), f.kw, stayType(f) ? stayType(f).label + ' ' + stayType(f).kw : '', T('宿 宿泊'), f.priceNote,
+        CARD.tags(['stay', f.type && 't' + f.type, m.parking === true && 'parking', (m.net === 'wifi' || m.net === 'net') && 'wifi', (m.breakfast === true || f.meal === 'two' || f.meal === 'breakfast') && 'breakfast',
+          f.priceValue && f.priceValue <= 10000 && 'cheap', f.priceValue >= 40000 && 'lux'])].join(' '))
     };
   }
 
@@ -216,10 +220,31 @@
   }
   function distOf(it) { return state.here && onIsland ? fmtKmShort(km(state.here, it)) : ''; }
 
-  function queryTerms() { return state.q.normalize('NFKC').split(/\s+/).map(norm).filter(Boolean); }
+  // 言葉ごとに「当たりとみなす言葉の並び」を作り、すべての言葉に当たるものを出す
+  function queryTerms() { return SRCH ? SRCH.terms(state.q) : state.q.normalize('NFKC').split(/\s+/).map(norm).filter(Boolean).map(function (w) { return [w]; }); }
   function matches(it, terms) {
-    for (var i = 0; i < terms.length; i++) if (it.hay.indexOf(terms[i]) === -1) return false;
+    for (var i = 0; i < terms.length; i++) {
+      var ok = false;
+      for (var j = 0; j < terms[i].length; j++) if (it.hay.indexOf(terms[i][j]) !== -1) { ok = true; break; }
+      if (!ok) return false;
+    }
     return true;
+  }
+  // キーワードを入れたとき、いちばん見たいタブへ移る（ビーチ→観光、ラーメン→食べる、ホテル→泊まる など）。
+  // 辞書にない言葉で、今のタブが0件なら、いちばん多く当たったタブへ移る
+  function autoCat() {
+    if (view !== 'list') return;
+    var terms = queryTerms();
+    if (!terms.length) return;
+    var n = {};
+    CAT_KEYS.forEach(function (c) { n[c] = ITEMS[c] ? baseList(c, terms, 'all').length : 0; });
+    var want = SRCH && SRCH.intent(state.q), to = null;
+    if (want && n[want]) to = want;
+    else if (!n[state.cat]) CAT_KEYS.forEach(function (c) { if (n[c] && (!to || n[c] > n[to])) to = c; });
+    if (!to || to === state.cat) { renderTabs(); return; }
+    var area = state.area !== 'all' && baseList(to, terms, state.area).length ? state.area : 'all';
+    history.replaceState(history.state, '', listHash(to, area));
+    route();
   }
   function baseList(cat, terms, area) {
     return (ITEMS[cat] || []).filter(function (it) { return (area === 'all' || it.area === area) && matches(it, terms); });
@@ -250,8 +275,11 @@
         return a.priceValue - b.priceValue || a.ord - b.ord;
       });
     }
+    // エリア順のとき、キーワードがあれば、入れた言葉そのものに当たるものを先に出す（「泥染め」なら染めの工房が先）
+    var terms = SRCH && state.q ? queryTerms() : [], sc = new Map();
+    if (terms.length) list.forEach(function (it) { sc.set(it.id, SRCH.score(it.hay, terms)); });
     return list.slice().sort(function (a, b) {
-      return areaOrder(a.area) - areaOrder(b.area) || (a.gord || 0) - (b.gord || 0) || a.ord - b.ord;
+      return (terms.length ? sc.get(b.id) - sc.get(a.id) : 0) || areaOrder(a.area) - areaOrder(b.area) || (a.gord || 0) - (b.gord || 0) || a.ord - b.ord;
     });
   }
 
@@ -422,7 +450,12 @@
           return '<a class="s-other-btn" href="' + listHash(c, 'all') + '">' + icon(CATS[c].ic) + T('「{q}」は{cat}に{n}件', { q: esc(state.q.trim()), cat: CATS[c].label, n: baseList(c, terms, 'all').length }) + '</a>';
         }).join('') + '</p>' : '<p>' + T('エリアや絞り込み、キーワードを変えてお試しください。') + '</p>') + '</div>';
     } else {
-      html = '<div class="r-list" id="r-list">' + list.slice((page - 1) * PAGE, page * PAGE).map(function (it) { return card(it, distOf(it), { meal: mealMode() }); }).join('') + '</div>' +
+      // ほかのタブにも当たりがあれば、いちばん上に「「ビーチ」は泊まるに7件」のボタンを出す
+      var qt = queryTerms(), more = qt.length && page === 1 ? CAT_KEYS.filter(function (c) { return c !== cat && ITEMS[c] && baseList(c, qt, 'all').length; }) : [];
+      html = (more.length ? '<p class="s-other s-other-top">' + more.map(function (c) {
+          return '<a class="s-other-btn" href="' + listHash(c, 'all') + '">' + icon(CATS[c].ic) + T('「{q}」は{cat}に{n}件', { q: esc(state.q.trim()), cat: CATS[c].label, n: baseList(c, qt, 'all').length }) + '</a>';
+        }).join('') + '</p>' : '') +
+        '<div class="r-list" id="r-list">' + list.slice((page - 1) * PAGE, page * PAGE).map(function (it) { return card(it, distOf(it), { meal: mealMode() }); }).join('') + '</div>' +
         '<nav class="pager" id="pager" aria-label="' + PAGER_TEXT.nav + '"></nav>' +
         (cat === 'sake' ? '<p class="sx-go"><a class="sx-go-btn" href="sake.html#/islands">' + icon('sake') + '<span>' + SAKE_ISLES_TEXT + '</span>' + icon('right', 'icon sx-go-r') + '</a></p>' : '');
     }
@@ -896,7 +929,10 @@
     clearTimeout(timer);
     var v = e.target.value;
     loadAll();
-    timer = setTimeout(function () { state.q = v; resetShown(); renderList(); }, 120);
+    timer = setTimeout(function () {
+      state.q = v; resetShown(); renderList();
+      loadAll().then(function () { if (state.q === v) autoCat(); });
+    }, 120);
   });
   $('cb-list').addEventListener('click', function (e) {
     if (!e.target.closest('[data-clear="q"]')) return;

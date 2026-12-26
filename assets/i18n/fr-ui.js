@@ -673,7 +673,7 @@ I18N.add({
 "Si-take.（日本語版ウィキペディア）": "Si-take. (Wikipédia en japonais)",
 "tab|泊まる": "Dormir",
 "tab|食べる": "Manger",
-"tab|観光": "Sites à voir",
+"tab|観光": "Visiter",
 "tab|酒蔵": "Shochu",
 "tab|レンタカー": "Voitures",
 "tab|買い物": "Boutiques",

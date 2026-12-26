@@ -20,7 +20,18 @@
   }
   function icon(id, cls) { return '<svg class="' + (cls || 'icon') + '" aria-hidden="true"><use href="#i-' + id + '"/></svg>'; }
   function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : null; }
-  function norm(s) { return String(s || '').normalize('NFKC').toLowerCase().replace(/[\s\-‐‑–—−]/g, ''); }
+  // 検索用の文字：search-words.js があれば、そちらと同じそろえ方（ひらがな＝カタカナなど）にする
+  var SRCH = window.AmamiSearch || null;
+  function norm(s) { return SRCH ? SRCH.norm(s) : String(s || '').normalize('NFKC').toLowerCase().replace(/[\s\-‐‑–—−]/g, ''); }
+  // 検索用の札（search-words.js の言いかえ辞書がこの札で当てる。辞書がないページでは付けない）
+  function tags(list) { return SRCH ? list.filter(Boolean).map(SRCH.tag).join('') : ''; }
+  // 営業時間の文から、朝早く開く（8時台まで）・夜遅くまで（0時すぎ）を読む
+  function hourTags(h) {
+    h = String(h || '').normalize('NFKC'); var out = [], m, re1 = /(\d{1,2}):(\d{2})\s*[〜~～\-]/g, re2 = /[〜~～\-]\s*(翌)?\s*(\d{1,2}):\d{2}/g;
+    while ((m = re1.exec(h))) if (+m[1] <= 8) { out.push('morning'); break; }
+    while ((m = re2.exec(h))) if (m[1] || +m[2] >= 24 || +m[2] <= 4) { out.push('late'); break; }
+    return out;
+  }
   // 長い文を n 文字で切る（英語などは1文字が細いので、日本語の約1.8倍まで出す）
   function clip(s, n) { s = String(s || ''); if (I18N.lang !== 'ja') n = Math.round(n * (I18N.clip || 1.8)); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
   // 写真：外部のアドレスか、このサイトに保存した写真だけ
@@ -169,7 +180,8 @@
             '</span></span></p>';
         },
         href: 'eat.html#/eat/' + f.id, mapSub: [gl(f), f.hours ? clip(T(f.hours), 30) : ''].filter(Boolean).join(SEP),
-        hay: norm([f.name, tx(f.name), f.fullAddr, f.addrNote, f.tel, gl(f), f.island, EAT_TAB[f.area], SHORT[f.area], f.price, f.kw, T('お店 飲食店 食事')].join(' '))
+        hay: norm([f.name, tx(f.name), f.fullAddr, f.addrNote, f.tel, gl(f), f.island, EAT_TAB[f.area], SHORT[f.area], f.price, tx(f.price), f.kw, T('お店 飲食店 食事'),
+          tags(['eat', 'g' + f.genre, f.meal && f.meal.lunch && 'lunch', f.meal && f.meal.dinner && 'dinner'].concat(hourTags(f.hours)))].join(' '))
       };
     });
     if (FAV) FAV.register('eat', function (id) {
@@ -201,6 +213,14 @@
     }).map(function (k) { return k.key; });
   }
   function kankoIsAct(s) { return s.cat === 'dye' || s.cat === 'retreat' || s.cat === 'nature'; }
+  function kankoTags(s) { return tags(['kanko', 'c' + s.cat, kankoIsAct(s) && 'act'].concat((s.acts || []).map(function (a) { return 'a' + a; }))); }
+  // 観光の種類の名前（日本語のまま。表示するときに T() で訳す）。自然体験は中身（いちばん初めの体験）で出す
+  var NATURE_LABEL = { marine: 'ダイビング・シュノーケル・海あそび', canoe: 'カヌー・マングローブ', night: '森・夜の生き物ガイド' };
+  function kankoCatLabel(s) {
+    if (s.cat === 'nature' && s.acts && NATURE_LABEL[s.acts[0]]) return NATURE_LABEL[s.acts[0]];
+    var c = (window.KANKO_DATA && window.KANKO_DATA.cats[s.cat]) || { label: '' };
+    return c.label;
+  }
   // kind: 'all' | 'spot' | 'act' | 種類のkey。x は観光データ（s）でも、さがす画面の項目（it）でもよい
   function kankoKindMatch(x, kind) {
     if (!kind || kind === 'all') return true;
@@ -224,7 +244,7 @@
     function isAct(s) { return s.cat === 'dye' || s.cat === 'retreat' || s.cat === 'nature'; }
     function typeLabel(s) { return isAct(s) ? T('体験') : T('観光スポット'); }
     var items = K.spots.map(function (s, i) {
-      var p = okPhoto(P[s.id]), c = K.cats[s.cat] || { label: '' };
+      var p = okPhoto(P[s.id]), c = { label: kankoCatLabel(s) }, c0 = K.cats[s.cat] || { label: '' };
       var info = s.fee && s.fee.length <= 14 ? T(s.fee) : s.hours ? clip(T(s.hours), 26) : s.fee ? clip(T(s.fee), 26) : '';
       return {
         cat: 'kanko', id: s.id, name: T(s.name), nameJa: I18N.orig(s.name), area: s.area, lat: s.lat, lng: s.lng, ord: i, act: isAct(s), kinds: kankoKinds(s),
@@ -235,7 +255,7 @@
           (info ? '<span class="rc-hours">' + icon(s.fee && s.fee.length <= 14 ? 'yen' : 'clock') + '<span>' + esc(info) + '</span></span>' : '') + '</p>',
         photo: p ? { src: p.src, credit: credit(p) } : null,
         href: 'kanko.html#/spot/' + s.id, mapSub: [T(c.label), T(s.place)].filter(Boolean).join(SEP),
-        hay: norm([s.name, tx(s.name), s.kana, s.yomi, s.place, tx(s.place), s.addr, s.tel, T(c.label), typeLabel(s), kankoKinds(s).map(kankoKindLabel).join(' '), KA[s.area] && T(KA[s.area].label), SHORT[s.area], s.kw, s.catch, tx(s.catch), s.memo, T('観光')].join(' '))
+        hay: norm([s.name, tx(s.name), s.kana, s.yomi, s.place, tx(s.place), s.addr, s.tel, T(c.label), T(c0.label), typeLabel(s), kankoKinds(s).map(kankoKindLabel).join(' '), KA[s.area] && T(KA[s.area].label), SHORT[s.area], s.kw, s.catch, tx(s.catch), s.memo, s.desc, tx(s.desc), s.tips, s.fee, tx(s.fee), (s.menus || []).map(function (m) { return m.name + ' ' + tx(m.name); }).join(' '), T('観光'), kankoTags(s)].join(' '))
       };
     });
     if (FAV) FAV.register('kanko', function (id) {
@@ -261,7 +281,7 @@
           '<p class="rc-sub"><span class="rc-hours">' + icon('clock') + '<span>' + T('見学：{t}', { t: esc(f.tour ? clip(T(f.tour.short), 24) : T('掲載なし')) }) + '</span></span></p>',
         photo: p ? { src: p.src, credit: credit(p), fit: p.fit === 'contain', bg: /^#[0-9a-f]{6}$/i.test(p.bg || '') ? p.bg : '#fff' } : null,
         href: 'sake.html#/sake/' + f.id, mapSub: [T(f.kind), flagship(f) ? T('代表銘柄：{b}{more}', { b: T(flagship(f)), more: '' }) : ''].filter(Boolean).join(SEP),
-        hay: norm([f.name, tx(f.name), f.kana, f.fullAddr, f.addrNote, f.tel, f.kind, tx(f.kind), (f.brands || []).join(' '), (f.brands || []).map(tx).join(' '), SAKE_TAB[f.area], SHORT[f.area], f.kw, T('酒蔵 焼酎')].join(' '))
+        hay: norm([f.name, tx(f.name), f.kana, f.fullAddr, f.addrNote, f.tel, f.kind, tx(f.kind), (f.brands || []).join(' '), (f.brands || []).map(tx).join(' '), SAKE_TAB[f.area], SHORT[f.area], f.kw, T('酒蔵 焼酎'), f.tour && f.tour.short, f.shop && (f.shop.text || f.shop.short || ''), tags(['sake'])].join(' '))
       };
     });
     if (FAV) FAV.register('sake', function (id) {
@@ -293,7 +313,7 @@
           (f.holiday ? '<span class="rc-hol">' + T('（{x}）', { x: esc(CAR_TEXT.holiday + clip(T(f.holiday), 12)) }) + '</span>' : '') + '</span></span></p>',
         photo: p ? { src: p.src, credit: credit(p) } : null,
         href: 'car.html#/car/' + f.id, mapSub: [carKind(f), f.pickup === true ? CAR_TEXT.pickup : '', f.hours ? clip(T(f.hours), 24) : ''].filter(Boolean).join(SEP),
-        hay: norm([f.name, tx(f.name), f.company, tx(f.company), f.kana, f.fullAddr, f.addrNote, f.tel, carKind(f), f.pickup === true ? T('空港送迎 空港') : '', CAR_TAB[f.area], SHORT[f.area], f.kw, T('レンタカー 車 くるま 借りる')].join(' '))
+        hay: norm([f.name, tx(f.name), f.company, tx(f.company), f.kana, f.fullAddr, f.addrNote, f.tel, carKind(f), f.pickup === true ? T('空港送迎 空港') : '', CAR_TAB[f.area], SHORT[f.area], f.kw, T('レンタカー 車 くるま 借りる'), f.note, tags(['car', f.pickup === true && 'pickup'])].join(' '))
       };
     });
     if (FAV) FAV.register('car', function (id) {
@@ -329,7 +349,7 @@
           (f.holiday ? '<span class="rc-hol">' + T('（{x}）', { x: esc(SHOP_TEXT.holiday + clip(T(f.holiday), 12)) }) + '</span>' : '') + '</span></span></p>',
         photo: p ? { src: p.src, credit: credit(p) } : null,
         href: 'shop.html#/shop/' + f.id, mapSub: [k.label, f.hours ? clip(T(f.hours), 24) : ''].filter(Boolean).join(SEP),
-        hay: norm([f.name, tx(f.name), f.company, tx(f.company), f.kana, f.fullAddr, f.addrNote, f.tel, k.label, k.kw, f.items, tx(f.items), SHOP_TAB[f.area], SHORT[f.area], f.kw, T('買い物 お店 ショッピング')].join(' '))
+        hay: norm([f.name, tx(f.name), f.company, tx(f.company), f.kana, f.fullAddr, f.addrNote, f.tel, k.label, k.kw, f.items, tx(f.items), SHOP_TAB[f.area], SHORT[f.area], f.kw, T('買い物 お店 ショッピング'), f.note, tags(['shop', 's' + f.kind])].join(' '))
       };
     });
     if (FAV) FAV.register('shop', function (id) {
@@ -419,6 +439,6 @@
     MEAL_TEXT: MEAL_TEXT,
     SNS_TEXT: SNS_TEXT, snsOf: snsOf, showSns: showSns, snsExtra: snsExtra, snsFact: snsFact, snsInfo: snsInfo,
     GENRE_SHORT: GENRE_SHORT,
-    KANKO_KINDS: KANKO_KINDS, KANKO_KIND_TEXT: KANKO_KIND_TEXT, kankoKinds: kankoKinds, kankoKindMatch: kankoKindMatch, kankoKindLabel: kankoKindLabel
+    KANKO_KINDS: KANKO_KINDS, KANKO_KIND_TEXT: KANKO_KIND_TEXT, kankoKinds: kankoKinds, kankoKindMatch: kankoKindMatch, kankoKindLabel: kankoKindLabel, kankoCatLabel: kankoCatLabel, kankoTags: kankoTags, tags: tags
   };
 })();

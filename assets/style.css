@@ -1610,6 +1610,10 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
   background: #fff; color: var(--c-sea-d); font-weight: 800; text-decoration: none;
 }
 .s-other-btn .icon { width: 18px; height: 18px; }
+/* 結果があるときの「ほかのタブにも○件」：小さめの札を横に並べる */
+.s-other-top { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 6px; margin: 0 0 10px; }
+.s-other-top .s-other-btn { min-height: 44px; padding: 0 12px; border-width: 1px; font-size: 13px; font-weight: 700; }
+.s-other-top .s-other-btn .icon { width: 15px; height: 15px; }
 
 /* カード */
 .r-list { display: grid; gap: 10px; }

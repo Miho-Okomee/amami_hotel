@@ -673,7 +673,7 @@ I18N.add({
 "Si-take.（日本語版ウィキペディア）": "Si-take. (Japonca Vikipedi)",
 "tab|泊まる": "Konaklama",
 "tab|食べる": "Yemek",
-"tab|観光": "Gezilecek yerler",
+"tab|観光": "Gezi",
 "tab|酒蔵": "Shochu",
 "tab|レンタカー": "Araçlar",
 "tab|買い物": "Dükkânlar",
