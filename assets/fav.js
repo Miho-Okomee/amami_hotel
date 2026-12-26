@@ -177,6 +177,8 @@
     onChange: function (fn) { listeners.push(fn); },
     sync: sync,
     heart: HEART,
+    // 画面の下に少しだけ出すお知らせ（シェアのボタンなども使う）
+    toast: function (msg) { toast(msg); },
     // カードの写真の右上に重ねる♡
     btn: function (t, id, name) {
       return '<button type="button" class="fav-btn" data-fav-t="' + esc(t) + '" data-fav-id="' + esc(id) + '" aria-pressed="' + has(t, id) + '" aria-label="' + esc(tx('btnOf', { name: name })) + '">' + HEART + '</button>';

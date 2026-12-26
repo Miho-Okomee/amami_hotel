@@ -56,6 +56,7 @@ jobs:
         working-directory: app
         run: |
           export REMOTE_CONFIG_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/app/remote-config.json"
+          export SITE_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/"
           APP_RELEASE=1 bash build-www.sh
           grep -q "testing: false," www/assets/app-config.js
           npx cap sync android

@@ -609,6 +609,7 @@
       '<div class="d-acts">' +
         (s.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(s.tel)) + '">' + icon('tel') + (who ? esc(CARD.TEL_TEXT.askTo(who.full)) + '<span class="d-telno">' + esc(CARD.telNo(s.tel)) + '</span>' : T('電話する') + '<span class="d-telno">' + esc(T(s.tel)) + '</span>') + '</a>' : '') +
         (FAV ? FAV.big('kanko', s.id) : '') +
+        (window.AmamiShare ? AmamiShare.btn(T(s.name)) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
         '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: T(s.name), addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</li>' +

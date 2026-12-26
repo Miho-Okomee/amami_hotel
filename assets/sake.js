@@ -141,6 +141,7 @@
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + T('電話する') + '<span class="d-telno">' + esc(T(f.tel)) + '</span></a>' : '') +
         (FAV ? FAV.big('sake', f.id) : '') +
+        (window.AmamiShare ? AmamiShare.btn(T(f.name)) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
         '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
@@ -302,7 +303,10 @@
             specRow('sizes', sizes) +
             specRow('since', p.since ? tx('sinceVal', { year: p.since }) : '') +
           '</dl>' +
-          (url ? '<a class="rc-btn sp-official" href="' + esc(url) + '" target="_blank" rel="noopener">' + icon('ext') + esc(tx('official')) + '</a>' : '') +
+          '<div class="d-acts sp-acts">' +
+            (url ? '<a class="rc-btn sp-official" href="' + esc(url) + '" target="_blank" rel="noopener">' + icon('ext') + esc(tx('official')) + '</a>' : '') +
+            (window.AmamiShare ? AmamiShare.btn(loc(p.name)) : '') +
+          '</div>' +
           srcLine(p.sources, checked, chk) +
           '<p class="sp-age">' + esc(tx('age')) + '</p>' +
         '</div>' +
@@ -430,6 +434,7 @@
       '<div class="d-acts">' +
         (k.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(k.tel)) + '">' + icon('tel') + T('電話する') + '<span class="d-telno">' + esc(T(k.tel)) + '</span></a>' : '') +
         (FAV ? FAV.big('sake', xFavId(x)) : '') +
+        (window.AmamiShare ? AmamiShare.btn(T(k.name)) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
         '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + (k.addr ? I18N.ja : '') + '>' + esc(xAddr(x)) + '</span>' + CARD.addrBtns(it) + '</li>' +

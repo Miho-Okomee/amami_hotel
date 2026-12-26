@@ -47,6 +47,7 @@ jobs:
         run: |
           # 広告のオン・オフの設定ファイルは、公開中のサイトの app/remote-config.json
           export REMOTE_CONFIG_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/app/remote-config.json"
+          export SITE_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/"
           bash build-www.sh
           npx cap sync android
 

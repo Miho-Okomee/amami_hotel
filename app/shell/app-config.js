@@ -6,11 +6,14 @@
    - bannerId：本物の広告の番号（AdMob の「上の帯」のバナー。2026年12月26日に作成）
    - ads：アプリに入れておく広告のオン・オフ（サイトの設定が読めないときに使う）
    - remoteConfig：サイトの持ち主が広告を止めたり出したりする設定ファイル（公開中のサイトの app/remote-config.json。"ads": true / false）。
-     ここは空のままにして、組み立てのときに build-www.sh が REMOTE_CONFIG_URL から入れる */
+     ここは空のままにして、組み立てのときに build-www.sh が REMOTE_CONFIG_URL から入れる
+   - siteUrl：公開中のサイトのいちばん上のアドレス（［シェア］で友だちに送るリンクに使う）。
+     ここも空のままにして、組み立てのときに build-www.sh が SITE_URL から入れる */
 window.AMAMI_APP = {
   testing: true,
   testBannerId: 'ca-app-pub-3940256099942544/9214589741',
   bannerId: 'ca-app-pub-9448363013118734/4517552121',
   ads: true,
-  remoteConfig: ''
+  remoteConfig: '',
+  siteUrl: ''
 };

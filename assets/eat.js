@@ -135,6 +135,7 @@
       '<div class="d-acts">' +
         (f.tel ? '<a class="rc-btn rc-tel" href="' + esc(telHref(f.tel)) + '">' + icon('tel') + T('電話する') + '<span class="d-telno">' + esc(T(f.tel)) + '</span></a>' : '') +
         (FAV ? FAV.big('eat', f.id) : '') +
+        (window.AmamiShare ? AmamiShare.btn(T(f.name)) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
         '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +

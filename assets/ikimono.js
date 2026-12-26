@@ -194,6 +194,7 @@
       (I18N.orig(s.name) ? '<p class="detail-ja" lang="ja">' + esc(s.name) + '</p>' : '') +
       // 英語などの画面では名前がもう英語なので、学名だけ
       '<p class="detail-kana"><i>' + esc(T(s.sci)) + '</i>' + (s.en && !EN ? '　' + esc(s.en) : '') + '</p>' +
+      (window.AmamiShare ? '<div class="d-acts">' + AmamiShare.btn(T(s.name)) + '</div>' : '') +
       '<ul class="detail-facts">' +
         '<li>' + icon('pin') + '<span>' + T('すんでいる所：{d}', { d: esc(T(s.dist)) }) + '</span></li>' +
         '<li>' + icon('shield') + '<span>' + (s.protect && s.protect.length ? esc(s.protect.map(function (x) { return T(x); }).join(T('・'))) : T('保護の指定：なし')) + '</span></li>' +

@@ -968,6 +968,18 @@ button.btn .icon, .btn .icon { width: 1.1em; height: 1.1em; }
 .fav-big[aria-pressed="true"] { background: #fbece8; color: var(--c-red); }
 .fav-big[aria-pressed="true"] .fav-ic { fill: currentColor; }
 
+/* 詳細ページの［シェア］（♡の横。文字なし。海の青） */
+.share-btn {
+  flex: none; display: grid; place-items: center; width: 50px; min-height: 46px; padding: 0;
+  border: 1.5px solid var(--c-sea); border-radius: 10px;
+  background: #fff; color: var(--c-sea-d); cursor: pointer; transition: background .15s;
+}
+.share-ic { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.share-btn:hover { background: #eaf4f7; }
+.share-btn:focus-visible { outline: 3px solid var(--c-sea); outline-offset: 2px; }
+.sp-acts { align-items: stretch; }
+.sp-acts .sp-official { margin-top: 0; }
+
 /* 追加・削除のお知らせ */
 .fav-toast {
   position: fixed; left: 50%; bottom: 22px; z-index: 1100;

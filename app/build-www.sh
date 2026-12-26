@@ -19,6 +19,11 @@ if [ -n "${REMOTE_CONFIG_URL:-}" ]; then
   sed -i "s#remoteConfig: ''#remoteConfig: '${REMOTE_CONFIG_URL}'#" "$OUT/assets/app-config.js"
   grep -q "remoteConfig: 'https://" "$OUT/assets/app-config.js" || { echo "remoteConfig を入れられなかった" >&2; exit 1; }
 fi
+# ［シェア］で送るリンクの元になる、公開中のサイトのアドレス。組み立てのときに渡す
+if [ -n "${SITE_URL:-}" ]; then
+  sed -i "s#siteUrl: ''#siteUrl: '${SITE_URL}'#" "$OUT/assets/app-config.js"
+  grep -q "siteUrl: 'https://" "$OUT/assets/app-config.js" || { echo "siteUrl を入れられなかった" >&2; exit 1; }
+fi
 # Google Play に出す版は APP_RELEASE=1 で組み立てる：本物の広告の番号を使う（試しの版はテスト用の広告のまま）
 if [ "${APP_RELEASE:-}" = 1 ]; then
   sed -i "s#testing: true,#testing: false,#" "$OUT/assets/app-config.js"
