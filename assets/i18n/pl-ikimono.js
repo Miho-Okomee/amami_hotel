@@ -448,5 +448,8 @@ I18N.add({
 "保護": "Status ochrony",
 "保護：なし": "Status ochrony: brak",
 "観察": "Gdzie można zobaczyć",
-"ひとこと": "W skrócie"
+"ひとこと": "W skrócie",
+"生息エリア": "Zasięg",
+"すべてのエリア": "Wszystkie zasięgi",
+"条件に合う生き物が見つかりませんでした。分類・生息エリア・キーワードを変えてお試しください。": "Brak pasujących stworzeń. Spróbuj innej grupy, zasięgu lub słowa kluczowego."
 });

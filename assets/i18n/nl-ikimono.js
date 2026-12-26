@@ -448,5 +448,8 @@ I18N.add({
 "保護": "Beschermingsstatus",
 "保護：なし": "Beschermingsstatus: geen",
 "観察": "Waar te zien",
-"ひとこと": "In het kort"
+"ひとこと": "In het kort",
+"生息エリア": "Verspreiding",
+"すべてのエリア": "Alle gebieden",
+"条件に合う生き物が見つかりませんでした。分類・生息エリア・キーワードを変えてお試しください。": "Geen dieren gevonden. Probeer een andere groep, verspreiding of zoekwoord."
 });

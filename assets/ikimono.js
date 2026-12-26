@@ -114,13 +114,13 @@
       '</div></a>';
   }
 
-  /* ---------- list view（さがす画面と同じ形：キーワード・［図鑑の順▼］［分類▼］［すむ範囲▼］と件数） ---------- */
+  /* ---------- list view（さがす画面と同じ形：キーワード・［図鑑の順▼］［分類▼］［生息エリア▼］と件数） ---------- */
   // 言葉（ほかの言語にするときはここを訳す。window.AMAMI_TEXT.ikimono で上書きできる）
   var TEXT = Object.assign({
     sort: T('並び順'), sortBook: T('図鑑の順'), sortKana: T('五十音順'), sortBookLong: T('図鑑の順（分類ごと）'), sortKanaLong: T('五十音順（あいうえお順）'),
-    group: T('分類'), allGroups: T('すべての分類'), tier: T('すむ範囲'), allTiers: T('すべての範囲'),
+    group: T('分類'), allGroups: T('すべての分類'), tier: T('生息エリア'), allTiers: T('すべてのエリア'),
     count: TC('count', '種'), unit: function (n) { return T('{n}種', { n: n }); },
-    empty: T('条件に合う生き物が見つかりませんでした。分類・すむ範囲・キーワードを変えてお試しください。')
+    empty: T('条件に合う生き物が見つかりませんでした。分類・生息エリア・キーワードを変えてお試しください。')
   }, (window.AMAMI_TEXT || {}).ikimono || {});
   var SH = window.AmamiSheet;
 
@@ -209,7 +209,7 @@
 
     $('info-grid').innerHTML =
       infoRow(T('なかま'), esc(T(g.label))) +
-      infoRow(T('すむ範囲'), esc(T(t.label)) + '<small>' + esc(T(t.desc)) + '</small>') +
+      infoRow(T('生息エリア'), esc(T(t.label)) + '<small>' + esc(T(t.desc)) + '</small>') +
       infoRow(T('分布'), esc(T(s.dist))) +
       infoRow(T('大きさ'), esc(T(s.size))) +
       infoRow(T('見た目'), esc(T(s.look))) +

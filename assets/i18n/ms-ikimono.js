@@ -448,5 +448,8 @@ I18N.add({
 "保護": "Status perlindungan",
 "保護：なし": "Status perlindungan: tiada",
 "観察": "Tempat melihatnya",
-"ひとこと": "Secara ringkas"
+"ひとこと": "Secara ringkas",
+"生息エリア": "Taburan",
+"すべてのエリア": "Semua taburan",
+"条件に合う生き物が見つかりませんでした。分類・生息エリア・キーワードを変えてお試しください。": "Tiada hidupan yang sepadan. Cuba kumpulan, taburan atau kata kunci lain."
 });

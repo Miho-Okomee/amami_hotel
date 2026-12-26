@@ -452,6 +452,8 @@ I18N.add({
 "保護：なし": "Protection status: none",
 "観察": "Where to see it",
 "ひとこと": "In a nutshell",
+"生息エリア": "Range",
+"条件に合う生き物が見つかりませんでした。分類・生息エリア・キーワードを変えてお試しください。": "No creatures match. Try another group, range or keyword.",
 "奄美自然観察の森": "Amami Nature Observation Forest",
 "金作原（金作原国有林）": "Kinsakubaru (Kinsakubaru National Forest)",
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis and Materiya Falls",

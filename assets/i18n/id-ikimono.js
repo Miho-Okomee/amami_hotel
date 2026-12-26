@@ -448,5 +448,8 @@ I18N.add({
 "保護": "Status perlindungan",
 "保護：なし": "Status perlindungan: tidak ada",
 "観察": "Tempat melihatnya",
-"ひとこと": "Singkatnya"
+"ひとこと": "Singkatnya",
+"生息エリア": "Sebaran",
+"すべてのエリア": "Semua sebaran",
+"条件に合う生き物が見つかりませんでした。分類・生息エリア・キーワードを変えてお試しください。": "Tidak ada makhluk yang cocok. Coba kelompok, sebaran, atau kata kunci lain."
 });

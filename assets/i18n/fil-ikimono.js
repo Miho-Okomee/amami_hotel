@@ -448,5 +448,8 @@ I18N.add({
 "保護": "Katayuan ng proteksyon",
 "保護：なし": "Katayuan ng proteksyon: wala",
 "観察": "Saan ito makikita",
-"ひとこと": "Sa madaling salita"
+"ひとこと": "Sa madaling salita",
+"生息エリア": "Saklaw",
+"すべてのエリア": "Lahat ng saklaw",
+"条件に合う生き物が見つかりませんでした。分類・生息エリア・キーワードを変えてお試しください。": "Walang tumugmang nilalang. Subukan ang ibang grupo, saklaw o keyword."
 });

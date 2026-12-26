@@ -448,5 +448,8 @@ I18N.add({
 "保護": "Tình trạng bảo vệ",
 "保護：なし": "Tình trạng bảo vệ: không có",
 "観察": "Gặp ở đâu",
-"ひとこと": "Tóm gọn"
+"ひとこと": "Tóm gọn",
+"生息エリア": "Phạm vi sống",
+"すべてのエリア": "Mọi phạm vi",
+"条件に合う生き物が見つかりませんでした。分類・生息エリア・キーワードを変えてお試しください。": "Không có sinh vật nào phù hợp. Hãy thử nhóm, phạm vi hoặc từ khóa khác."
 });
