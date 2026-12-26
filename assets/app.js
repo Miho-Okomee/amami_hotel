@@ -100,7 +100,7 @@
   };
   // 英語などの画面では、データといっしょにその言葉の辞書（assets/i18n/en-eat.js など）も読む
   ['eat', 'kanko', 'sake', 'car', 'shop'].forEach(function (c) { if (I18N.packFiles) CATS[c].files = I18N.packFiles(c).concat(CATS[c].files); });
-  var CAT_KEYS = ['stay', 'eat', 'kanko', 'sake', 'car', 'shop'];
+  var CAT_KEYS = ['stay', 'eat', 'kanko', 'shop', 'car', 'sake'];
   var SORT_SHORT = { price: T('安い順'), area: T('エリア順'), distance: T('近い順'), airport: T('空港に近い順') };
   var SORT_LONG = { price: T('料金が安い順'), area: T('エリア順（島の北から南へ）'), distance: T('現在地から近い順'), airport: T('奄美空港に近い順') };
   var SORT_SUB = { distance: T('位置情報の利用を許可すると、近い順に並びます'), area: T('島の北（空港のある笠利）から南へ'), airport: T('奄美空港（笠利）からの直線のきょりの順') };
