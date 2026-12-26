@@ -11732,39 +11732,6 @@ window.EAT_DATA = {
    }
   },
   {
-   "id": "naze-302",
-   "area": "tatsugo",
-   "num": 302,
-   "name": "アマミ アイランド コーヒー",
-   "genre": "cafe",
-   "island": null,
-   "addr": "龍郷1719-1",
-   "fullAddr": "鹿児島県大島郡龍郷町龍郷1719-1",
-   "addrNote": null,
-   "tel": null,
-   "hours": "月・火・木〜日 10:00〜18:00",
-   "holiday": "水曜",
-   "meal": {
-    "lunch": "10:00〜18:00"
-   },
-   "price": null,
-   "kw": null,
-   "url": "https://www.instagram.com/amami_island_coffee/",
-   "linkType": "instagram",
-   "src": [
-    "tabelog"
-   ],
-   "srcPage": "https://tabelog.com/en/kagoshima/A4605/A460502/46016067/",
-   "asOf": "2026年12月",
-   "hoursSrc": {
-    "name": "食べログ",
-    "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46016067/"
-   },
-   "lat": 28.45105,
-   "lng": 129.604355,
-   "geoLevel": "village"
-  },
-  {
    "id": "naze-304",
    "area": "naze",
    "num": 304,
