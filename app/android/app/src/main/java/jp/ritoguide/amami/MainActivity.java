@@ -1,4 +1,4 @@
-package com.example.amamiguide.test;
+package jp.ritoguide.amami;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;

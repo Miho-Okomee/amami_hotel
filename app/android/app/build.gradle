@@ -8,10 +8,10 @@ def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
 android {
-    namespace = "com.example.amamiguide.test"
+    namespace = "jp.ritoguide.amami"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.example.amamiguide.test"
+        applicationId "jp.ritoguide.amami"
         minSdkVersion rootProject.ext.minSdkVersion
         versionCode 1
         versionName "1.0"
@@ -23,6 +23,11 @@ android {
         }
     }
     buildTypes {
+        // 試しの版（GitHub で組み立てる APK）は、パッケージ名の後ろに .test を付けて別のアプリとして入る。
+        // Google Play から入れる本番の版と同じスマホに並べて入れられ、ぶつからない
+        debug {
+            applicationIdSuffix ".test"
+        }
         release {
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'

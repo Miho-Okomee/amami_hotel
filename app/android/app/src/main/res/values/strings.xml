@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">奄美大島ガイド</string>
     <string name="title_activity_main">奄美大島ガイド</string>
-    <string name="package_name">com.example.amamiguide.test</string>
-    <string name="custom_url_scheme">com.example.amamiguide.test</string>
+    <string name="package_name">jp.ritoguide.amami</string>
+    <string name="custom_url_scheme">jp.ritoguide.amami</string>
     <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
 </resources>

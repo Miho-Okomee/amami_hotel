@@ -25,10 +25,10 @@ main に入れると GitHub の Actions で自動で組み立てます（`.githu
 Actions の画面で「Android test app」の実行を開き、いちばん下の Artifacts からダウンロードします。この版に出るのはテスト用の広告だけです。
 
 アプリの名前は「奄美大島ガイド」（2026年12月26日に決定。サイトと同じ名前）。
+パッケージ名は `jp.ritoguide.amami`（2026年12月26日に決定。Google Play に出したあとは変えられない）。試しの版（GitHub で組み立てる APK）だけは `jp.ritoguide.amami.test` になり、本番の版とは別のアプリとして入る。
 
 ## まだのこと
 
-- パッケージ名（今は試しの `com.example.amamiguide.test`。Google Play に出したあとは変えられない）
 - アイコン
 - AdMob の本物の番号（アカウントを作ったあと）
 - Google Play に出す版（署名つき）の組み立て

@@ -1,5 +1,5 @@
 {
-  "appId": "com.example.amamiguide.test",
+  "appId": "jp.ritoguide.amami",
   "appName": "奄美大島ガイド",
   "webDir": "www",
   "android": { "allowMixedContent": false }
