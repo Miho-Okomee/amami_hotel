@@ -698,5 +698,9 @@ I18N.add({
 "メモ": "Melhor época e observações",
 "調査日": "Data da informação",
 "row|電話": "Telefone",
-"住所": "Endereço"
+"住所": "Endereço",
+"奄美大好き": "Amo Amami",
+"奄美大好き さがす画面のはじめへ": "Amo Amami: voltar ao início da busca",
+"奄美大好き 運営": "Equipe do Amo Amami",
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Redimensionada para este site (editada pela equipe do Amo Amami)"
 });

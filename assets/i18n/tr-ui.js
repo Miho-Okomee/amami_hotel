@@ -698,5 +698,9 @@ I18N.add({
 "メモ": "En iyi dönem ve notlar",
 "調査日": "Bilgi tarihi",
 "row|電話": "Telefon",
-"住所": "Adres"
+"住所": "Adres",
+"奄美大好き": "Amami Sevdası",
+"奄美大好き さがす画面のはじめへ": "Amami Sevdası: arama ana sayfasına dön",
+"奄美大好き 運営": "Amami Sevdası ekibi",
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Bu site için yeniden boyutlandırıldı (Amami Sevdası ekibi düzenledi)"
 });

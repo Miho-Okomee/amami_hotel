@@ -698,5 +698,9 @@ I18N.add({
 "メモ": "Beste seizoen en notities",
 "調査日": "Datum van de informatie",
 "row|電話": "Telefoon",
-"住所": "Adres"
+"住所": "Adres",
+"奄美大好き": "Dol op Amami",
+"奄美大好き さがす画面のはじめへ": "Dol op Amami: terug naar het zoekbegin",
+"奄美大好き 運営": "Team van Dol op Amami",
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Verkleind voor deze site (bewerkt door het team van Dol op Amami)"
 });

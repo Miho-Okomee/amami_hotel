@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">奄美大島ガイド</string>
-    <string name="title_activity_main">奄美大島ガイド</string>
+    <string name="app_name">奄美大好き</string>
+    <string name="title_activity_main">奄美大好き</string>
     <string name="package_name">jp.ritoguide.amami</string>
     <string name="custom_url_scheme">jp.ritoguide.amami</string>
 </resources>

@@ -2,7 +2,7 @@
   "name": "amami-guide-app",
   "version": "0.1.0",
   "private": true,
-  "description": "奄美大島ガイドのアプリ版（サイトのページをそのままアプリに入れる。Android・のちにiOS）",
+  "description": "奄美大好き（奄美大島の旅ガイド）のアプリ版（サイトのページをそのままアプリに入れる。Android・のちにiOS）",
   "scripts": {
     "build:www": "bash build-www.sh",
     "sync": "bash build-www.sh && npx cap sync"

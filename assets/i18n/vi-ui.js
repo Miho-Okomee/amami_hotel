@@ -698,5 +698,9 @@ I18N.add({
 "メモ": "Mùa đẹp nhất và lưu ý",
 "調査日": "Ngày thông tin",
 "row|電話": "Điện thoại",
-"住所": "Địa chỉ"
+"住所": "Địa chỉ",
+"奄美大好き": "Yêu Amami",
+"奄美大好き さがす画面のはじめへ": "Yêu Amami: về trang tìm kiếm",
+"奄美大好き 運営": "Nhóm Yêu Amami",
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Đã đổi kích thước cho trang này (biên tập bởi nhóm Yêu Amami)"
 });

@@ -698,5 +698,9 @@ I18N.add({
 "メモ": "Pinakamagandang panahon at paalala",
 "調査日": "Petsa ng impormasyon",
 "row|電話": "Telepono",
-"住所": "Address"
+"住所": "Address",
+"奄美大好き": "Mahal Ko ang Amami",
+"奄美大好き さがす画面のはじめへ": "Mahal Ko ang Amami: bumalik sa search home",
+"奄美大好き 運営": "Team ng Mahal Ko ang Amami",
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Binago ang laki para sa site na ito (in-edit ng team ng Mahal Ko ang Amami)"
 });

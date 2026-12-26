@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- アプリの名前（この言語のスマホで、ホーム画面のアイコンの下に出る）。日本語は values/strings.xml の「奄美大好き」 -->
+<resources>
+    <string name="app_name">Mahal Ko ang Amami</string>
+    <string name="title_activity_main">Mahal Ko ang Amami</string>
+</resources>

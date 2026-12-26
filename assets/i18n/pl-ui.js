@@ -698,5 +698,9 @@ I18N.add({
 "メモ": "Najlepsza pora i uwagi",
 "調査日": "Stan informacji",
 "row|電話": "Telefon",
-"住所": "Adres"
+"住所": "Adres",
+"奄美大好き": "Kocham Amami",
+"奄美大好き さがす画面のはじめへ": "Kocham Amami: wróć na początek wyszukiwarki",
+"奄美大好き 運営": "Zespół Kocham Amami",
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Rozmiar zmieniony na potrzeby tej strony (edycja: zespół Kocham Amami)"
 });

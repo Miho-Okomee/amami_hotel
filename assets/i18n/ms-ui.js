@@ -698,5 +698,9 @@ I18N.add({
 "メモ": "Musim terbaik & nota",
 "調査日": "Tarikh maklumat",
 "row|電話": "Telefon",
-"住所": "Alamat"
+"住所": "Alamat",
+"奄美大好き": "Cinta Amami",
+"奄美大好き さがす画面のはじめへ": "Cinta Amami: kembali ke laman utama carian",
+"奄美大好き 運営": "Pasukan Cinta Amami",
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Saiz diubah untuk laman ini (disunting oleh pasukan Cinta Amami)"
 });

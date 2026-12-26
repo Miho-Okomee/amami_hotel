@@ -18,6 +18,7 @@ I18N.add({
 "龍郷町 企画観光課": "Tatsugo Town Planning and Tourism Division",
 "龍郷町役場": "Tatsugo Town Office",
 "1台・無料・予約不要": "1 space, free, no reservation needed",
+"写真の大きさを変えて掲載しています（加工：奄美大島ガイド 運営）": "Resized for this site (edited by the Amami Oshima Guide team)",
 "宿の公式サイト（2名で泊まるときの1名分。1室2名 19,556円を2で割った額。税込かどうかの書き方なし）": "Lodging's official website (per person for 2 guests: ¥19,556 for a room for 2, divided by 2; does not say whether tax is included)",
 "宿の公式サイト（バンガロー小（3名まで）に大人2名で泊まるときの1名分。1棟5,000円と大人1名1,000円×2名の合計を2で割った額。税込かどうかの書き方なし）": "Lodging's official website (per person for 2 adults in a small bungalow for up to 3: ¥5,000 per bungalow plus ¥1,000 per adult × 2, divided by 2; does not say whether tax is included)",
 "宿の公式サイト（1棟を2名で使う場合の1名分。2名 39,800円を2で割った額。税込）": "Lodging's official website (per person when 2 guests use the whole house: ¥39,800 for 2, divided by 2; tax included)",
@@ -713,5 +714,9 @@ I18N.add({
 "tab|レンタカー": "Cars",
 "tab|買い物": "Shops",
 "credit|公式サイト": "the official website",
-"map|奄美空港": "Airport"
+"map|奄美空港": "Airport",
+"奄美大好き": "I Love Amami",
+"奄美大好き さがす画面のはじめへ": "I Love Amami: back to search home",
+"奄美大好き 運営": "I Love Amami team",
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Resized for this site (edited by the I Love Amami team)"
 });

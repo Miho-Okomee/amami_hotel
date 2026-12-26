@@ -26,7 +26,7 @@
 main に入れると GitHub の Actions で自動で組み立てます（`.github/workflows/android-test.yml`）。
 Actions の画面で「Android test app」の実行を開き、いちばん下の Artifacts からダウンロードします。この版に出るのはテスト用の広告だけです。
 
-アプリの名前は「奄美大島ガイド」（2026年12月26日に決定。サイトと同じ名前）。
+アプリの名前は「奄美大好き」（2026年12月26日に「奄美大島ガイド」から変更。サイトの上の帯の題字も同じ）。日本語以外のスマホでは、その言語に訳した名前がホーム画面に出る（英語は I Love Amami など。`android/app/src/main/res/values-*/strings.xml`。サイトの各言語の題字と同じ訳）。Google Play に出すタイトルは、検索されやすい言葉を足した長い形（`store/listing-ja.md`）。
 アイコンは A 案「海の青×丸文字」（2026年12月26日に決定。海の青のグラデーションに、白い丸文字の「奄美」と波）。起動画面も同じ色とロゴ。
 パッケージ名は `jp.ritoguide.amami`（2026年12月26日に決定。Google Play に出したあとは変えられない）。試しの版（GitHub で組み立てる APK）だけは `jp.ritoguide.amami.test` になり、本番の版とは別のアプリとして入る。
 

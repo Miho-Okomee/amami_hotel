@@ -698,5 +698,9 @@ I18N.add({
 "メモ": "Meilleure saison et notes",
 "調査日": "Date des informations",
 "row|電話": "Téléphone",
-"住所": "Adresse"
+"住所": "Adresse",
+"奄美大好き": "J’aime Amami",
+"奄美大好き さがす画面のはじめへ": "J’aime Amami : retour à l’accueil de la recherche",
+"奄美大好き 運営": "L’équipe J’aime Amami",
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Redimensionnée pour ce site (modifiée par l’équipe J’aime Amami)"
 });

@@ -918,7 +918,6 @@ I18N.add({
 "鹿児島県": "Kagoshima Prefecture",
 "龍郷町（ハートロックについて）": "Tatsugo Town (about Heart Rock)",
 "環境省 九州環境局ホームページ": "Ministry of the Environment, Kyushu Regional Environment Office website",
-"写真の大きさを変えて掲載しています（加工：奄美大島ガイド 運営）": "Resized for this site (edited by the Amami Oshima Guide team)",
 "kyorasa 公式サイト": "kyorasa official website",
 "喜界島": "Kikai Island",
 "徳之島": "Tokunoshima",
