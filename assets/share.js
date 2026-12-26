@@ -4,6 +4,7 @@
    - アプリ：アプリの共有の部品（@capacitor/share）で同じ画面を開く。送るのは公開中のサイトのリンク
    - パソコン、または共有の画面が無いとき：ページのリンクをコピーして、画面の下に「コピーしました」と出す
    - 英語などの画面で送ると、リンクにその言葉（?lang=）も付く（受け取った人も同じ言葉で開く）
+   - スタンプを押したときの画面：文字つきの［友だちにシェア］（「○○でスタンプを押しました！」と、そのスポットのページ）
    ============================================================ */
 (function () {
   'use strict';
@@ -24,8 +25,8 @@
     });
   }
   function isApp() { var C = window.Capacitor; return !!(C && C.isNativePlatform && C.isNativePlatform()); }
-  // 送るリンク：今のページ（#/eat/○○ まで）。アプリの中では、公開中のサイトの同じページ
-  function pageUrl() {
+  // 送るリンク：今のページ（#/eat/○○ まで）。hash を渡すと、そのページ（#/spot/○○ など）。アプリの中では、公開中のサイトの同じページ
+  function pageUrl(hash) {
     var lang = window.I18N && window.I18N.lang !== 'ja' ? '?lang=' + encodeURIComponent(window.I18N.lang) : '';
     var base;
     if (isApp()) {
@@ -36,7 +37,7 @@
     } else {
       base = location.origin + location.pathname;
     }
-    return base + lang + location.hash;
+    return base + lang + (hash || location.hash);
   }
   function toast(msg) { if (window.AmamiFav && window.AmamiFav.toast) window.AmamiFav.toast(msg); }
 
@@ -55,9 +56,10 @@
     } else legacy();
   }
 
-  function share(name) {
-    var url = pageUrl();
-    var text = name ? name + ' | ' + TEXT.site : TEXT.site;
+  // name：送る文に入れる名前。msg があれば、その文をそのまま送る
+  function share(name, msg, hash) {
+    var url = pageUrl(hash);
+    var text = msg ? msg + ' | ' + TEXT.site : name ? name + ' | ' + TEXT.site : TEXT.site;
     var P = isApp() && window.Capacitor.Plugins && window.Capacitor.Plugins.Share;
     if (P) {
       P.share({ title: text, text: text, url: url || undefined, dialogTitle: TEXT.btn }).catch(function () { /* 閉じただけ */ });
@@ -78,13 +80,17 @@
     var b = e.target.closest('[data-share]');
     if (!b) return;
     e.preventDefault();
-    share(b.getAttribute('data-share'));
+    share(b.getAttribute('data-share'), b.getAttribute('data-share-text'), b.getAttribute('data-share-hash'));
   });
 
   window.AmamiShare = {
     // 詳しいページの［電話する］♡ の横に出すボタン（name は送る文に入れる名前）
     btn: function (name) {
       return '<button type="button" class="share-btn" data-share="' + esc(name) + '" aria-label="' + esc(TEXT.btn) + '" title="' + esc(TEXT.btn) + '">' + ICON + '</button>';
+    },
+    // 文字つきのボタン（スタンプを押したときの画面）。msg は送る文、hash は送るページ（#/spot/○○）
+    textBtn: function (msg, hash) {
+      return '<button type="button" class="btn ghost share-txt" data-share="" data-share-text="' + esc(msg) + '" data-share-hash="' + esc(hash || '') + '">' + ICON + esc(TEXT.btn) + '</button>';
     }
   };
 })();

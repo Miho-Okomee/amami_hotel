@@ -91,6 +91,9 @@
         if (u && toastEl._undo) { toastEl._undo(); toastEl._undo = null; hideToast(); }
       });
     }
+    // 画面の上に開いている窓（スタンプを押したときの画面など）があれば、その中に出す（窓の後ろに隠れないように）
+    var host = document.querySelector('dialog[open]') || document.body;
+    if (toastEl.parentNode !== host) host.appendChild(toastEl);
     clearTimeout(toastTimer);
     toastEl._undo = action && action.undo ? action.undo : null;
     toastEl.innerHTML = '<span>' + esc(msg) + '</span>' +

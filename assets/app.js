@@ -139,10 +139,9 @@
 
   // 宿
   function amenOf(f) { return AMEN[f.id] || {}; }
-  // カードの設備の行。宿の種類が分かっていれば行の頭に札で出す（行を増やさない）
+  // カードの設備の行（駐車場・Wi-Fi・朝食を1行に）。宿の種類の札は、地名の行の後ろに出す（metaTag）
   function amenLine(f) {
-    var m = amenOf(f), out = [], t = stayType(f);
-    if (t) out.push('<span class="rc-tag">' + esc(t.label) + '</span>');
+    var m = amenOf(f), out = [];
     if (m.parking === true) out.push('<span>' + icon('parking') + T('駐車場') + '</span>');
     if (m.net === 'wifi') out.push('<span>' + icon('wifi') + 'Wi-Fi</span>');
     else if (m.net === 'net') out.push('<span>' + icon('wifi') + T('ネット') + '</span>');
@@ -156,7 +155,7 @@
       cat: 'stay', id: f.id, name: T(f.name), nameJa: I18N.orig(f.name), area: f.area, lat: f.lat, lng: f.lng, ord: i,
       block: f.geoLevel === 'block', addrQ: f.name + ' ' + f.fullAddr, tel: f.tel,
       place: f.island ? T(f.island) : SHORT[f.area], ph: f.area === 'rito' ? T('加計呂麻') : SHORT[f.area],
-      kind: f.type || null, sub: (f.noticeShort ? '<p class="rc-sub"><span class="rc-note is-warn">' + icon('alert') + esc(T(f.noticeShort)) + '</span></p>' : '') + amenLine(f), priceValue: f.priceValue, price: f.priceValue != null ? I18N.price(f.price) : null, priceAsOf: f.priceValue != null ? (f.priceAsOf || null) : null, meal: f.priceValue != null ? (f.meal || null) : null,
+      kind: f.type || null, metaTag: stayType(f) ? '<span class="rc-tag">' + esc(stayType(f).label) + '</span>' : '', sub: (f.noticeShort ? '<p class="rc-sub"><span class="rc-note is-warn">' + icon('alert') + esc(T(f.noticeShort)) + '</span></p>' : '') + amenLine(f), priceValue: f.priceValue, price: f.priceValue != null ? I18N.price(f.price) : null, priceAsOf: f.priceValue != null ? (f.priceAsOf || null) : null, meal: f.priceValue != null ? (f.meal || null) : null,
       tg: { parking: m.parking === true, wifi: m.net === 'wifi' || m.net === 'net', breakfast: m.breakfast === true },
       photo: p ? { src: p.src, credit: T('{v}より', { v: I18N.TC('credit', p.via || '公式サイト') }) } : null,
       href: '#/stay/' + f.id, mapSub: f.island ? T(f.island) : whereText(f),
@@ -335,6 +334,53 @@
     }
     $('s-where').innerHTML = left + guideBtn;
     $('s-where').classList.toggle('is-here', !!state.here);
+    renderQuest();
+  }
+  // 島にいるとき：観光マップのスタンプラリーから「次はここへ行こう！」
+  // （まだスタンプを押していない、予約やガイドのいらないスポットのうち、いちばん近いところ。押すと観光マップのそのスポットへ）
+  var STAMP_KEY = 'amami-kanko-stamps-v1';
+  // お試しモード（?test=1）：現在地を奄美空港にして、島にいるときの画面を島の外から確かめる（スタンプは観光マップのお試しと同じ、このタブだけのもの）
+  var TEST = /[?&]test=1(?:&|$)/.test(location.search);
+  function stampBook() {
+    try { var o = JSON.parse((TEST ? sessionStorage.getItem(STAMP_KEY + '-test') : localStorage.getItem(STAMP_KEY)) || 'null'); return o && o.v === 1 && o.stamps ? o.stamps : {}; } catch (e) { return {}; }
+  }
+  function bearing(a, b) {
+    var toR = Math.PI / 180;
+    var y = Math.sin((b.lng - a.lng) * toR) * Math.cos(b.lat * toR);
+    var x = Math.cos(a.lat * toR) * Math.sin(b.lat * toR) - Math.sin(a.lat * toR) * Math.cos(b.lat * toR) * Math.cos((b.lng - a.lng) * toR);
+    var deg = (Math.atan2(y, x) / toR + 360) % 360;
+    return [T('北'), T('北東'), T('東'), T('南東'), T('南'), T('南西'), T('西'), T('北西')][Math.round(deg / 45) % 8];
+  }
+  // 道のりは直線のおよそ1.4倍、車は時速35kmほど、歩きは分速70mほどとして目安を出す（観光マップと同じ）
+  function travel(d) {
+    var road = d * 1.4;
+    if (road < 1.2) return T('歩いて約{m}分', { m: Math.max(1, Math.round(road * 1000 / 70)) });
+    var min = Math.max(1, Math.round(road / 35 * 60));
+    return min >= 90 ? T('車で約{t}', { t: T('{h}時間', { h: Math.round(min / 6) / 10 }) }) : T('車で約{m}分', { m: min });
+  }
+  function renderQuest() {
+    var box = $('s-quest');
+    if (!box) return;
+    box.hidden = true;
+    if (!(state.here && onIsland)) { box.innerHTML = ''; return; }
+    var D = window.KANKO_DATA;
+    if (!D || !ITEMS.kanko) { loadCat('kanko').then(function () { if (view === 'list') renderQuest(); }, function () {}); return; }
+    var st = stampBook();
+    var rally = D.spots.filter(function (s) { return !s.nostamp; });
+    var done = rally.filter(function (s) { return st[s.id] && st[s.id].at; }).length;
+    var best = null, bd = Infinity;
+    rally.forEach(function (s) {
+      var act = s.cat === 'dye' || s.cat === 'retreat' || s.cat === 'nature';
+      if ((st[s.id] && st[s.id].at) || (act && s.reserve) || s.guide) return;
+      var d = km(state.here, s);
+      if (d < bd) { bd = d; best = s; }
+    });
+    if (!best) { box.innerHTML = ''; return; }
+    box.innerHTML = '<a class="s-quest" href="kanko.html' + (TEST ? '?test=1' : '') + '#/spot/' + esc(best.id) + '">' + icon('flag') +
+      '<span class="sq-body"><span class="sq-lbl">' + T('次はここへ行こう！') + '<small>' + T('スタンプ {n}/{total}', { n: done, total: rally.length }) + '</small></span>' +
+      '<b>' + esc(T(best.name)) + '</b>' +
+      '<span class="sq-dist">' + T('{dir}へ {d}', { dir: esc(bearing(state.here, best)), d: esc(fmtKmShort(bd)) }) + '・' + esc(travel(bd)) + '</span></span>' + icon('right') + '</a>';
+    box.hidden = false;
   }
   function renderCount(n) {
     var cat = state.cat, parts = [];
@@ -810,6 +856,7 @@
   function useHere(all) {
     if (all) CAT_KEYS.forEach(function (c) { wantSort[c] = 'distance'; });
     else wantSort[state.cat] = 'distance';
+    if (TEST) { setHere({ coords: { latitude: 28.4306, longitude: 129.7125 } }); renderChips(); resetShown(); renderList(); toListTop(); return; }
     if (!('geolocation' in navigator)) return fallback(T('この端末・ブラウザでは現在地を使えません。'));
     sortStatus(T('現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）'));
     renderChips();
@@ -825,8 +872,13 @@
         : T('現在地を確認できませんでした。少し待ってから、もう一度お試しください。'));
     }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
   }
+  if (TEST) {
+    setHere({ coords: { latitude: 28.4306, longitude: 129.7125 } });
+    if (!sortChosen) CAT_KEYS.forEach(function (c) { wantSort[c] = 'distance'; });
+    $('main').insertAdjacentHTML('afterbegin', '<div class="test-banner" role="note"><b>お試しモード</b><span>現在地を奄美空港にしています（島にいるときの画面を試せます）。</span><a href="index.html">お試しを終える</a></div>');
+  }
   // 位置情報をすでに許可してもらっている端末では、島にいれば最初から近い順にする（新たな許可は求めない）
-  if (navigator.permissions && navigator.permissions.query && 'geolocation' in navigator) {
+  else if (navigator.permissions && navigator.permissions.query && 'geolocation' in navigator) {
     navigator.permissions.query({ name: 'geolocation' }).then(function (r) {
       if (r.state !== 'granted') return;
       navigator.geolocation.getCurrentPosition(function (p) {

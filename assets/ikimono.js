@@ -199,7 +199,8 @@
         '<li>' + icon('pin') + '<span>' + T('すんでいる所：{d}', { d: esc(T(s.dist)) }) + '</span></li>' +
         '<li>' + icon('shield') + '<span>' + (s.protect && s.protect.length ? esc(s.protect.map(function (x) { return T(x); }).join(T('・'))) : T('保護の指定：なし')) + '</span></li>' +
       '</ul>' +
-      '<p class="detail-catch"><span class="catch-label">' + T('ひとことで言うと') + '</span><strong>' + esc(T(s.catch)) + '</strong></p>' +
+      // 日本語の画面では、ひとことを1行に収める（文字数に合わせて字を小さくする。--n は字数）
+      '<p class="detail-catch"><span class="catch-label">' + T('ひとことで言うと') + '</span><strong style="--n:' + Array.from(T(s.catch)).length + '">' + esc(T(s.catch)) + '</strong></p>' +
       '<p class="detail-lead">' + esc(T(s.look)) + '</p>' +
       '<div class="actions">' +
         '<a class="btn" href="quiz.html">' + icon('quiz') + T('生き物クイズに挑戦') + '</a>' +

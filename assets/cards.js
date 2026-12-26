@@ -22,7 +22,7 @@
   function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : null; }
   function norm(s) { return String(s || '').normalize('NFKC').toLowerCase().replace(/[\s\-‐‑–—−]/g, ''); }
   // 長い文を n 文字で切る（英語などは1文字が細いので、日本語の約1.8倍まで出す）
-  function clip(s, n) { s = String(s || ''); if (I18N.lang !== 'ja') n = Math.round(n * 1.8); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+  function clip(s, n) { s = String(s || ''); if (I18N.lang !== 'ja') n = Math.round(n * (I18N.clip || 1.8)); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
   // 写真：外部のアドレスか、このサイトに保存した写真だけ
   function okPhoto(p) { return p && (safeUrl(p.src) || /^assets\/photos\/[a-z0-9-]+\.(jpg|png|webp)$/.test(p.src)) ? p : null; }
   // 電話番号の後ろの注記（「（予約）」や「/」のあとの2つめの番号）は外す
@@ -100,7 +100,7 @@
         '<h3 class="rc-name"><a href="' + esc(it.href) + '">' + esc(it.name) + '</a></h3>' +
         // 英語などの画面では、名前の下に日本語の名前も小さく（看板・お店の人に見せられるように）
         (it.nameJa ? '<p class="rc-ja" lang="ja">' + esc(it.nameJa) + '</p>' : '') +
-        '<p class="rc-meta">' + icon('pin') + (dist ? '<b>' + esc(dist) + '</b><span class="rc-dot" aria-hidden="true">' + T('・') + '</span>' : '') + '<span>' + esc(it.place) + '</span></p>' +
+        '<p class="rc-meta">' + icon('pin') + (dist ? '<b>' + esc(dist) + '</b><span class="rc-dot" aria-hidden="true">' + T('・') + '</span>' : '') + '<span>' + esc(it.place) + '</span>' + (it.metaTag || '') + '</p>' +
         sub +
         (opt && opt.extra ? opt.extra : '') +
         (it.cat === 'stay'

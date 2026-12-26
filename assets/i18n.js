@@ -1,7 +1,9 @@
 /* ============================================================
-   画面の言葉の切り替え（日本語・English）— 全ページ共通。<head> の中で一番先に読む
+   画面の言葉の切り替え（日本語・English ほか全20言語）— 全ページ共通。<head> の中で一番先に読む
    - 言葉は「日本語の文」をそのまま見出しにした辞書（assets/i18n/<言語>-*.js）で置きかえる。
      辞書に無い文は日本語のまま出す（日本語のときは辞書を読まない＝今までと同じ画面）
+   - 英語と日本語以外の言葉では、英語の辞書を先に読み、その上にその言葉の辞書を重ねる。
+     その言葉の辞書に無い文（宿・お店・観光地などの名前はわざと入れていない）は英語で出る
    - JSからは  T('一覧にもどる')  /  T('{n}件', { n: 12 })  のように使う（{…} は差しこむ値）
    - HTMLに直接書いた文字（見出し・ボタン・読み上げ用の名前など）は、ページを読み終えたときにまとめて置きかえる
    - ほかの言語を足すときは、LANGS に1行足して assets/i18n/<言語>-*.js を作る。右から左に書く言語は dir: 'rtl'
@@ -9,15 +11,35 @@
 (function () {
   'use strict';
   var LANGS = {
-    ja: { name: '日本語', code: 'JP', dir: 'ltr' },
-    en: { name: 'English', code: 'EN', dir: 'ltr' }
+    // name：一覧に出すその言葉での名前／code：一覧の左の短い印／intl：日付の書き方に使う言葉の指定／clip：説明を短く切るときの長さの倍率（日本語を1として）
+    // 並びは日本語・英語のあと、2025年に日本へ来た人の多い順（国ごとの数を、その国のおもな言葉にまとめた。JNTO の訪日外客数）
+    ja: { name: '日本語', code: 'JP', dir: 'ltr', clip: 1 },
+    en: { name: 'English', code: 'EN', dir: 'ltr', clip: 1.8 },
+    ko: { name: '한국어', code: 'KO', dir: 'ltr', clip: 1.2 },
+    'zh-Hant': { name: '繁體中文', code: 'ZH', dir: 'ltr', clip: 1 },
+    'zh-Hans': { name: '简体中文', code: 'ZH', dir: 'ltr', clip: 1 },
+    th: { name: 'ไทย', code: 'TH', dir: 'ltr', intl: 'th-TH-u-ca-gregory', clip: 1.6 },
+    fil: { name: 'Filipino', code: 'FIL', dir: 'ltr', clip: 2 },
+    vi: { name: 'Tiếng Việt', code: 'VI', dir: 'ltr', clip: 1.9 },
+    fr: { name: 'Français', code: 'FR', dir: 'ltr', clip: 2 },
+    id: { name: 'Bahasa Indonesia', code: 'ID', dir: 'ltr', clip: 2 },
+    ms: { name: 'Bahasa Melayu', code: 'MS', dir: 'ltr', clip: 2 },
+    de: { name: 'Deutsch', code: 'DE', dir: 'ltr', clip: 2 },
+    es: { name: 'Español', code: 'ES', dir: 'ltr', clip: 2 },
+    hi: { name: 'हिन्दी', code: 'HI', dir: 'ltr', clip: 1.8 },
+    it: { name: 'Italiano', code: 'IT', dir: 'ltr', clip: 2 },
+    ru: { name: 'Русский', code: 'RU', dir: 'ltr', clip: 1.9 },
+    nl: { name: 'Nederlands', code: 'NL', dir: 'ltr', clip: 2 },
+    pt: { name: 'Português', code: 'PT', dir: 'ltr', intl: 'pt-BR', clip: 2 },
+    tr: { name: 'Türkçe', code: 'TR', dir: 'ltr', clip: 1.9 },
+    pl: { name: 'Polski', code: 'PL', dir: 'ltr', clip: 2 }
   };
-  var ORDER = ['ja', 'en'];
+  var ORDER = Object.keys(LANGS);
   var KEY = 'amami-lang';
   var own = Object.prototype.hasOwnProperty;
 
   function pick() {
-    var m = /[?&]lang=([a-z]{2})(?:&|$)/.exec(location.search);
+    var m = /[?&]lang=([A-Za-z-]{2,8})(?:&|$)/.exec(location.search);
     if (m && LANGS[m[1]]) { try { localStorage.setItem(KEY, m[1]); } catch (e) { /* 保存できなくても表示はする */ } return m[1]; }
     try { var s = localStorage.getItem(KEY); if (s && LANGS[s]) return s; } catch (e) { /* 読めないときは日本語 */ }
     return 'ja';
@@ -48,10 +70,24 @@
   // 名前の下に小さく出す日本語（日本語の画面・訳の無い名前では出さない）
   function orig(s) { return has(s) && DICT[s] !== s ? s : ''; }
   // 「2026年12月」「2023年4月4日」を今の言葉の書き方に（文の中にあっても置きかえる）
+  // 英語は「Dec 2026」「Apr 4, 2023」。ほかの言葉は、ブラウザが持っているその言葉の書き方（Intl）を使う
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var fmtYM = null, fmtYMD = null;
+  function localDate(y, mo, d) {
+    if (fmtYM === null) {
+      try {
+        var loc = LANGS[lang].intl || lang;
+        fmtYM = new Intl.DateTimeFormat(loc, { year: 'numeric', month: 'short', timeZone: 'UTC' });
+        fmtYMD = new Intl.DateTimeFormat(loc, { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+      } catch (e) { fmtYM = fmtYMD = false; }
+    }
+    if (!fmtYM) return MON[mo - 1] + (d ? ' ' + d + ',' : '') + ' ' + y;
+    return (d ? fmtYMD : fmtYM).format(new Date(Date.UTC(+y, mo - 1, d ? +d : 1)));
+  }
   function date(s) {
     if (s == null || lang === 'ja') return s == null ? '' : s;
     return String(s).replace(/(\d{4})年(\d{1,2})月(?:(\d{1,2})日)?/g, function (m, y, mo, d) {
+      if (lang !== 'en') return localDate(y, mo, d);
       return MON[mo - 1] + (d ? ' ' + d + ',' : '') + ' ' + y;
     });
   }
@@ -71,15 +107,17 @@
   var me = document.currentScript;
   var ver = me && /[?&]v=([\w.-]+)/.exec(me.src);
   var base = me ? me.src.replace(/i18n\.js(?:\?.*)?$/, '') : 'assets/';
-  function packUrl(p) { return base + 'i18n/' + lang + '-' + p + '.js' + (ver ? '?v=' + ver[1] : ''); }
-  function packFiles(p) { return lang === 'ja' ? [] : [('i18n/' + lang + '-' + p + '.js')]; }
+  // 英語と日本語以外は、英語の辞書を先に読み、その言葉の辞書をあとから重ねる（あとから読んだほうが勝つ）
+  var chain = lang === 'ja' ? [] : lang === 'en' ? ['en'] : ['en', lang];
+  function packUrls(p) { return chain.map(function (l) { return base + 'i18n/' + l + '-' + p + '.js' + (ver ? '?v=' + ver[1] : ''); }); }
+  function packFiles(p) { return chain.map(function (l) { return 'i18n/' + l + '-' + p + '.js'; }); }
 
   document.documentElement.lang = lang;
   document.documentElement.dir = LANGS[lang].dir;
   if (lang !== 'ja') {
     var packs = ((me && me.getAttribute('data-packs')) || 'ui').split(/\s+/).filter(Boolean);
     // ページを読みながら同じサイトの辞書ファイルを読む（このあとのスクリプトより先に辞書がそろう）
-    packs.forEach(function (p) { document.write('<script src="' + packUrl(p) + '"><\/script>'); });
+    packs.forEach(function (p) { packUrls(p).forEach(function (u) { document.write('<script src="' + u + '"><\/script>'); }); });
   }
 
   /* ---------- HTMLに直接書いた文字を置きかえる ---------- */
@@ -107,7 +145,7 @@
     });
   }
 
-  /* ---------- 上の帯の言葉ボタン（🌐だけ。押すと JP / EN が縦に並んだ小さな一覧が開き、選ぶと切りかわる） ---------- */
+  /* ---------- 上の帯の言葉ボタン（🌐だけ。押すと言葉の一覧が縦に開き、選ぶと切りかわる。一覧は短い印とその言葉での名前） ---------- */
   function setLang(l) {
     if (!LANGS[l]) return;
     var saved = false;
@@ -126,9 +164,9 @@
         '<svg class="icon" aria-hidden="true"><use href="#i-web"/></svg></button>' +
       '<ul class="ah-lang-menu" id="ah-lang-menu" hidden>' +
         ORDER.map(function (l) {
-          // 見た目は JP / EN。読み上げは「日本語」「English」
+          // 見た目は「KO 한국어」のように短い印と名前。読み上げはその言葉での名前
           return '<li><button type="button" class="ah-lang-opt" data-lang="' + l + '" lang="' + l + '" aria-label="' + LANGS[l].name + '"' + (l === lang ? ' aria-current="true"' : '') + '>' +
-            '<span>' + LANGS[l].code + '</span>' +
+            '<span class="ah-lang-t"><span class="ah-lang-code">' + LANGS[l].code + '</span><span class="ah-lang-name">' + LANGS[l].name + '</span></span>' +
             (l === lang ? '<svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>' : '') + '</button></li>';
         }).join('') +
       '</ul>';
@@ -188,6 +226,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', onReady);
   else onReady();
 
-  window.I18N = { lang: lang, langs: LANGS, T: T, TC: TC, has: has, orig: orig, date: date, price: price, ja: jaAttr, add: add, packFiles: packFiles, translateDom: translateDom, setLang: setLang };
+  window.I18N = { lang: lang, langs: LANGS, clip: LANGS[lang].clip || 1.8, T: T, TC: TC, has: has, orig: orig, date: date, price: price, ja: jaAttr, add: add, packFiles: packFiles, translateDom: translateDom, setLang: setLang };
   window.T = T;
 })();

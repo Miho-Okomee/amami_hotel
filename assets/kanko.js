@@ -28,6 +28,13 @@
   var CARD = window.AmamiCard, NAV = window.AmamiNav;
   var ITEMS = CARD ? CARD.build.kanko() : []; // 詳細の「近くのスポット」のカード用（さがす画面と同じ形）
   var KEY = 'amami-kanko-stamps-v1';
+  // お試しモード（アドレスの後ろに ?test=1）：島の外からでも、スタンプ・クエスト・演出・効果音を試せる。
+  // 現在地は奄美空港にいることにし、距離に関係なくスタンプを押せる。押したスタンプは試し用で、本物のスタンプ帳とは分けて
+  // このタブの中だけに置く（タブを閉じると消える）。作った人が確かめるための道具なので、帯の文は日本語だけ
+  var TEST = /[?&]test=1(?:&|$)/.test(location.search);
+  var TEST_HERE = { lat: 28.4306, lng: 129.7125 };
+  var BOOK_KEY = TEST ? KEY + '-test' : KEY;
+  function store() { return TEST ? window.sessionStorage : window.localStorage; }
   // スタンプラリーの対象（nostamp の場所は、位置が住所からの目安なので対象外。一覧と地図にだけ出す）
   var RALLY = SP.filter(function (s) { return !s.nostamp; });
 
@@ -98,14 +105,14 @@
   var memStore = null;
   function load() {
     try {
-      var o = JSON.parse(localStorage.getItem(KEY) || 'null');
+      var o = JSON.parse(store().getItem(BOOK_KEY) || 'null');
       if (o && o.v === 1 && o.stamps && typeof o.stamps === 'object') return o;
     } catch (e) { /* storage unavailable */ }
     return memStore || { v: 1, stamps: {} };
   }
   var book = load();
   function save() {
-    try { localStorage.setItem(KEY, JSON.stringify(book)); } catch (e) { memStore = book; }
+    try { store().setItem(BOOK_KEY, JSON.stringify(book)); } catch (e) { memStore = book; }
   }
   function stampOf(s) { var st = book.stamps[s.id]; return st && st.at ? st : null; }
   function totalPts() { return SP.reduce(function (n, s) { return n + (stampOf(s) ? pts(s) : 0); }, 0); }
@@ -186,8 +193,16 @@
     });
   }
 
-  /* ---------- next-spot guide ---------- */
+  /* ---------- next-spot guide（島にいるときは「次はここへ行こう！」のクエスト） ---------- */
   var guide = { status: 'idle', msg: '' };
+  // どのスポットからも30km以上はなれていたら、島の外にいる（海外・本土から開いたとき）。島の外では距離で案内しない
+  var ISLAND_KM = 30;
+  function onIsland() {
+    if (!state.here) return false;
+    for (var i = 0; i < SP.length; i++) if (km(state.here, SP[i]) < ISLAND_KM) return true;
+    return false;
+  }
+  function setGuideTitle(quest) { $('guide-title').innerHTML = icon('compass') + (quest ? T('次はここへ行こう！') : T('次のスポットへ')); }
   // 予約が必要な体験と、ガイドの同行が必要な場所
   function needsBooking(s) { return (isAct(s) && s.reserve) || !!s.guide; }
   function candidates() {
@@ -210,6 +225,14 @@
       $('guide-go').addEventListener('click', locateForGuide);
       return;
     }
+    if (!onIsland()) {
+      setGuideTitle(false);
+      el.innerHTML = '<p class="guide-msg">' + T('今いる場所は奄美大島から離れています。島に着くと、ここで「次はここへ行こう！」のクエストが始まり、まだスタンプを押していないスポットを近い順に案内します。') + '</p>' +
+        '<button type="button" class="btn ghost" id="guide-go">' + icon('compass') + T('現在地をもう一度確かめる') + '</button>';
+      $('guide-go').addEventListener('click', locateForGuide);
+      return;
+    }
+    setGuideTitle(true);
     var list = candidates();
     if (!list.length) {
       el.innerHTML = stampCount() === RALLY.length
@@ -217,8 +240,10 @@
         : '<p class="guide-msg">' + T('予約のいらないスポットは、すべてスタンプ済みです。「予約・ガイドが必要な場所も含める」にチェックすると、そうした場所も案内します。') + '</p>';
       return;
     }
-    var top = list[0], s = top.s, c = CAT[s.cat], a = AREA[s.area];
+    var top = list[0], s = top.s, c = CAT[s.cat], a = AREA[s.area], L = levelOf(totalPts());
     el.innerHTML =
+      '<p class="guide-quest">' + icon('flag') + '<b>' + T('スタンプ {n}/{total}', { n: stampCount(), total: RALLY.length }) + '</b>' +
+        (L.next ? '<span>' + T('次の称号「{title}」まで、あと{pt}pt', { title: esc(T(L.next.title)), pt: L.next.min - totalPts() }) + '</span>' : '') + '</p>' +
       '<div class="guide-main" data-area="' + esc(s.area) + '">' +
         '<p class="guide-dist"><span class="gd-dir">' + T('{dir}へ', { dir: esc(bearing(state.here, s)) }) + '</span><b>' + esc(fmtKm(top.d)) + '</b><span class="gd-time">' + T('{t}（目安）', { t: esc(travel(top.d)) }) + '</span></p>' +
         '<p class="tags"><span class="tag-cat">' + icon(catIcon(s)) + esc(T(c.label)) + '</span><span class="tag-area">' + esc(T(a.label)) + '</span><span class="tag-pt">+' + pts(s) + 'pt</span></p>' +
@@ -241,6 +266,13 @@
     $('guide-refresh').addEventListener('click', locateForGuide);
   }
   function locate(ok, ng, precise) {
+    if (TEST) {
+      setTimeout(function () {
+        state.here = { lat: TEST_HERE.lat, lng: TEST_HERE.lng }; state.hereAt = Date.now();
+        ok({ coords: { latitude: TEST_HERE.lat, longitude: TEST_HERE.lng, accuracy: 10 } });
+      }, 300);
+      return;
+    }
     if (!('geolocation' in navigator)) return ng(T('この端末・ブラウザでは現在地を使えません。'));
     navigator.geolocation.getCurrentPosition(function (p) {
       state.here = { lat: p.coords.latitude, lng: p.coords.longitude };
@@ -269,7 +301,7 @@
     setMsg(s.id, T('現在地を確認しています…'), '');
     locate(function (p) {
       var d = km(state.here, s) * 1000, acc = p.coords.accuracy || 0;
-      if (d <= radius(s) + Math.min(acc, 100)) { addStamp(s); return; }
+      if (TEST || d <= radius(s) + Math.min(acc, 100)) { addStamp(s); return; }
       if (guide.status === 'ok' && view === 'list') renderGuide();
       setMsg(s.id, T('まだスポットから離れているようです（ここから{d}）。スポットのそば（およそ{r}m以内）で、もう一度押してください。', { d: esc(fmtKm(d / 1000)), r: radius(s) }) +
         '<a href="' + esc(dirUrl(s)) + '" target="_blank" rel="noopener">' + T('道順を見る ›') + '</a>', 'warn');
@@ -293,21 +325,29 @@
       return '<li><a href="ikimono.html#/ikimono/' + esc(c.id) + '">' + esc(T(c.name)) + '</a></li>';
     }).join('') + '</ul>';
   }
+  var FX = window.AmamiStampFx || null;
   function openDialog(s, before, after) {
-    var st = stampOf(s), p = totalPts();
+    var st = stampOf(s), p = totalPts(), up = after.lv > before.lv;
+    // 演出は押すたびに変わる（花火・花吹雪・波）。波のときは、波が引いてから印が出る
+    var kind = FX ? FX.pick() : null, delay = FX ? FX.stampDelay(kind) : 0;
+    var mark = stampMark(s, st, 'big pop');
+    if (delay) mark = mark.replace('<span class="stamp ', '<span style="animation-delay:' + delay + 's" class="stamp ');
     $('sd-body').innerHTML =
-      '<div class="sd-stamp">' + stampMark(s, st, 'big pop') + '</div>' +
+      (FX ? FX.soundBtn() : '') +
+      '<div class="sd-stamp">' + mark + '</div>' +
       '<h2 class="sd-title" id="sd-title">' + T('スタンプを押しました！') + '</h2>' +
       '<p class="sd-name">' + esc(T(s.name)) + '</p>' +
       '<p class="sd-pts"><b>+' + pts(s) + 'pt</b>　' + T('合計 {p}pt', { p: p }) + '</p>' +
-      (after.lv > before.lv ? '<p class="sd-levelup">' + icon('crown') + T('レベルアップ！ Lv.{n}「{title}」になりました', { n: after.lv, title: esc(T(after.cur.title)) }) + '</p>'
+      (up ? '<p class="sd-levelup' + (kind === 'petals' ? ' shine' : '') + '">' + icon('crown') + T('レベルアップ！ Lv.{n}「{title}」になりました', { n: after.lv, title: esc(T(after.cur.title)) }) + '</p>'
         : after.next ? '<p class="sd-next">' + T('次の称号「{title}」まで、あと{pt}pt', { title: esc(T(after.next.title)), pt: after.next.min - p }) + '</p>' : '') +
       creatureLinks(s) +
       '<div class="actions sd-actions">' +
         (stampCount() < RALLY.length ? '<button type="button" class="btn" id="sd-next">' + icon('compass') + T('次のスポットをさがす') + '</button>' : '') +
+        (window.AmamiShare ? AmamiShare.textBtn(T('「{name}」でスタンプを押しました！', { name: T(s.name) }), '#/spot/' + s.id) : '') +
         '<button type="button" class="btn ghost" id="sd-close">' + T('閉じる') + '</button>' +
       '</div>';
     if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
+    if (FX) FX.play(dlg, kind, { levelUp: up });
     var close = function () { if (typeof dlg.close === 'function') dlg.close(); else dlg.removeAttribute('open'); };
     $('sd-close').addEventListener('click', close);
     var nx = $('sd-next');
@@ -323,6 +363,8 @@
     }
   }
   dlg.addEventListener('click', function (e) { if (e.target === dlg && typeof dlg.close === 'function') dlg.close(); });
+  // 閉じたら演出の絵も片づける
+  dlg.addEventListener('close', function () { [].forEach.call(dlg.querySelectorAll('.fx-canvas'), function (c) { c.remove(); }); });
   function scrollToGuide() {
     var top = $('guide').getBoundingClientRect().top + window.scrollY - 12;
     window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
@@ -426,7 +468,8 @@
     empty: T('条件に合うスポットが見つかりませんでした。エリア・種類・キーワードを変えてお試しください。'),
     aerialCap: T('写真がまだ無いため、空から見た様子（空中写真）を出しています'), aerialSrc: T('国土地理院 地理院タイル（全国最新写真）'),
     aerialAlt: function (n) { return T('{n}のあたりを空から見た写真', { n: n }); },
-    locating: T('現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）'), fallback: T('（エリア順で表示しています）')
+    locating: T('現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）'), fallback: T('（エリア順で表示しています）'),
+    offIsland: T('現在地が奄美大島から離れているため、エリア順のまま表示します。')
   }, (window.AMAMI_TEXT || {}).kanko || {});
   var SH = window.AmamiSheet;
   var ITEM = new Map(ITEMS.map(function (it) { return [it.id, it]; }));
@@ -738,14 +781,22 @@
     var b = e.target.closest('.stamp-btn');
     if (!b) return;
     var s = BY_ID.get(b.getAttribute('data-stamp'));
+    // スマホは、押した操作の中で音の準備をしておかないと、あとで効果音が鳴らせない
+    if (s && FX && !stampOf(s)) FX.unlock();
     if (s) tryStamp(s);
   });
   // 並び替え・エリア・スタンプの選ぶ画面
   var sortSheet = SH.make('k-sort-sheet', 'sort', TEXT.sort, 'data-sort', function (v) {
     if (v !== 'distance') { state.sort = 'area'; sortStatus(''); resetShown(); renderList(); scrollToFilters(); return; }
+    if (state.here && !onIsland()) { state.sort = 'area'; sortStatus(TEXT.offIsland); resetShown(); renderList(); return; }
     if (state.here) { state.sort = 'distance'; resetShown(); renderList(); scrollToFilters(); return; }
     sortStatus(TEXT.locating);
     locate(function () {
+      if (!onIsland()) {
+        state.sort = 'area'; sortStatus(TEXT.offIsland); resetShown(); renderList(); updateMapHere();
+        if (guide.status === 'idle') { guide = { status: 'ok', msg: '' }; renderGuide(); }
+        return;
+      }
       state.sort = 'distance';
       sortStatus('');
       resetShown(); renderList();
@@ -819,9 +870,26 @@
   function sortStatus(msg) { var el = $('sort-status'); el.textContent = msg; el.hidden = !msg; }
   $('guide-act').addEventListener('change', function () { if (state.here) renderGuide(); });
 
+  // 位置情報をすでに許可してもらっている端末では、開いたときに現在地を確かめる（島にいればクエストがすぐ始まる。新たな許可は求めない）
+  if (!TEST && navigator.permissions && navigator.permissions.query && 'geolocation' in navigator) {
+    navigator.permissions.query({ name: 'geolocation' }).then(function (r) {
+      if (r.state !== 'granted' || state.here) return;
+      locate(function () {
+        if (guide.status === 'idle') guide = { status: 'ok', msg: '' };
+        renderGuide(); updateMapHere();
+      }, function () {}, false);
+    }).catch(function () {});
+  }
+
   window.addEventListener('hashchange', route);
   // ほかのタブでスタンプを押したときも表示をそろえる
-  window.addEventListener('storage', function (e) { if (e.key === KEY) { book = load(); refresh(); } });
+  window.addEventListener('storage', function (e) { if (e.key === BOOK_KEY) { book = load(); refresh(); } });
+  if (TEST) {
+    $('main').insertAdjacentHTML('afterbegin', '<div class="test-banner" role="note"><b>お試しモード</b>' +
+      '<span>現在地を奄美空港にしています。どこからでもスタンプを押せます（試しのスタンプは、このタブを閉じると消えます）。</span>' +
+      '<a href="kanko.html' + location.hash + '">お試しを終える</a></div>');
+    locate(function () { if (guide.status === 'idle') guide = { status: 'ok', msg: '' }; renderGuide(); updateMapHere(); }, function () {}, false);
+  }
 
   route();
 })();
