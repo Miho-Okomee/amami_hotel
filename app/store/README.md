@@ -14,7 +14,9 @@
 google.com, pub-9448363013118734, DIRECT, f08c47fec0942fa0
 ```
 
-ストアに載せる「ウェブサイト」のいちばん上の場所（例：`https://〇〇/app-ads.txt`）に置く。置き場所はまだ決まっていない。
+置き場所は、入口のページ用のリポジトリ `Miho-Okomee.github.io`（2026年12月26日に作成）。公開先は https://miho-okomee.github.io/app-ads.txt 。
+
+Play Console の「ストアの設定」→「連絡先の詳細」の「ウェブサイト」には、`https://miho-okomee.github.io/` を入れる（AdMob はこのドメインのいちばん上の app-ads.txt を読みに来る）。
 
 ## スクリーンショット（2026年12月26日に作成）
 
