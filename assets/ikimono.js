@@ -92,7 +92,7 @@
   }, true);
 
   /* ---------- card ---------- */
-  function protectShort(s) { return s.protect && s.protect.length ? (s.protect.length > 1 ? T('{x}ほか', { x: T(s.protect[0]) }) : T(s.protect[0])) : T('保護の指定：なし'); }
+  function protectShort(s) { return s.protect && s.protect.length ? (s.protect.length > 1 ? T('{x}ほか', { x: T(s.protect[0]) }) : T(s.protect[0])) : T('保護：なし'); }
   function card(s, extra) {
     var g = GROUP[s.group], t = TIER[s.tier];
     return '<a class="card" href="#/ikimono/' + esc(s.id) + '">' +
@@ -196,11 +196,11 @@
       '<p class="detail-kana"><i>' + esc(T(s.sci)) + '</i>' + (s.en && !EN ? '　' + esc(s.en) : '') + '</p>' +
       (window.AmamiShare ? '<div class="d-acts">' + AmamiShare.btn(T(s.name)) + '</div>' : '') +
       '<ul class="detail-facts">' +
-        '<li>' + icon('pin') + '<span>' + T('すんでいる所：{d}', { d: esc(T(s.dist)) }) + '</span></li>' +
-        '<li>' + icon('shield') + '<span>' + (s.protect && s.protect.length ? esc(s.protect.map(function (x) { return T(x); }).join(T('・'))) : T('保護の指定：なし')) + '</span></li>' +
+        '<li>' + icon('pin') + '<span>' + T('分布：{d}', { d: esc(T(s.dist)) }) + '</span></li>' +
+        '<li>' + icon('shield') + '<span>' + (s.protect && s.protect.length ? esc(s.protect.map(function (x) { return T(x); }).join(T('・'))) : T('保護：なし')) + '</span></li>' +
       '</ul>' +
       // 日本語の画面では、ひとことを1行に収める（文字数に合わせて字を小さくする。--n は字数）
-      '<p class="detail-catch"><span class="catch-label">' + T('ひとことで言うと') + '</span><strong style="--n:' + Array.from(T(s.catch)).length + '">' + esc(T(s.catch)) + '</strong></p>' +
+      '<p class="detail-catch"><span class="catch-label">' + T('ひとこと') + '</span><strong style="--n:' + Array.from(T(s.catch)).length + '">' + esc(T(s.catch)) + '</strong></p>' +
       '<p class="detail-lead">' + esc(T(s.look)) + '</p>' +
       '<div class="actions">' +
         '<a class="btn" href="quiz.html">' + icon('quiz') + T('生き物クイズに挑戦') + '</a>' +
@@ -210,20 +210,20 @@
     $('info-grid').innerHTML =
       infoRow(T('なかま'), esc(T(g.label))) +
       infoRow(T('すむ範囲'), esc(T(t.label)) + '<small>' + esc(T(t.desc)) + '</small>') +
-      infoRow(T('すんでいる所'), esc(T(s.dist))) +
+      infoRow(T('分布'), esc(T(s.dist))) +
       infoRow(T('大きさ'), esc(T(s.size))) +
       infoRow(T('見た目'), esc(T(s.look))) +
       infoRow(T('暮らし'), esc(T(s.life))) +
       infoRow(T('豆知識'), esc(T(s.point))) +
-      infoRow(T('出会うには'), esc(T(s.see))) +
+      infoRow(T('観察'), esc(T(s.see))) +
       spotsRow(s) +
-      infoRow(T('保護の指定'), (s.protect && s.protect.length ? esc(s.protect.map(function (x) { return T(x); }).join(T('、'))) : TC('none', 'なし')) +
+      infoRow(T('保護'), (s.protect && s.protect.length ? esc(s.protect.map(function (x) { return T(x); }).join(T('、'))) : TC('none', 'なし')) +
         '<small>' + esc(T('{d}時点。国内希少野生動植物種は、とったり売り買いしたりすることが法律で原則禁止されています。', { d: I18N.date(D.asOf) })) + '</small>') +
       infoRow(T('学名'), '<i>' + esc(T(s.sci)) + '</i>');
 
     var same = SP.filter(function (x) { return x.id !== s.id && x.group === s.group; });
     if (same.length < 3) same = same.concat(SP.filter(function (x) { return x.id !== s.id && x.group !== s.group && x.tier === s.tier; })).slice(0, 8);
-    $('same-title').textContent = SP.some(function (x) { return x.id !== s.id && x.group === s.group; }) ? T('同じなかまの生き物') : T('ほかの生き物');
+    $('same-title').textContent = SP.some(function (x) { return x.id !== s.id && x.group === s.group; }) ? T('同じ仲間') : T('ほかの生き物');
     $('nearby').innerHTML = same.map(function (x) { return card(x); }).join('');
   }
 

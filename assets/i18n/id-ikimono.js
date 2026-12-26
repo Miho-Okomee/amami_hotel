@@ -441,5 +441,12 @@ I18N.add({
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis dan Air Terjun Materiya",
 "アマミノクロウサギミュージアム QuruGuru": "Museum Kelinci Amami QuruGuru",
 "湯湾岳展望園地": "Taman Pengamatan Gunung Yuwandake",
-"高知山展望台": "Gardu Pandang Gunung Kochiyama"
+"高知山展望台": "Gardu Pandang Gunung Kochiyama",
+"同じ仲間": "Lainnya di kelompok ini",
+"分布": "Tempat hidup",
+"分布：{d}": "Tempat hidup: {d}",
+"保護": "Status perlindungan",
+"保護：なし": "Status perlindungan: tidak ada",
+"観察": "Tempat melihatnya",
+"ひとこと": "Singkatnya"
 });

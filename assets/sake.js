@@ -154,8 +154,8 @@
         : T('{area}で、黒糖焼酎をもとに{kind}を造っている蔵元です。見学や直売所の受付時間は変わることがあります。お出かけ前に、蔵元へ直接ご確認ください。', { area: esc(T(a.label)), kind: esc(T(f.kind)) })) + '</p>';
 
     $('info-grid').innerHTML =
-      infoRow(T('所在地'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
-      infoRow(T('電話番号'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
+      infoRow(T('住所'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
+      infoRow(I18N.TC('row', '電話'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
       infoRow(T('代表銘柄'), flagship(f) ? esc(T(flagship(f))) : T('掲載なし')) +
       infoRow(T('主な銘柄'), others.length ? esc(others.join(T('、'))) : '—') +
       infoRow(T('見学'), tourText(f)) +
@@ -456,9 +456,9 @@
       }
     }
     // くわしい情報（本島の蔵の詳しいページと同じ表）
-    html += '<section class="info" aria-labelledby="sx-info-t"><h2 class="d-h2" id="sx-info-t">' + T('くわしい情報') + '</h2><dl class="info-grid">' +
-      infoRow(T('所在地'), '<div class="addr-route"><span' + (k.addr ? I18N.ja : '') + '>' + esc(xAddr(x)) + '</span>' + CARD.addrBtns(it) + '</div>') +
-      infoRow(T('電話番号'), k.tel ? '<a href="' + esc(telHref(k.tel)) + '">' + esc(T(k.tel)) + '</a>' : T('掲載なし')) +
+    html += '<section class="info" aria-labelledby="sx-info-t"><h2 class="d-h2" id="sx-info-t">' + T('詳細') + '</h2><dl class="info-grid">' +
+      infoRow(T('住所'), '<div class="addr-route"><span' + (k.addr ? I18N.ja : '') + '>' + esc(xAddr(x)) + '</span>' + CARD.addrBtns(it) + '</div>') +
+      infoRow(I18N.TC('row', '電話'), k.tel ? '<a href="' + esc(telHref(k.tel)) + '">' + esc(T(k.tel)) + '</a>' : T('掲載なし')) +
       infoRow(T('見学'), tourText(k) + (k.tour && k.tour.src && safeUrl(k.tour.src.url) ? '<small>' + esc(xt('sources')) + '<a href="' + esc(safeUrl(k.tour.src.url)) + '" target="_blank" rel="noopener">' + esc(loc(k.tour.src.title)) + '</a></small>' : '')) +
       infoRow(T('直売所'), k.shop ? esc(T(k.shop.text)) : T('掲載なし')) +
       infoRow(T('創業'), k.since ? esc(T(k.since)) : T('掲載なし')) +

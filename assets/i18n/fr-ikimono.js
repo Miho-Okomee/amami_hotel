@@ -441,5 +441,12 @@ I18N.add({
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis et cascade de Materiya",
 "アマミノクロウサギミュージアム QuruGuru": "Amami Rabbit Museum QuruGuru",
 "湯湾岳展望園地": "Parc d’observation du mont Yuwandake",
-"高知山展望台": "Belvédère du mont Kochiyama"
+"高知山展望台": "Belvédère du mont Kochiyama",
+"同じ仲間": "Autres espèces du groupe",
+"分布": "Où il vit",
+"分布：{d}": "Où il vit : {d}",
+"保護": "Statut de protection",
+"保護：なし": "Statut de protection : aucun",
+"観察": "Où l’observer",
+"ひとこと": "En bref"
 });

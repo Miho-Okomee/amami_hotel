@@ -292,7 +292,7 @@
     var html = chip('sort-btn', 'sort', SORT_SHORT[wantSort[cat] === 'distance' ? 'distance' : s], wantSort[cat] === 'distance', T('並び替え：{s}（押すと並び方を選べます）', { s: SORT_SHORT[s] })) +
       chip('area-btn', 'pin', state.area === 'all' ? T('エリア') : btnAreaName(cat, state.area), state.area !== 'all', T('エリア：{a}（押すとエリアを選べます）', { a: state.area === 'all' ? T('すべて') : areaName(cat, state.area) }));
     if (cat === 'stay') {
-      html += chip('kind-btn', 'bed', state.kind === 'all' || !STAY_TYPE[state.kind] ? T('宿の種類') : STAY_TYPE[state.kind].label, state.kind !== 'all', T('宿の種類：{k}（押すと種類を選べます）', { k: state.kind === 'all' || !STAY_TYPE[state.kind] ? T('すべて') : STAY_TYPE[state.kind].label }));
+      html += chip('kind-btn', 'bed', state.kind === 'all' || !STAY_TYPE[state.kind] ? T('種類') : STAY_TYPE[state.kind].label, state.kind !== 'all', T('宿の種類：{k}（押すと種類を選べます）', { k: state.kind === 'all' || !STAY_TYPE[state.kind] ? T('すべて') : STAY_TYPE[state.kind].label }));
       html += toggle('data-tg', 'parking', 'parking', T('駐車場'), state.tg.parking) + toggle('data-tg', 'wifi', 'wifi', 'Wi-Fi', state.tg.wifi);
     } else if (cat === 'eat') {
       html += chip('genre-btn', 'food', state.genre === 'all' ? T('ジャンル') : (GENRE_SHORT[state.genre] || T('ジャンル')), state.genre !== 'all', T('ジャンル：{g}（押すとジャンルを選べます）', { g: state.genre === 'all' ? T('すべて') : (GENRE_SHORT[state.genre] || '') }));
@@ -556,7 +556,7 @@
       var u = safeUrl(s.url);
       return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(T(s.name)) + '</a>' : esc(T(s.name));
     });
-    return infoRow(T('情報の出どころ'), links.join('<br>') + (f.asOf ? '<small>' + T('{d}に確認', { d: esc(I18N.date(f.asOf)) }) + '</small>' : ''));
+    return infoRow(T('出典'), links.join('<br>') + (f.asOf ? '<small>' + T('{d}に確認', { d: esc(I18N.date(f.asOf)) }) + '</small>' : ''));
   }
   function renderDetail(f) {
     var a = AREA[f.area];
@@ -591,9 +591,9 @@
       '<p class="detail-lead">' + T('{a}の宿泊施設です。料金は大人2名で1泊したときの合計の目安（税込）で、時期や部屋タイプによって変わります。予約・最新情報は施設へ直接ご確認ください。', { a: esc(T(a.label)) }) + '</p>';
 
     $('info-grid').innerHTML =
-      infoRow(T('所在地'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
-      infoRow(T('電話番号'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
-      infoRow(T('宿の種類'), stayType(f) ? esc(stayType(f).label) + '<small>' + esc((f.priceValue == null && (f.type === 'villa' || f.type === 'house')) ? T('建物をまるごと貸す宿。料金が分からないため、宿の名前と公式サイトで分けた') : (stayType(f).note || T('宿の公式サイト・予約サイト・町のページで調べた目安'))) + '</small>' : T('確認中')) +
+      infoRow(T('住所'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
+      infoRow(I18N.TC('row', '電話'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
+      infoRow(T('種類'), stayType(f) ? esc(stayType(f).label) + '<small>' + esc((f.priceValue == null && (f.type === 'villa' || f.type === 'house')) ? T('建物をまるごと貸す宿。料金が分からないため、宿の名前と公式サイトで分けた') : (stayType(f).note || T('宿の公式サイト・予約サイト・町のページで調べた目安'))) + '</small>' : T('確認中')) +
       infoRow(T('最低料金'), priceKnown
         ? esc(I18N.price(f.price)) + '<small>' + T('大人2名・1泊の合計・税込の目安') + '</small>' + perPerson(f) + (f.priceAsOf ? '<small>' + T('{d}に調べた料金です', { d: esc(I18N.date(f.priceAsOf)) }) + '</small>' : '') + (f.priceNote ? '<small>' + T('料金の出どころ：{s}', { s: safeUrl(f.priceSrc) ? '<a href="' + esc(safeUrl(f.priceSrc)) + '" target="_blank" rel="noopener">' + esc(T(f.priceNote)) + '</a>' : esc(T(f.priceNote)) }) + '</small>' : '')
         : esc(f.price ? I18N.price(f.price) : T('掲載なし')) + '<small>' + T('宿に電話でご確認ください') + '</small>') +

@@ -1545,6 +1545,22 @@ body.app { background: #f4f1ea; padding-bottom: calc(64px + env(safe-area-inset-
 .s-chip:hover { border-color: var(--c-sea); }
 .s-chip.is-set, .s-chip[aria-pressed="true"] { background: #e3edf2; border-color: var(--c-sea); color: var(--c-sea-d); }
 .s-chip:focus-visible { outline: 3px solid var(--c-adan); outline-offset: 2px; }
+/* スマホ：ボタンの列は1行（［安い順］［エリア］［種類］［駐車場］［Wi-Fi］が1行に入る大きさにする）。
+   選ぶボタン（▼つき）は頭のアイコンを省く。入りきらないとき（細い画面・ほかの言葉）は横にすべらせて見る */
+@media (max-width: 640px) {
+  .s-chips { flex-wrap: nowrap; gap: 4px; padding-left: 8px; padding-right: 8px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .s-chips::-webkit-scrollbar { display: none; }
+  .s-chip { gap: 2px; padding: 0 6px; font-size: 13px; }
+  .s-chip .icon { width: 15px; height: 15px; }
+  .s-chip.s-dd > .icon:first-child { display: none; }
+  /* 買い物はお店の種類のボタンが多いので、これまでどおり2段にして全部見せる */
+  .s-chips[data-cat="shop"] { flex-wrap: wrap; overflow-x: visible; }
+}
+@media (max-width: 359px) {
+  .s-chips { gap: 3px; padding-left: 6px; padding-right: 6px; }
+  .s-chip { padding: 0 5px; font-size: 12px; }
+  .s-chip .icon { width: 13px; height: 13px; }
+}
 
 /* 現在地・件数 */
 .s-res { padding-top: 10px; padding-bottom: 96px; }

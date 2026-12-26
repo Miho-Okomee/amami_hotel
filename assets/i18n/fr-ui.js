@@ -686,5 +686,17 @@ I18N.add({
 "現在地が奄美大島から離れているため、エリア順のまま表示します。": "Vous êtes loin d'Amami Oshima, la liste reste donc triée par zone.",
 "「{name}」でスタンプを押しました！": "J'ai eu le tampon à {name} !",
 "効果音：オン": "Effets sonores : activés",
-"効果音：オフ": "Effets sonores : désactivés"
+"効果音：オフ": "Effets sonores : désactivés",
+"出典": "Source",
+"近くのレンタカー": "Loueurs de voitures à proximité",
+"近くの買い物": "Boutiques à proximité",
+"近くの生き物": "La faune par ici",
+"見所": "Comment en profiter",
+"注意点": "À noter",
+"問合先": "Contact",
+"時間": "Heures d’ouverture",
+"メモ": "Meilleure saison et notes",
+"調査日": "Date des informations",
+"row|電話": "Téléphone",
+"住所": "Adresse"
 });

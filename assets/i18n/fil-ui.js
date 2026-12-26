@@ -686,5 +686,17 @@ I18N.add({
 "現在地が奄美大島から離れているため、エリア順のまま表示します。": "Malayo ka sa Amami Oshima, kaya nakaayos pa rin ang listahan ayon sa lugar.",
 "「{name}」でスタンプを押しました！": "Nakuha ko ang stamp sa {name}!",
 "効果音：オン": "Sound effects: naka-on",
-"効果音：オフ": "Sound effects: naka-off"
+"効果音：オフ": "Sound effects: naka-off",
+"出典": "Pinagmulan",
+"近くのレンタカー": "Mga kalapit na rentahan ng kotse",
+"近くの買い物": "Mga kalapit na tindahan",
+"近くの生き物": "Mga hayop sa paligid",
+"見所": "Paano mag-enjoy",
+"注意点": "Paalala",
+"問合先": "Makipag-ugnayan",
+"時間": "Oras ng bukas",
+"メモ": "Pinakamagandang panahon at paalala",
+"調査日": "Petsa ng impormasyon",
+"row|電話": "Telepono",
+"住所": "Address"
 });

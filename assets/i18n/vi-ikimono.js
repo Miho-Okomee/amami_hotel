@@ -441,5 +441,12 @@ I18N.add({
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis và thác Materiya",
 "アマミノクロウサギミュージアム QuruGuru": "Bảo tàng thỏ Amami QuruGuru",
 "湯湾岳展望園地": "Công viên đài quan sát núi Yuwandake",
-"高知山展望台": "Đài quan sát núi Kochiyama"
+"高知山展望台": "Đài quan sát núi Kochiyama",
+"同じ仲間": "Cùng nhóm",
+"分布": "Nơi sống",
+"分布：{d}": "Nơi sống: {d}",
+"保護": "Tình trạng bảo vệ",
+"保護：なし": "Tình trạng bảo vệ: không có",
+"観察": "Gặp ở đâu",
+"ひとこと": "Tóm gọn"
 });

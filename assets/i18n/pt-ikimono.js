@@ -441,5 +441,12 @@ I18N.add({
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis e cachoeira Materiya",
 "アマミノクロウサギミュージアム QuruGuru": "Museu do Coelho de Amami QuruGuru",
 "湯湾岳展望園地": "Parque de observação do monte Yuwandake",
-"高知山展望台": "Mirante do monte Kochiyama"
+"高知山展望台": "Mirante do monte Kochiyama",
+"同じ仲間": "Mais deste grupo",
+"分布": "Onde vive",
+"分布：{d}": "Onde vive: {d}",
+"保護": "Proteção",
+"保護：なし": "Proteção: nenhuma",
+"観察": "Onde ver",
+"ひとこと": "Em resumo"
 });

@@ -441,5 +441,12 @@ I18N.add({
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis und Materiya-Wasserfall",
 "アマミノクロウサギミュージアム QuruGuru": "Kaninchenmuseum Amami QuruGuru",
 "湯湾岳展望園地": "Aussichtspark Berg Yuwandake",
-"高知山展望台": "Aussichtspunkt Berg Kochiyama"
+"高知山展望台": "Aussichtspunkt Berg Kochiyama",
+"同じ仲間": "Mehr aus dieser Gruppe",
+"分布": "Lebensraum",
+"分布：{d}": "Lebensraum: {d}",
+"保護": "Schutzstatus",
+"保護：なし": "Schutzstatus: keiner",
+"観察": "Wo zu sehen",
+"ひとこと": "Kurz gesagt"
 });

@@ -441,5 +441,12 @@ I18N.add({
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis at Materiya Falls",
 "アマミノクロウサギミュージアム QuruGuru": "Amami Rabbit Museum QuruGuru",
 "湯湾岳展望園地": "Mt. Yuwandake Observation Park",
-"高知山展望台": "Lookout ng Mt. Kochiyama"
+"高知山展望台": "Lookout ng Mt. Kochiyama",
+"同じ仲間": "Iba pa sa grupong ito",
+"分布": "Kung saan nakatira",
+"分布：{d}": "Kung saan nakatira: {d}",
+"保護": "Katayuan ng proteksyon",
+"保護：なし": "Katayuan ng proteksyon: wala",
+"観察": "Saan ito makikita",
+"ひとこと": "Sa madaling salita"
 });

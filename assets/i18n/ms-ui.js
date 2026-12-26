@@ -686,5 +686,17 @@ I18N.add({
 "現在地が奄美大島から離れているため、エリア順のまま表示します。": "Anda berada jauh dari Amami Oshima, jadi senarai kekal disusun mengikut kawasan.",
 "「{name}」でスタンプを押しました！": "Saya dapat cop di {name}!",
 "効果音：オン": "Kesan bunyi: hidup",
-"効果音：オフ": "Kesan bunyi: mati"
+"効果音：オフ": "Kesan bunyi: mati",
+"出典": "Sumber",
+"近くのレンタカー": "Kedai sewa kereta berdekatan",
+"近くの買い物": "Kedai berdekatan",
+"近くの生き物": "Hidupan liar di sekitar sini",
+"見所": "Cara menikmati",
+"注意点": "Sila ambil perhatian",
+"問合先": "Hubungi kami",
+"時間": "Waktu dibuka",
+"メモ": "Musim terbaik & nota",
+"調査日": "Tarikh maklumat",
+"row|電話": "Telefon",
+"住所": "Alamat"
 });

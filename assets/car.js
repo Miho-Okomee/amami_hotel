@@ -20,7 +20,7 @@
     site: T('奄美大島のレンタカー'), kindHead: T('レンタカー'), tel: T('電話する'), route: T('ルート'),
     hoursNone: T('営業時間はお店へ'), none: T('掲載なし'),
     pickupYes: T('あり'), pickupNo: T('なし（お店で受け取り）'), pickupUnknown: T('お店に確認'),
-    rows: { addr: T('所在地'), tel: T('電話番号'), hours: T('営業時間'), holiday: T('定休日'), pickup: T('空港送迎'), note: T('知っておきたいこと'), kind: T('貸し出し'), company: T('会社'), web: T('WEB'), src: T('情報の出どころ'), area: T('エリア'), map: T('地図') },
+    rows: { addr: T('住所'), tel: I18N.TC('row', '電話'), hours: T('営業時間'), holiday: T('定休日'), pickup: T('空港送迎'), note: T('注意点'), kind: T('貸し出し'), company: T('会社'), web: T('WEB'), src: T('出典'), area: T('エリア'), map: T('地図') },
     web: T('公式サイト'), areaLink: T('このエリアのレンタカーをさがす画面で見る'), gmaps: T('Googleマップで開く'),
     lead: function (f, area) {
       return f.pickup === true

@@ -441,5 +441,12 @@ I18N.add({
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis i wodospady Materiya",
 "アマミノクロウサギミュージアム QuruGuru": "Muzeum królików Amami QuruGuru",
 "湯湾岳展望園地": "Park widokowy na górze Yuwandake",
-"高知山展望台": "Punkt widokowy na górze Kochiyama"
+"高知山展望台": "Punkt widokowy na górze Kochiyama",
+"同じ仲間": "Więcej z tej grupy",
+"分布": "Gdzie żyje",
+"分布：{d}": "Gdzie żyje: {d}",
+"保護": "Status ochrony",
+"保護：なし": "Status ochrony: brak",
+"観察": "Gdzie można zobaczyć",
+"ひとこと": "W skrócie"
 });

@@ -441,5 +441,12 @@ I18N.add({
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis ve Materiya Şelalesi",
 "アマミノクロウサギミュージアム QuruGuru": "Amami Tavşan Müzesi QuruGuru",
 "湯湾岳展望園地": "Yuwandake Dağı Gözlem Parkı",
-"高知山展望台": "Kochiyama Dağı Seyir Terası"
+"高知山展望台": "Kochiyama Dağı Seyir Terası",
+"同じ仲間": "Bu gruptan diğerleri",
+"分布": "Yaşadığı yer",
+"分布：{d}": "Yaşadığı yer: {d}",
+"保護": "Koruma durumu",
+"保護：なし": "Koruma durumu: yok",
+"観察": "Nerede görülür",
+"ひとこと": "Kısaca"
 });

@@ -19,7 +19,7 @@
   var TEXT = Object.assign({
     site: T('奄美大島の買い物'), tel: T('電話する'), route: T('ルート'),
     hoursNone: T('営業時間はお店へ'), none: T('掲載なし'),
-    rows: { addr: T('所在地'), tel: T('電話番号'), hours: T('営業時間'), holiday: T('定休日'), items: T('主な品'), note: T('知っておきたいこと'), kind: T('種類'), company: T('会社'), web: T('WEB'), src: T('情報の出どころ'), area: T('エリア'), map: T('地図') },
+    rows: { addr: T('住所'), tel: I18N.TC('row', '電話'), hours: T('営業時間'), holiday: T('定休日'), items: T('主な品'), note: T('注意点'), kind: T('種類'), company: T('会社'), web: T('WEB'), src: T('出典'), area: T('エリア'), map: T('地図') },
     web: T('公式サイト'), areaLink: T('このエリアの買い物のお店をさがす画面で見る'), gmaps: T('Googleマップで開く'),
     lead: function (f, area) {
       return T('{area}の{kind}のお店です。営業時間・品ぞろえは変わることがあります。お出かけ前に、お店へ直接ご確認ください。', { area: area, kind: CARD.shopKind(f) });

@@ -667,30 +667,30 @@
     var rows =
       infoRow(T('種類'), esc(typeLabel(s) + T('（{x}）', { x: T(c.label) }))) +
       infoRow(T('エリア'), '<a href="#/area/' + esc(s.area) + '">' + esc(T(a.label) + T('（{x}）', { x: T(a.town) })) + '</a>') +
-      infoRow(T('所在地'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: T(s.name), addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</div>' + (s.addrNote ? '<small>' + esc(T(s.addrNote)) + '</small>' : ''));
+      infoRow(T('住所'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: T(s.name), addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</div>' + (s.addrNote ? '<small>' + esc(T(s.addrNote)) + '</small>' : ''));
     if (isAct(s)) {
-      rows += (menusHtml(s) || !s.fee ? infoRow(T('体験メニュー'), menusHtml(s) || T('掲載なし')) : '') +
+      rows += (menusHtml(s) || !s.fee ? infoRow(T('体験'), menusHtml(s) || T('掲載なし')) : '') +
         (s.fee ? infoRow(T('料金'), esc(T(s.fee))) : '') +
         infoRow(T('営業時間'), esc(s.hours ? T(s.hours) : T('掲載なし'))) +
         (s.closed || !s.src ? infoRow(T('定休日'), esc(s.closed ? T(s.closed) : T('掲載なし'))) : '') +
         infoRow(T('予約'), (s.reserve === true ? T('必要') : s.reserve === false ? T('不要') : T('お店にご確認ください')) + (s.reserveNote ? '<small>' + esc(T(s.reserveNote)) + '</small>' : ''));
     } else {
-      if (s.hours) rows += infoRow(T('開いている時間'), esc(T(s.hours)));
+      if (s.hours) rows += infoRow(T('時間'), esc(T(s.hours)));
       if (s.fee) rows += infoRow(T('料金'), esc(T(s.fee)));
     }
-    if (s.memo) rows += infoRow(T('見ごろ・メモ'), esc(T(s.memo)));
-    rows += (s.tips ? infoRow(T('楽しみ方'), esc(T(s.tips))) : '') +
-      (s.rules && s.rules.length ? infoRow(T('気をつけたいこと'), '<ul class="rule-list">' + s.rules.map(function (r) { return '<li>' + esc(T(r)) + '</li>'; }).join('') + '</ul>') : '') +
+    if (s.memo) rows += infoRow(T('メモ'), esc(T(s.memo)));
+    rows += (s.tips ? infoRow(T('見所'), esc(T(s.tips))) : '') +
+      (s.rules && s.rules.length ? infoRow(T('注意点'), '<ul class="rule-list">' + s.rules.map(function (r) { return '<li>' + esc(T(r)) + '</li>'; }).join('') + '</ul>') : '') +
       (s.tel ? (CARD.telWho(s)
         ? infoRow(CARD.TEL_TEXT.row, esc(CARD.telWho(s).full) + '<br><a href="' + esc(telHref(s.tel)) + '">' + esc(CARD.telNo(s.tel)) + '</a><small>' + esc(CARD.telWho(s).site ? CARD.TEL_TEXT.site : CARD.TEL_TEXT.office(CARD.telWho(s).full)) + '</small>')
-        : infoRow(T('電話番号'), '<a href="' + esc(telHref(s.tel)) + '">' + esc(T(s.tel)) + '</a>')) : '') +
+        : infoRow(I18N.TC('row', '電話'), '<a href="' + esc(telHref(s.tel)) + '">' + esc(T(s.tel)) + '</a>')) : '') +
       infoRow('WEB', url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(shortUrl(url)) + '</a>' : T('掲載なし')) +
       CARD.snsInfo(CARD.snsExtra(s), infoRow) +
       infoRow(T('スタンプ'), s.nostamp ? T('対象外') + '<small>' + T('場所が住所から割り出した目安のため') + '</small>' : T('{spot}から、およそ{r}m以内で押せます（{pt}pt）', { spot: esc(spotName(s)), r: radius(s), pt: pts(s) })) +
       infoRow(T('地図'), '<a href="' + esc(gmaps(s)) + '" target="_blank" rel="noopener">' + T('Googleマップで開く') + '</a><small>' +
         (s.nostamp ? (s.geoLevel === 'block' ? T('ピンは住所の番地付近です（目安）') : T('ピンは集落の中心あたりです（目安）')) : T('ピンは{spot}の位置です（目安）', { spot: esc(spotName(s)) })) + '</small>') +
-      (s.src && s.src.length ? infoRow(T('情報の出どころ'), s.src.map(function (x) { var u = safeUrl(x.url); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(T(x.name)) + '</a>' : esc(T(x.name)); }).join('<br>')) : '') +
-      (s.asOf ? infoRow(T('情報の時点'), esc(I18N.date(s.asOf)) + '<small>' + T('料金や時間は変わることがあります。お出かけ前に公式ページでご確認ください。') + '</small>') : '');
+      (s.src && s.src.length ? infoRow(T('出典'), s.src.map(function (x) { var u = safeUrl(x.url); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(T(x.name)) + '</a>' : esc(T(x.name)); }).join('<br>')) : '') +
+      (s.asOf ? infoRow(T('調査日'), esc(I18N.date(s.asOf)) + '<small>' + T('料金や時間は変わることがあります。お出かけ前に公式ページでご確認ください。') + '</small>') : '');
     $('info-grid').innerHTML = rows;
 
     var cr = (s.creatures || []).map(function (id) { return IK_BY_ID.get(id); }).filter(Boolean);

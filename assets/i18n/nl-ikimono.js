@@ -441,5 +441,12 @@ I18N.add({
 "奄美フォレストポリス・マテリヤの滝": "Amami Forest Polis en de Materiya-watervallen",
 "アマミノクロウサギミュージアム QuruGuru": "Konijnenmuseum van Amami QuruGuru",
 "湯湾岳展望園地": "Uitzichtpark Yuwandake",
-"高知山展望台": "Uitkijkpunt Kochiyama"
+"高知山展望台": "Uitkijkpunt Kochiyama",
+"同じ仲間": "Meer in deze groep",
+"分布": "Waar het leeft",
+"分布：{d}": "Leefgebied: {d}",
+"保護": "Beschermingsstatus",
+"保護：なし": "Beschermingsstatus: geen",
+"観察": "Waar te zien",
+"ひとこと": "In het kort"
 });

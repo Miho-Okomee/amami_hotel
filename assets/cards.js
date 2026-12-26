@@ -43,7 +43,7 @@
     '0997638885': ['あやまる岬観光公園', 'あやまる岬観光公園', null, 'site'],
     '0997556000': ['奄美海洋展示館（大浜海浜公園の管理）', '奄美海洋展示館', ['k-naze-1'], 'site']
   };
-  var TEL_TEXT = { ask: T('問い合わせ'), askTo: function (w) { return T('問い合わせ（{w}）', { w: w }); }, row: T('問い合わせ先'), call: T('電話する'),
+  var TEL_TEXT = { ask: T('問い合わせ'), askTo: function (w) { return T('問い合わせ（{w}）', { w: w }); }, row: T('問合先'), call: T('電話する'),
     office: function (w) { return T('この場所に直接ではなく、{w}につながります', { w: w }); }, site: T('この場所を管理している施設につながります') };
   // 観光スポット s の問い合わせ先 { full, short }（その場所に直接つながる番号なら null）
   function telWho(s) {
