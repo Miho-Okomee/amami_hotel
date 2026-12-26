@@ -1,0 +1,95 @@
+# Google Play に出すアプリ（本物の広告・署名つきの AAB）を GitHub の上で組み立てる
+# - Actions の画面で「Android release (Google Play)」を選び、［Run workflow］を押すと動く
+# - このファイルを直して main に入れたときも、組み立てられるかの確かめとして動く
+# - 署名の鍵は Settings → Secrets and variables → Actions の2つから取り出す
+#     AMAMI_KEYSTORE_BASE64   … 鍵のファイル（upload-keystore.jks）を base64 にした文字
+#     AMAMI_KEYSTORE_PASSWORD … 鍵のパスワード
+#   2つがまだ無いときは、署名なしで組み立てる（Google Play には出せない。組み立ての確かめ用）
+# - できたファイル（.aab）は、実行結果の画面のいちばん下「Artifacts」からダウンロードして、Play Console に上げる
+# - 版の番号（versionCode）は、このワークフローを動かした回数（100 + 回数）。上げるたびに増える
+name: Android release (Google Play)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: '版の名前（ストアに出る。例 1.0、1.1）'
+        required: true
+        default: '1.0'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/android-release.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Android の部品（SDK 37）
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;37.0.0" > /dev/null
+
+      - name: アプリの道具を入れる
+        working-directory: app
+        run: npm ci --no-audit --no-fund
+
+      - name: サイトのページをアプリの中身にまとめる（本物の広告）
+        working-directory: app
+        run: |
+          export REMOTE_CONFIG_URL="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/app/remote-config.json"
+          APP_RELEASE=1 bash build-www.sh
+          grep -q "testing: false," www/assets/app-config.js
+          npx cap sync android
+
+      - name: 署名の鍵を取り出す
+        env:
+          KEY_B64: ${{ secrets.AMAMI_KEYSTORE_BASE64 }}
+          KEY_PASS: ${{ secrets.AMAMI_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$KEY_B64" ] && [ -n "$KEY_PASS" ]; then
+            echo "$KEY_B64" | tr -d ' \r\n' | base64 -d > "$RUNNER_TEMP/upload-keystore.jks"
+            echo "AMAMI_KEYSTORE=$RUNNER_TEMP/upload-keystore.jks" >> "$GITHUB_ENV"
+            echo "AMAMI_KEYSTORE_PASSWORD=$KEY_PASS" >> "$GITHUB_ENV"
+            echo "署名つきで組み立てます"
+          else
+            echo "::warning::署名の鍵（Secrets）がまだ無いので、署名なしで組み立てます。このファイルは Google Play には出せません"
+          fi
+
+      - name: 組み立て
+        working-directory: app/android
+        env:
+          AMAMI_VERSION_CODE: ${{ 100 + github.run_number }}
+          AMAMI_VERSION_NAME: ${{ inputs.version_name || '1.0' }}
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon bundleRelease
+          ls -l app/build/outputs/bundle/release/
+          echo "版の番号 $AMAMI_VERSION_CODE（名前 $AMAMI_VERSION_NAME）" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 鍵のファイルを消す
+        if: always()
+        run: rm -f "$RUNNER_TEMP/upload-keystore.jks"
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: amami-guide-release-aab
+          path: app/android/app/build/outputs/bundle/release/*.aab
+          retention-days: 14

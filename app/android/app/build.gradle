@@ -13,13 +13,26 @@ android {
     defaultConfig {
         applicationId "jp.ritoguide.amami"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode 1
-        versionName "1.0"
+        // 版の番号：Google Play に出すたびに増やす決まり。出す版を組み立てる android-release.yml が、実行の回数から入れる
+        versionCode((System.getenv("AMAMI_VERSION_CODE") ?: "1").toInteger())
+        versionName(System.getenv("AMAMI_VERSION_NAME") ?: "1.0")
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
              // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    // Google Play に出す版の署名（アップロード鍵）。鍵とパスワードは GitHub の Secrets に置き、
+    // android-release.yml が組み立ての間だけ取り出して渡す（リポジトリには入れない）
+    signingConfigs {
+        release {
+            if (System.getenv("AMAMI_KEYSTORE")) {
+                storeFile file(System.getenv("AMAMI_KEYSTORE"))
+                storePassword System.getenv("AMAMI_KEYSTORE_PASSWORD")
+                keyAlias "upload"
+                keyPassword System.getenv("AMAMI_KEYSTORE_PASSWORD")
+            }
         }
     }
     buildTypes {
@@ -33,7 +46,11 @@ android {
         release {
             // AdMob のアプリの番号：本物（2026年12月26日に AdMob で登録した「奄美大島ガイド」）
             manifestPlaceholders = [admobAppId: "ca-app-pub-9448363013118734~4956535821"]
-            minifyEnabled true
+            if (System.getenv("AMAMI_KEYSTORE")) {
+                signingConfig signingConfigs.release
+            }
+            // 中身はほとんどがサイトのファイルで、縮めても小さくならない。部品が消えて動かなくなるのを避けて、縮めない
+            minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }

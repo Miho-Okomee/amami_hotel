@@ -36,7 +36,16 @@ Actions の画面で「Android test app」の実行を開き、いちばん下�
 - 試しの版（GitHub で組み立てる APK）は、今までどおり Google のテスト用の広告を出す。自分の本物の広告を押すと不正なクリックと見なされ、AdMob のアカウントを止められるおそれがあるため
 - Google Play に出す版は、`APP_RELEASE=1 bash build-www.sh` でサイトをまとめ、`./gradlew bundleRelease` で組み立てると本物の番号になる（アプリの番号は `android/app/build.gradle`、バナーの番号は `shell/app-config.js`）
 
+## Google Play に出す版を作る
+
+`.github/workflows/android-release.yml` で組み立てる。Actions の画面で「Android release (Google Play)」を選び、［Run workflow］を押す（版の名前、例 `1.0` を入れる）。終わったら、実行の画面のいちばん下の Artifacts（`amami-guide-release-aab`）から `.aab` をダウンロードし、Play Console に上げる。
+
+- 本物の広告の番号を使い、署名つきで組み立てる
+- 署名の鍵（アップロード鍵）は、GitHub の Settings → Secrets and variables → Actions に置く2つ（`AMAMI_KEYSTORE_BASE64`・`AMAMI_KEYSTORE_PASSWORD`）。鍵のファイルとパスワードはリポジトリには入れない（2026年12月26日に作成。控えは持ち主が自分で保管）
+- 2つがまだ登録されていないときは署名なしで組み立てる（組み立ての確かめ用で、Google Play には出せない）
+- 版の番号（versionCode）は、このワークフローを動かした回数に 100 を足した数。動かすたびに増える
+- Google Play では「Play アプリ署名」を使う（Google がストア用の鍵を持ち、こちらの鍵は上げるときにだけ使う）。アップロード鍵をなくしたときは、Play Console から作り直しを頼める
+
 ## まだのこと
 
-- Google Play に出す版（署名つき）の組み立て
 - iOS 版
