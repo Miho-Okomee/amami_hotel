@@ -618,6 +618,6 @@ window.KANKO_PHOTOS = {
   "credit": "奄美大好き 運営",
   "via": "奄美大好き 運営",
   "own": true,
-  "shot": "2026年4月10日"
+  "shot": "2026年4月11日"
  }
 };
