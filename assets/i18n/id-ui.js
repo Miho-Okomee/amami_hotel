@@ -703,5 +703,8 @@ I18N.add({
 "奄美大好き": "Cinta Amami",
 "奄美大好き さがす画面のはじめへ": "Cinta Amami: kembali ke beranda pencarian",
 "奄美大好き 運営": "Tim Cinta Amami",
-"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Ukuran diubah untuk situs ini (disunting oleh tim Cinta Amami)"
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Ukuran diubah untuk situs ini (disunting oleh tim Cinta Amami)",
+"奄美市 住用総合支所": "Kantor Cabang Umum Sumiyo Kota Amami",
+"住用総合支所": "Kantor Cabang Umum Sumiyo",
+"奄美市 世界自然遺産課": "Divisi Warisan Alam Dunia Kota Amami"
 });

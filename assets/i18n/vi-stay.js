@@ -617,5 +617,7 @@ I18N.add({
 "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合（食事別）。3名まで 12,000円。税込かどうかの書き方なし）": "Thông tin của Hiệp hội Du lịch Amami Setouchi (nguyên căn cho 2 người (bữa ăn tính thêm), ¥12,000 cho tối đa 3 người; không ghi rõ đã gồm thuế chưa)",
 "2026年12月": "Tháng 12/2026",
 "リス": "Sóc",
-"ハイビスカス": "Dâm bụt"
+"ハイビスカス": "Dâm bụt",
+"宿の公式サイトの料金表（1棟を大人2名で3泊30,000円の1泊分。3泊から。別に年会費5,000円）": "Bảng giá chính thức của chỗ nghỉ (nguyên căn cho 2 người lớn, ¥30,000 cho 3 đêm, tính mỗi đêm; tối thiểu 3 đêm; phí hội viên ¥5,000/năm tính riêng)",
+"宿の公式予約ページ（1棟を大人2名で1泊の最安。税込かどうかの書き方なし）": "Trang đặt phòng chính thức của chỗ nghỉ (nguyên căn cho 2 người lớn, 1 đêm, giá thấp nhất; không ghi đã gồm thuế hay chưa)"
 });

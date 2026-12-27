@@ -703,5 +703,8 @@ I18N.add({
 "奄美大好き": "Cinta Amami",
 "奄美大好き さがす画面のはじめへ": "Cinta Amami: kembali ke laman utama carian",
 "奄美大好き 運営": "Pasukan Cinta Amami",
-"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Saiz diubah untuk laman ini (disunting oleh pasukan Cinta Amami)"
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Saiz diubah untuk laman ini (disunting oleh pasukan Cinta Amami)",
+"奄美市 住用総合支所": "Pejabat Cawangan Am Sumiyo, Bandar Amami",
+"住用総合支所": "Pejabat Cawangan Am Sumiyo",
+"奄美市 世界自然遺産課": "Bahagian Warisan Semula Jadi Dunia Bandar Amami"
 });

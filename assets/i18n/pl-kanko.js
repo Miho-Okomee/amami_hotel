@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Ptaki",
 "両生類": "Płazy",
 "爬虫類": "Gady",
-"魚類": "Ryby"
+"魚類": "Ryby",
+"大和村津名久（県道79号沿い）": "Tsunaku, wieś Yamato (przy drodze prefekturalnej nr 79)"
 });

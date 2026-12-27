@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Aves",
 "両生類": "Anfibios",
 "爬虫類": "Reptiles",
-"魚類": "Pez"
+"魚類": "Pez",
+"大和村津名久（県道79号沿い）": "Tsunaku, aldea de Yamato (junto a la carretera prefectural 79)"
 });

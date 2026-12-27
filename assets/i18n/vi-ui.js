@@ -703,5 +703,8 @@ I18N.add({
 "奄美大好き": "Yêu Amami",
 "奄美大好き さがす画面のはじめへ": "Yêu Amami: về trang tìm kiếm",
 "奄美大好き 運営": "Nhóm Yêu Amami",
-"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Đã đổi kích thước cho trang này (biên tập bởi nhóm Yêu Amami)"
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Đã đổi kích thước cho trang này (biên tập bởi nhóm Yêu Amami)",
+"奄美市 住用総合支所": "Văn phòng chi nhánh Sumiyo, thành phố Amami",
+"住用総合支所": "Văn phòng Chi nhánh Tổng hợp Sumiyo",
+"奄美市 世界自然遺産課": "Phòng Di sản Thiên nhiên Thế giới thành phố Amami"
 });

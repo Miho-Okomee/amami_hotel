@@ -703,5 +703,8 @@ I18N.add({
 "奄美大好き": "Amo Amami",
 "奄美大好き さがす画面のはじめへ": "Amo Amami: torna alla home di ricerca",
 "奄美大好き 運営": "Team di Amo Amami",
-"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Ridimensionata per questo sito (modifica a cura del team di Amo Amami)"
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Ridimensionata per questo sito (modifica a cura del team di Amo Amami)",
+"奄美市 住用総合支所": "Ufficio distaccato di Sumiyo della città di Amami",
+"住用総合支所": "Ufficio generale distaccato di Sumiyo",
+"奄美市 世界自然遺産課": "Divisione Patrimonio Naturale Mondiale della città di Amami"
 });

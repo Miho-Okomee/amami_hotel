@@ -703,5 +703,8 @@ I18N.add({
 "奄美大好き": "Mahal Ko ang Amami",
 "奄美大好き さがす画面のはじめへ": "Mahal Ko ang Amami: bumalik sa search home",
 "奄美大好き 運営": "Team ng Mahal Ko ang Amami",
-"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Binago ang laki para sa site na ito (in-edit ng team ng Mahal Ko ang Amami)"
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Binago ang laki para sa site na ito (in-edit ng team ng Mahal Ko ang Amami)",
+"奄美市 住用総合支所": "Sumiyo General Branch Office ng Lungsod ng Amami",
+"住用総合支所": "Pangkalahatang Sangay ng Sumiyo",
+"奄美市 世界自然遺産課": "Dibisyon ng World Natural Heritage ng Lungsod ng Amami"
 });

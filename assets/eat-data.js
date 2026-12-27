@@ -1091,7 +1091,7 @@ window.EAT_DATA = {
    "addr": "名瀬幸町3-25",
    "fullAddr": "鹿児島県奄美市名瀬幸町3-25",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-58-5288",
    "hours": "11:00〜21:00",
    "holiday": "不定休",
    "meal": {
@@ -8454,7 +8454,7 @@ window.EAT_DATA = {
    "addr": "名瀬塩浜町2281",
    "fullAddr": "鹿児島県奄美市名瀬塩浜町2281",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-54-3401",
    "hours": "11:30〜13:30、17:30〜21:00(モーニング4:00〜8:00頃は2024年7月時点で休止中)",
    "holiday": "フェリー欠航時（基本無休）",
    "meal": {
@@ -9765,7 +9765,7 @@ window.EAT_DATA = {
    "addr": "笠利町節田1648-8",
    "fullAddr": "鹿児島県奄美市笠利町節田1648-8",
    "addrNote": null,
-   "tel": null,
+   "tel": "080-5671-0346",
    "hours": "月・火・金〜日 8:30〜16:00(朝食 8:30〜10:30、ランチ 11:00〜売り切れまで・テイクアウト可、6月は9:00〜16:00)",
    "holiday": "水曜日・木曜日",
    "meal": {
@@ -11798,7 +11798,7 @@ window.EAT_DATA = {
    "addr": "笠利町大字和野464-1",
    "fullAddr": "鹿児島県奄美市笠利町大字和野464-1",
    "addrNote": null,
-   "tel": null,
+   "tel": "090-6044-8124",
    "hours": "11:00〜18:00",
    "holiday": "月・火曜",
    "price": null,
@@ -12662,8 +12662,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県奄美市笠利町大字万屋183",
    "addrNote": null,
    "tel": "080-7744-7318",
-   "hours": null,
-   "holiday": null,
+   "hours": "11:00〜",
+   "holiday": "不定休",
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46017252/",
@@ -12675,7 +12675,11 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.44241,
    "lng": 129.704346,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "hoursSrc": {
+    "name": "離島ガイドのサイト",
+    "url": "https://rito-guide.com/manya-yado/"
+   }
   },
   {
    "id": "naze-340",
@@ -14481,7 +14485,7 @@ window.EAT_DATA = {
    "addr": "龍郷町大勝994-5",
    "fullAddr": "鹿児島県大島郡龍郷町大勝994-5",
    "addrNote": null,
-   "tel": null,
+   "tel": "090-6677-2369",
    "hours": "月・水〜日 11:30〜14:00、18:00〜23:00",
    "holiday": "火曜日",
    "meal": {
@@ -15504,7 +15508,7 @@ window.EAT_DATA = {
    "addr": "瀬戸内町古仁屋松江2-4",
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江2-4",
    "addrNote": null,
-   "tel": null,
+   "tel": "0997-72-0488",
    "hours": "月〜土 11:00〜18:00",
    "holiday": "日曜日",
    "price": null,
@@ -15572,8 +15576,8 @@ window.EAT_DATA = {
    "fullAddr": "鹿児島県大島郡瀬戸内町古仁屋松江5-2",
    "addrNote": null,
    "tel": "0997-72-5535",
-   "hours": null,
-   "holiday": null,
+   "hours": "12:00〜13:00頃",
+   "holiday": "木曜・ほか不定休",
    "price": null,
    "kw": null,
    "url": "https://tabelog.com/kagoshima/A4605/A460502/46013559/",
@@ -15585,7 +15589,14 @@ window.EAT_DATA = {
    "asOf": "2026年12月",
    "lat": 28.152178,
    "lng": 129.318085,
-   "geoLevel": "village"
+   "geoLevel": "village",
+   "meal": {
+    "lunch": "12:00〜13:00頃"
+   },
+   "hoursSrc": {
+    "name": "Yahoo!ニュースの記事（2025年6月）",
+    "url": "https://news.yahoo.co.jp/expert/articles/91c67c430012660ede0d1da572d875e92384f88e"
+   }
   },
   {
    "id": "setouchi-40",

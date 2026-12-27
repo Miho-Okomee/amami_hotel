@@ -748,5 +748,10 @@ I18N.add({
 "カワセミ": "Raja-udang Erasia",
 "魚": "Ikan",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (mungkin sudah tidak terbaru)",
-"日曜日、お盆、年末年始": "Minggu, Obon, libur Tahun Baru"
+"日曜日、お盆、年末年始": "Minggu, Obon, libur Tahun Baru",
+"11:00〜": "Mulai 11:00",
+"12:00〜13:00頃": "12:00 hingga sekitar 13:00",
+"木曜・ほか不定休": "Kamis, plus libur tidak tentu",
+"離島ガイドのサイト": "Situs web Rito Guide",
+"Yahoo!ニュースの記事（2025年6月）": "Artikel Yahoo! News (Juni 2025)"
 });

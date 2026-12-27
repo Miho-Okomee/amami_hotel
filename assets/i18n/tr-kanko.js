@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Kuşlar",
 "両生類": "İki yaşamlılar",
 "爬虫類": "Sürüngenler",
-"魚類": "Balık"
+"魚類": "Balık",
+"大和村津名久（県道79号沿い）": "Tsunaku, Yamato Köyü (79 numaralı il yolu boyunca)"
 });

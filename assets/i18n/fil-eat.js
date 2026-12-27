@@ -748,5 +748,10 @@ I18N.add({
 "カワセミ": "Karaniwang kingfisher",
 "魚": "Isda",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (maaaring hindi na ito updated)",
-"日曜日、お盆、年末年始": "Sun, Obon, bakasyon ng Bagong Taon"
+"日曜日、お盆、年末年始": "Sun, Obon, bakasyon ng Bagong Taon",
+"11:00〜": "Mula 11:00",
+"12:00〜13:00頃": "12:00 hanggang mga 13:00",
+"木曜・ほか不定休": "Huw, at iba pang hindi regular na araw",
+"離島ガイドのサイト": "Website ng Rito Guide",
+"Yahoo!ニュースの記事（2025年6月）": "Artikulo sa Yahoo! News (Hunyo 2025)"
 });

@@ -617,5 +617,7 @@ I18N.add({
 "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合（食事別）。3名まで 12,000円。税込かどうかの書き方なし）": "Senarai Persatuan Pelancongan Amami Setouchi (seluruh rumah untuk 2 orang (hidangan caj tambahan), ¥12,000 untuk sehingga 3 orang; tidak dinyatakan sama ada termasuk cukai)",
 "2026年12月": "Dis 2026",
 "リス": "Tupai",
-"ハイビスカス": "Bunga raya"
+"ハイビスカス": "Bunga raya",
+"宿の公式サイトの料金表（1棟を大人2名で3泊30,000円の1泊分。3泊から。別に年会費5,000円）": "Jadual kadar rasmi penginapan (seluruh rumah untuk 2 dewasa, ¥30,000 untuk 3 malam, semalam; minimum 3 malam; yuran keahlian tahunan ¥5,000 berasingan)",
+"宿の公式予約ページ（1棟を大人2名で1泊の最安。税込かどうかの書き方なし）": "Halaman tempahan rasmi penginapan (seluruh rumah untuk 2 dewasa, 1 malam, kadar terendah; tidak dinyatakan sama ada termasuk cukai)"
 });

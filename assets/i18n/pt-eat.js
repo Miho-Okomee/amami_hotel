@@ -748,5 +748,10 @@ I18N.add({
 "カワセミ": "Martim-pescador-comum",
 "魚": "Peixes",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (pode estar desatualizado)",
-"日曜日、お盆、年末年始": "dom, Obon e feriados de Ano-Novo"
+"日曜日、お盆、年末年始": "dom, Obon e feriados de Ano-Novo",
+"11:00〜": "A partir das 11:00",
+"12:00〜13:00頃": "Das 12:00 até cerca das 13:00",
+"木曜・ほか不定休": "qui e outras folgas irregulares",
+"離島ガイドのサイト": "Site Rito Guide",
+"Yahoo!ニュースの記事（2025年6月）": "Artigo do Yahoo! News (junho de 2025)"
 });

@@ -748,5 +748,10 @@ I18N.add({
 "カワセミ": "IJsvogel",
 "魚": "Vis",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (mogelijk verouderd)",
-"日曜日、お盆、年末年始": "Zo, Obon, nieuwjaarsvakantie"
+"日曜日、お盆、年末年始": "Zo, Obon, nieuwjaarsvakantie",
+"11:00〜": "Vanaf 11:00",
+"12:00〜13:00頃": "12:00 tot ongeveer 13:00",
+"木曜・ほか不定休": "Do, plus onregelmatige sluitingsdagen",
+"離島ガイドのサイト": "Website van Rito Guide",
+"Yahoo!ニュースの記事（2025年6月）": "Artikel op Yahoo! News (juni 2025)"
 });

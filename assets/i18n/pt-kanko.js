@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Aves",
 "両生類": "Anfíbios",
 "爬虫類": "Répteis",
-"魚類": "Peixes"
+"魚類": "Peixes",
+"大和村津名久（県道79号沿い）": "Tsunaku, vila de Yamato (à beira da Rodovia Provincial 79)"
 });

@@ -703,5 +703,8 @@ I18N.add({
 "奄美大好き": "Dol op Amami",
 "奄美大好き さがす画面のはじめへ": "Dol op Amami: terug naar het zoekbegin",
 "奄美大好き 運営": "Team van Dol op Amami",
-"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Verkleind voor deze site (bewerkt door het team van Dol op Amami)"
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Verkleind voor deze site (bewerkt door het team van Dol op Amami)",
+"奄美市 住用総合支所": "Hoofdfiliaal Sumiyo van Amami City",
+"住用総合支所": "Algemeen bijkantoor Sumiyo",
+"奄美市 世界自然遺産課": "Afdeling Werelderfgoed Natuur van Amami City"
 });

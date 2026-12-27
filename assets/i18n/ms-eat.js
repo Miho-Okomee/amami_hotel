@@ -748,5 +748,10 @@ I18N.add({
 "カワセミ": "Burung raja udang biasa",
 "魚": "Ikan",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (maklumat ini mungkin sudah lapuk)",
-"日曜日、お盆、年末年始": "Ahd, Obon, cuti Tahun Baharu"
+"日曜日、お盆、年末年始": "Ahd, Obon, cuti Tahun Baharu",
+"11:00〜": "Dari 11:00",
+"12:00〜13:00頃": "12:00 hingga kira-kira 13:00",
+"木曜・ほか不定休": "Kha, serta cuti tidak tetap",
+"離島ガイドのサイト": "Laman web Rito Guide",
+"Yahoo!ニュースの記事（2025年6月）": "Artikel Yahoo! News (Jun 2025)"
 });

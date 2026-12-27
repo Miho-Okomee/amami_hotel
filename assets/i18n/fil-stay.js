@@ -617,5 +617,7 @@ I18N.add({
 "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合（食事別）。3名まで 12,000円。税込かどうかの書き方なし）": "Listing sa Amami Setouchi Tourism Association (buong bahay para sa 2 (hiwalay ang pagkain), ¥12,000 hanggang 3 tao; hindi nakasaad kung kasama ang buwis)",
 "2026年12月": "Dis 2026",
 "リス": "Squirrel",
-"ハイビスカス": "Gumamela"
+"ハイビスカス": "Gumamela",
+"宿の公式サイトの料金表（1棟を大人2名で3泊30,000円の1泊分。3泊から。別に年会費5,000円）": "Opisyal na listahan ng presyo ng tuluyan (buong bahay para sa 2 matanda, ¥30,000 para sa 3 gabi, kada gabi; minimum 3 gabi; hiwalay ang ¥5,000 taunang membership)",
+"宿の公式予約ページ（1棟を大人2名で1泊の最安。税込かどうかの書き方なし）": "Opisyal na booking page ng tuluyan (buong bahay para sa 2 matanda, 1 gabi, pinakamababang presyo; hindi nakasaad kung kasama ang buwis)"
 });

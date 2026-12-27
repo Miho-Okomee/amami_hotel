@@ -617,5 +617,7 @@ I18N.add({
 "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合（食事別）。3名まで 12,000円。税込かどうかの書き方なし）": "Amami Setouchi Turizm Derneği ilanı (2 kişi için tüm ev (yemek ayrı), 3 kişiye kadar ¥12,000; vergi dahil olup olmadığı belirtilmemiş)",
 "2026年12月": "Aralık 2026",
 "リス": "Sincap",
-"ハイビスカス": "Hibiskus"
+"ハイビスカス": "Hibiskus",
+"宿の公式サイトの料金表（1棟を大人2名で3泊30,000円の1泊分。3泊から。別に年会費5,000円）": "Konaklama yerinin resmî fiyat tablosu (2 yetişkin için evin tamamı, 3 gece ¥30,000, gecelik; en az 3 gece; ayrıca yıllık ¥5,000 üyelik ücreti)",
+"宿の公式予約ページ（1棟を大人2名で1泊の最安。税込かどうかの書き方なし）": "Konaklama yerinin resmî rezervasyon sayfası (2 yetişkin için evin tamamı, 1 gece, en düşük fiyat; vergi dahil olup olmadığı belirtilmemiş)"
 });

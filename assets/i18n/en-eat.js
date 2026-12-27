@@ -1253,5 +1253,10 @@ I18N.add({
 "魚": "Fish",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (this may be out of date)",
 "日曜日、お盆、年末年始": "Sun, Obon, New Year holidays",
-"小料理 遊杜里路（ユトリロ）": "Koryori Yutoriro"
+"小料理 遊杜里路（ユトリロ）": "Koryori Yutoriro",
+"11:00〜": "From 11:00",
+"12:00〜13:00頃": "12:00 to about 13:00",
+"木曜・ほか不定休": "Thu, plus irregular days off",
+"離島ガイドのサイト": "Rito Guide website",
+"Yahoo!ニュースの記事（2025年6月）": "Yahoo! News article (June 2025)"
 });

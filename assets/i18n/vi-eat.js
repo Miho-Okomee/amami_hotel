@@ -748,5 +748,10 @@ I18N.add({
 "カワセミ": "Bồng chanh",
 "魚": "Cá",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (thông tin có thể đã cũ)",
-"日曜日、お盆、年末年始": "Chủ nhật, Obon, dịp năm mới"
+"日曜日、お盆、年末年始": "Chủ nhật, Obon, dịp năm mới",
+"11:00〜": "Từ 11:00",
+"12:00〜13:00頃": "12:00 đến khoảng 13:00",
+"木曜・ほか不定休": "T5 và ngày nghỉ không cố định",
+"離島ガイドのサイト": "Trang web Rito Guide",
+"Yahoo!ニュースの記事（2025年6月）": "Bài viết trên Yahoo! News (tháng 6/2025)"
 });

@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Uccelli",
 "両生類": "Anfibi",
 "爬虫類": "Rettili",
-"魚類": "Pesci"
+"魚類": "Pesci",
+"大和村津名久（県道79号沿い）": "Tsunaku, villaggio di Yamato (lungo la strada prefetturale 79)"
 });

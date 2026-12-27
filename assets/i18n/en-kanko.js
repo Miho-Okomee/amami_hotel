@@ -985,5 +985,6 @@ I18N.add({
 "鳥類": "Birds",
 "両生類": "Amphibians",
 "爬虫類": "Reptiles",
-"魚類": "Fish"
+"魚類": "Fish",
+"大和村津名久（県道79号沿い）": "Tsunaku, Yamato Village (along Prefectural Road 79)"
 });

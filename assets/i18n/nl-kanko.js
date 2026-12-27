@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Vogels",
 "両生類": "Amfibieën",
 "爬虫類": "Reptielen",
-"魚類": "Vis"
+"魚類": "Vis",
+"大和村津名久（県道79号沿い）": "Tsunaku, dorp Yamato (langs prefectuurweg 79)"
 });

@@ -748,5 +748,10 @@ I18N.add({
 "カワセミ": "Martin-pêcheur d’Europe",
 "魚": "Poissons",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (information peut-être obsolète)",
-"日曜日、お盆、年末年始": "Dim., Obon, congés du Nouvel An"
+"日曜日、お盆、年末年始": "Dim., Obon, congés du Nouvel An",
+"11:00〜": "À partir de 11:00",
+"12:00〜13:00頃": "De 12:00 à 13:00 environ",
+"木曜・ほか不定休": "Jeu. et fermetures irrégulières",
+"離島ガイドのサイト": "Site Rito Guide",
+"Yahoo!ニュースの記事（2025年6月）": "Article Yahoo! News (juin 2025)"
 });

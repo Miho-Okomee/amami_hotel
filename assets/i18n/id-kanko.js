@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Burung",
 "両生類": "Amfibi",
 "爬虫類": "Reptil",
-"魚類": "Ikan"
+"魚類": "Ikan",
+"大和村津名久（県道79号沿い）": "Tsunaku, Desa Yamato (di sepanjang Rute Prefektur 79)"
 });

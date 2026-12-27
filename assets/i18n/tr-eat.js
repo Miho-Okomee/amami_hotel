@@ -748,5 +748,10 @@ I18N.add({
 "カワセミ": "Yalıçapkını",
 "魚": "Balık",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (güncel olmayabilir)",
-"日曜日、お盆、年末年始": "Paz, Obon, yılbaşı tatili"
+"日曜日、お盆、年末年始": "Paz, Obon, yılbaşı tatili",
+"11:00〜": "11:00’den itibaren",
+"12:00〜13:00頃": "12:00 – yaklaşık 13:00",
+"木曜・ほか不定休": "Per ve düzensiz tatil günleri",
+"離島ガイドのサイト": "Rito Guide sitesi",
+"Yahoo!ニュースの記事（2025年6月）": "Yahoo! News haberi (Haziran 2025)"
 });

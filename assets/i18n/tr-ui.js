@@ -703,5 +703,8 @@ I18N.add({
 "奄美大好き": "Amami Sevdası",
 "奄美大好き さがす画面のはじめへ": "Amami Sevdası: arama ana sayfasına dön",
 "奄美大好き 運営": "Amami Sevdası ekibi",
-"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Bu site için yeniden boyutlandırıldı (Amami Sevdası ekibi düzenledi)"
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Bu site için yeniden boyutlandırıldı (Amami Sevdası ekibi düzenledi)",
+"奄美市 住用総合支所": "Amami Şehri Sumiyo Genel Şube Ofisi",
+"住用総合支所": "Sumiyo Genel Şube Ofisi",
+"奄美市 世界自然遺産課": "Amami Şehri Dünya Doğal Mirası Birimi"
 });

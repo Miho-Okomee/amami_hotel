@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Mga ibon",
 "両生類": "Mga amphibian",
 "爬虫類": "Mga reptilya",
-"魚類": "Isda"
+"魚類": "Isda",
+"大和村津名久（県道79号沿い）": "Tsunaku, Yamato Village (sa tabi ng Prefectural Route 79)"
 });

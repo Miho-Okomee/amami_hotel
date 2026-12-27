@@ -617,5 +617,7 @@ I18N.add({
 "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合（食事別）。3名まで 12,000円。税込かどうかの書き方なし）": "Wpis organizacji turystycznej Amami Setouchi (cały dom dla 2 osób (posiłki dodatkowo płatne), ¥12,000 za maks. 3 osoby; brak informacji, czy z podatkiem)",
 "2026年12月": "Grudzień 2026",
 "リス": "Wiewiórka",
-"ハイビスカス": "Hibiskus"
+"ハイビスカス": "Hibiskus",
+"宿の公式サイトの料金表（1棟を大人2名で3泊30,000円の1泊分。3泊から。別に年会費5,000円）": "Oficjalny cennik obiektu (cały dom dla 2 dorosłych, ¥30,000 za 3 noce, za noc; minimum 3 noce; dodatkowo ¥5,000 rocznej składki)",
+"宿の公式予約ページ（1棟を大人2名で1泊の最安。税込かどうかの書き方なし）": "Oficjalna strona rezerwacji obiektu (cały dom dla 2 dorosłych, 1 noc, najniższa cena; nie podano, czy zawiera podatek)"
 });

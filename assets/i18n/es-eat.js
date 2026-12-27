@@ -748,5 +748,10 @@ I18N.add({
 "カワセミ": "Martín pescador común",
 "魚": "Pez",
 "18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (puede estar desactualizado)",
-"日曜日、お盆、年末年始": "Dom, Obon y fiestas de Año Nuevo"
+"日曜日、お盆、年末年始": "Dom, Obon y fiestas de Año Nuevo",
+"11:00〜": "Desde las 11:00",
+"12:00〜13:00頃": "De 12:00 a 13:00 aprox.",
+"木曜・ほか不定休": "Jue y otros días irregulares",
+"離島ガイドのサイト": "Web de Rito Guide",
+"Yahoo!ニュースの記事（2025年6月）": "Artículo de Yahoo! News (junio de 2025)"
 });

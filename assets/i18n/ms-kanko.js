@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Burung",
 "両生類": "Amfibia",
 "爬虫類": "Reptilia",
-"魚類": "Ikan"
+"魚類": "Ikan",
+"大和村津名久（県道79号沿い）": "Tsunaku, Kampung Yamato (di tepi Jalan Wilayah 79)"
 });

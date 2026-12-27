@@ -617,5 +617,7 @@ I18N.add({
 "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合（食事別）。3名まで 12,000円。税込かどうかの書き方なし）": "Ficha de la Asociación de Turismo de Amami Setouchi (casa entera para 2 (comidas aparte), ¥12,000 para hasta 3; no se indica si incluye impuestos)",
 "2026年12月": "Dic. de 2026",
 "リス": "Ardilla",
-"ハイビスカス": "Hibisco"
+"ハイビスカス": "Hibisco",
+"宿の公式サイトの料金表（1棟を大人2名で3泊30,000円の1泊分。3泊から。別に年会費5,000円）": "Tarifas oficiales del alojamiento (casa entera para 2 adultos, ¥30,000 por 3 noches, por noche; mínimo 3 noches; cuota anual de ¥5,000 aparte)",
+"宿の公式予約ページ（1棟を大人2名で1泊の最安。税込かどうかの書き方なし）": "Página oficial de reservas del alojamiento (casa entera para 2 adultos, 1 noche, tarifa mínima; no indica si incluye impuestos)"
 });

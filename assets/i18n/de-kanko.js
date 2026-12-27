@@ -965,5 +965,6 @@ I18N.add({
 "鳥類": "Vögel",
 "両生類": "Amphibien",
 "爬虫類": "Reptilien",
-"魚類": "Fische"
+"魚類": "Fische",
+"大和村津名久（県道79号沿い）": "Tsunaku, Dorf Yamato (an der Präfekturstraße 79)"
 });

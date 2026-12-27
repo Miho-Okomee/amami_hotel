@@ -719,5 +719,8 @@ I18N.add({
 "奄美大好き": "I Love Amami",
 "奄美大好き さがす画面のはじめへ": "I Love Amami: back to search home",
 "奄美大好き 運営": "I Love Amami team",
-"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Resized for this site (edited by the I Love Amami team)"
+"写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Resized for this site (edited by the I Love Amami team)",
+"奄美市 住用総合支所": "Amami City Sumiyo General Branch Office",
+"住用総合支所": "Sumiyo General Branch Office",
+"奄美市 世界自然遺産課": "Amami City World Natural Heritage Division"
 });

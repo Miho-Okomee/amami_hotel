@@ -617,5 +617,7 @@ I18N.add({
 "奄美せとうち観光協会の紹介ページ（1棟貸し・2名で泊まる場合（食事別）。3名まで 12,000円。税込かどうかの書き方なし）": "Fiche de l’association touristique d’Amami Setouchi (maison entière pour 2 (repas en supplément), ¥12,000 jusqu’à 3 ; taxes incluses ou non : non précisé)",
 "2026年12月": "Déc. 2026",
 "リス": "Écureuil",
-"ハイビスカス": "Hibiscus"
+"ハイビスカス": "Hibiscus",
+"宿の公式サイトの料金表（1棟を大人2名で3泊30,000円の1泊分。3泊から。別に年会費5,000円）": "Grille tarifaire officielle de l’hébergement (maison entière pour 2 adultes, ¥30,000 les 3 nuits, prix par nuit ; 3 nuits minimum ; cotisation annuelle de ¥5,000 en sus)",
+"宿の公式予約ページ（1棟を大人2名で1泊の最安。税込かどうかの書き方なし）": "Page de réservation officielle de l’hébergement (maison entière pour 2 adultes, 1 nuit, tarif le plus bas ; taxe incluse ou non : non précisé)"
 });
