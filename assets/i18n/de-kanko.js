@@ -660,6 +660,8 @@ I18N.add({
 "渡連海岸": "Strand Doren",
 "瀬戸内町渡連（加計呂麻島）": "Doren, Stadt Setouchi (Insel Kakeroma)",
 "徳浜海岸": "Strand Tokuhama",
+"佐知克海岸": "Strand Sachikatsu",
+"国土地理院 地理院地図": "GSI Maps (Geoinformationsbehörde Japans)",
 "瀬戸内町諸鈍徳浜（加計呂麻島）": "Shodon Tokuhama, Stadt Setouchi (Insel Kakeroma)",
 "須子茂海岸": "Strand Sukomo",
 "瀬戸内町須子茂（加計呂麻島）": "Sukomo, Stadt Setouchi (Insel Kakeroma)",

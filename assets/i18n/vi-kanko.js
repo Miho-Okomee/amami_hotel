@@ -660,6 +660,8 @@ I18N.add({
 "渡連海岸": "Bãi biển Doren",
 "瀬戸内町渡連（加計呂麻島）": "Doren, thị trấn Setouchi (đảo Kakeroma)",
 "徳浜海岸": "Bãi biển Tokuhama",
+"佐知克海岸": "Bãi biển Sachikatsu",
+"国土地理院 地理院地図": "GSI Maps (Cơ quan Thông tin Không gian Địa lý Nhật Bản)",
 "瀬戸内町諸鈍徳浜（加計呂麻島）": "Shodon Tokuhama, thị trấn Setouchi (đảo Kakeroma)",
 "須子茂海岸": "Bãi biển Sukomo",
 "瀬戸内町須子茂（加計呂麻島）": "Sukomo, thị trấn Setouchi (đảo Kakeroma)",

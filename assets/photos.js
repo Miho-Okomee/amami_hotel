@@ -1600,9 +1600,17 @@ window.STAY_PHOTOS = {
  },
  "rito-29": {
   "src": "assets/photos/rito-29.jpg",
-  "credit": "奄美大好き 運営",
-  "via": "奄美大好き 運営",
-  "own": true,
-  "shot": "2026年4月15日"
+  "orig": "https://pds.exblog.jp/pds/1/201108/18/93/e0220493_2212631.jpg",
+  "page": "https://amami5mile.exblog.jp/15296030/",
+  "credit": "海宿5マイル 公式サイト",
+  "more": [
+   {
+    "src": "assets/photos/rito-29-2.jpg",
+    "credit": "奄美大好き 運営",
+    "via": "奄美大好き 運営",
+    "own": true,
+    "shot": "2026年4月12日"
+   }
+  ]
  }
 };

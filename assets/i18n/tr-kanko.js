@@ -660,6 +660,8 @@ I18N.add({
 "渡連海岸": "Doren Plajı",
 "瀬戸内町渡連（加計呂麻島）": "Doren, Setouchi Kasabası (Kakeroma Adası)",
 "徳浜海岸": "Tokuhama Plajı",
+"佐知克海岸": "Sachikatsu Plajı",
+"国土地理院 地理院地図": "GSI Maps (Japonya Coğrafi Bilgi Kurumu)",
 "瀬戸内町諸鈍徳浜（加計呂麻島）": "Shodon Tokuhama, Setouchi Kasabası (Kakeroma Adası)",
 "須子茂海岸": "Sukomo Plajı",
 "瀬戸内町須子茂（加計呂麻島）": "Sukomo, Setouchi Kasabası (Kakeroma Adası)",

@@ -660,6 +660,8 @@ I18N.add({
 "渡連海岸": "Playa de Doren",
 "瀬戸内町渡連（加計呂麻島）": "Doren, pueblo de Setouchi (isla de Kakeroma)",
 "徳浜海岸": "Playa de Tokuhama",
+"佐知克海岸": "Playa de Sachikatsu",
+"国土地理院 地理院地図": "GSI Maps (Autoridad de Información Geoespacial de Japón)",
 "瀬戸内町諸鈍徳浜（加計呂麻島）": "Shodon Tokuhama, pueblo de Setouchi (isla de Kakeroma)",
 "須子茂海岸": "Playa de Sukomo",
 "瀬戸内町須子茂（加計呂麻島）": "Sukomo, pueblo de Setouchi (isla de Kakeroma)",

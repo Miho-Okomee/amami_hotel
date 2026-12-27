@@ -660,6 +660,8 @@ I18N.add({
 "渡連海岸": "Pantai Doren",
 "瀬戸内町渡連（加計呂麻島）": "Doren, Kota Setouchi (Pulau Kakeroma)",
 "徳浜海岸": "Pantai Tokuhama",
+"佐知克海岸": "Pantai Sachikatsu",
+"国土地理院 地理院地図": "GSI Maps (Otoritas Informasi Geospasial Jepang)",
 "瀬戸内町諸鈍徳浜（加計呂麻島）": "Shodon Tokuhama, Kota Setouchi (Pulau Kakeroma)",
 "須子茂海岸": "Pantai Sukomo",
 "瀬戸内町須子茂（加計呂麻島）": "Sukomo, Kota Setouchi (Pulau Kakeroma)",

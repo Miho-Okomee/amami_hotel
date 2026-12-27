@@ -575,13 +575,36 @@
     var fig = $('detail-photo'), p = photoOf(f), sns = !p && (CARD.snsOf(f.sns) || CARD.snsOf(f.url));
     if (sns) { CARD.showSns(fig, f.name, sns, 'stay'); return; }
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
-    var page = safeUrl(p.page);
     // 出どころの名前「◯◯ 公式サイト」は、宿の名前を訳して「◯◯ official website」のようにする
-    var cr = p.credit || f.name + ' 公式サイト', crm = / 公式サイト$/.test(cr) && !I18N.has(cr) ? T('{n} 公式サイト', { n: T(cr.replace(/ 公式サイト$/, '')) }) : T(cr);
     fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + T('{n}の写真', { n: esc(T(f.name)) }) + '" decoding="async">' +
-      '<figcaption>' + T('写真：{c}より', { c: page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(crm) + '</a>' : esc(p.credit ? crm : '') }) + '</figcaption>';
+      morePhotos(f, p) +
+      '<figcaption>' + photoCap(f, p) + '</figcaption>';
     fig.hidden = false;
   }
+  function photoCap(f, p) {
+    var page = safeUrl(p.page);
+    var cr = p.credit || f.name + ' 公式サイト', crm = / 公式サイト$/.test(cr) && !I18N.has(cr) ? T('{n} 公式サイト', { n: T(cr.replace(/ 公式サイト$/, '')) }) : T(cr);
+    return T('写真：{c}より', { c: page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(crm) + '</a>' : esc(p.credit ? crm : '') });
+  }
+  // 写真が何枚かある宿は、大きい写真の下に小さく並べ、押すとその写真と出どころに切り替える
+  function morePhotos(f, p) {
+    var list = [p].concat(p.more || []).filter(function (q) { return q && /^assets\/photos\/[a-z0-9-]+\.jpg$/.test(q.src || ''); });
+    if (list.length < 2) return '';
+    var alt = T('{n}の写真', { n: T(f.name) });
+    return '<div class="ph-more">' + list.map(function (q, i) {
+      return '<button type="button" class="ph-thumb' + (i ? '' : ' is-on') + '" data-src="' + esc(q.src) + '" data-cap="' + esc(photoCap(f, q)) + '" aria-label="' + esc(alt + ' ' + (i + 1)) + '"' + (i ? '' : ' aria-pressed="true"') + '>' +
+        '<img src="' + esc(q.src) + '" alt="" loading="lazy" decoding="async"></button>';
+    }).join('') + '</div>';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('#detail-photo .ph-thumb');
+    if (!b) return;
+    var fig = b.closest('#detail-photo'), big = fig.querySelector(':scope > img.ph-img'), cap = fig.querySelector(':scope > figcaption');
+    if (big) big.src = b.getAttribute('data-src');
+    if (cap) cap.innerHTML = b.getAttribute('data-cap');
+    fig.querySelectorAll('.ph-thumb').forEach(function (x) { x.classList.toggle('is-on', x === b); x.removeAttribute('aria-pressed'); });
+    b.setAttribute('aria-pressed', 'true');
+  });
   /* 宿ごとの情報の出どころ（洗い直しで足した宿だけが持つ） */
   function srcRow(f) {
     if (!f.src || !f.src.length) return '';
