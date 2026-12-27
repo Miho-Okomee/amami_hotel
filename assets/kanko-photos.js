@@ -696,5 +696,12 @@ window.KANKO_PHOTOS = {
   "via": "奄美大好き 運営",
   "own": true,
   "shot": "2026年4月16日"
+ },
+ "k-yamato-6": {
+  "src": "assets/photos/kanko-k-yamato-6.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月16日"
  }
 };
