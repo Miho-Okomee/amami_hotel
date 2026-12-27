@@ -57,6 +57,7 @@ window.KANKO_DATA = {
     history: { label: '史跡', en: 'History' },
     park: { label: '公園', en: 'Park' },
     village: { label: '集落', en: 'Village' },
+    factory: { label: '黒糖工場', en: 'Brown sugar factory' },
     dye: { label: '染め体験', en: 'Dyeing' },
     retreat: { label: 'リトリート', en: 'Retreat' },
     nature: { label: '自然体験', en: 'Nature' }
@@ -4290,6 +4291,29 @@ window.KANKO_DATA = {
       "kw": "佐知克 さちかつ サチカツ 於斉 加計呂麻島 ビーチ 海岸",
       "asOf": "2026年12月",
       "stamp": "佐知克海岸"
+    },
+    {
+      "id": "k-rito-30",
+      "name": "西田製糖工場",
+      "yomi": "にしだせいとうこうじょう",
+      "area": "rito",
+      "cat": "factory",
+      "place": "瀬戸内町於斉（加計呂麻島）",
+      "addr": "鹿児島県大島郡瀬戸内町於斉1883",
+      "lat": 28.087433,
+      "lng": 129.26642,
+      "url": null,
+      "tel": "0997-76-0177",
+      "hours": null,
+      "fee": null,
+      "catch": "家族で手作りする、加計呂麻島の黒糖工場",
+      "desc": "加計呂麻島の南側、佐知克の集落にある家族経営の黒糖工場です。島でとれたサトウキビのしぼり汁を釜で煮詰め、手作業で黒糖に仕上げています。サトウキビから作るきび酢も知られていて、工場には黒糖やきび酢を買える売り場があります。",
+      "tips": "黒糖を炊くのは、サトウキビを刈り取る冬から春にかけてです。売り場の営業時間や工場の見学については、行く前に電話で確かめてください。",
+      "src": [ { "name": "鹿児島県", "url": "https://www.pref.kagoshima.jp/ba08/kokuto/documents/128908_20260617134403-1.pdf" }, { "name": "ふるさとチョイス", "url": "https://www.furusato-tax.jp/product/detail/46525/5709146/37" } ],
+      "kw": "西田製糖 にしだせいとう 黒糖 こくとう コクトウ 黒砂糖 きび酢 キビ酢 さとうきび サトウキビ 製糖 工場 お土産 佐知克 於斉 加計呂麻島 kokuto brown sugar sugar mill",
+      "asOf": "2026年12月",
+      "stamp": "西田製糖工場",
+      "stampSpot": "工場の入口"
     },
     {
       "id": "k-naze-4",

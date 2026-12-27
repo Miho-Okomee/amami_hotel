@@ -104,6 +104,7 @@ I18N.add({
 "森・滝": "Forests & falls",
 "歴史・史跡": "History & sites",
 "集落・並木": "Villages & tree lanes",
+"特産品・工場": "Local products & factories",
 "ダイビング・シュノーケル・海あそび": "Diving, snorkeling & sea fun",
 "カヌー・マングローブ": "Canoe & mangroves",
 "森・夜の生き物ガイド": "Forest & night wildlife tours",

@@ -710,5 +710,21 @@ window.KANKO_PHOTOS = {
   "via": "奄美大好き 運営",
   "own": true,
   "shot": "2026年4月15日"
+ },
+ "k-rito-30": {
+  "src": "assets/photos/kanko-k-rito-30.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月15日",
+  "more": [
+   {
+    "src": "assets/photos/kanko-k-rito-30-2.jpg",
+    "credit": "奄美大好き 運営",
+    "via": "奄美大好き 運営",
+    "own": true,
+    "shot": "2026年4月15日"
+   }
+  ]
  }
 };

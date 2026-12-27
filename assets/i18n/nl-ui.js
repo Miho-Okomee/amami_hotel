@@ -101,6 +101,7 @@ I18N.add({
 "森・滝": "Bossen en watervallen",
 "歴史・史跡": "Geschiedenis en plekken",
 "集落・並木": "Dorpen en bomenlanen",
+"特産品・工場": "Streekproducten en fabrieken",
 "ダイビング・シュノーケル・海あそび": "Duiken, snorkelen en zeepret",
 "カヌー・マングローブ": "Kano en mangroven",
 "森・夜の生き物ガイド": "Bos- en nachtelijke natuurtours",

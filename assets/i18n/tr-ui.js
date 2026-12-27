@@ -101,6 +101,7 @@ I18N.add({
 "森・滝": "Orman ve şelaleler",
 "歴史・史跡": "Tarih ve görülecek yerler",
 "集落・並木": "Köyler ve ağaçlı yollar",
+"特産品・工場": "Yöresel ürünler ve atölyeler",
 "ダイビング・シュノーケル・海あそび": "Dalış, şnorkel ve deniz eğlencesi",
 "カヌー・マングローブ": "Kano ve mangrovlar",
 "森・夜の生き物ガイド": "Orman ve gece yaban hayatı turları",

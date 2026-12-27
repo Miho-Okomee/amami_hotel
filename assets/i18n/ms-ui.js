@@ -101,6 +101,7 @@ I18N.add({
 "森・滝": "Hutan & air terjun",
 "歴史・史跡": "Sejarah & tapak",
 "集落・並木": "Kampung & lorong pokok",
+"特産品・工場": "Produk tempatan & kilang",
 "ダイビング・シュノーケル・海あそび": "Selam, snorkel & aktiviti laut",
 "カヌー・マングローブ": "Kanu & bakau",
 "森・夜の生き物ガイド": "Lawatan hutan & hidupan liar malam",

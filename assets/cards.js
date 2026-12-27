@@ -191,7 +191,7 @@
     return items;
   }
 
-  // 観光の［種類］：観光スポット7種・体験5種（自然体験は s.acts で 海あそび・カヌー・夜の生き物ガイド に振り分け）
+  // 観光の［種類］：観光スポット8種・体験5種（自然体験は s.acts で 海あそび・カヌー・夜の生き物ガイド に振り分け）
   var KANKO_KINDS = [
     { key: 'sea', grp: 'spot', label: T('海・ビーチ'), ic: 'waves', cats: ['beach'] },
     { key: 'view', grp: 'spot', label: T('絶景・展望台・岬'), ic: 'mountain', cats: ['viewpoint', 'cape'] },
@@ -200,6 +200,7 @@
     { key: 'museum', grp: 'spot', label: T('博物館・美術館'), ic: 'landmark', cats: ['museum'] },
     { key: 'village', grp: 'spot', label: T('集落・並木'), ic: 'houses', cats: ['village'] },
     { key: 'park', grp: 'spot', label: T('公園'), ic: 'palm', cats: ['park'] },
+    { key: 'local', grp: 'spot', label: T('特産品・工場'), ic: 'store', cats: ['factory'] },
     { key: 'marine', grp: 'act', label: T('ダイビング・シュノーケル・海あそび'), ic: 'fish2', acts: 'marine' },
     { key: 'canoe', grp: 'act', label: T('カヌー・マングローブ'), ic: 'boat', acts: 'canoe' },
     { key: 'night', grp: 'act', label: T('森・夜の生き物ガイド'), ic: 'moon', acts: 'night' },

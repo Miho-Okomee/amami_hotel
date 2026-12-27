@@ -101,6 +101,7 @@ I18N.add({
 "森・滝": "Gubat at talon",
 "歴史・史跡": "Kasaysayan at pook",
 "集落・並木": "Nayon at daang may puno",
+"特産品・工場": "Lokal na produkto at pagawaan",
 "ダイビング・シュノーケル・海あそび": "Diving, snorkeling at saya sa dagat",
 "カヌー・マングローブ": "Canoe at bakawan",
 "森・夜の生き物ガイド": "Night tour sa gubat at hayop",

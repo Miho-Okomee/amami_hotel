@@ -101,6 +101,7 @@ I18N.add({
 "森・滝": "Rừng và thác",
 "歴史・史跡": "Lịch sử và di tích",
 "集落・並木": "Làng và hàng cây",
+"特産品・工場": "Đặc sản và xưởng",
 "ダイビング・シュノーケル・海あそび": "Lặn, lặn ống thở và vui chơi biển",
 "カヌー・マングローブ": "Chèo canoe và rừng ngập mặn",
 "森・夜の生き物ガイド": "Tour rừng và ngắm động vật về đêm",

@@ -101,6 +101,7 @@ I18N.add({
 "森・滝": "Lasy i wodospady",
 "歴史・史跡": "Historia i zabytki",
 "集落・並木": "Wioski i aleje drzew",
+"特産品・工場": "Lokalne produkty i wytwórnie",
 "ダイビング・シュノーケル・海あそび": "Nurkowanie, snorkeling i morze",
 "カヌー・マングローブ": "Kajaki i namorzyny",
 "森・夜の生き物ガイド": "Las i nocne zwierzęta",

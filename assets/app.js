@@ -820,7 +820,7 @@
     })).join('');
   }
 
-  // 観光の［種類］：観光スポット7種・体験5種（見出しで分ける）
+  // 観光の［種類］：観光スポット8種・体験5種（見出しで分ける）
   var KK_TEXT = CARD.KANKO_KIND_TEXT;
   function kindIcon(kind) {
     var k = CARD.KANKO_KINDS.filter(function (x) { return x.key === kind; })[0];
