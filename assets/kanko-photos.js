@@ -3,32 +3,29 @@
    環境省の国立公園サイトの写真は、公共データ利用規約（第1.0版）にしたがって出典を表示（license）。
    それ以外は、施設・体験の運営者の公式サイト・観光協会のサイト・予約サイトに載っている写真。
    「無断転載禁止」などの書きがあるサイト（かごしまの旅・奄美せとうち観光協会・県や市町村のサイト など）の写真は使わない
-   （credit：出典の表記／via：カードに出す出典名、無いときは「公式サイト」／orig：元の画像／page：出典ページ）。掲載許可は運営者が確認。*/
+   （credit：出典の表記／via：カードに出す出典名、無いときは「公式サイト」／orig：元の画像／page：出典ページ）。掲載許可は運営者が確認。
+   own: true は運営が奄美で自分で撮った写真（shot：撮った日。via・credit は「奄美大好き 運営」。写真の位置情報などは消してある） */
 window.KANKO_PHOTOS = {
  "ayamaru": {
   "src": "assets/photos/kanko-ayamaru.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%E3%81%82%E3%82%84%E3%81%BE%E3%82%8B%E5%B2%AC%E5%85%AC%E5%9C%92_-_panoramio.jpg",
-  "artist": "tinbotu",
-  "credit": "Wikimedia Commons",
-  "via": "Wikimedia Commons",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.ja"
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月10日"
  },
  "tomori": {
   "src": "assets/photos/kanko-tomori.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Amami-Tomori_beach_20040712.JPG",
-  "artist": "Kumazo",
-  "credit": "Wikimedia Commons",
-  "via": "Wikimedia Commons",
-  "license": "Public domain",
-  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/deed.ja"
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月5日"
  },
  "kasarizaki": {
   "src": "assets/photos/kanko-kasarizaki.jpg",
-  "orig": "https://lesbleuamami.com/wp-content/uploads/2023/03/kasarizaki1-1024x683.jpeg",
-  "page": "https://lesbleuamami.com/kasarizaki/",
-  "credit": "Les Bleu AMAMI（周辺の観光案内ページ）",
-  "via": "Les Bleu AMAMI"
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月10日"
  },
  "amamipark": {
   "src": "assets/photos/kanko-amamipark.jpg",
@@ -601,5 +598,26 @@ window.KANKO_PHOTOS = {
   "page": "https://kyorasa.net/experience/",
   "credit": "kyorasa 公式サイト",
   "via": "kyorasa 公式サイト"
+ },
+ "k-kasari-4": {
+  "src": "assets/photos/kanko-k-kasari-4.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月10日"
+ },
+ "k-tatsugo-7": {
+  "src": "assets/photos/kanko-k-tatsugo-7.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月10日"
+ },
+ "k-kasari-1": {
+  "src": "assets/photos/kanko-k-kasari-1.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月10日"
  }
 };

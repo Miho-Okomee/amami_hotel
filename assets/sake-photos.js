@@ -1,6 +1,7 @@
 /* 奄美大島 酒蔵の写真（各蔵元の公式サイト・公式オンラインショップの代表銘柄の写真。公式サイトが見つからない蔵は、通販サイト・酒販店サイトの写真（via：カードに出す出典名）。「無断転載禁止」などの書きがあるサイトの写真は使わない。掲載許可は運営者が確認）
    src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス（公式サイトがhttpのみの蔵は assets/photos/ に保存）／page: 写真のあるページ／credit: 表記／brand: 写っている銘柄
-   fit: "contain" は瓶が切れないよう枠の中に収めて表示（bg: 余白の色） */
+   fit: "contain" は瓶が切れないよう枠の中に収めて表示（bg: 余白の色）
+   own: true は運営が奄美で自分で撮った写真（shot：撮った日。via・credit は「奄美大好き 運営」。写真の位置情報などは消してある） */
 window.SAKE_PHOTOS = {
  "naze-1": {
   "src": "assets/photos/sake-naze-1.jpg",
@@ -37,12 +38,10 @@ window.SAKE_PHOTOS = {
  },
  "naze-5": {
   "src": "assets/photos/sake-naze-5.jpg",
-  "orig": "https://tomitashuzojo.kurakara.jp/wp-content/uploads/2021/02/ryugu30-1.jpg",
-  "page": "https://tomitashuzojo.kurakara.jp/product/%E9%BE%8D%E5%AE%AE/",
-  "credit": "富田酒造場 公式オンラインショップ",
-  "brand": "龍宮",
-  "fit": "contain",
-  "bg": "#73624f"
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月6日"
  },
  "tatsugo-1": {
   "src": "assets/photos/sake-tatsugo-1.jpg",

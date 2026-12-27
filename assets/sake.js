@@ -54,7 +54,7 @@
     var fig = $('detail-photo'), p = photoOf(f);
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
-    fig.innerHTML = '<img class="ph-img' + fitCls(p) + '"' + bgStyle(p, '5% 5%') + ' src="' + esc(p.src) + '" alt="' + esc(T('{brand}（{name}）の写真', { brand: T(p.brand || flagship(f)), name: T(f.name) })) + '" decoding="async">' +
+    fig.innerHTML = '<img class="ph-img' + fitCls(p) + '"' + bgStyle(p, '5% 5%') + ' src="' + esc(p.src) + '" alt="' + esc(p.own && !p.brand ? T('{n}の写真', { n: T(f.name) }) : T('{brand}（{name}）の写真', { brand: T(p.brand || flagship(f)), name: T(f.name) })) + '" decoding="async">' +
       '<figcaption>' + T('写真：{brand}{credit}より', {
         brand: p.brand ? esc(T(p.brand)) + T('／') : '',
         credit: page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit ? T(p.credit) : T('{name} 公式サイト', { name: T(f.name) })) + '</a>' : esc(T(p.credit || ''))

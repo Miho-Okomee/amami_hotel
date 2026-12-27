@@ -1,5 +1,6 @@
 /* 奄美大島 飲食店の写真（各店の公式サイト、またはホテル・宿の公式サイトや予約サイトの店舗紹介より。お客さんが投稿した口コミ写真・ぐるなびやホットペッパーグルメの写真は使わない。「無断転載禁止」などの書きがあるサイトの写真は使わない。掲載許可は運営者が確認）
-   src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス（公式サイトがhttpのみの店は assets/photos/ に保存）／page: 写真のあるページ／credit: 出典の表記／via: 一覧カードに出す出典名（無いときは「公式サイト」）*/
+   src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス（公式サイトがhttpのみの店は assets/photos/ に保存）／page: 写真のあるページ／credit: 出典の表記／via: 一覧カードに出す出典名（無いときは「公式サイト」）
+   own: true は運営が奄美で自分で撮った写真（shot：撮った日。via・credit は「奄美大好き 運営」。写真の位置情報などは消してある） */
 window.EAT_PHOTOS = {
  "naze-6": {
   "src": "assets/photos/eat-naze-6.jpg",
@@ -950,5 +951,40 @@ window.EAT_PHOTOS = {
   "page": "https://sankansya.com/office/mukumuku/",
   "credit": "社会福祉法人 三環舎（夢来夢来）公式サイト",
   "via": "公式サイト"
+ },
+ "naze-263": {
+  "src": "assets/photos/eat-naze-263.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月6日"
+ },
+ "naze-83": {
+  "src": "assets/photos/eat-naze-83.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月6日"
+ },
+ "kasari-14": {
+  "src": "assets/photos/eat-kasari-14.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月5日"
+ },
+ "kasari-16": {
+  "src": "assets/photos/eat-kasari-16.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月10日"
+ },
+ "kasari-28": {
+  "src": "assets/photos/eat-kasari-28.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月4日"
  }
 };
