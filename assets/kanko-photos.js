@@ -4,7 +4,8 @@
    それ以外は、施設・体験の運営者の公式サイト・観光協会のサイト・予約サイトに載っている写真。
    「無断転載禁止」などの書きがあるサイト（かごしまの旅・奄美せとうち観光協会・県や市町村のサイト など）の写真は使わない
    （credit：出典の表記／via：カードに出す出典名、無いときは「公式サイト」／orig：元の画像／page：出典ページ）。掲載許可は運営者が確認。
-   own: true は運営が奄美で自分で撮った写真（shot：撮った日。via・credit は「奄美大好き 運営」。写真の位置情報などは消してある） */
+   own: true は運営が奄美で自分で撮った写真（shot：撮った日。via・credit は「奄美大好き 運営」。写真の位置情報などは消してある）
+   more: 詳しいページで、いちばん上の写真の下に小さく並べて、押すと大きく出す写真（運営の写真だけ） */
 window.KANKO_PHOTOS = {
  "ayamaru": {
   "src": "assets/photos/kanko-ayamaru.jpg",
@@ -615,6 +616,37 @@ window.KANKO_PHOTOS = {
  },
  "k-kasari-1": {
   "src": "assets/photos/kanko-k-kasari-1.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月11日"
+ },
+ "kuninao": {
+  "src": "assets/photos/kanko-kuninao.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月16日",
+  "more": [
+   {
+    "src": "assets/photos/kanko-kuninao-2.jpg",
+    "shot": "2026年4月16日"
+   },
+   {
+    "src": "assets/photos/kanko-kuninao-3.jpg",
+    "shot": "2026年4月17日"
+   }
+  ]
+ },
+ "saneku": {
+  "src": "assets/photos/kanko-saneku.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月13日"
+ },
+ "k-setouchi-11": {
+  "src": "assets/photos/kanko-k-setouchi-11.jpg",
   "credit": "奄美大好き 運営",
   "via": "奄美大好き 運営",
   "own": true,

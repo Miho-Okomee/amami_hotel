@@ -1,6 +1,7 @@
 /* 買い物のお店の写真（お店・運営会社・奄美空港ターミナルビルの公式サイトの写真。2026年12月）
    src: このサイトに置いた縮小版（長い辺720px）／orig: 元の画像のアドレス／page: 写真のあるページ／credit: 出典の表記／via: 一覧カードに出す出典名
-   原ハブ屋・奄美パーク・道の駅（マングローブパーク）は、観光のページと同じ写真（artist・license があるものは作者とライセンスを出す） */
+   原ハブ屋・奄美パーク・道の駅（マングローブパーク）は、観光のページと同じ写真（artist・license があるものは作者とライセンスを出す）
+   own: true は運営が奄美で自分で撮った写真（shot：撮った日。via・credit は「奄美大好き 運営」。写真の位置情報などは消してある） */
 window.SHOP_PHOTOS = {
  "kasari-1": {
   "src": "assets/photos/shop-kasari-1.jpg",
@@ -113,10 +114,10 @@ window.SHOP_PHOTOS = {
  },
  "setouchi-4": {
   "src": "assets/photos/shop-setouchi-4.jpg",
-  "orig": "https://img15.shop-pro.jp/PA01239/815/etc/footer_slide_image04.jpg",
-  "page": "https://setouchisyuhan.com/",
-  "credit": "瀬戸内酒販 公式サイト",
-  "via": "公式サイト"
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月11日"
  },
  "naze-7": {
   "src": "assets/photos/shop-naze-7.jpg",

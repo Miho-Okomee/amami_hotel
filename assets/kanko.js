@@ -396,12 +396,32 @@
     if (!p) { fig.hidden = true; fig.innerHTML = ''; return; }
     var page = safeUrl(p.page);
     fig.innerHTML = '<img class="ph-img" src="' + esc(p.src) + '" alt="' + esc(T('{name}の写真', { name: T(s.name) })) + '" decoding="async">' +
+      morePhotos(s, p) +
       '<figcaption>' + T('写真：{c}より', { c: (p.artist ? esc(T(p.artist)) + T('／') : '') +
         (page ? '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(p.credit || p.via ? T(p.credit || p.via) : T('公式サイト')) + '</a>' : esc(T(p.credit || ''))) +
         (p.license ? T('（{x}）', { x: safeUrl(p.licenseUrl) ? '<a href="' + esc(p.licenseUrl) + '" target="_blank" rel="noopener">' + esc(T(p.license)) + '</a>' : esc(T(p.license)) }) : '') }) +
       (p.note ? '<br>' + esc(T(p.note)) : '') + '</figcaption>';
     fig.hidden = false;
   }
+  // 運営の写真が何枚もある所は、いちばん上の写真の下に小さく並べ、押すと上の大きい写真がその写真になる
+  function morePhotos(s, p) {
+    var list = [p.src].concat((p.more || []).map(function (q) { return q && q.src; }))
+      .filter(function (src) { return /^assets\/photos\/kanko-[a-z0-9-]+\.jpg$/.test(src || ''); });
+    if (list.length < 2) return '';
+    var alt = T('{name}の写真', { name: T(s.name) });
+    return '<div class="ph-more">' + list.map(function (src, i) {
+      return '<button type="button" class="ph-thumb' + (i ? '' : ' is-on') + '" data-src="' + esc(src) + '" aria-label="' + esc(alt + ' ' + (i + 1)) + '"' + (i ? '' : ' aria-pressed="true"') + '>' +
+        '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async"></button>';
+    }).join('') + '</div>';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('#detail-photo .ph-thumb');
+    if (!b) return;
+    var fig = b.closest('#detail-photo'), big = fig.querySelector(':scope > img.ph-img');
+    if (big) big.src = b.getAttribute('data-src');
+    fig.querySelectorAll('.ph-thumb').forEach(function (x) { x.classList.toggle('is-on', x === b); x.removeAttribute('aria-pressed'); });
+    b.setAttribute('aria-pressed', 'true');
+  });
   // 写真のない浜・岬・展望所は、国土地理院の空中写真（地理院タイル）をその場で読み込んで「空から見た様子」を出す
   var AERIAL_CATS = ['beach', 'cape', 'viewpoint'];
   var AERIAL_URL = 'https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg';
