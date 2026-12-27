@@ -1250,5 +1250,8 @@ I18N.add({
 "2026年12月": "Dec 2026",
 "リス": "Squirrel",
 "カワセミ": "Common Kingfisher",
-"魚": "Fish"
+"魚": "Fish",
+"18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (this may be out of date)",
+"日曜日、お盆、年末年始": "Sun, Obon, New Year holidays",
+"小料理 遊杜里路（ユトリロ）": "Koryori Yutoriro"
 });

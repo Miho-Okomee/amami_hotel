@@ -761,9 +761,10 @@ window.STAY_PHOTOS = {
  },
  "setouchi-41": {
   "src": "assets/photos/setouchi-41.jpg",
-  "orig": "https://nepusu.com/common/img/index/lead.jpg",
-  "page": "https://nepusu.com/",
-  "credit": "お宿ねぷす 公式サイト"
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月11日"
  },
  "setouchi-42": {
   "src": "assets/photos/setouchi-42.jpg",

@@ -746,5 +746,7 @@ I18N.add({
 "2026年12月": "Dez. 2026",
 "リス": "Eichhörnchen",
 "カワセミ": "Eisvogel",
-"魚": "Fische"
+"魚": "Fische",
+"18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (möglicherweise veraltet)",
+"日曜日、お盆、年末年始": "So., Obon, Neujahr"
 });

@@ -746,5 +746,7 @@ I18N.add({
 "2026年12月": "Dic 2026",
 "リス": "Scoiattolo",
 "カワセミ": "Martin pescatore",
-"魚": "Pesci"
+"魚": "Pesci",
+"18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (info forse non aggiornata)",
+"日曜日、お盆、年末年始": "Dom, Obon, festività di Capodanno"
 });

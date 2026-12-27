@@ -746,5 +746,7 @@ I18N.add({
 "2026年12月": "Dis 2026",
 "リス": "Tupai",
 "カワセミ": "Burung raja udang biasa",
-"魚": "Ikan"
+"魚": "Ikan",
+"18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (maklumat ini mungkin sudah lapuk)",
+"日曜日、お盆、年末年始": "Ahd, Obon, cuti Tahun Baharu"
 });

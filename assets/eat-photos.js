@@ -533,10 +533,10 @@ window.EAT_PHOTOS = {
  },
  "setouchi-12": {
   "src": "assets/photos/eat-setouchi-12.jpg",
-  "orig": "https://www.amami-sakana.com/images/fb/1253078161573521375e0f74.70212213461508584.jpg",
-  "page": "https://www.amami-sakana.com/news/6",
-  "credit": "島魚 あま海 公式サイト",
-  "via": "公式サイト"
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月15日"
  },
  "kasari-3": {
   "src": "assets/photos/eat-kasari-3.jpg",
@@ -986,5 +986,33 @@ window.EAT_PHOTOS = {
   "via": "奄美大好き 運営",
   "own": true,
   "shot": "2026年4月4日"
+ },
+ "sumiyou-5": {
+  "src": "assets/photos/eat-sumiyou-5.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月16日"
+ },
+ "naze-42": {
+  "src": "assets/photos/eat-naze-42.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月15日"
+ },
+ "naze-357": {
+  "src": "assets/photos/eat-naze-357.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月15日"
+ },
+ "rito-7": {
+  "src": "assets/photos/eat-rito-7.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月13日"
  }
 };

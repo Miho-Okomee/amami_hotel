@@ -746,5 +746,7 @@ I18N.add({
 "2026年12月": "Dis 2026",
 "リス": "Squirrel",
 "カワセミ": "Karaniwang kingfisher",
-"魚": "Isda"
+"魚": "Isda",
+"18:00〜翌0:00（古い情報かもしれません）": "18:00–24:00 (maaaring hindi na ito updated)",
+"日曜日、お盆、年末年始": "Sun, Obon, bakasyon ng Bagong Taon"
 });

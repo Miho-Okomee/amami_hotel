@@ -6,7 +6,7 @@
    全エリアの洗い直し（naze-155〜・kasari-13〜・sumiyou-5〜・tatsugo-13〜・yamato-10・uken-2〜・setouchi-18〜・rito-13〜）：2026年12月に追加。食べログの奄美市・龍郷町・大和村・宇検村・瀬戸内町の全ジャンルの一覧（奄美市577件など）を1ページずつ見て、まだ載っていなかったお店を各店のページで確認。閉店・移転・休業の印があるお店、情報が少なく営業しているか分からないお店（電話番号がない、営業時間も日付つきの口コミもない、前の店の古い掲載らしい など）は載せない（店名・住所・電話・営業時間・定休日の事実のみ。文章・写真は使わない）
    hoursSrc：営業時間をあとから調べたお店の出典（2026年12月に、お店・ホテル・チェーンの公式サイトや県のページなどで確認）
    lat/lng は国土地理院の住所検索APIで住所から割り出した目安。geoLevel: block=番地付近 / village=集落の中心あたり / town=町の中心あたり
-   （kasari-16・kasari-28 は、運営がお店で撮った写真の撮影地から） */
+   （kasari-16・kasari-28・sumiyou-5・rito-7・naze-357 は、運営がお店で撮った写真の撮影地から） */
 window.EAT_DATA = {
  "surveyDate": "2026年12月20日",
  "areas": [
@@ -3275,7 +3275,7 @@ window.EAT_DATA = {
     "lunch": "予約制（前日までに電話）"
    },
    "price": null,
-   "kw": "ケーキ 弁当 ランチ",
+   "kw": "ティキカフェ ケーキ 弁当 ランチ カレー",
    "url": "https://www.instagram.com/tiki_cafe_mochiko",
    "linkType": "instagram",
    "src": [
@@ -3283,9 +3283,9 @@ window.EAT_DATA = {
    ],
    "srcPage": "https://www.setouchi-welcome.com/spotinfo/tiki-cafe",
    "asOf": null,
-   "lat": 28.148466,
-   "lng": 129.21286,
-   "geoLevel": "village"
+   "lat": 28.144344,
+   "lng": 129.208725,
+   "geoLevel": "block"
   },
   {
    "id": "rito-8",
@@ -7069,9 +7069,9 @@ window.EAT_DATA = {
     "name": "食べログ",
     "url": "https://tabelog.com/en/kagoshima/A4605/A460502/46007908/"
    },
-   "lat": 28.266092,
-   "lng": 129.40535,
-   "geoLevel": "village"
+   "lat": 28.264631,
+   "lng": 129.408433,
+   "geoLevel": "block"
   },
   {
    "id": "naze-168",
@@ -13243,6 +13243,39 @@ window.EAT_DATA = {
     "name": "お店のFacebook",
     "url": "https://www.facebook.com/teisyokuya.teru/"
    }
+  },
+  {
+   "id": "naze-357",
+   "area": "naze",
+   "num": 357,
+   "name": "小料理 遊杜里路（ユトリロ）",
+   "genre": "izakaya",
+   "island": null,
+   "addr": "名瀬長浜町11-1",
+   "fullAddr": "鹿児島県奄美市名瀬長浜町11-1",
+   "addrNote": null,
+   "tel": "0997-53-2858",
+   "hours": "18:00〜翌0:00（古い情報かもしれません）",
+   "holiday": "日曜日、お盆、年末年始",
+   "meal": {
+    "dinner": "18:00〜翌0:00"
+   },
+   "price": null,
+   "kw": "ユトリロ ゆとりろ 小料理 居酒屋",
+   "url": null,
+   "linkType": null,
+   "src": [
+    "web"
+   ],
+   "srcPage": "https://www.mapion.co.jp/phonebook/M01009/46222/G7480260-001/",
+   "asOf": "2026年12月",
+   "hoursSrc": {
+    "name": "FREESPOT",
+    "url": "http://www.freespot.com/map/tenpo.php?n=12911"
+   },
+   "lat": 28.392619,
+   "lng": 129.494719,
+   "geoLevel": "block"
   },
   {
    "id": "kasari-58",

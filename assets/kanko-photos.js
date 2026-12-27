@@ -97,12 +97,10 @@ window.KANKO_PHOTOS = {
  },
  "materiya": {
   "src": "assets/photos/kanko-materiya.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Materiya_waterfall_Kagoshima_JAPAN.jpg",
-  "artist": "Si-take.（日本語版ウィキペディア）",
-  "credit": "Wikimedia Commons",
-  "via": "Wikimedia Commons",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.ja"
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月16日"
  },
  "borekura": {
   "src": "assets/photos/kanko-borekura.jpg",
@@ -147,12 +145,10 @@ window.KANKO_PHOTOS = {
  },
  "honohoshi": {
   "src": "assets/photos/kanko-honohoshi.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Amami_island_Honohoshi_beach.jpg",
-  "artist": "Niiryoku2910",
-  "credit": "Wikimedia Commons",
-  "via": "Wikimedia Commons",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja"
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月15日"
  },
  "kouchiyama": {
   "src": "assets/photos/kanko-kouchiyama.jpg",
@@ -651,5 +647,54 @@ window.KANKO_PHOTOS = {
   "via": "奄美大好き 運営",
   "own": true,
   "shot": "2026年4月11日"
+ },
+ "k-rito-9": {
+  "src": "assets/photos/kanko-k-rito-9.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月13日"
+ },
+ "k-rito-3": {
+  "src": "assets/photos/kanko-k-rito-3.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月14日"
+ },
+ "k-yamato-2": {
+  "src": "assets/photos/kanko-k-yamato-2.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月16日"
+ },
+ "k-rito-7": {
+  "src": "assets/photos/kanko-k-rito-7.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月13日"
+ },
+ "k-rito-17": {
+  "src": "assets/photos/kanko-k-rito-17.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月13日"
+ },
+ "shodon": {
+  "src": "assets/photos/kanko-shodon.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月14日"
+ },
+ "k-yamato-7": {
+  "src": "assets/photos/kanko-k-yamato-7.jpg",
+  "credit": "奄美大好き 運営",
+  "via": "奄美大好き 運営",
+  "own": true,
+  "shot": "2026年4月16日"
  }
 };
