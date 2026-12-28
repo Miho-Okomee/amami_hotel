@@ -30,7 +30,8 @@ android {
             if (System.getenv("AMAMI_KEYSTORE")) {
                 storeFile file(System.getenv("AMAMI_KEYSTORE"))
                 storePassword System.getenv("AMAMI_KEYSTORE_PASSWORD")
-                keyAlias "upload"
+                // 鍵の名前（別名）は android-release.yml が鍵のファイルから読み取って渡す
+                keyAlias(System.getenv("AMAMI_KEY_ALIAS") ?: "upload")
                 keyPassword System.getenv("AMAMI_KEYSTORE_PASSWORD")
             }
         }

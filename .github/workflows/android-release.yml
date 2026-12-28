@@ -67,10 +67,26 @@ jobs:
           KEY_PASS: ${{ secrets.AMAMI_KEYSTORE_PASSWORD }}
         run: |
           if [ -n "$KEY_B64" ] && [ -n "$KEY_PASS" ]; then
-            echo "$KEY_B64" | tr -d ' \r\n' | base64 -d > "$RUNNER_TEMP/upload-keystore.jks"
-            echo "AMAMI_KEYSTORE=$RUNNER_TEMP/upload-keystore.jks" >> "$GITHUB_ENV"
+            KS="$RUNNER_TEMP/upload-keystore.jks"
+            if ! echo "$KEY_B64" | tr -d ' \r\n' | base64 -d > "$KS" 2>/dev/null; then
+              echo "::error::AMAMI_KEYSTORE_BASE64 を鍵のファイルに戻せなかった。base64 の文字が途中で切れていないか、Secrets に貼り直して確かめる"
+              exit 1
+            fi
+            # 鍵のファイルが開けるか（パスワードが合っているか）を先に確かめ、署名用の鍵の名前（別名）を読み取る
+            if ! LIST=$(keytool -list -keystore "$KS" -storepass "$KEY_PASS" 2>&1); then
+              echo "$LIST" | grep -i 'error' | head -3
+              echo "::error::鍵のファイルを開けなかった。AMAMI_KEYSTORE_PASSWORD が鍵のパスワードと合っていないか、AMAMI_KEYSTORE_BASE64 が鍵のファイル（.jks）を base64 にしたものになっていない"
+              exit 1
+            fi
+            ALIAS=$(echo "$LIST" | grep -m1 'PrivateKeyEntry' | cut -d, -f1)
+            if [ -z "$ALIAS" ]; then
+              echo "::error::鍵のファイルに、署名に使う鍵（PrivateKeyEntry）が入っていない"
+              exit 1
+            fi
+            echo "AMAMI_KEYSTORE=$KS" >> "$GITHUB_ENV"
             echo "AMAMI_KEYSTORE_PASSWORD=$KEY_PASS" >> "$GITHUB_ENV"
-            echo "署名つきで組み立てます"
+            echo "AMAMI_KEY_ALIAS=$ALIAS" >> "$GITHUB_ENV"
+            echo "署名つきで組み立てます（鍵の名前：$ALIAS）"
           else
             echo "::warning::署名の鍵（Secrets）がまだ無いので、署名なしで組み立てます。このファイルは Google Play には出せません"
           fi
@@ -82,7 +98,7 @@ jobs:
         run: |
           export AMAMI_VERSION_CODE=$((100 + GITHUB_RUN_NUMBER))
           chmod +x gradlew
-          ./gradlew --no-daemon bundleRelease
+          ./gradlew --no-daemon bundleRelease || { echo "::error::組み立て（Gradle）で止まった。この手順のログの「What went wrong」の下の行が理由"; exit 1; }
           ls -l app/build/outputs/bundle/release/
           echo "版の番号 $AMAMI_VERSION_CODE（名前 $AMAMI_VERSION_NAME）" >> "$GITHUB_STEP_SUMMARY"
 
@@ -90,7 +106,9 @@ jobs:
         if: env.AMAMI_KEYSTORE != ''
         run: |
           AAB=app/android/app/build/outputs/bundle/release/app-release.aab
-          jarsigner -verify "$AAB" | tee /dev/stderr | grep -q "jar verified" || { echo "::error::署名を確かめられなかった"; exit 1; }
+          jarsigner -verify "$AAB" > "$RUNNER_TEMP/verify.txt" 2>&1 || true
+          cat "$RUNNER_TEMP/verify.txt"
+          grep -q "jar verified" "$RUNNER_TEMP/verify.txt" || { echo "::error::できたファイルの署名を確かめられなかった"; exit 1; }
           # Play Console の「アプリの完全性」に出るアップロード鍵の指紋と見くらべられるように、実行の結果のページに出す
           echo "アップロード鍵の指紋（SHA-256）：$(keytool -printcert -jarfile "$AAB" | grep -m1 'SHA256:' | sed 's/.*SHA256: *//')" >> "$GITHUB_STEP_SUMMARY"
 
