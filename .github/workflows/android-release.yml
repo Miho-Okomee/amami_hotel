@@ -8,6 +8,11 @@
 # - 署名つきのときは、署名を確かめてから、鍵の指紋を実行の結果のページに出す
 # - できたファイル（.aab）は、実行結果の画面のいちばん下「Artifacts」からダウンロードして、Play Console に上げる
 # - 版の番号（versionCode）は、このワークフローを動かした回数（100 + 回数）。上げるたびに増える
+# - ［Run workflow］で「上げる先」を選ぶと、できた .aab をそのまま Google Play に上げる（API で）
+#     internal … 内部テスト　alpha … クローズドテスト　none … 上げない（ファイルだけ）
+#   上げるには Secrets の PLAY_SERVICE_ACCOUNT_JSON（サービス アカウントの鍵の JSON）が要る
+#   リリースノートは app/store/whatsnew/<言語>.txt。製品版にはこの仕組みでは上げない
+#   main に入れたときの確かめの実行では、Play には上げない
 name: Android release (Google Play)
 
 on:
@@ -17,6 +22,15 @@ on:
         description: '版の名前（ストアに出る。例 1.0、1.1）'
         required: true
         default: '1.0'
+      play_track:
+        description: 'できたら Google Play に上げる先（none は上げずにファイルだけ作る）'
+        required: true
+        default: 'internal'
+        type: choice
+        options:
+          - internal
+          - alpha
+          - none
   push:
     branches: [main]
     paths:
@@ -116,7 +130,23 @@ jobs:
         if: always()
         run: rm -f "$RUNNER_TEMP/upload-keystore.jks"
 
+      - name: Google Play に上げる
+        if: github.event_name == 'workflow_dispatch' && inputs.play_track != 'none'
+        env:
+          PLAY_SA_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          PLAY_TRACK: ${{ inputs.play_track }}
+          AAB: app/android/app/build/outputs/bundle/release/app-release.aab
+          VERSION_NAME: ${{ inputs.version_name || '1.0' }}
+        run: |
+          if [ -z "$AMAMI_KEYSTORE" ]; then
+            echo "::error::署名なしのファイルは Google Play に上げられない（署名の鍵の Secrets を確かめる）"
+            exit 1
+          fi
+          python3 -m pip install --quiet --disable-pip-version-check google-auth==2.63.7 requests==2.34.2
+          python3 app/play-upload.py
+
       - uses: actions/upload-artifact@v6
+        if: always()
         with:
           name: amami-guide-release-aab
           path: app/android/app/build/outputs/bundle/release/*.aab

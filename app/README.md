@@ -52,6 +52,16 @@ Actions の画面で「Android test app」の実行を開き、いちばん下�
 - 版の番号（versionCode）は、このワークフローを動かした回数に 100 を足した数。動かすたびに増える
 - Google Play では「Play アプリ署名」を使う（Google がストア用の鍵を持ち、こちらの鍵は上げるときにだけ使う）。アップロード鍵をなくしたときは、Play Console から作り直しを頼める
 
+### Play に自動で上げる（API）
+
+［Run workflow］の「上げる先」で `internal`（内部テスト）か `alpha`（クローズドテスト）を選ぶと、組み立てたあと `app/play-upload.py` が Google Play Developer API で `.aab` を上げ、そのトラックに新しいリリースを入れる。`none` を選ぶとファイルを作るだけ。製品版にはこの仕組みでは上げない（製品版は Play Console で人が出す）。
+
+- 使うのは Google Cloud の「サービス アカウント」の鍵（JSON）。GitHub の Secrets の `PLAY_SERVICE_ACCOUNT_JSON` に、ファイルの中身をまるごと入れる。鍵のファイルはリポジトリにもチャットにも入れない
+- サービス アカウントは、Play Console の「ユーザーと権限」に招待し、このアプリだけに、テスト版トラックへのリリースの権限を付ける（製品版の権限は付けない）
+- リリースノートは `app/store/whatsnew/ja-JP.txt` など（ファイルの名前が言語。1つ500文字まで）。版を出す前に書きかえる
+- リリース名は「版の名前」（例 `1.0`）。リリースは「公開」（completed）で入る。ほかの変更が審査待ちで自動で審査に回せないときは、確定だけして、実行の結果のページに「Play Console から審査に送る」と出す
+- main に入れたときの確かめの実行では、Play には上げない
+
 ## まだのこと
 
 - iOS 版
