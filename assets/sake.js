@@ -176,6 +176,73 @@
     return near.map(function (x) { return { f: BY_ID.get(x.it.id) }; });
   }
 
+  /* ---------- 黒糖焼酎が飲めるお店（お店のメニュー・公式サイトなどで確かめたお店だけ。assets/sake-bars.js） ---------- */
+  var BARS = window.SAKE_BARS || null;
+  var BAR_TEXT = {
+    head: T('黒糖焼酎が飲めるお店'),
+    note: T('お店のメニューや公式サイト、酒蔵の「飲めるお店」の一覧で、黒糖焼酎を出していると確かめたお店です（{date}時点）。置いている銘柄は変わることがあります。'),
+    mine: T('この蔵の銘柄'), ours: T('この蔵のお酒あり'), any: T('黒糖焼酎あり'),
+    more: T('ほかのお店も見る（{n}店）'),
+    none: T('この蔵の銘柄を置いていると確かめたお店は、まだありません。黒糖焼酎が飲める近くのお店を出しています。')
+  };
+  var BAR_FIRST = 6;
+  function barKm(a, b) {
+    var r = Math.PI / 180, x = (b.lng - a.lng) * r * Math.cos((a.lat + b.lat) / 2 * r), y = (b.lat - a.lat) * r;
+    return Math.sqrt(x * x + y * y) * 6371;
+  }
+  function barDist(d) { return d < 0.1 ? T('すぐ近く') : T('ここから{d}', { d: T('約{d}km', { d: d < 10 ? d.toFixed(1) : Math.round(d) }) }); }
+  function barItem(s) {
+    var p = s.photo;
+    return {
+      cat: 'eat', id: s.id, name: T(s.name), nameJa: I18N.orig(s.name), area: s.area, lat: s.lat, lng: s.lng, tel: s.tel,
+      block: s.geoLevel === 'block', addrQ: s.name + ' ' + s.fullAddr,
+      place: CARD.SHORT ? CARD.SHORT[s.area] : '', ph: CARD.SHORT ? CARD.SHORT[s.area] : '',
+      sub: '<p class="rc-sub">' + (CARD.GENRE_SHORT[s.genre] ? '<span class="rc-tag">' + esc(CARD.GENRE_SHORT[s.genre]) + '</span>' : '') +
+        '<span class="rc-hours">' + icon('clock') + '<span>' + (s.hours ? esc(T(s.hours)) : esc(CARD.MEAL_TEXT.unknown)) + '</span></span></p>',
+      // 写真の出どころの書き方は cards.js と同じ（「公式サイトより」など）
+      photo: p ? { src: p.src, credit: p.artist ? T(p.artist) + T('／') + T(p.license || '') : T('{v}より', { v: I18N.TC ? I18N.TC('credit', p.via || '公式サイト') : T(p.via || '公式サイト') }), fit: !!p.fit, bg: /^#[0-9a-f]{6}$/i.test(p.bg || '') ? p.bg : '#fff' } : null,
+      href: 'eat.html#/eat/' + s.id
+    };
+  }
+  // この蔵の銘柄があるお店を先に（近い順）、つぎに黒糖焼酎が飲めるほかのお店（近い順）
+  function renderBars(f) {
+    var sec = $('bars');
+    if (!sec) return;
+    if (!BARS || !BARS.shops || !BARS.shops.length) { sec.hidden = true; return; }
+    var rows = BARS.shops.map(function (s) {
+      var b = s.byKura && s.byKura[f.id];
+      return { s: s, d: barKm(f, s), mine: b || null };
+    }).sort(function (x, y) { return (y.mine ? 1 : 0) - (x.mine ? 1 : 0) || x.d - y.d; });
+    var hasMine = rows.some(function (r) { return r.mine; });
+    function one(r) {
+      // 銘柄の名前が分からないとき（酒蔵の「飲めるお店」の一覧に載っているだけ）は「この蔵のお酒」
+      var tag = r.mine
+        ? '<p class="bar-tag is-mine">' + icon('sake') + '<span>' + (r.mine.length ? esc(BAR_TEXT.mine) + T('：') + '<b>' + esc(r.mine.map(function (b) { return T(b); }).join(T('、'))) + '</b>' : '<b>' + esc(BAR_TEXT.ours) + '</b>') + '</span></p>'
+        : '<p class="bar-tag">' + icon('sake') + '<span>' + esc(BAR_TEXT.any) + '</span></p>';
+      var links = (r.s.srcs || []).filter(function (x) { return safeUrl(x.url); }).map(function (x) {
+        return '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(T(x.name)) + '</a>';
+      });
+      var src = links.length ? '<p class="bar-src">' + T('確かめた先：{s}', { s: links.join(T('、')) }) + '</p>' : '';
+      return CARD.card(barItem(r.s), barDist(r.d), { extra: tag + src });
+    }
+    var first = rows.slice(0, BAR_FIRST), rest = rows.slice(BAR_FIRST);
+    sec.hidden = false;
+    sec.innerHTML = '<h2 class="d-h2" id="bars-t">' + esc(BAR_TEXT.head) + '</h2>' +
+      '<p class="bar-note">' + esc(BAR_TEXT.note.replace('{date}', I18N.date(BARS.asOf))) + '</p>' +
+      (hasMine ? '' : '<p class="bar-note">' + esc(BAR_TEXT.none) + '</p>') +
+      '<div class="r-list near-list">' + first.map(one).join('') + '</div>' +
+      (rest.length ? '<div class="r-list near-list" id="bars-rest" hidden>' + rest.map(one).join('') + '</div>' +
+        '<p class="bar-more"><button type="button" class="more-btn" id="bars-more" aria-controls="bars-rest" aria-expanded="false">' + esc(BAR_TEXT.more.replace('{n}', rest.length)) + '</button></p>' : '') +
+      '<p class="bar-age">' + esc(T('お酒は20歳になってから。飲酒運転は法律で禁止されています。')) + '</p>';
+    var mb = $('bars-more');
+    if (mb) mb.addEventListener('click', function () { $('bars-rest').hidden = false; mb.parentNode.remove(); });
+    if (FAV) FAV.sync();
+  }
+  if (FAV && BARS && BARS.shops) FAV.register('eat', function (id) {
+    var s = BARS.shops.filter(function (x) { return x.id === id; })[0];
+    return s && { name: s.name, sub: [s.genreJa, s.areaJa].filter(Boolean).join('・'), img: s.photo ? s.photo.src : '', fit: !!(s.photo && s.photo.fit), href: 'eat.html#/eat/' + s.id };
+  });
+
   /* ---------- 酒蔵の紹介・代表銘柄（詳細を開いたときだけ読み込む） ---------- */
   // 画面の言葉はここに集める。ほかの言語にするときは window.AMAMI_TEXT.sake で差し替える
   var TEXT = {
@@ -555,6 +622,7 @@
     setBack();
     document.title = T('{name}｜奄美大島の酒蔵', { name: T(f.name) });
     var near = renderDetail(f);
+    renderBars(f);
     renderDetailPhoto(f);
     window.scrollTo(0, 0);
     showDetailMap(f, near);

@@ -7,8 +7,8 @@
 <title>奄美大島の酒蔵</title>
 <meta name="description" content="奄美大島本島にある奄美黒糖焼酎の酒蔵（蔵元）の詳しい情報（代表銘柄・見学・直売所・電話・ルート・地図）。酒蔵はトップのさがす画面の［酒蔵］で探せます。">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="">
-<script src="assets/i18n.js?v=20261228a" data-packs="ui sake"></script>
-<link rel="stylesheet" href="assets/style.css?v=20261228a">
+<script src="assets/i18n.js?v=20261228b" data-packs="ui sake"></script>
+<link rel="stylesheet" href="assets/style.css?v=20261228b">
 </head>
 <body class="theme-sake app">
 
@@ -72,6 +72,8 @@
         <div class="detail-map" id="detail-map" role="region" aria-label="酒蔵の位置"></div>
         <p class="map-note" id="detail-map-note"></p>
       </section>
+      <!-- 黒糖焼酎が飲めるお店（確かめたお店だけ。assets/sake-bars.js） -->
+      <section class="info bar-sec" id="bars" aria-labelledby="bars-t" hidden></section>
       <section class="info" aria-labelledby="same-title">
         <h2 class="d-h2" id="same-title">近くの酒蔵</h2>
         <div class="r-list near-list" id="nearby"></div>
@@ -100,12 +102,13 @@
 </footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin=""></script>
-<script src="assets/fav.js?v=20261228a"></script>
-<script src="assets/share.js?v=20261228a"></script>
-<script src="assets/appnav.js?v=20261228a"></script>
-<script src="assets/sake-data.js?v=20261228a"></script>
-<script src="assets/sake-photos.js?v=20261228a"></script>
-<script src="assets/cards.js?v=20261228a"></script>
-<script src="assets/sake.js?v=20261228a"></script>
+<script src="assets/fav.js?v=20261228b"></script>
+<script src="assets/share.js?v=20261228b"></script>
+<script src="assets/appnav.js?v=20261228b"></script>
+<script src="assets/sake-data.js?v=20261228b"></script>
+<script src="assets/sake-photos.js?v=20261228b"></script>
+<script src="assets/sake-bars.js?v=20261228b"></script>
+<script src="assets/cards.js?v=20261228b"></script>
+<script src="assets/sake.js?v=20261228b"></script>
 </body>
 </html>

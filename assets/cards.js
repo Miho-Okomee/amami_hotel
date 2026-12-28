@@ -442,7 +442,7 @@
     CAR_TEXT: CAR_TEXT, CAR_TAB: CAR_TAB, carKind: carKind,
     MEAL_TEXT: MEAL_TEXT,
     SNS_TEXT: SNS_TEXT, snsOf: snsOf, showSns: showSns, snsExtra: snsExtra, snsFact: snsFact, snsInfo: snsInfo,
-    GENRE_SHORT: GENRE_SHORT,
+    GENRE_SHORT: GENRE_SHORT, SHORT: SHORT,
     KANKO_KINDS: KANKO_KINDS, KANKO_KIND_TEXT: KANKO_KIND_TEXT, kankoKinds: kankoKinds, kankoKindMatch: kankoKindMatch, kankoKindLabel: kankoKindLabel, kankoCatLabel: kankoCatLabel, kankoTags: kankoTags, tags: tags
   };
 })();
