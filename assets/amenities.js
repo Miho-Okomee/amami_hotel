@@ -142,7 +142,6 @@ window.STAY_AMENITIES = {
   "setouchi-34": {"parking": true, "parkingNote": "宿の前に1台・無料", "breakfast": false, "src": ["official"]},
   "setouchi-35": {"parking": true, "parkingNote": "10台・無料", "net": "wifi", "src": ["rakuten"]},
   "setouchi-36": {"parking": true, "parkingNote": "2台・無料（要予約）", "net": "wifi", "src": ["official", "rakuten"]},
-  "setouchi-37": {"parking": true, "parkingNote": "6台・無料", "net": "wifi", "src": ["rakuten"]},
   "setouchi-39": {"breakfast": true, "src": ["official"]},
   "setouchi-40": {"parking": true, "parkingNote": "ホテル建物横・有料（1泊500円）", "net": "wifi", "breakfast": true, "src": ["official"]},
   "setouchi-41": {"parking": true, "parkingNote": "無料（8台・先着順）", "net": "wifi", "breakfast": true, "src": ["official", "rakuten"]},

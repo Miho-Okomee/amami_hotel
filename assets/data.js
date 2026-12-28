@@ -3749,41 +3749,6 @@ window.STAY_DATA = {
    "pricePP": 6000
   },
   {
-   "id": "setouchi-37",
-   "area": "setouchi",
-   "num": 37,
-   "name": "民宿よーりよーり",
-   "url": "https://yo-ri.la.coocan.jp/",
-   "linkType": "official",
-   "island": null,
-   "addr": "久根津815-2",
-   "fullAddr": "鹿児島県大島郡瀬戸内町久根津815-2",
-   "addrNote": null,
-   "type": "minshuku",
-   "tel": "0997-72-5035",
-   "lat": 28.169443,
-   "lng": 129.306213,
-   "geoLevel": "village",
-   "notice": "休業中（2027年春の再開を目指して準備中と、宿の公式サイトにあります。2026年12月に確認）",
-   "noticeShort": "休業中・2027年春に再開予定",
-   "src": [
-    {
-     "name": "宿の公式サイト",
-     "url": "https://yo-ri.la.coocan.jp/"
-    },
-    {
-     "name": "楽天トラベル",
-     "url": "https://travel.rakuten.co.jp/HOTEL/137887/137887.html"
-    }
-   ],
-   "asOf": "2026年12月",
-   "priceOld": {
-    "price": "¥6,930〜",
-    "priceValue": 6930,
-    "priceAsOf": "2026年12月"
-   }
-  },
-  {
    "id": "setouchi-39",
    "area": "setouchi",
    "num": 39,
