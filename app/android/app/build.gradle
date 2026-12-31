@@ -50,8 +50,10 @@ android {
             if (System.getenv("AMAMI_KEYSTORE")) {
                 signingConfig signingConfigs.release
             }
-            // 中身はほとんどがサイトのファイルで、縮めても小さくならない。部品が消えて動かなくなるのを避けて、縮めない
-            minifyEnabled false
+            // Java の部品を R8 で縮めて名前を短くする（難読化）。Play Console の「DEX コードの最適化」で、
+            // 難読化の割合が 25% を下回ると注意が出るため（2026年12月）。消えると困る部品は proguard-rules.pro で残す。
+            // 名前の対応表（mapping）は .aab の中に入り、Play がクラッシュの報告を読めるように使う
+            minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
