@@ -722,5 +722,13 @@ I18N.add({
 "写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Resized for this site (edited by the I Love Amami team)",
 "奄美市 住用総合支所": "Amami City Sumiyo General Branch Office",
 "住用総合支所": "Sumiyo General Branch Office",
-"奄美市 世界自然遺産課": "Amami City World Natural Heritage Division"
+"奄美市 世界自然遺産課": "Amami City World Natural Heritage Division",
+/* アプリの中で出す言い回し（ブラウザではなくアプリに保存・スマホの設定・広告の印）2027年1月 */
+"広告": "Ad",
+"広告の設定": "Ad settings",
+"お気に入りは、このスマホのアプリの中に保存されます。ほかの端末とは共有されず、アプリを削除すると消えます。": "Favorites are saved in this app on your phone. They are not shared with other devices and are lost if you delete the app.",
+"位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこのアプリの中に保存されます（アプリを削除するとリセットされます）。": "Your location is used only to check stamps and suggest nearby spots, and is never sent anywhere. Stamps are saved in this app (deleting the app resets them).",
+"この端末では現在地を使えません。": "Location is not available on this device.",
+"位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、スマホの設定でこのアプリの位置情報を許可してください。": "Location access was not allowed, so we could not sort by distance. To use it, allow location for this app in your phone’s settings.",
+"位置情報の利用が許可されていません。スマホの設定で、このアプリの位置情報を「許可」にしてから、もう一度お試しください。": "Location access is not allowed. Set location to Allow for this app in your phone’s settings, then try again.",
 });

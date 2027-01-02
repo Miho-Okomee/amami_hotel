@@ -706,5 +706,13 @@ I18N.add({
 "写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Redimensionada para este site (editada pela equipe do Amo Amami)",
 "奄美市 住用総合支所": "Subprefeitura de Sumiyo da cidade de Amami",
 "住用総合支所": "Sucursal Geral de Sumiyo",
-"奄美市 世界自然遺産課": "Divisão do Patrimônio Natural Mundial da cidade de Amami"
+"奄美市 世界自然遺産課": "Divisão do Patrimônio Natural Mundial da cidade de Amami",
+/* アプリの中で出す言い回し（ブラウザではなくアプリに保存・スマホの設定・広告の印）2027年1月 */
+"広告": "Anúncio",
+"広告の設定": "Configurações de anúncios",
+"お気に入りは、このスマホのアプリの中に保存されます。ほかの端末とは共有されず、アプリを削除すると消えます。": "Os favoritos ficam salvos neste app do celular. Não são compartilhados com outros aparelhos e são perdidos se você excluir o app.",
+"位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこのアプリの中に保存されます（アプリを削除するとリセットされます）。": "Sua localização é usada apenas para validar carimbos e sugerir locais próximos, e nunca é enviada a lugar nenhum. Os carimbos ficam salvos neste app (excluir o app apaga tudo).",
+"この端末では現在地を使えません。": "A localização não está disponível neste aparelho.",
+"位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、スマホの設定でこのアプリの位置情報を許可してください。": "O acesso à localização não foi permitido, então não foi possível ordenar por distância. Para usar, permita a localização para este app nas configurações do celular.",
+"位置情報の利用が許可されていません。スマホの設定で、このアプリの位置情報を「許可」にしてから、もう一度お試しください。": "O acesso à localização não está permitido. Defina a localização como Permitir para este app nas configurações do celular e tente de novo.",
 });

@@ -190,7 +190,7 @@
           '<li>' + T('スポットの近く（およそ{r}m以内）で「スタンプを押す」を押すと、スタンプがたまります。', { r: D.radius }) + '</li>' +
           '<li>' + T('観光スポットは1か所{spot}pt、体験は1か所{act}pt。ポイントがたまると称号が上がります。', { spot: D.points.spot, act: D.points.activity }) + '</li>' +
           '<li>' + T('称号は全{n}段階：{list}', { n: D.levels.length, list: D.levels.map(function (l, i) { return T('Lv.{n}「{title}」', { n: i + 1, title: esc(T(l.title)) }); }).join('→') }) + '</li>' +
-          '<li>' + T('位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこの端末のブラウザに保存されます（ブラウザのデータを消すとリセットされます）。') + '</li>' +
+          '<li>' + (I18N.inApp ? T('位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこのアプリの中に保存されます（アプリを削除するとリセットされます）。') : T('位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこの端末のブラウザに保存されます（ブラウザのデータを消すとリセットされます）。')) + '</li>' +
           '<li>' + T('運転中は画面を操作しないでください。スタンプは車を止めてから押しましょう。') + '</li>' +
         '</ul>' +
         (n ? '<button type="button" class="link-btn" id="reset-book">' + T('スタンプ帳をリセットする') + '</button>' : '') +
@@ -284,14 +284,14 @@
       }, 300);
       return;
     }
-    if (!('geolocation' in navigator)) return ng(T('この端末・ブラウザでは現在地を使えません。'));
+    if (!('geolocation' in navigator)) return ng(T(I18N.inApp ? 'この端末では現在地を使えません。' : 'この端末・ブラウザでは現在地を使えません。'));
     navigator.geolocation.getCurrentPosition(function (p) {
       state.here = { lat: p.coords.latitude, lng: p.coords.longitude };
       state.hereAt = Date.now();
       ok(p);
     }, function (err) {
       ng(err.code === 1
-        ? T('位置情報の利用が許可されていません。ブラウザ（またはスマホ）の設定で、このページの位置情報を「許可」にしてから、もう一度お試しください。')
+        ? T(I18N.inApp ? '位置情報の利用が許可されていません。スマホの設定で、このアプリの位置情報を「許可」にしてから、もう一度お試しください。' : '位置情報の利用が許可されていません。ブラウザ（またはスマホ）の設定で、このページの位置情報を「許可」にしてから、もう一度お試しください。')
         : T('現在地を確認できませんでした。空が見える場所で、少し待ってからもう一度お試しください。'));
     }, { enableHighAccuracy: !!precise, timeout: 20000, maximumAge: 0 });
   }
@@ -686,7 +686,7 @@
         (window.AmamiShare ? AmamiShare.btn(T(s.name)) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: T(s.name), addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + CARD.addrHtml(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: T(s.name), addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(webLabel) + '</a></li>' : '') +
         CARD.snsFact(CARD.snsExtra(s)) +
         (s.guide ? '<li>' + icon('alert') + '<span>' + esc(T(s.guide)) + '</span></li>' : '') +
@@ -698,7 +698,7 @@
     var rows =
       infoRow(T('種類'), esc(typeLabel(s) + T('（{x}）', { x: T(catLabel(s)) }))) +
       infoRow(T('エリア'), '<a href="#/area/' + esc(s.area) + '">' + esc(T(a.label) + T('（{x}）', { x: T(a.town) })) + '</a>') +
-      infoRow(T('住所'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: T(s.name), addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</div>' + (s.addrNote ? '<small>' + esc(T(s.addrNote)) + '</small>' : ''));
+      infoRow(T('住所'), '<div class="addr-route"><span>' + CARD.addrHtml(s.addr || s.place) + '</span>' + CARD.addrBtns({ name: T(s.name), addrQ: s.name + ' ' + (s.addr || s.place || '') }, dirUrl(s)) + '</div>' + (s.addrNote ? '<small>' + esc(T(s.addrNote)) + '</small>' : ''));
     if (isAct(s)) {
       rows += (menusHtml(s) || !s.fee ? infoRow(T('体験'), menusHtml(s) || T('掲載なし')) : '') +
         (s.fee ? infoRow(T('料金'), esc(T(s.fee))) : '') +

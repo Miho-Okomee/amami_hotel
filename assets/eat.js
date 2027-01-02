@@ -138,7 +138,7 @@
         (window.AmamiShare ? AmamiShare.btn(T(f.name)) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + CARD.addrHtml(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>' + T('WEBサイト：掲載なし') + '</span></li>') +
@@ -147,7 +147,7 @@
       '<p class="detail-lead">' + T('{area}の{genre}のお店です。営業時間・定休日は変わることがあります。お出かけ前に、お店へ直接ご確認ください。', { area: esc(T(a.label)), genre: esc(g) }) + '</p>';
 
     $('info-grid').innerHTML =
-      infoRow(T('住所'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
+      infoRow(T('住所'), '<div class="addr-route"><span>' + CARD.addrHtml(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
       infoRow(I18N.TC('row', '電話'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
       infoRow(T('営業時間'), f.hours ? esc(T(f.hours)) + (f.asOf ? '<small>' + T('{d}時点の情報です', { d: esc(I18N.date(f.asOf)) }) +
         (f.hoursSrc && safeUrl(f.hoursSrc.url) ? T('（出典：{s}）', { s: '<a href="' + esc(f.hoursSrc.url) + '" target="_blank" rel="noopener">' + esc(T(f.hoursSrc.name)) + '</a>' }) : '') + '</small>' : '') : T('掲載なし')) +

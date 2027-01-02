@@ -121,14 +121,14 @@
         (window.AmamiShare ? AmamiShare.btn(T(f.name)) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + CARD.addrHtml(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(TEXT.web) + '</a></li>' : '') +
         CARD.snsFact(CARD.snsExtra(f)) +
       '</ul>' +
       '<p class="detail-lead">' + esc(TEXT.lead(f, TAB[f.area])) + '</p>';
 
     $('info-grid').innerHTML =
-      infoRow(TEXT.rows.addr, '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
+      infoRow(TEXT.rows.addr, '<div class="addr-route"><span>' + CARD.addrHtml(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
       infoRow(TEXT.rows.tel, f.tel ? '<a href="' + esc(CARD.telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : esc(TEXT.none)) +
       infoRow(TEXT.rows.hours, esc(f.hours ? T(f.hours) : TEXT.hoursNone)) +
       infoRow(TEXT.rows.holiday, esc(f.holiday ? T(f.holiday) : TEXT.none)) +

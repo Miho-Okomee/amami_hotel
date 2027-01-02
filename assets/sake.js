@@ -144,7 +144,7 @@
         (window.AmamiShare ? AmamiShare.btn(T(f.name)) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + CARD.addrHtml(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>' + T('WEBサイト：掲載なし') + '</span></li>') +
@@ -154,7 +154,7 @@
         : T('{area}で、黒糖焼酎をもとに{kind}を造っている蔵元です。見学や直売所の受付時間は変わることがあります。お出かけ前に、蔵元へ直接ご確認ください。', { area: esc(T(a.label)), kind: esc(T(f.kind)) })) + '</p>';
 
     $('info-grid').innerHTML =
-      infoRow(T('住所'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
+      infoRow(T('住所'), '<div class="addr-route"><span>' + CARD.addrHtml(addrText(f)) + '</span>' + CARD.addrBtns(itemOf(f)) + '</div>') +
       infoRow(I18N.TC('row', '電話'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
       infoRow(T('代表銘柄'), flagship(f) ? esc(T(flagship(f))) : T('掲載なし')) +
       infoRow(T('主な銘柄'), others.length ? esc(others.join(T('、'))) : '—') +
@@ -504,7 +504,7 @@
         (window.AmamiShare ? AmamiShare.btn(T(k.name)) : '') +
       '</div>' +
       '<ul class="detail-facts">' +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + (k.addr ? I18N.ja : '') + '>' + esc(xAddr(x)) + '</span>' + CARD.addrBtns(it) + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + (k.addr ? CARD.addrHtml(xAddr(x)) : esc(xAddr(x))) + '</span>' + CARD.addrBtns(it) + '</li>' +
         (url ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(k.urlLabel ? T(k.urlLabel) : xt('web')) + '</a></li>'
           : '<li>' + icon('web') + '<span>' + esc(xt('noWeb')) + '</span></li>') +
       '</ul></div>';
@@ -524,7 +524,7 @@
     }
     // くわしい情報（本島の蔵の詳しいページと同じ表）
     html += '<section class="info" aria-labelledby="sx-info-t"><h2 class="d-h2" id="sx-info-t">' + T('詳細') + '</h2><dl class="info-grid">' +
-      infoRow(T('住所'), '<div class="addr-route"><span' + (k.addr ? I18N.ja : '') + '>' + esc(xAddr(x)) + '</span>' + CARD.addrBtns(it) + '</div>') +
+      infoRow(T('住所'), '<div class="addr-route"><span>' + (k.addr ? CARD.addrHtml(xAddr(x)) : esc(xAddr(x))) + '</span>' + CARD.addrBtns(it) + '</div>') +
       infoRow(I18N.TC('row', '電話'), k.tel ? '<a href="' + esc(telHref(k.tel)) + '">' + esc(T(k.tel)) + '</a>' : T('掲載なし')) +
       infoRow(T('見学'), tourText(k) + (k.tour && k.tour.src && safeUrl(k.tour.src.url) ? '<small>' + esc(xt('sources')) + '<a href="' + esc(safeUrl(k.tour.src.url)) + '" target="_blank" rel="noopener">' + esc(loc(k.tour.src.title)) + '</a></small>' : '')) +
       infoRow(T('直売所'), k.shop ? esc(T(k.shop.text)) : T('掲載なし')) +

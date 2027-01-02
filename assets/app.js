@@ -638,7 +638,7 @@
       '</div>' +
       '<ul class="detail-facts">' +
         (f.notice ? '<li class="caution">' + icon('alert') + '<span>' + esc(T(f.notice)) + '</span></li>' : '') +
-        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t"' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + routeBtn + '</li>' +
+        '<li class="d-addr">' + icon('pin') + '<span class="d-addr-t">' + CARD.addrHtml(addrText(f)) + '</span>' + routeBtn + '</li>' +
         (url
           ? '<li>' + icon('web') + '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(linkLabel) + '</a></li>'
           : '<li>' + icon('web') + '<span>' + T('WEBサイト：掲載なし') + '</span></li>') +
@@ -647,7 +647,7 @@
       '<p class="detail-lead">' + T('{a}の宿泊施設です。料金は大人2名で1泊したときの合計の目安（税込）で、時期や部屋タイプによって変わります。予約・最新情報は施設へ直接ご確認ください。', { a: esc(T(a.label)) }) + '</p>';
 
     $('info-grid').innerHTML =
-      infoRow(T('住所'), '<div class="addr-route"><span' + I18N.ja + '>' + esc(addrText(f)) + '</span>' + routeBtn + '</div>') +
+      infoRow(T('住所'), '<div class="addr-route"><span>' + CARD.addrHtml(addrText(f)) + '</span>' + routeBtn + '</div>') +
       infoRow(I18N.TC('row', '電話'), f.tel ? '<a href="' + esc(telHref(f.tel)) + '">' + esc(T(f.tel)) + '</a>' : T('掲載なし')) +
       infoRow(T('種類'), stayType(f) ? esc(stayType(f).label) + '<small>' + esc((f.priceValue == null && (f.type === 'villa' || f.type === 'house')) ? T('建物をまるごと貸す宿。料金が分からないため、宿の名前と公式サイトで分けた') : (stayType(f).note || T('宿の公式サイト・予約サイト・町のページで調べた目安'))) + '</small>' : T('確認中')) +
       infoRow(T('最低料金'), priceKnown
@@ -913,7 +913,7 @@
     if (all) CAT_KEYS.forEach(function (c) { wantSort[c] = 'distance'; });
     else wantSort[state.cat] = 'distance';
     if (TEST) { setHere({ coords: { latitude: 28.4306, longitude: 129.7125 } }); renderChips(); resetShown(); renderList(); toListTop(); return; }
-    if (!('geolocation' in navigator)) return fallback(T('この端末・ブラウザでは現在地を使えません。'));
+    if (!('geolocation' in navigator)) return fallback(T(I18N.inApp ? 'この端末では現在地を使えません。' : 'この端末・ブラウザでは現在地を使えません。'));
     sortStatus(T('現在地を確認しています…（位置情報の利用を求められたら「許可」を選んでください）'));
     renderChips();
     navigator.geolocation.getCurrentPosition(function (p) {
@@ -924,7 +924,7 @@
       toListTop();
     }, function (err) {
       fallback(err.code === 1
-        ? T('位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、ブラウザの設定でこのページの位置情報を許可してください。')
+        ? T(I18N.inApp ? '位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、スマホの設定でこのアプリの位置情報を許可してください。' : '位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、ブラウザの設定でこのページの位置情報を許可してください。')
         : T('現在地を確認できませんでした。少し待ってから、もう一度お試しください。'));
     }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
   }

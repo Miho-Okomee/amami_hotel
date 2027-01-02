@@ -8,10 +8,13 @@ body.in-app.has-ad .site-header,
 body.in-app.has-ad .s-bar { top: var(--ad-top); }
 body.in-app.has-ad .filters,
 body.in-app.has-ad .cond-bar { top: calc(var(--header-h) + var(--ad-top)); }
-/* 広告と画面のあいだのすき間（押し間違いを防ぐ） */
+/* 広告と画面のあいだの帯：「広告」と書いて、アプリのボタンと見分けがつくようにする（押し間違いを防ぐすき間も兼ねる）。
+   文字は 🌐 で選んだ言葉（app-shell.js が data-ad-label に入れる） */
 body.in-app.has-ad::before {
-  content: ""; position: fixed; left: 0; right: 0; top: var(--ad-h); height: var(--ad-gap); z-index: 1001;
-  background: #eef2f1; border-bottom: 1px solid #dfe5e3;
+  content: attr(data-ad-label); position: fixed; left: 0; right: 0; top: var(--ad-h); height: var(--ad-gap); z-index: 1001;
+  box-sizing: border-box; padding: 0 12px; background: #e9ecec; border-top: 1px solid #cfd6d5; border-bottom: 1px solid #cfd6d5;
+  color: #56625f; font-size: 11px; line-height: calc(var(--ad-gap) - 2px); letter-spacing: .04em; text-align: left;
+  white-space: nowrap; overflow: hidden; pointer-events: none;
 }
 /* 開く画面（地図・エリア・並び替え・スタンプ）：広告の下の残りの場所に出す */
 body.in-app.has-ad dialog:modal { top: var(--ad-top); }

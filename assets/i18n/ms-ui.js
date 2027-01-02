@@ -706,5 +706,13 @@ I18N.add({
 "写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Saiz diubah untuk laman ini (disunting oleh pasukan Cinta Amami)",
 "奄美市 住用総合支所": "Pejabat Cawangan Am Sumiyo, Bandar Amami",
 "住用総合支所": "Pejabat Cawangan Am Sumiyo",
-"奄美市 世界自然遺産課": "Bahagian Warisan Semula Jadi Dunia Bandar Amami"
+"奄美市 世界自然遺産課": "Bahagian Warisan Semula Jadi Dunia Bandar Amami",
+/* アプリの中で出す言い回し（ブラウザではなくアプリに保存・スマホの設定・広告の印）2027年1月 */
+"広告": "Iklan",
+"広告の設定": "Tetapan iklan",
+"お気に入りは、このスマホのアプリの中に保存されます。ほかの端末とは共有されず、アプリを削除すると消えます。": "Kegemaran disimpan dalam aplikasi ini pada telefon anda. Ia tidak dikongsi dengan peranti lain dan akan hilang jika anda memadam aplikasi.",
+"位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこのアプリの中に保存されます（アプリを削除するとリセットされます）。": "Lokasi anda digunakan hanya untuk menyemak cop dan mencadangkan tempat berdekatan, dan tidak pernah dihantar ke mana-mana. Cop disimpan dalam aplikasi ini (memadam aplikasi akan menetapkan semula cop).",
+"この端末では現在地を使えません。": "Lokasi tidak tersedia pada peranti ini.",
+"位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、スマホの設定でこのアプリの位置情報を許可してください。": "Akses lokasi tidak dibenarkan, jadi kami tidak dapat mengisih ikut jarak. Untuk menggunakannya, benarkan lokasi bagi aplikasi ini dalam tetapan telefon anda.",
+"位置情報の利用が許可されていません。スマホの設定で、このアプリの位置情報を「許可」にしてから、もう一度お試しください。": "Akses lokasi tidak dibenarkan. Tetapkan lokasi kepada Benarkan bagi aplikasi ini dalam tetapan telefon anda, kemudian cuba lagi.",
 });

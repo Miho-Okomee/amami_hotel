@@ -706,5 +706,13 @@ I18N.add({
 "写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Verkleind voor deze site (bewerkt door het team van Dol op Amami)",
 "奄美市 住用総合支所": "Hoofdfiliaal Sumiyo van Amami City",
 "住用総合支所": "Algemeen bijkantoor Sumiyo",
-"奄美市 世界自然遺産課": "Afdeling Werelderfgoed Natuur van Amami City"
+"奄美市 世界自然遺産課": "Afdeling Werelderfgoed Natuur van Amami City",
+/* アプリの中で出す言い回し（ブラウザではなくアプリに保存・スマホの設定・広告の印）2027年1月 */
+"広告": "Advertentie",
+"広告の設定": "Advertentie-instellingen",
+"お気に入りは、このスマホのアプリの中に保存されます。ほかの端末とは共有されず、アプリを削除すると消えます。": "Favorieten worden in deze app op je telefoon bewaard. Ze worden niet met andere apparaten gedeeld en verdwijnen als je de app verwijdert.",
+"位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこのアプリの中に保存されます（アプリを削除するとリセットされます）。": "Je locatie wordt alleen gebruikt om stempels te controleren en plekken in de buurt voor te stellen, en wordt nergens naartoe gestuurd. Stempels worden in deze app bewaard (de app verwijderen zet ze terug).",
+"この端末では現在地を使えません。": "Locatie is niet beschikbaar op dit apparaat.",
+"位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、スマホの設定でこのアプリの位置情報を許可してください。": "Locatietoegang is niet toegestaan, daarom konden we niet op afstand sorteren. Sta in de instellingen van je telefoon de locatie toe voor deze app.",
+"位置情報の利用が許可されていません。スマホの設定で、このアプリの位置情報を「許可」にしてから、もう一度お試しください。": "Locatietoegang is niet toegestaan. Zet Locatie voor deze app op Toestaan in de instellingen van je telefoon en probeer het opnieuw.",
 });

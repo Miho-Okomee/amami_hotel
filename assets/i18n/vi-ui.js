@@ -706,5 +706,13 @@ I18N.add({
 "写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Đã đổi kích thước cho trang này (biên tập bởi nhóm Yêu Amami)",
 "奄美市 住用総合支所": "Văn phòng chi nhánh Sumiyo, thành phố Amami",
 "住用総合支所": "Văn phòng Chi nhánh Tổng hợp Sumiyo",
-"奄美市 世界自然遺産課": "Phòng Di sản Thiên nhiên Thế giới thành phố Amami"
+"奄美市 世界自然遺産課": "Phòng Di sản Thiên nhiên Thế giới thành phố Amami",
+/* アプリの中で出す言い回し（ブラウザではなくアプリに保存・スマホの設定・広告の印）2027年1月 */
+"広告": "Quảng cáo",
+"広告の設定": "Cài đặt quảng cáo",
+"お気に入りは、このスマホのアプリの中に保存されます。ほかの端末とは共有されず、アプリを削除すると消えます。": "Mục yêu thích được lưu trong ứng dụng này trên điện thoại của bạn. Không đồng bộ sang thiết bị khác và sẽ mất nếu bạn xóa ứng dụng.",
+"位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこのアプリの中に保存されます（アプリを削除するとリセットされます）。": "Vị trí của bạn chỉ dùng để kiểm tra dấu và gợi ý điểm gần đó, không bao giờ gửi đi đâu. Dấu được lưu trong ứng dụng này (xóa ứng dụng sẽ mất).",
+"この端末では現在地を使えません。": "Thiết bị này không hỗ trợ định vị.",
+"位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、スマホの設定でこのアプリの位置情報を許可してください。": "Chưa được phép truy cập vị trí nên không thể xếp theo khoảng cách. Để dùng, hãy cho phép vị trí cho ứng dụng này trong cài đặt điện thoại.",
+"位置情報の利用が許可されていません。スマホの設定で、このアプリの位置情報を「許可」にしてから、もう一度お試しください。": "Chưa được phép truy cập vị trí. Đặt quyền vị trí thành Cho phép cho ứng dụng này trong cài đặt điện thoại, rồi thử lại.",
 });

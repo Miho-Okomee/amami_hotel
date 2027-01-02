@@ -706,5 +706,13 @@ I18N.add({
 "写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Binago ang laki para sa site na ito (in-edit ng team ng Mahal Ko ang Amami)",
 "奄美市 住用総合支所": "Sumiyo General Branch Office ng Lungsod ng Amami",
 "住用総合支所": "Pangkalahatang Sangay ng Sumiyo",
-"奄美市 世界自然遺産課": "Dibisyon ng World Natural Heritage ng Lungsod ng Amami"
+"奄美市 世界自然遺産課": "Dibisyon ng World Natural Heritage ng Lungsod ng Amami",
+/* アプリの中で出す言い回し（ブラウザではなくアプリに保存・スマホの設定・広告の印）2027年1月 */
+"広告": "Ad",
+"広告の設定": "Mga setting ng ad",
+"お気に入りは、このスマホのアプリの中に保存されます。ほかの端末とは共有されず、アプリを削除すると消えます。": "Naka-save ang mga paborito sa app na ito sa telepono mo. Hindi ito naibabahagi sa ibang device at mawawala kapag binura mo ang app.",
+"位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこのアプリの中に保存されます（アプリを削除するとリセットされます）。": "Ginagamit lang ang lokasyon mo para suriin ang mga stamp at magmungkahi ng mga kalapit na lugar, at hindi ito ipinapadala kahit saan. Naka-save ang mga stamp sa app na ito (mare-reset ito kapag binura ang app).",
+"この端末では現在地を使えません。": "Hindi available ang lokasyon sa device na ito.",
+"位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、スマホの設定でこのアプリの位置情報を許可してください。": "Hindi pinayagan ang access sa lokasyon, kaya hindi naiayos ayon sa layo. Para magamit ito, payagan ang lokasyon para sa app na ito sa settings ng telepono.",
+"位置情報の利用が許可されていません。スマホの設定で、このアプリの位置情報を「許可」にしてから、もう一度お試しください。": "Hindi pinayagan ang access sa lokasyon. Itakda ang Lokasyon sa Payagan para sa app na ito sa settings ng telepono, saka subukan ulit.",
 });

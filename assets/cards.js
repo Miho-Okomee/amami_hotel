@@ -89,6 +89,11 @@
     return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(placeQ(it));
   }
   var ADDR_TEXT = { gmap: T('Googleマップ'), gmapAria: T('{name}をGoogleマップで開く（口コミ・営業時間・予約）'), route: T('ルート'), routeAria: T('{name}までのルート（Googleマップ）') };
+  // 住所：日本語の住所をそのまま出し、日本語以外の画面ではその下にローマ字を小さく出す（assets/addr-roman.js）
+  function addrHtml(s) {
+    var rm = I18N.addrRm ? I18N.addrRm(s) : '';
+    return '<span' + I18N.ja + '>' + esc(s) + '</span>' + (rm ? '<small class="addr-rm" lang="en" translate="no">' + esc(rm) + '</small>' : '');
+  }
   // 住所のすぐ横に置くボタン2つ：［Googleマップ］［ルート］
   function addrBtns(it, routeHref) {
     return '<span class="addr-btns">' +
@@ -436,7 +441,7 @@
   }
 
   window.AmamiCard = {
-    card: card, telWho: telWho, telNo: telNo, TEL_TEXT: TEL_TEXT, routeUrl: routeUrl, placeUrl: placeUrl, addrBtns: addrBtns, ADDR_TEXT: ADDR_TEXT, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
+    card: card, telWho: telWho, telNo: telNo, TEL_TEXT: TEL_TEXT, routeUrl: routeUrl, placeUrl: placeUrl, addrBtns: addrBtns, addrHtml: addrHtml, ADDR_TEXT: ADDR_TEXT, telHref: telHref, telDigits: telDigits, nearest: nearest, nearCards: nearCards,
     build: { eat: buildEat, kanko: buildKanko, sake: buildSake, car: buildCar, shop: buildShop },
     SHOP_TEXT: SHOP_TEXT, SHOP_KINDS: SHOP_KINDS, SHOP_KIND: SHOP_KIND, SHOP_TAB: SHOP_TAB, shopKind: shopKind,
     CAR_TEXT: CAR_TEXT, CAR_TAB: CAR_TAB, carKind: carKind,

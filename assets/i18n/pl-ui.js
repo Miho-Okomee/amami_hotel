@@ -706,5 +706,13 @@ I18N.add({
 "写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Rozmiar zmieniony na potrzeby tej strony (edycja: zespół Kocham Amami)",
 "奄美市 住用総合支所": "Filia urzędu miasta Amami w Sumiyo",
 "住用総合支所": "Główne biuro oddziału Sumiyo",
-"奄美市 世界自然遺産課": "Wydział światowego dziedzictwa przyrodniczego miasta Amami"
+"奄美市 世界自然遺産課": "Wydział światowego dziedzictwa przyrodniczego miasta Amami",
+/* アプリの中で出す言い回し（ブラウザではなくアプリに保存・スマホの設定・広告の印）2027年1月 */
+"広告": "Reklama",
+"広告の設定": "Ustawienia reklam",
+"お気に入りは、このスマホのアプリの中に保存されます。ほかの端末とは共有されず、アプリを削除すると消えます。": "Ulubione są zapisywane w tej aplikacji na telefonie. Nie są udostępniane innym urządzeniom i znikną po usunięciu aplikacji.",
+"位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこのアプリの中に保存されます（アプリを削除するとリセットされます）。": "Lokalizacja służy tylko do sprawdzania pieczątek i podpowiadania pobliskich miejsc i nigdzie nie jest wysyłana. Pieczątki są zapisywane w tej aplikacji (usunięcie aplikacji je kasuje).",
+"この端末では現在地を使えません。": "Lokalizacja nie jest dostępna na tym urządzeniu.",
+"位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、スマホの設定でこのアプリの位置情報を許可してください。": "Nie zezwolono na dostęp do lokalizacji, więc nie można posortować wg odległości. Aby to zrobić, zezwól tej aplikacji na lokalizację w ustawieniach telefonu.",
+"位置情報の利用が許可されていません。スマホの設定で、このアプリの位置情報を「許可」にしてから、もう一度お試しください。": "Brak dostępu do lokalizacji. Zezwól tej aplikacji na lokalizację w ustawieniach telefonu i spróbuj ponownie.",
 });

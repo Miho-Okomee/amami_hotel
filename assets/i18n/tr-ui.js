@@ -706,5 +706,13 @@ I18N.add({
 "写真の大きさを変えて掲載しています（加工：奄美大好き 運営）": "Bu site için yeniden boyutlandırıldı (Amami Sevdası ekibi düzenledi)",
 "奄美市 住用総合支所": "Amami Şehri Sumiyo Genel Şube Ofisi",
 "住用総合支所": "Sumiyo Genel Şube Ofisi",
-"奄美市 世界自然遺産課": "Amami Şehri Dünya Doğal Mirası Birimi"
+"奄美市 世界自然遺産課": "Amami Şehri Dünya Doğal Mirası Birimi",
+/* アプリの中で出す言い回し（ブラウザではなくアプリに保存・スマホの設定・広告の印）2027年1月 */
+"広告": "Reklam",
+"広告の設定": "Reklam ayarları",
+"お気に入りは、このスマホのアプリの中に保存されます。ほかの端末とは共有されず、アプリを削除すると消えます。": "Favoriler telefonunuzdaki bu uygulamada saklanır. Başka cihazlarla paylaşılmaz; uygulamayı silerseniz kaybolur.",
+"位置情報はスタンプの確認と近いスポットの案内にだけ使い、どこにも送りません。スタンプはこのアプリの中に保存されます（アプリを削除するとリセットされます）。": "Konumunuz yalnızca damga kontrolü ve yakındaki yerleri önermek için kullanılır ve hiçbir yere gönderilmez. Damgalar bu uygulamada saklanır (uygulama silinirse sıfırlanır).",
+"この端末では現在地を使えません。": "Bu cihazda konum kullanılamıyor.",
+"位置情報の利用が許可されなかったため、近い順にできませんでした。使うには、スマホの設定でこのアプリの位置情報を許可してください。": "Konum erişimine izin verilmedi, bu yüzden mesafeye göre sıralanamadı. Kullanmak için telefon ayarlarından bu uygulamaya konum izni verin.",
+"位置情報の利用が許可されていません。スマホの設定で、このアプリの位置情報を「許可」にしてから、もう一度お試しください。": "Konum erişimine izin verilmiyor. Telefon ayarlarından bu uygulama için konuma İzin Ver'i seçip tekrar deneyin.",
 });

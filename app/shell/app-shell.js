@@ -8,7 +8,9 @@
   function ready(fn) { if (document.body) fn(); else document.addEventListener('DOMContentLoaded', fn); }
   var AdMob = Cap.Plugins && Cap.Plugins.AdMob;
   var CFG = window.AMAMI_APP || {};
-  var GAP = 8;                       // 広告と画面のあいだ（px）。押し間違いを防ぐすき間
+  // 広告と画面のあいだの帯（px）。「広告」と書いて、アプリのボタンと見分けがつくようにする。押し間違いを防ぐすき間も兼ねる
+  var GAP = 20;
+  var T = (window.I18N && window.I18N.T) || function (s) { return s; };
   var HKEY = 'amami-ad-h', SKEY = 'amami-ad-shown';
   function store(k, v) { try { sessionStorage.setItem(k, String(v)); } catch (e) { /* 保存できなくてもよい */ } }
   function load(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
@@ -16,7 +18,10 @@
     px = Math.max(0, Math.round(+px || 0));
     root.style.setProperty('--ad-h', px + 'px');
     root.style.setProperty('--ad-gap', px ? GAP + 'px' : '0px');
-    ready(function () { document.body.classList.add('in-app'); document.body.classList.toggle('has-ad', !!px); });
+    ready(function () {
+      document.body.classList.add('in-app'); document.body.classList.toggle('has-ad', !!px);
+      document.body.setAttribute('data-ad-label', T('広告'));
+    });
     store(HKEY, px);
   }
   // 同意を選び直す入口（同意が要る国の人にだけ出す）。上の帯の🌐のメニューのいちばん下に「広告の設定」を足す
@@ -26,11 +31,10 @@
   function addPrivacyButton() {
     whenDom(function () {
       if (!AdMob || document.getElementById('ad-privacy')) return;
-      var en = (document.documentElement.lang || '').indexOf('en') === 0;
       var menu = document.getElementById('ah-lang-menu'), btn = document.querySelector('.ah-lang-btn');
       var b = document.createElement('button');
       b.id = 'ad-privacy'; b.type = 'button';
-      b.textContent = en ? 'Ad settings' : '広告の設定';
+      b.textContent = T('広告の設定');
       b.addEventListener('click', function () {
         if (menu) { menu.hidden = true; if (btn) btn.setAttribute('aria-expanded', 'false'); }
         AdMob.showPrivacyOptionsForm().catch(function () { /* なし */ });

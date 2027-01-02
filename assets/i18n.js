@@ -38,12 +38,33 @@
   var KEY = 'amami-lang';
   var own = Object.prototype.hasOwnProperty;
 
+  // 端末の言語（例 'en-US' 'zh-TW' 'pt-BR'）を、この20言語のどれかにする。合わないときは ''
+  function fromDevice(tag) {
+    var t = String(tag || '').replace(/_/g, '-').toLowerCase(), b = t.split('-')[0];
+    if (b === 'zh') return /hant|-tw|-hk|-mo/.test(t) ? 'zh-Hant' : 'zh-Hans';
+    if (b === 'tl') return 'fil';            // フィリピン語の古い書き方
+    if (b === 'in') return 'id';             // インドネシア語の古い書き方
+    return LANGS[b] ? b : '';
+  }
+  // アプリの中で開いたか（Capacitor が先に用意する）。サイトは検索で日本語のページとして見つけてもらうため、今までどおり日本語で開く
+  function inApp() {
+    var C = window.Capacitor;
+    try { return !!(C && C.isNativePlatform && C.isNativePlatform()); } catch (e) { return false; }
+  }
   function pick() {
     var m = /[?&]lang=([A-Za-z-]{2,8})(?:&|$)/.exec(location.search);
     if (m && LANGS[m[1]]) { try { localStorage.setItem(KEY, m[1]); } catch (e) { /* 保存できなくても表示はする */ } return m[1]; }
     try { var s = localStorage.getItem(KEY); if (s && LANGS[s]) return s; } catch (e) { /* 読めないときは日本語 */ }
+    // アプリで、まだ言語を選んでいないときは、スマホの言語に合わせる（選ぶまでは保存しない＝スマホの言語を変えればついてくる）。
+    // 20言語のどれでもなく日本語でもないときは、英語で開く
+    if (APP) {
+      var list = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+      for (var i = 0; i < list.length; i++) { var l = fromDevice(list[i]); if (l) return l; }
+      return /^ja/i.test(list[0] || '') ? 'ja' : 'en';
+    }
     return 'ja';
   }
+  var APP = inApp();
   var lang = pick();
   var DICT = {};
 
@@ -101,6 +122,8 @@
   // 日本語のまま見せる所に付ける印（日本語の画面では何も付けない）。例: '<span' + I18N.ja + '>' + esc(住所) + '</span>'
   var jaAttr = lang === 'ja' ? '' : ' lang="ja"';
   // 辞書を足す（assets/i18n/<言語>-*.js から呼ぶ）
+  // 住所のローマ字（日本語のとき・ローマ字にできないときは ''）
+  function addrRm(s) { return lang !== 'ja' && typeof window.ADDR_RM === 'function' ? window.ADDR_RM(s) : ''; }
   function add(o) { for (var k in o) if (own.call(o, k) && typeof o[k] === 'string') DICT[k] = o[k]; }
 
   // 辞書ファイルの場所。packs は 'ui' 'stay' 'eat' 'kanko' 'sake' 'car' 'shop' など
@@ -118,6 +141,8 @@
     var packs = ((me && me.getAttribute('data-packs')) || 'ui').split(/\s+/).filter(Boolean);
     // ページを読みながら同じサイトの辞書ファイルを読む（このあとのスクリプトより先に辞書がそろう）
     packs.forEach(function (p) { packUrls(p).forEach(function (u) { document.write('<script src="' + u + '"><\/script>'); }); });
+    // 住所のローマ字の表（言語によらず1つ）。住所の下に小さく出す
+    document.write('<script src="' + base + 'addr-roman.js' + (ver ? '?v=' + ver[1] : '') + '"><\/script>');
   }
 
   /* ---------- HTMLに直接書いた文字を置きかえる ---------- */
@@ -213,7 +238,13 @@
     n.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-web"/></svg>' + T('このページは、いまは日本語だけです。');
     bar.parentNode.insertBefore(n, bar.nextSibling);
   }
+  // アプリの中では、data-app-text を付けた所の文をアプリ向けの文（日本語）にしてから訳す（例「ブラウザに保存」→「アプリに保存」）
+  function appText(root) {
+    if (!APP || !root || !root.querySelectorAll) return;
+    Array.prototype.forEach.call(root.querySelectorAll('[data-app-text]'), function (el) { el.textContent = el.getAttribute('data-app-text'); });
+  }
   function onReady() {
+    appText(document.body);
     if (lang !== 'ja') {
       jaOnlyNote();
       translateDom(document.body);
@@ -226,6 +257,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', onReady);
   else onReady();
 
-  window.I18N = { lang: lang, langs: LANGS, clip: LANGS[lang].clip || 1.8, T: T, TC: TC, has: has, orig: orig, date: date, price: price, ja: jaAttr, add: add, packFiles: packFiles, translateDom: translateDom, setLang: setLang };
+  window.I18N = { lang: lang, langs: LANGS, clip: LANGS[lang].clip || 1.8, T: T, TC: TC, has: has, orig: orig, date: date, price: price, ja: jaAttr, inApp: APP, addrRm: addrRm, add: add, packFiles: packFiles, translateDom: translateDom, setLang: setLang };
   window.T = T;
 })();

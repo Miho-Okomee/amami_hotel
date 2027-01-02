@@ -1,1 +1,5 @@
-First release. Find stays, food, sights, shopping, rental cars and distilleries on Amami Oshima, by distance or on a map.
+Fixes based on tester feedback:
+- The app now opens in your phone's language
+- Addresses now show a romanized version under the Japanese
+- Favorites and stamps are now described as saved in the app, not the browser
+- The top ad now has an "Ad" label and more space, so it is not mistaken for an app button
